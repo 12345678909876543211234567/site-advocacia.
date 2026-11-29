@@ -127,6 +127,12 @@ svg{display:block}
 .tema .corpo{padding-bottom:28px;max-width:37em}
 .tema .corpo p{font-size:17.5px;line-height:1.6}
 .tema .corpo .botao{margin-top:20px;font-size:16px;padding:13px 28px 13px 20px}
+/* Temas: base legal e perguntas */
+.tema .corpo .base{margin-top:14px;font-size:15px;line-height:1.55}
+.tema .corpo .base b{font-weight:600}
+.tema .corpo .perguntas{list-style:none;margin:22px 0 0;padding:16px 0 0;border-top:1px solid var(--fio)}
+.tema .corpo .perguntas li{font-size:17.5px;line-height:1.45;font-weight:500}
+.tema .corpo .perguntas li+li{margin-top:7px}
 
 /* Aviso exibido antes do envio de e-mail */
 .aviso{border:2px solid var(--tinta);padding:clamp(24px,4vw,40px);width:min(560px,calc(100vw - 32px));color:var(--tinta);background:var(--papel)}
