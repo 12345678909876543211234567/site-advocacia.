@@ -55,8 +55,7 @@
       <a href="temas.html">Temas</a>
       <a href="#setores">Setores</a>
       <a href="#socio">Sócio-fundador</a>
-      <a href="#contato">Contato</a>
-      <a class="botao" href="https://wa.me/5581975007007" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+      <a class="botao js-contato" href="#contato">Contato</a>
     </nav>
   </div>
 </header>
@@ -69,8 +68,8 @@
         <p class="lema"><span>Estratégia.</span> <span>Risco.</span> <span>Resultado.</span></p>
         <p class="resumo">Fiscal, societário, contratos, cível e consumo para empresas que negociam entre si (B2B). Licitações, concessões e regulação para as que contratam com o poder público (B2G). No Brasil e no exterior.</p>
         <div class="acoes">
-          <a class="botao" href="https://wa.me/5581975007007" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
-          <a class="elo js-contato" href="mailto:fernandopinto@fernandopintoadv.com.br?subject=Contato%20pelo%20site">Enviar e-mail</a>
+          <a class="botao js-contato" href="#contato">Contato</a>
+          <a class="elo" href="temas.html">Ver os temas</a>
         </div>
     </div>
   </section>
@@ -162,7 +161,7 @@
     <div class="contido">
       <h2>Temas</h2>
       <div>
-        <p class="destaque">Situações recorrentes na vida das empresas e o caminho jurídico para tratá-las: 58 temas, organizados em sete eixos.</p>
+        <p class="destaque">Situações recorrentes na vida das empresas e caminhos jurídicos possíveis para tratá-las: 58 temas, organizados em sete eixos.</p>
         <nav class="eixos" aria-label="Eixos de temas">
           <a href="temas.html#eixo-fiscal-creditos"><b>Fiscal: créditos e compensação</b><span>10 temas</span></a>
           <a href="temas.html#eixo-fiscal-transacao"><b>Fiscal: transação tributária e reestruturação do passivo</b><span>11 temas</span></a>
@@ -203,17 +202,10 @@
       <h2>Contato</h2>
       <div>
         <p class="destaque">Sem limites territoriais: o escritório atende onde estiverem os interesses dos clientes, no Brasil e no exterior.</p>
-        <dl class="canais">
-          <div><dt>WhatsApp</dt><dd>
-            <a href="https://wa.me/5581975007007" target="_blank" rel="noopener" aria-label="WhatsApp, linha principal">Linha principal</a>
-            <a href="https://wa.me/5584991599339" target="_blank" rel="noopener" aria-label="WhatsApp, segunda linha">Segunda linha</a>
-          </dd></div>
-          <div><dt>E-mail</dt><dd><a class="email js-contato" href="mailto:fernandopinto@fernandopintoadv.com.br?subject=Contato%20pelo%20site">fernandopinto@fernandopintoadv.com.br</a></dd></div>
-        </dl>
         <div class="acoes">
-          <a class="botao" href="https://wa.me/5581975007007" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
-          <a class="elo js-contato" href="mailto:fernandopinto@fernandopintoadv.com.br?subject=Contato%20pelo%20site">Enviar e-mail</a>
+          <a class="botao js-contato" href="mailto:fernandopinto@fernandopintoadv.com.br?subject=Contato%20pelo%20site">Contato</a>
         </div>
+        <noscript><p class="nota">WhatsApp: <a href="https://wa.me/5581975007007">linha principal</a> ou <a href="https://wa.me/5584991599339">segunda linha</a>. E-mail: <a href="mailto:fernandopinto@fernandopintoadv.com.br">fernandopinto@fernandopintoadv.com.br</a>.</p></noscript>
       </div>
     </div>
   </section>
@@ -236,17 +228,20 @@
   </div>
 </footer>
 
-<dialog class="aviso" id="aviso-contato" aria-labelledby="aviso-titulo">
-  <h2 id="aviso-titulo">Antes de escrever</h2>
+<dialog class="aviso" id="contato-dialogo" aria-labelledby="contato-titulo">
+  <h2 id="contato-titulo">Contato</h2>
+  <p class="assunto" id="contato-assunto" hidden></p>
+  <div class="escolhas">
+    <a class="botao" id="contato-whatsapp" href="https://wa.me/5581975007007" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+    <a class="botao" id="contato-email" href="mailto:fernandopinto@fernandopintoadv.com.br?subject=Contato%20pelo%20site">Enviar e-mail</a>
+  </div>
+  <p class="apoio">Se o e-mail não abrir, escreva para <b id="contato-endereco">fernandopinto@fernandopintoadv.com.br</b>.<br>Há também uma <a href="https://wa.me/5584991599339" target="_blank" rel="noopener">segunda linha de WhatsApp</a>.</p>
   <ul>
     <li>O conteúdo deste site é informativo e não substitui a análise de cada caso.</li>
     <li>Sua mensagem é recebida sob sigilo profissional. O envio não estabelece, por si só, a contratação do escritório.</li>
     <li>Seus dados são usados apenas para responder ao contato, não são compartilhados com terceiros e podem ser excluídos a seu pedido (Lei nº 13.709/2018).</li>
   </ul>
-  <div class="acoes">
-    <a class="botao" id="aviso-seguir" href="mailto:fernandopinto@fernandopintoadv.com.br">Abrir o e-mail</a>
-    <button class="elo" type="button" id="aviso-voltar">Voltar</button>
-  </div>
+  <button class="elo" type="button" id="contato-fechar">Fechar</button>
 </dialog>
 <script src="assets/site.js" defer></script>
 </body>

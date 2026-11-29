@@ -11,7 +11,7 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fechar(); });
 
   // Marca no menu a seção que está na tela (apenas links para âncoras da própria página)
-  var elos = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  var elos = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]:not(.botao)'));
   if (elos.length && 'IntersectionObserver' in window) {
     var obs = new IntersectionObserver(function (entradas) {
       entradas.forEach(function (en) {
@@ -25,22 +25,34 @@
     elos.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) obs.observe(s); });
   }
 
-  // Aviso de ética e privacidade antes de abrir o e-mail
-  var aviso = document.getElementById('aviso-contato');
-  var seguir = document.getElementById('aviso-seguir');
-  var corpo = 'Nome:\nEmpresa:\nTelefone:\n\nMensagem (sem documentos sigilosos neste primeiro contato):\n';
-  if (aviso && typeof aviso.showModal === 'function') {
+  // Contato: um único botão; a escolha entre WhatsApp e e-mail acontece depois do clique,
+  // junto com o aviso de ética e de tratamento de dados
+  var dlg = document.getElementById('contato-dialogo');
+  if (dlg && typeof dlg.showModal === 'function') {
+    var wa = document.getElementById('contato-whatsapp');
+    var em = document.getElementById('contato-email');
+    var linha = document.getElementById('contato-assunto');
+    var endereco = document.getElementById('contato-endereco');
+    var waBase = wa.getAttribute('href').split('?')[0];
+    var emPadrao = em.getAttribute('href');
+    var corpo = 'Nome:\nEmpresa:\nTelefone:\n\nMensagem (sem documentos sigilosos neste primeiro contato):\n';
     document.addEventListener('click', function (e) {
       var a = e.target.closest('a.js-contato');
       if (!a) return;
       e.preventDefault();
       var href = a.getAttribute('href');
-      seguir.setAttribute('href', href + (href.indexOf('?') < 0 ? '?' : '&') + 'body=' + encodeURIComponent(corpo));
-      aviso.showModal();
+      var mail = href.indexOf('mailto:') === 0 ? href : emPadrao;
+      var assunto = decodeURIComponent((mail.split('subject=')[1] || '').split('&')[0]);
+      var tema = /^Tema \d+:/.test(assunto) ? assunto : '';
+      em.setAttribute('href', mail + (mail.indexOf('?') < 0 ? '?' : '&') + 'body=' + encodeURIComponent(corpo));
+      wa.setAttribute('href', waBase + (tema ? '?text=' + encodeURIComponent('Olá. Escrevo a respeito do ' + tema + '.') : ''));
+      endereco.textContent = mail.slice(7).split('?')[0];
+      linha.textContent = tema; linha.hidden = !tema;
+      dlg.showModal();
     });
-    seguir.addEventListener('click', function () { setTimeout(function () { aviso.close(); }, 50); });
-    document.getElementById('aviso-voltar').addEventListener('click', function () { aviso.close(); });
-    aviso.addEventListener('click', function (e) { if (e.target === aviso) aviso.close(); });
+    [wa, em].forEach(function (b) { b.addEventListener('click', function () { setTimeout(function () { dlg.close(); }, 60); }); });
+    document.getElementById('contato-fechar').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
   }
 
   // Página de temas: abre o tema indicado no endereço (#tema-11)
