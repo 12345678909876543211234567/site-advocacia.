@@ -208,3 +208,62 @@
   document.addEventListener('click', function (e) { subs.forEach(function (s) { if (!s.contains(e.target)) fechar(s); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') subs.forEach(fechar); });
 })();
+
+// Tradução automática (Google Tradutor): aviso antes de abrir; na página traduzida, nota e volta ao original
+(function () {
+  var nav = document.querySelector('.idiomas');
+  if (!nav) return;
+  var ORIGEM = 'https://fernandopintoadv.com.br';
+  var T = {
+    en: { n: 'English', t: 'Automatic translation', p: 'This page will be translated by artificial intelligence (Google Translate) and may contain errors of interpretation. The Portuguese text is the reference version.', s: 'Continue', c: 'Cancel', nota: 'Automatic translation by artificial intelligence. It may contain errors of interpretation; the Portuguese text is the reference version.' },
+    ru: { n: 'Русский', t: 'Автоматический перевод', p: 'Эта страница будет переведена искусственным интеллектом (Google Переводчик) и может содержать ошибки толкования. Исходной версией является текст на португальском языке.', s: 'Продолжить', c: 'Отмена', nota: 'Автоматический перевод выполнен искусственным интеллектом. Возможны ошибки толкования; исходной версией является текст на португальском языке.' },
+    es: { n: 'Español', t: 'Traducción automática', p: 'Esta página será traducida por inteligencia artificial (Traductor de Google) y puede contener errores de interpretación. El texto en portugués es la versión de referencia.', s: 'Continuar', c: 'Cancelar', nota: 'Traducción automática realizada por inteligencia artificial. Puede contener errores de interpretación; el texto en portugués es la versión de referencia.' },
+    fr: { n: 'Français', t: 'Traduction automatique', p: 'Cette page sera traduite par intelligence artificielle (Google Traduction) et peut contenir des erreurs d’interprétation. Le texte en portugais est la version de référence.', s: 'Continuer', c: 'Annuler', nota: 'Traduction automatique réalisée par intelligence artificielle. Elle peut contenir des erreurs d’interprétation ; le texte en portugais est la version de référence.' }
+  };
+  var PT = 'Tradução automática feita por inteligência artificial (Google Tradutor). Pode conter erros de interpretação; o texto em português é a versão de referência. Ao continuar, a página é aberta no serviço de tradução do Google.';
+  var pagina = ORIGEM + location.pathname.replace(/\/index\.html$/, '/');
+  function destino(l) { return 'https://translate.google.com/translate?sl=pt&tl=' + l + '&u=' + encodeURIComponent(pagina); }
+  var elos = Array.prototype.slice.call(nav.querySelectorAll('a[data-idioma]'));
+  elos.forEach(function (a) { a.href = destino(a.getAttribute('data-idioma')); });
+
+  // página já traduzida (servida por *.translate.goog): nota no início do conteúdo e link para o original
+  if (/\.translate\.goog$/.test(location.hostname)) {
+    var atual = (location.search.match(/[?&]_x_tr_tl=([A-Za-z-]+)/) || [])[1] || '';
+    var pt = nav.querySelector('.idioma-pt');
+    if (pt) { pt.hidden = false; pt.href = pagina; }
+    elos.forEach(function (a) { if (a.getAttribute('data-idioma') === atual) a.setAttribute('aria-current', 'true'); });
+    var main = document.getElementById('conteudo');
+    if (main) {
+      var nota = document.createElement('p');
+      nota.className = 'aviso-traducao'; nota.setAttribute('translate', 'no');
+      nota.textContent = T[atual] ? T[atual].nota : PT;
+      main.insertBefore(nota, main.firstChild);
+    }
+  }
+
+  var dlg = document.createElement('dialog');
+  if (typeof dlg.showModal !== 'function') return;
+  dlg.className = 'aviso'; dlg.id = 'traducao-dialogo';
+  dlg.setAttribute('translate', 'no'); dlg.setAttribute('aria-labelledby', 'traducao-titulo');
+  dlg.innerHTML = '<h2 id="traducao-titulo"></h2><p class="assunto" id="traducao-texto"></p><p class="apoio" id="traducao-pt" lang="pt-BR"></p>' +
+    '<div class="escolhas"><a class="botao" id="traducao-seguir" href="#" rel="nofollow"></a><button class="botao-linha" type="button" id="traducao-cancelar"></button></div>';
+  document.body.appendChild(dlg);
+  var seguir = dlg.querySelector('#traducao-seguir'), cancelar = dlg.querySelector('#traducao-cancelar');
+  nav.addEventListener('click', function (e) {
+    var a = e.target.closest('a[data-idioma]');
+    var l = a && a.getAttribute('data-idioma'), t = l && T[l];
+    if (!t) return;
+    e.preventDefault();
+    dlg.lang = l;
+    dlg.querySelector('#traducao-titulo').textContent = t.t;
+    dlg.querySelector('#traducao-texto').textContent = t.p;
+    dlg.querySelector('#traducao-pt').textContent = PT;
+    seguir.textContent = t.s + ' (' + t.n + ')'; seguir.href = destino(l);
+    cancelar.textContent = t.c;
+    dlg.showModal();
+  });
+  cancelar.addEventListener('click', function () { dlg.close(); });
+  seguir.addEventListener('click', function () { setTimeout(function () { dlg.close(); }, 60); });
+  dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+})();
+

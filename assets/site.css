@@ -363,3 +363,16 @@ button.elo{font:inherit;font-weight:500;color:inherit;background:none;border:0;p
 @media (max-width:900px){ .frente-larga dl{max-width:none} }
 @media print{.sub-painel{display:none!important}}
 
+/* Idiomas: faixa no alto da página; ao rolar, só a barra principal continua fixa */
+.topo{top:-31px}
+.idiomas-faixa{border-bottom:1px solid var(--fio)}
+.idiomas{display:flex;justify-content:flex-end;align-items:center;gap:clamp(14px,1.8vw,24px);height:30px;width:100%;max-width:var(--largura);margin-inline:auto;padding-inline:var(--margem);font-size:13.5px;line-height:1;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.idiomas::-webkit-scrollbar{display:none}
+.idiomas a{text-decoration:none;padding-block:8px}
+.idiomas a:hover,.idiomas a[aria-current]{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:4px}
+.idiomas a[hidden]{display:none}
+.aviso .botao-linha{font:inherit;font-size:17px;font-weight:500;line-height:1.2;background:none;cursor:pointer}
+#traducao-dialogo .apoio{margin-top:14px;padding-top:14px;border-top:1px solid var(--fio)}
+.aviso-traducao{max-width:var(--largura);margin-inline:auto;padding:12px var(--margem);font-size:14.5px;line-height:1.45;border-bottom:1px solid var(--fio)}
+@media print{.idiomas-faixa,.aviso-traducao{display:none}}
+
