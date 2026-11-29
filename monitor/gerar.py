@@ -131,6 +131,7 @@ def pagina(titulo, descricao, caminho, corpo, cabecalho, nivel=0, extra_head='',
 <meta property="og:image" content="{s}/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="{p}assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>/*anima*/document.documentElement.className+=' anima';setTimeout(function(){{if(!window.FP_REV)document.documentElement.className=document.documentElement.className.replace(' anima','')}},3500)</script>
 <link rel="stylesheet" href="{p}{css}">
 {extra}</head>
 <body>

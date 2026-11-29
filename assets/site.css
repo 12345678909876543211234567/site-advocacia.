@@ -401,7 +401,7 @@ button.elo{font:inherit;font-weight:500;color:inherit;background:none;border:0;p
 /* menu no celular: links de primeiro nível do mesmo tamanho de "Atuação" */
 @media (max-width:1139px){ .nav>a:not(.botao){font-size:20px} }
 
-/* ===== Camadas, cinzas e arte (29/11/2026): cabeçalho em relevo, faixas com nuances de cor e arte abstrata própria ===== */
+/* ===== Camadas e cinzas (29/11/2026): cabeçalho em relevo e faixas em degradê, com nuances leves de cor. Sem imagens. ===== */
 :root{--nevoa:#f6f5f4;--pedra:#e9e7e6;--cinza:#8b8a88;--grafite:#414141;--agua:#e8f1f4;--areia:#f3eee2;--lavanda:#eeecf8;
   --relevo:0 1px 0 rgba(0,0,0,.07),0 12px 24px -12px rgba(0,0,0,.42);--relevo-leve:0 1px 0 rgba(0,0,0,.06),0 18px 30px -22px rgba(0,0,0,.45)}
 
@@ -413,15 +413,13 @@ button.elo{font:inherit;font-weight:500;color:inherit;background:none;border:0;p
 .topo{border-bottom:0;box-shadow:var(--relevo)}
 .idiomas-faixa{background:var(--nevoa);border-bottom-color:#e4e2e0}
 
-/* abertura: palco cinza-claro com a obra */
-.abertura{position:relative;overflow:hidden;background:linear-gradient(180deg,#f8f7f6 0%,#e9e7e5 100%)}
-@media (min-width:900px){
-  .abertura{background-image:url(arte/abertura.svg),linear-gradient(180deg,#f8f7f6 0%,#e9e7e5 100%);background-repeat:no-repeat;background-position:right max(var(--margem),calc(50vw - 610px)) center,0 0;background-size:min(42%,520px) auto,auto;min-height:min(72vh,620px);display:flex;align-items:center}
-  .abertura .contido>*{max-width:52%}
-}
-@media (max-width:899px){
-  .abertura .contido::after{content:"";display:block;aspect-ratio:10/9;width:min(100%,440px);margin:20px auto -12px;background:url(arte/abertura.svg) center/contain no-repeat}
-}
+/* abertura: degradê cinza-claro com manchas leves de cor à direita */
+.abertura{position:relative;overflow:hidden;background:
+  radial-gradient(52% 78% at 90% 12%,rgba(198,221,228,.62),transparent 64%),
+  radial-gradient(46% 70% at 70% 96%,rgba(212,207,240,.52),transparent 62%),
+  radial-gradient(38% 60% at 104% 66%,rgba(227,216,192,.5),transparent 62%),
+  linear-gradient(180deg,#f8f7f6 0%,#e9e7e5 100%)}
+@media (min-width:900px){.abertura{min-height:min(66vh,580px);display:flex;align-items:center}}
 
 /* seções: faixas com nuances e a palavra de fundo, em cinza */
 .secao{position:relative;overflow:hidden}
@@ -432,46 +430,33 @@ button.elo{font:inherit;font-weight:500;color:inherit;background:none;border:0;p
 #alertas{background:linear-gradient(180deg,var(--areia) 0%,#fff 90%)}
 #acompanhamento.secao{background:var(--nevoa)}
 #atuacao .eco,#socio .eco,#monitor .eco,#alertas .eco,#contato .eco,#acompanhamento .eco{color:rgba(255,255,255,.92)}
-#contato{background:var(--lavanda)}
-@media (min-width:900px){
-  #contato{background-image:url(arte/contato.svg);background-repeat:no-repeat;background-position:right max(var(--margem),calc(50vw - 610px)) center;background-size:auto 78%}
-  #contato .contido>div,#contato .contido>p{max-width:38em}
-}
+#contato{background:linear-gradient(115deg,var(--lavanda) 0%,#f4f3f7 55%,var(--agua) 100%)}
 
-/* frentes da Atuação: painéis em relevo, cada um com seu tom e sua obra */
+/* frentes da Atuação: painéis em relevo, cada um com a faixa no seu tom */
 .frentes{gap:clamp(20px,2.6vw,34px)}
 .frente{--p:clamp(20px,2.4vw,32px);position:relative;overflow:hidden;background:#fff;padding:var(--p);box-shadow:var(--relevo-leve)}
-.frente::before{content:"";display:block;height:clamp(118px,14vw,176px);margin:calc(var(--p)*-1) calc(var(--p)*-1) var(--p);background:var(--agua) url(arte/b2b.svg) center/cover no-repeat}
-.frentes .frente:nth-child(2)::before{background-color:var(--areia);background-image:url(arte/b2g.svg)}
-.frentes .frente:nth-child(3)::before{background-color:var(--lavanda);background-image:url(arte/eleitoral.svg)}
-.frente .eco{left:var(--p);right:auto;top:clamp(10px,1.4vw,18px);font-size:clamp(46px,6.4vw,88px);color:rgba(255,255,255,.94)}
+.frente::before{content:"";display:block;height:clamp(92px,10vw,128px);margin:calc(var(--p)*-1) calc(var(--p)*-1) var(--p);background:linear-gradient(115deg,#d5e7ed 0%,#e9f2f5 58%,#e6e3f6 100%)}
+.frentes .frente:nth-child(2)::before{background:linear-gradient(115deg,#eadfc8 0%,#f4efe4 58%,#e3ecef 100%)}
+.frentes .frente:nth-child(3)::before{background:linear-gradient(115deg,#dbd6f2 0%,#eeecf8 58%,#f1eadb 100%)}
+.frente .eco{left:var(--p);right:auto;top:clamp(8px,1.2vw,14px);font-size:clamp(46px,6.4vw,88px);color:rgba(255,255,255,.94)}
 
 /* página de Atuação: faixa de cada frente */
-.frente-faixa{position:relative;overflow:hidden;border-top:0;background:var(--agua);box-shadow:inset 0 14px 22px -18px rgba(0,0,0,.4)}
+.frente-faixa{position:relative;overflow:hidden;border-top:0;background:linear-gradient(115deg,#d9e9ee 0%,var(--agua) 50%,#f1f0f7 100%);box-shadow:inset 0 14px 22px -18px rgba(0,0,0,.4)}
 .frente-faixa .contido{padding-block:clamp(30px,4.4vw,60px)}
-#frente-b2g{background-color:var(--areia)}
-#frente-eleitoral{background-color:var(--lavanda)}
-@media (min-width:800px){
-  .frente-faixa{background-repeat:no-repeat;background-position:right max(var(--margem),calc(50vw - 610px)) center;background-size:auto 165%}
-  #frente-b2b{background-image:url(arte/b2b.svg)}
-  #frente-b2g{background-image:url(arte/b2g.svg)}
-  #frente-eleitoral{background-image:url(arte/eleitoral.svg)}
-}
+#frente-b2g{background:linear-gradient(115deg,#ebe1cb 0%,var(--areia) 50%,#eef3f4 100%)}
+#frente-eleitoral{background:linear-gradient(115deg,#ddd8f3 0%,var(--lavanda) 50%,#f4efe4 100%)}
 
 /* cabeçalho das páginas internas */
-.interna{position:relative;background:linear-gradient(180deg,#f8f7f6 0%,#eceae8 100%);padding-bottom:clamp(30px,4.4vw,56px)}
-@media (min-width:1000px){
-  main:has(#historico)>.interna,main:has(#frente-b2b)>.interna{background-repeat:no-repeat;background-position:right max(var(--margem),calc(50vw - 610px)) center,0 0;background-size:min(43%,540px) auto,auto}
-  main:has(#historico)>.interna{background-image:url(arte/monitor.svg),linear-gradient(180deg,#f8f7f6 0%,#eceae8 100%)}
-  main:has(#frente-b2b)>.interna{background-image:url(arte/atuacao.svg),linear-gradient(180deg,#f8f7f6 0%,#eceae8 100%)}
-  main:has(#historico)>.interna .contido>*,main:has(#frente-b2b)>.interna .contido>*{max-width:48%}
-}
+.interna{position:relative;background:
+  radial-gradient(46% 90% at 92% 10%,rgba(198,221,228,.55),transparent 64%),
+  radial-gradient(40% 80% at 74% 100%,rgba(212,207,240,.42),transparent 62%),
+  linear-gradient(180deg,#f8f7f6 0%,#eceae8 100%);padding-bottom:clamp(30px,4.4vw,56px)}
 
 /* botão secundário em cinza; rodapé recuado sob a página */
 .botao-linha{background:var(--pedra);border-color:var(--pedra);font-weight:600}
 .botao-linha:hover{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
 .rodape{border-top:0;background:var(--nevoa);box-shadow:inset 0 14px 22px -18px rgba(0,0,0,.4)}
-@media print{.eco,.frente::before,.abertura .contido::after{display:none!important}.topo{box-shadow:none}.abertura,.secao,.interna,.frente-faixa,.rodape{background:none!important;box-shadow:none!important}}
+@media print{.eco,.frente::before{display:none!important}.topo{box-shadow:none}.abertura,.secao,.interna,.frente-faixa,.rodape{background:none!important;box-shadow:none!important}}
 
 /* fontes oficiais: links com a pré-visualização do site de origem */
 .fontes{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
@@ -497,3 +482,12 @@ button.elo{font:inherit;font-weight:500;color:inherit;background:none;border:0;p
 @media print{.fontes a{box-shadow:none;min-height:0}.fontes a::before{display:none}}
 .bloco .links.fontes li{padding-left:0}
 .bloco .links.fontes li::before{content:none;display:none}
+
+/* aparição dos elementos ao abrir e ao rolar a página (só com JavaScript; respeita "movimento reduzido").
+   "visto" = já apareceu; "pronto" = terminou, e o elemento volta às suas próprias transições. */
+.anima :is(.abertura h1,.abertura .resumo,.abertura .acoes,.interna .contido>*,.frente-faixa .contido>*,.secao>.contido>h2,.secao>.contido>div>*:not(.principios):not(.frentes):not(.temas):not(.registros):not(.filtros-caixa),.principios>*,.frente,.tema,.registro,.bloco,.ficha,.alerta-caixa):not(.pronto){transition:opacity .9s cubic-bezier(.22,.61,.36,1),transform 1s cubic-bezier(.16,.84,.3,1)}
+.anima :is(.abertura h1,.abertura .resumo,.abertura .acoes,.interna .contido>*,.frente-faixa .contido>*,.secao>.contido>h2,.secao>.contido>div>*:not(.principios):not(.frentes):not(.temas):not(.registros):not(.filtros-caixa),.principios>*,.frente,.tema,.registro,.bloco,.ficha,.alerta-caixa):not(.visto){opacity:0;transform:translateY(16px)}
+.anima .eco:not(.pronto){transition:opacity 1.5s ease,transform 1.7s cubic-bezier(.16,.84,.3,1)}
+.anima .eco:not(.visto){opacity:0;transform:translateX(34px)}
+@media (prefers-reduced-motion:reduce){.anima *{opacity:1!important;transform:none!important;transition:none!important}}
+@media print{.anima *{opacity:1!important;transform:none!important}}

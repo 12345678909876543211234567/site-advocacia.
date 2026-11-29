@@ -308,3 +308,25 @@ function tr(s, v) { var t = (window.FP_T && window.FP_T[s]) || s; if (v) for (va
     eco(f, m ? m[0] : t);
   });
 })();
+
+// Aparição dos elementos ao abrir e ao rolar a página. A classe "anima" vem do <head>; sem ela, nada se esconde.
+(function () {
+  var d = document, raiz = d.documentElement;
+  if (!/\banima\b/.test(raiz.className)) return;
+  window.FP_REV = true;
+  var semMovimento = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!('IntersectionObserver' in window) || semMovimento) { raiz.className = raiz.className.replace(/\s*\banima\b/, ''); return; }
+  var alvos = d.querySelectorAll('.abertura h1,.abertura .resumo,.abertura .acoes,.interna .contido>*,.frente-faixa .contido>*,.secao>.contido>h2,.secao>.contido>div>*:not(.principios):not(.frentes):not(.temas):not(.registros):not(.filtros-caixa),.principios>*,.frente,.tema,.registro,.bloco,.ficha,.alerta-caixa,.eco');
+  var obs = new IntersectionObserver(function (entradas) {
+    var i = 0;
+    entradas.forEach(function (en) {
+      if (!en.isIntersecting) return;
+      var el = en.target;
+      el.style.transitionDelay = Math.min(i++ * 80, 480) + 'ms';
+      el.classList.add('visto');
+      obs.unobserve(el);
+      setTimeout(function () { el.classList.add('pronto'); el.style.transitionDelay = ''; }, 2400);
+    });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.01 });
+  [].forEach.call(alvos, function (el) { obs.observe(el); });
+})();
