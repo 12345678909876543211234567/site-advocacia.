@@ -233,6 +233,12 @@ MESES = {
  'fr': ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
  'ru': ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
 }
+ATOS = [('Lei Complementar', {'en': 'Complementary Law No.', 'es': 'Ley Complementaria n.º', 'fr': 'Loi complémentaire n°', 'ru': 'Дополнительный закон №'}),
+        ('Decreto-Lei', {'en': 'Decree-Law No.', 'es': 'Decreto-Ley n.º', 'fr': 'Décret-loi n°', 'ru': 'Декрет-закон №'}),
+        ('Emenda Constitucional', {'en': 'Constitutional Amendment No.', 'es': 'Enmienda Constitucional n.º', 'fr': 'Amendement constitutionnel n°', 'ru': 'Конституционная поправка №'}),
+        ('Decreto', {'en': 'Decree No.', 'es': 'Decreto n.º', 'fr': 'Décret n°', 'ru': 'Декрет №'}),
+        ('Lei', {'en': 'Law No.', 'es': 'Ley n.º', 'fr': 'Loi n°', 'ru': 'Закон №'}),
+        ('IN RFB', {'en': 'IN RFB No.', 'es': 'IN RFB n.º', 'fr': 'IN RFB n°', 'ru': 'IN RFB №'})]
 DATA = r'(\d{1,2})º? de (%s) de (\d{4})' % '|'.join(MESES_PT)
 MAX_PENDENTES_MONITOR = 60   # acima disso o idioma volta ao link de tradução automática
 
@@ -280,6 +286,10 @@ def regra(fonte, c):
         return {'en': 'until %s/%s/%s', 'es': 'hasta el %s/%s/%s', 'fr': 'jusqu’au %s/%s/%s', 'ru': 'до %s.%s.%s'}[c] % m.groups()
     if re.match(r'^\d\d/\d\d/\d{4} · [A-Z]{2,6}$', fonte):
         return fonte
+    for pt, tr in ATOS:   # rótulos das fontes: "Lei nº 13.988/2020" etc.
+        m = re.match('^%s nº ([\\d.]+/\\d{4})$' % pt, fonte)
+        if m:
+            return '%s %s' % (tr[c], m.group(1))
     return None
 
 

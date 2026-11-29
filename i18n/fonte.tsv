@@ -167,6 +167,9 @@ a47fe3b	Relações entre empresas
 f093eb7	Complementações, mudanças de sistema e instruções normativas: créditos que deixaram de ser aproveitados
 76a99db	Durante anos, foi comum que empresas precisassem complementar ou retificar pedidos de restituição, habilitações e declarações de compensação, porque as regras e os sistemas da Receita Federal mudaram seguidas vezes: a IN RFB nº 1.717/2017 deu lugar à IN RFB nº 2.055/2021, já alterada pelas IN RFB nº 2.288/2025 e nº 2.314/2026, e o PER/DCOMP passou por sucessivas versões. As regras atuais restringem a retificação (IN RFB nº 2.055/2021, arts. 110 a 112). Parte dessas mudanças criou exigências que, em tese, não têm apoio em lei, o que permite questionar sua validade (CTN, arts. 97, 99 e 100). Nesse percurso, muitas empresas deixaram de aproveitar créditos que podem configurar direito creditório válido (CTN, arts. 165, 168 e 170; Lei nº 9.430/1996, art. 74). Reconstituir pedidos, retificações e saldos, período a período, indica o que ainda pode ser aproveitado e por qual via; o contexto de cada caso define a estratégia.
 0830529	<1>Base legal:</1> CTN, arts. 97, 99, 100, 165, 168 e 170; Lei nº 9.430/1996, art. 74; IN RFB nº 2.055/2021, arts. 109 a 117 e 160.
+5061666	Código Tributário Nacional
+1c39d78	Lei nº 9.430/1996
+d5c59f8	IN RFB nº 2.055/2021
 4d8a905	Perguntas para reflexão
 3f7b413	Já precisou complementar ou retificar um pedido de restituição ou uma declaração de compensação porque a regra ou o sistema mudou no meio do caminho?
 ee67ff3	Algum crédito da sua empresa ficou sem uso depois disso?
@@ -175,11 +178,13 @@ ee67ff3	Algum crédito da sua empresa ficou sem uso depois disso?
 4ad701a	Prazo de cinco anos para compensar créditos reconhecidos em juízo
 6fad55a	A contagem do prazo para usar um crédito reconhecido em juízo não se resume à data do trânsito em julgado. A primeira declaração de compensação deve ser apresentada em até cinco anos do trânsito em julgado ou da homologação da desistência da execução (Lei nº 9.430/1996, art. 74-A; IN RFB nº 2.055/2021, art. 106), e o prazo fica suspenso entre o pedido de habilitação e a ciência do deferimento (art. 106, parágrafo único). Há fundamentos para discutir se o saldo remanescente pode ser compensado depois desse período, à luz do art. 168 do CTN e do art. 1º do Decreto nº 20.910/1932. Mapear os marcos de cada caso mostra o risco de perda de saldo e a medida cabível para resguardá-lo.
 c5bfaec	<1>Base legal:</1> CTN, art. 168; Decreto nº 20.910/1932, art. 1º; Lei nº 9.430/1996, arts. 74 e 74-A; IN RFB nº 2.055/2021, arts. 102 e 106.
+3689f46	Decreto nº 20.910/1932
 4320e5f	Sabe em que data vence o prazo para usar o crédito que a sua empresa obteve em juízo?
 7ebb447	O valor que consegue compensar por mês permite esgotar o saldo a tempo?
 7cfb38d	Compensação cruzada: restrições que vão além da lei
 59706c4	A compensação entre contribuições previdenciárias e os demais tributos federais é admitida para quem utiliza o eSocial (Lei nº 11.457/2007, art. 26-A, incluído pela Lei nº 13.670/2018), mas não alcança débitos e créditos de períodos anteriores ao uso desse sistema, nas combinações descritas no § 1º do mesmo artigo. A regulamentação acrescenta vedações próprias (IN RFB nº 2.055/2021, art. 76), e é possível discutir, em certas hipóteses, se alguma delas vai além do que a lei prevê. Conferir o fundamento de cada restrição, período a período, indica o que pode ser compensado de imediato e o que comporta discussão, a depender do contexto da empresa.
 c3e3bf9	<1>Base legal:</1> Lei nº 11.457/2007, art. 26-A; Lei nº 9.430/1996, art. 74; IN RFB nº 2.055/2021, art. 76.
+3ac8155	Lei nº 11.457/2007
 2b09b96	Sua empresa recolhe contribuições previdenciárias todo mês e, ao mesmo tempo, acumula créditos de outros tributos federais?
 4c8ff0f	Já teve uma compensação desse tipo recusada sem entender o motivo?
 29dff3e	Habilitação de crédito judicial na Receita Federal: o que pode ser revisto
@@ -195,16 +200,19 @@ f878260	Já se deparou com o sistema da Receita Federal, como o PER/DCOMP, trava
 8f6db87	Juros sobre capital próprio de exercícios anteriores: dedução e limites
 79e75b5	A empresa que deixou de deliberar juros sobre capital próprio em determinados exercícios pode avaliar a dedução em período posterior. A lei que criou o instituto não traz restrição temporal expressa (Lei nº 9.249/1995, art. 9º); a vedação veio por norma infralegal (IN RFB nº 1.700/2017, art. 75, § 4º). O Superior Tribunal de Justiça, em recurso repetitivo (Tema 1.319), fixou tese que admite a dedução, observados os requisitos legais. Ainda assim, o cabimento varia: a análise exige revisão do patrimônio líquido ano a ano, dos limites do art. 9º, § 1º, e do risco fiscal antes da deliberação.
 ceb285b	<1>Base legal:</1> Lei nº 9.249/1995, art. 9º, caput e § 1º; IN RFB nº 1.700/2017, art. 75, § 4º; CTN, art. 97; STJ, Tema 1.319.
+0fd39c0	Lei nº 9.249/1995
 4f10d07	Sua empresa deixou de deliberar juros sobre capital próprio em algum exercício?
 4208b04	Sabe quanto essa dedução representaria hoje no IRPJ e na CSLL?
 a15fcfd	Reservas de incentivos fiscais e a base dos juros sobre capital próprio
 cee1f59	A composição do patrimônio líquido define a base de cálculo dos juros sobre capital próprio. A lei enumera as contas admitidas: capital social integralizado, reservas de capital, reservas de lucros (exceto a reserva de incentivos fiscais), ações em tesouraria e lucros ou prejuízos acumulados (Lei nº 9.249/1995, art. 9º, § 8º, com a redação da Lei nº 14.789/2023), e desconsidera variações do patrimônio líquido sem efetivo ingresso de ativos em operações entre partes dependentes (§ 8º-A). A forma como incentivos foram contabilizados e capitalizados (Lei nº 6.404/1976, art. 195-A) tornou-se, assim, ponto sensível. Revisar a composição do patrimônio líquido e o histórico das reservas permite avaliar, em cada caso, qual base é sustentável e documentar os critérios adotados.
 2a8b4ad	<1>Base legal:</1> Lei nº 9.249/1995, art. 9º, §§ 8º e 8º-A; Lei nº 6.404/1976, art. 195-A.
+3ed468e	Lei nº 6.404/1976
 c589a7b	Sua empresa tem reservas de incentivos fiscais no patrimônio líquido?
 519d064	A base usada para calcular os juros sobre capital próprio foi revista depois da mudança da lei?
 22a97f3	Auditoria de créditos tributários reconhecidos em juízo
 320c881	Entre a decisão favorável e o aproveitamento efetivo do crédito há um trabalho de apuração: períodos alcançados, bases de cálculo, atualização pela taxa Selic (Lei nº 9.250/1995, art. 39, § 4º) e documentos de suporte. A compensação só é possível depois do trânsito em julgado (CTN, art. 170-A) e da habilitação (IN RFB nº 2.055/2021, arts. 102 e 103), e a Receita Federal dispõe de cinco anos para homologar ou questionar o que foi declarado (Lei nº 9.430/1996, art. 74, § 5º). Uma metodologia rastreável, que ligue cada valor à sua origem contábil e fiscal, reduz o risco de questionamento e dá previsibilidade ao uso do crédito.
 fb9599b	<1>Base legal:</1> CTN, art. 170-A; Lei nº 9.250/1995, art. 39, § 4º; Lei nº 9.430/1996, art. 74, § 5º; IN RFB nº 2.055/2021, arts. 102, 103 e 107.
+6f86a33	Lei nº 9.250/1995
 94ab3f8	Se a Receita Federal pedisse hoje a memória de cálculo do crédito, a sua empresa conseguiria ligar cada valor a um documento?
 7529350	Quem conferiu a conta, além de quem a elaborou?
 df5316e	O crédito tributário recuperável como ativo da empresa
@@ -215,12 +223,15 @@ e1102ed	Um crédito tributário reconhecido tem valor econômico, mas só se con
 b10b4fe	Revisão de decisões fiscais favoráveis ao contribuinte: até onde a administração pode ir
 e44ee1f	Decisões administrativas que reconhecem um direito do contribuinte podem ser revistas, mas, em tese, dentro de limites. A administração deve anular os atos ilegais (Lei nº 9.784/1999, art. 53), porém o direito de anular atos favoráveis decai em cinco anos, salvo má-fé (art. 54), e a decisão precisa ser motivada (art. 50). A mudança de critério jurídico só alcança fatos posteriores (CTN, art. 146), a nova interpretação não retroage (Lei nº 9.784/1999, art. 2º, parágrafo único, XIII) e a revisão deve considerar as orientações gerais da época (LINDB, art. 24). Verificar como esses limites se aplicam a cada situação orienta a defesa da estabilidade do ato e a resposta a eventual tentativa de revisão.
 7c8e9fe	<1>Base legal:</1> Lei nº 9.784/1999, arts. 2º, 50, 53 e 54; CTN, arts. 146 e 149; LINDB, art. 24.
+3e0bf5e	Lei nº 9.784/1999
+d675b67	LINDB
 3a3b59b	Sua empresa já recebeu uma decisão favorável que, tempos depois, a administração quis rever?
 0eae359	Sabe há quanto tempo essa decisão foi proferida?
 3d8ceed	Transação e regularização fiscal, negociação com o Fisco e com credores e apoio a empresas em recuperação judicial.
 33c8a7c	Capacidade de pagamento na transação tributária: quando a classificação não reflete a empresa
 12b4a14	A capacidade de pagamento atribuída pela Fazenda define descontos e prazos na transação (Lei nº 13.988/2020, art. 11). Ela é estimada a partir de informações cadastrais, patrimoniais e econômico-fiscais (Portaria PGFN nº 6.757/2022, arts. 20 e 21) e resulta na classificação dos créditos de A a D, conforme a perspectiva de recuperação (art. 24). Essa estimativa pode se afastar da situação financeira real. Quando isso ocorre, a própria norma prevê pedido de revisão, instruído com laudo técnico e demonstrações contábeis (arts. 29 a 34-A); a viabilidade depende dos números de cada empresa.
 b843b1b	<1>Base legal:</1> Lei nº 13.988/2020, arts. 11 e 14; Portaria PGFN nº 6.757/2022, arts. 19 a 25 e 29 a 34-A.
+4d3888a	Lei nº 13.988/2020
 7e1cc14	Sabe qual é a capacidade de pagamento que a Fazenda atribui à sua empresa?
 9b6499c	Esse número corresponde ao que o caixa de fato comporta?
 6b4a6c6	Auditoria do fluxo de caixa para revisão da capacidade de pagamento
@@ -246,16 +257,20 @@ d4c39de	Quais instrumentos da lei entraram, de fato, na sua proposta?
 8594fd3	Consolidação da dívida: conferir antes de assinar
 c2bc626	Na transação, o contribuinte adere a um valor consolidado pela Fazenda, nem sempre com acesso prévio à composição de cada inscrição. A lei exige que o termo de inscrição indique o devedor, o valor originário, a forma de calcular juros e encargos e a origem, a natureza e o fundamento da dívida (Lei nº 6.830/1980, art. 2º, § 5º; CTN, art. 202), e a presunção de certeza e liquidez é relativa (Lei nº 6.830/1980, art. 3º). Conferir origem, período, encargos e pagamentos eventualmente não computados permite corrigir inconsistências antes da assinatura, para que a negociação recaia sobre o valor efetivamente devido.
 4a9ff08	<1>Base legal:</1> Lei nº 6.830/1980, arts. 2º, §§ 5º e 8º, e 3º; CTN, art. 202; Lei nº 13.988/2020, art. 3º.
+e71aed9	Lei nº 6.830/1980
 311ede8	Sabe do que é composta cada inscrição incluída na sua negociação?
 290b704	Todos os pagamentos já feitos foram computados?
 52c3b2e	Grupos econômicos em recuperação judicial e a negociação da dívida fiscal
 a2b8134	Grupos em recuperação judicial precisam equacionar o passivo fiscal de várias empresas ao mesmo tempo. A lei admite a recuperação sob consolidação processual (Lei nº 11.101/2005, art. 69-G) e, em caráter excepcional, a consolidação substancial, quando há confusão entre ativos e passivos (arts. 69-J a 69-L). Para a dívida com a União, há parcelamento e transação próprios da empresa em recuperação (Lei nº 10.522/2002, arts. 10-A e 10-C). Negociar em conjunto traz eficiência, mas exige cuidado para não misturar patrimônios nem ampliar responsabilidades (CTN, art. 124). A estrutura da proposta deve refletir a autonomia de cada sociedade e a realidade do grupo.
 825818b	<1>Base legal:</1> Lei nº 11.101/2005, arts. 69-G a 69-L; Lei nº 10.522/2002, arts. 10-A e 10-C; CTN, art. 124.
+d4967b6	Lei nº 11.101/2005
+e54de86	Lei nº 10.522/2002
 2eecbf7	As empresas do grupo têm dívidas fiscais de natureza e porte diferentes?
 4f7c176	Negociar em conjunto pode fazer uma responder pela dívida da outra?
 17b2065	Protesto de certidão de dívida ativa durante a negociação
 3d978e5	O protesto de certidão de dívida ativa é admitido em lei (Lei nº 9.492/1997, art. 1º, parágrafo único) e, quando ocorre enquanto a empresa negocia com a Fazenda, restringe crédito e pressiona o caixa. O prazo é curto: o protesto é registrado em três dias úteis da protocolização do título (art. 12), e a lei disciplina a sustação judicial (art. 17) e o cancelamento (art. 26). A simples proposta de transação não suspende a exigibilidade (Lei nº 13.988/2020, art. 12); as hipóteses de suspensão são as do art. 151 do CTN, entre elas o parcelamento. A regularidade da cobrança, o estágio da negociação e os requisitos para sustar ou cancelar o protesto são elementos que, examinados em cada caso, indicam se há espaço para pedido administrativo ou medida judicial.
 8ea7095	<1>Base legal:</1> Lei nº 9.492/1997, arts. 1º, parágrafo único, 12, 17 e 26; Lei nº 13.988/2020, art. 12; CTN, art. 151.
+eb3d7c0	Lei nº 9.492/1997
 c9f6ead	Sua empresa recebeu intimação de protesto enquanto ainda negociava com a Fazenda?
 ca22e06	O protesto travou crédito bancário ou a participação em licitações?
 4c03322	Recuperação judicial e Fazenda Pública: como coordenar as duas frentes
@@ -266,6 +281,7 @@ b8be17c	O que acontece com os bens essenciais se uma execução fiscal avançar?
 ccb3201	Quanto vale o litígio de que se abre mão na transação
 4e5a248	Aderir à transação exige desistir das impugnações e dos recursos administrativos e renunciar às alegações de direito nas ações judiciais sobre os créditos incluídos, com extinção do processo com resolução de mérito (Lei nº 13.988/2020, art. 3º, IV e V; CPC, art. 487, III, c). Antes de renunciar, convém medir o que se abandona: perspectiva de cada disputa, valor envolvido e tempo estimado. A comparação com os descontos oferecidos mostra se a renúncia compensa.
 a33bfc6	<1>Base legal:</1> Lei nº 13.988/2020, arts. 3º, IV e V, e 4º; CPC, art. 487, III, c.
+a94d4d4	Código de Processo Civil
 ae71018	Sabe quanto valem, hoje, as discussões de que a sua empresa abriria mão para aderir?
 42d6fe3	Alguma delas tem boa perspectiva de êxito?
 1474551	A conta da transação: descontos, créditos, prazo e valor presente
@@ -286,16 +302,19 @@ fd8076d	Já avaliou negociar esses débitos antes da inscrição em dívida ativ
 c530c0d	Auditoria jurídica como instrumento de gestão
 c95da14	A auditoria jurídica costuma ser lembrada para apontar riscos. Feita com método, ela também localiza créditos a recuperar, cobranças indevidas, contratos desequilibrados e provisões superestimadas. É, ainda, uma forma de documentar o dever de diligência de quem administra (Lei nº 6.404/1976, art. 153; Código Civil, art. 1.011) e de dar suporte às demonstrações financeiras (Lei nº 6.404/1976, art. 176; CPC 25). O produto é um mapa de contingências e oportunidades, com prioridades e valores, que apoia as decisões da administração.
 7f1d63d	<1>Base legal:</1> Lei nº 6.404/1976, arts. 153 e 176; Código Civil, arts. 1.011 e 1.020; CPC 25.
+5c27ed7	Código Civil
 a637452	Quando foi a última vez que alguém conferiu, de ponta a ponta, contratos, processos e tributos da sua empresa?
 eb6a3ff	O que apareceria se essa conferência fosse feita hoje?
 791cfe9	Juros e correção cobrados em duplicidade na execução
 1983ff1	Cálculos de execução que somam a taxa Selic a outro índice de correção, como o IPCA, podem atualizar o mesmo valor duas vezes, na medida em que a Selic já reúne juros e correção monetária. A legislação recente caminha nesse sentido: nas obrigações civis, a taxa legal de juros corresponde à Selic deduzida do IPCA (Código Civil, arts. 389, parágrafo único, e 406, § 1º, com a redação da Lei nº 14.905/2024); nos requisitórios federais, aplica-se o IPCA com juros simples de 2% ao ano, limitados à Selic (EC nº 113/2021, art. 3º, com a redação da EC nº 136/2025). Refazer a conta, mês a mês, mostra se há diferença e, havendo, pode fundamentar impugnação por excesso de execução (CPC, arts. 525, § 1º, V, e 917, III), conforme o título e o período.
 a9fb1dd	<1>Base legal:</1> Código Civil, arts. 389 e 406; EC nº 113/2021, art. 3º; CPC, arts. 525, § 1º, V, e 917, III.
+f9f5264	Emenda Constitucional nº 113/2021
 9521061	Já conferiu, mês a mês, a conta de uma execução movida contra a sua empresa?
 5a24a2c	A correção e os juros estão sendo aplicados uma única vez?
 c0e14a2	O direito de conferir o cálculo judicial
 a9b5f92	Quem é cobrado tem o direito de conferir a conta. A lei exige de quem executa um demonstrativo discriminado e atualizado, com índice de correção, juros, termos inicial e final e descontos (CPC, arts. 524 e 798, I, b). A quem impugna cabe apontar o valor que entende correto, sob pena de rejeição (arts. 525, §§ 4º e 5º, e 917, § 3º). Quando o cálculo apresentado não traz memória suficiente, a defesa fica prejudicada. Exigir a demonstração completa e reconstruir os valores permite identificar excessos e discutir o montante com objetividade.
 18547dc	<1>Base legal:</1> CPC, arts. 524, 525, § 1º, V, e §§ 4º e 5º, 798, I, b, e 917, § 3º; Constituição Federal, art. 5º, LV.
+985c43d	Constituição Federal
 671a116	A última cobrança judicial que a sua empresa recebeu trazia a memória de cálculo completa?
 dadde0c	Alguém refez a conta antes de pagar ou de impugnar?
 3596b22	Passivos contingentes: como medir o que ainda não aconteceu
@@ -306,17 +325,21 @@ a0e99a3	Quanto do caixa dos próximos anos já está comprometido com essas disp
 03e4ed9	Acordo, provisão ou litígio: o custo econômico de cada caminho
 5b22285	Litigar tem custo: garantias, tempo da gestão e incerteza. Compor também tem. A lei estimula a solução consensual (CPC, art. 3º, §§ 2º e 3º), admite a transação por concessões recíprocas (Código Civil, art. 840) e permite às partes ajustar o próprio procedimento (CPC, art. 190). Comparar os cenários com números, incluindo o valor do dinheiro no tempo, permite decidir, em cada situação, entre acordo, provisionamento e manutenção da disputa, com critério e registro da decisão.
 1a13466	<1>Base legal:</1> CPC, arts. 3º, §§ 2º e 3º, e 190; Código Civil, art. 840; Lei nº 13.140/2015, arts. 1º e 3º.
+220f569	Lei nº 13.140/2015
 7cd4e8e	Sabe quanto custa manter, por ano, cada processo relevante da sua empresa?
 9a1f79e	Já comparou esse custo com o de um acordo?
 ca6ddd8	Quando a contabilidade societária e a informação fiscal não coincidem
 175620b	Divergências entre os números da contabilidade societária e os dados enviados ao Fisco são comuns e nem sempre indicam erro: a própria lei manda manter em livros ou registros auxiliares os ajustes exigidos pela legislação tributária (Lei nº 6.404/1976, art. 177, § 2º; Decreto-Lei nº 1.598/1977, art. 8º, I e § 2º). Sem explicação, porém, elas afetam certidões, classificações e decisões administrativas. Conciliar as duas bases e documentar as diferenças previne autuações e sustenta pedidos de revisão.
 ded8d4e	<1>Base legal:</1> Lei nº 6.404/1976, art. 177, § 2º; Decreto-Lei nº 1.598/1977, arts. 6º a 8º.
+b7679f5	Decreto-Lei nº 1.598/1977
 38a028e	O lucro do balanço e o lucro informado ao Fisco pela sua empresa coincidem?
 64ceb89	Se não coincidem, alguém consegue explicar a diferença com documentos?
 82c0992	Atuação perante agências e órgãos reguladores e defesa da empresa nas relações de consumo, perante Procon, Ministério Público, agências e Judiciário.
 f2d4ab9	Responsabilidade solidária na saúde suplementar e seus limites
 c53d758	Nas relações de saúde suplementar, operadoras, administradoras e estipulantes exercem funções diferentes, mas costumam ser tratadas como um bloco único de responsáveis, com base na solidariedade do Código de Defesa do Consumidor (arts. 7º, parágrafo único, e 25, § 1º). É admissível sustentar que a responsabilidade acompanhe o papel efetivamente desempenhado por cada agente e o nexo entre a conduta e o dano alegado, já que a solidariedade não se presume (Código Civil, art. 265) e a lei afasta a responsabilidade quando a culpa é exclusiva de terceiro (CDC, art. 14, § 3º, II). A prova dessas circunstâncias, caso a caso, define o alcance dessa linha.
 5c96fdc	<1>Base legal:</1> CDC, arts. 7º, parágrafo único, 14 e 25, § 1º; Código Civil, art. 265; Lei nº 9.656/1998, art. 1º.
+a0aa3a4	Código de Defesa do Consumidor
+593d4b3	Lei nº 9.656/1998
 f66176a	Sua empresa já foi chamada a responder por um ato que cabia a outro agente da cadeia?
 7519df7	O contrato e os registros mostram com clareza quem faz o quê?
 9518a0d	Administradoras de benefícios: o que fazem e pelo que respondem
@@ -327,6 +350,7 @@ a5ba87d	A regulação define a administradora de benefícios como a pessoa jurí
 cc610cc	Ações coletivas de consumo: requisitos da tutela coletiva
 98020f4	Nem toda reclamação individual justifica, necessariamente, uma atuação coletiva. A tutela coletiva pressupõe interesses difusos, coletivos ou individuais homogêneos (CDC, art. 81, parágrafo único) e legitimado previsto em lei (CDC, art. 82; Lei nº 7.347/1985, art. 5º); a associação precisa estar constituída há pelo menos um ano e ter a defesa do interesse entre as suas finalidades (Lei nº 7.347/1985, art. 5º, V). Esses requisitos e a existência de prova mínima podem ser examinados desde o início. Avaliar esses pontos em cada procedimento orienta a resposta da empresa e o diálogo com o órgão ou a entidade autora.
 9e4b3da	<1>Base legal:</1> CDC, arts. 81 e 82; Lei nº 7.347/1985, art. 5º.
+60eb60e	Lei nº 7.347/1985
 2b04434	Sua empresa já recebeu uma ação coletiva originada de poucas reclamações individuais?
 e3ac985	Quem propôs tinha legitimidade e pertinência com o tema?
 b76493a	Inquérito civil e fase pré-processual: a defesa começa antes da ação
@@ -337,11 +361,14 @@ ff205da	Sua empresa recebeu uma requisição do Ministério Público ou uma noti
 4dec346	Responsabilidade em mercados regulados: quem faz o quê
 ff3b57d	Em setores regulados, cada agente tem competências definidas em norma. É razoável sustentar que a imputação de responsabilidade acompanhe essa divisão, e não a mera participação na cadeia: a solidariedade não se presume (Código Civil, art. 265), e as agências devem agir com proporcionalidade e indicar os fundamentos de fato e de direito das suas decisões (Lei nº 13.848/2019, arts. 4º e 5º). Mapear as atribuições regulatórias e contratuais de cada um ajuda a esclarecer, em cada caso, o que pode ser exigido da empresa e o que cabe a terceiros.
 2988ffe	<1>Base legal:</1> Lei nº 13.848/2019, arts. 4º e 5º; Código Civil, art. 265; CDC, art. 14, § 3º.
+80a92a4	Lei nº 13.848/2019
 c704466	A norma do seu setor diz, com clareza, o que cabe à sua empresa e o que cabe aos demais agentes?
 524e5e7	Já foi cobrada por obrigação que a regulação atribui a outro?
 b0684d5	Setor elétrico: gestão integrada de riscos regulatórios e contratuais
 109085b	Empresas do setor elétrico convivem com regulação densa, contratos de longo prazo e fiscalização constante. À ANEEL cabe regular e fiscalizar o serviço, gerir os contratos de concessão e dirimir, na esfera administrativa, divergências entre os agentes e entre estes e os consumidores (Lei nº 9.427/1996, arts. 2º e 3º). A lei de concessões exige serviço adequado e protege o equilíbrio econômico-financeiro do contrato (Lei nº 8.987/1995, arts. 6º, 9º e 10). Tratar esses riscos de forma isolada deixa lacunas. Um acompanhamento que integre obrigações regulatórias, contingências contratuais e planos de continuidade antecipa conflitos e preserva a operação.
 0bbd427	<1>Base legal:</1> Lei nº 9.427/1996, arts. 2º e 3º; Lei nº 8.987/1995, arts. 6º, 9º, 10 e 23-A.
+7c6f64b	Lei nº 9.427/1996
+b653cbb	Lei nº 8.987/1995
 5813af5	Sua empresa acompanha, em um só lugar, obrigações regulatórias, contratos e processos administrativos?
 440473d	Uma mudança de regra pegaria a operação de surpresa?
 9692d93	Contencioso regulatório preventivo
@@ -357,6 +384,7 @@ b2fe2f0	A memória de cálculo e os registros da negociação estão organizados
 97aa020	Geração distribuída: compensação de energia e regras de transição
 cae0333	A Lei nº 14.300/2022 fixou o marco da micro e da minigeração distribuída e do Sistema de Compensação de Energia Elétrica, em que a energia injetada na rede é compensada com o consumo ou registrada como crédito (art. 1º, XI, XIII e XIV). Os créditos expiram em 60 meses (art. 13). Unidades existentes ou com pedido de acesso protocolado em até doze meses da publicação da lei mantêm o regime anterior até 31 de dezembro de 2045 (art. 26); as demais pagam parcela crescente dos componentes de distribuição, de 15% em 2023 a 90% em 2028 (art. 27), até a aplicação das regras tarifárias definitivas (art. 17). Divergências sobre enquadramento, faturamento e perda do regime de transição costumam depender da data do protocolo e do histórico da unidade, a examinar caso a caso.
 a56ba24	<1>Base legal:</1> Lei nº 14.300/2022, arts. 1º, XI, XIII e XIV, 13, 17, 26 e 27.
+5c0d962	Lei nº 14.300/2022
 646006e	Sua empresa gera a própria energia ou recebe créditos de uma usina?
 e696248	Sabe em que regime a unidade está enquadrada e até quando?
 7339464	Constituição e reorganização de sociedades, acordos de sócios, contratos empresariais, estruturação de investimentos, garantias e locações; apoio a empresas estrangeiras no Brasil e a brasileiras no exterior.
@@ -373,31 +401,41 @@ f18334d	O contrato prevê o que acontece em caso de impasse ou de saída de um s
 63cd9b0	Garantias nos contratos imobiliários empresariais
 64ef196	Em operações imobiliárias de maior valor, o risco está no intervalo entre a assinatura e o cumprimento integral. A alienação fiduciária transfere ao credor a propriedade resolúvel do imóvel e depende de registro para se constituir (Lei nº 9.514/1997, arts. 22 e 23); a cláusula resolutiva expressa opera de pleno direito (Código Civil, art. 474); as garantias reais vinculam o bem à dívida (art. 1.419) e a fiança acrescenta um garantidor pessoal (art. 818). A combinação adequada depende do fluxo de pagamentos e da situação registral do imóvel.
 030040b	<1>Base legal:</1> Lei nº 9.514/1997, arts. 22 a 27; Código Civil, arts. 474, 475, 818 e 1.419.
+4c6a4fc	Lei nº 9.514/1997
 20c2536	Se a outra parte deixasse de pagar amanhã, o que a sua empresa conseguiria executar, e em quanto tempo?
 d09471f	A garantia está registrada?
 89630d6	Desfazimento de contratos imobiliários de longa duração
 faa063f	Quando um contrato imobiliário de execução prolongada é desfeito, surgem as contas: o que se devolve, o que se retém, quanto vale o tempo de uso do imóvel. Na incorporação, a lei admite reter a comissão de corretagem e pena convencional de até 25% do que foi pago, ou de até 50% quando há patrimônio de afetação (Lei nº 4.591/1964, art. 67-A); no loteamento, prevê descontos específicos (Lei nº 6.766/1979, art. 32-A). Fora desses regimes, a multa excessiva pode ser reduzida pelo juiz (Código Civil, art. 413). Critérios definidos no contrato e amparados na legislação reduzem a disputa e preservam o equilíbrio entre as partes.
 d27d671	<1>Base legal:</1> Lei nº 4.591/1964, arts. 35-A e 67-A; Lei nº 6.766/1979, arts. 26-A e 32-A; Código Civil, arts. 413 e 475.
+d84d171	Lei nº 4.591/1964
+61eeb41	Lei nº 6.766/1979
 9b1cf36	Os contratos da sua empresa dizem, com números, o que acontece se o negócio for desfeito?
 f6008c6	O quadro-resumo exigido por lei está neles?
 296f8e3	Reforma tributária e contratos de locação empresarial
 50ea971	A substituição dos tributos sobre o consumo pelo IBS e pela CBS (EC nº 132/2023; LC nº 214/2025) tende a alterar o custo das locações empresariais ao longo da transição. A lei prevê regime específico para operações com imóveis (LC nº 214/2025, arts. 251 a 270), com redução de 70% das alíquotas na locação (art. 261), e uma opção transitória de recolhimento sobre a receita bruta para contratos por prazo determinado que atendam às condições legais (art. 487). Contratos em vigor raramente preveem quem arca com a diferença. Revisar cláusulas de preço, reajuste e repasse de tributos, à luz de cada contrato, ajuda a evitar que o impacto recaia de forma imprevista sobre uma das partes.
 7068c4f	<1>Base legal:</1> EC nº 132/2023; LC nº 214/2025, arts. 251 a 270 e 487.
+96f9983	Emenda Constitucional nº 132/2023
+862fb30	Lei Complementar nº 214/2025
 01ce7b6	Os contratos de locação da sua empresa dizem quem arca com um tributo novo ou com o aumento de um existente?
 19cbd7b	Já calculou o efeito do IBS e da CBS sobre os aluguéis que paga ou recebe?
 7838c85	Segregação patrimonial e risco de desconsideração da personalidade jurídica
 bd17b11	Separar patrimônios em sociedades distintas é prática legítima de organização empresarial: a lei afirma que a autonomia patrimonial da pessoa jurídica é instrumento lícito de segregação de riscos (Código Civil, art. 49-A). A desconsideração exige abuso, por desvio de finalidade ou confusão patrimonial (art. 50, §§ 1º e 2º), não decorre da mera existência de grupo econômico (art. 50, § 4º) e depende de incidente próprio, com contraditório (CPC, arts. 133 a 137). A separação tende a resistir a questionamentos quando é real: contabilidade própria, contratos entre as empresas em condições de mercado e ausência de confusão de caixa. Revisar essas práticas, conforme a estrutura de cada grupo, pode reduzir o risco de desconsideração.
 43a4f3f	<1>Base legal:</1> Código Civil, arts. 49-A e 50; CPC, arts. 133 a 137; CLT, art. 2º, §§ 2º e 3º.
+0ee5d24	CLT
 e944ff1	As empresas do seu grupo pagam contas umas das outras?
 0361b57	Os contratos entre elas existem no papel e seguem condições de mercado?
 94bc8a4	Investimento estrangeiro em setores regulados no Brasil
 f16ce0e	Empresas estrangeiras que ingressam em setores regulados precisam definir representação local, forma societária, registros e licenças antes de operar. A sociedade estrangeira não pode funcionar no País sem autorização do Poder Executivo, ressalvados os casos previstos em lei (Código Civil, art. 1.134); o capital estrangeiro recebe tratamento jurídico idêntico ao do capital nacional, em igualdade de condições (Lei nº 14.286/2021, art. 9º), sob regulamentação e acompanhamento do Banco Central (art. 10). O planejamento conjunto dessas etapas evita retrabalho, reduz o tempo de entrada e alinha a operação às exigências do regulador desde o início.
 5b27d53	<1>Base legal:</1> Código Civil, art. 1.134; Lei nº 14.286/2021, arts. 8º a 10.
+7560ca6	Lei nº 14.286/2021
 2d89498	Sua empresa pretende operar no Brasil ou receber um sócio estrangeiro?
 3d8082b	Sabe quais registros e autorizações precisam vir antes do primeiro contrato?
 664cfc0	Proteção da informação em operações empresariais internacionais
 a32b52f	Negociações entre empresas de países diferentes envolvem troca de dados sensíveis antes de qualquer contrato definitivo. A lei brasileira trata como concorrência desleal a divulgação ou a exploração, sem autorização, de informação confidencial obtida por relação contratual (Lei nº 9.279/1996, art. 195, XI), rege as obrigações pela lei do país em que se constituírem (LINDB, art. 9º), admite a eleição de foro estrangeiro em contrato internacional (CPC, art. 25) e a arbitragem com regras escolhidas pelas partes (Lei nº 9.307/1996, art. 2º, § 1º), e condiciona a transferência internacional de dados pessoais (Lei nº 13.709/2018, art. 33). Acordos de confidencialidade, mandatos com poderes bem delimitados e regras sobre guarda e devolução de informações protegem as partes e definem a lei e o foro aplicáveis em caso de violação.
 fb02226	<1>Base legal:</1> Lei nº 9.279/1996, art. 195, XI e XII; LINDB, art. 9º; CPC, art. 25; Lei nº 9.307/1996, arts. 1º e 2º; Lei nº 13.709/2018, art. 33.
+36bf15a	Lei nº 9.279/1996
+a6bcf5d	Lei nº 9.307/1996
+5806db4	Lei nº 13.709/2018
 d7085a5	Sua empresa já enviou dados sensíveis a um parceiro estrangeiro antes de assinar qualquer documento?
 0830f59	Se houvesse vazamento, qual lei e qual foro se aplicariam?
 faf4ae7	Loteamento: do registro do projeto à escritura do lote
@@ -409,6 +447,7 @@ ac49c9c	Fusões e aquisições, recuperação de ativos, compliance, consultoria
 2f8530a	Due diligence orientada a valor em fusões e aquisições
 185ba48	A auditoria que antecede uma aquisição serve para evitar surpresas e também para formar o preço. A lei transfere passivos a quem adquire: débitos contabilizados do estabelecimento (Código Civil, art. 1.146), tributos (CTN, arts. 132 e 133) e obrigações trabalhistas (CLT, arts. 448 e 448-A); operações de maior porte dependem de submissão prévia ao Cade (Lei nº 12.529/2011, art. 88). Contingências medidas, créditos identificados e contratos relevantes mapeados entram na negociação como ajuste de valor, garantia ou condição. O relatório deixa de ser lista de riscos e passa a orientar a decisão.
 9df6cbd	<1>Base legal:</1> Código Civil, art. 1.146; CTN, arts. 132 e 133; CLT, arts. 10, 448 e 448-A; Lei nº 12.529/2011, arts. 88 e 90.
+7f6a4af	Lei nº 12.529/2011
 f8bafc7	Na última aquisição que a sua empresa avaliou, as contingências viraram ajuste de preço ou garantia?
 239129c	Quais passivos do vendedor passariam a ser seus?
 23764b9	Recuperação estratégica de ativos
@@ -419,6 +458,7 @@ c1eb7af	Sua empresa tem um crédito relevante que não consegue receber?
 a5889f6	Auditoria trabalhista e medição do passivo
 c869f22	O passivo trabalhista de uma empresa raramente está todo nos processos em curso. Práticas de jornada, remuneração, terceirização e saúde e segurança geram riscos ainda não reclamados. A lei alcança créditos dos últimos cinco anos, até dois anos após o fim do contrato (CLT, art. 11), atribui à contratante responsabilidade subsidiária na terceirização (Lei nº 6.019/1974, art. 5º-A, § 5º), responsabiliza solidariamente as empresas de um mesmo grupo econômico (CLT, art. 2º, § 2º) e transfere as obrigações ao sucessor (art. 448-A). Uma auditoria que quantifique essas exposições orienta correções, provisões e negociações, inclusive em operações societárias.
 1a74d37	<1>Base legal:</1> CLT, arts. 2º, §§ 2º e 3º, 10-A, 11, 448 e 448-A; Lei nº 6.019/1974, arts. 4º-A e 5º-A.
+5a4c9e5	Lei nº 6.019/1974
 0feac62	Sabe quanto vale o passivo trabalhista da sua empresa que ainda não virou processo?
 952bd08	As empresas terceirizadas que contrata cumprem as próprias obrigações?
 16090e7	Responsabilidade dos administradores e decisões de negócio
@@ -429,11 +469,15 @@ eeb55b7	<1>Base legal:</1> Lei nº 6.404/1976, arts. 153 a 159; Código Civil, a
 710314c	Compliance que funciona na prática
 76bd87d	Programas de integridade limitados a códigos e treinamentos não previnem contingências. A empresa responde objetivamente por atos lesivos à administração pública praticados em seu interesse (Lei nº 12.846/2013, art. 2º), e a existência de mecanismos efetivos de integridade é considerada na aplicação das sanções (art. 7º, VIII). O regulamento relaciona os parâmetros de avaliação, como comprometimento da alta direção, gestão de riscos, canais de denúncia e diligência sobre terceiros (Decreto nº 11.129/2022, arts. 56 e 57); em contratações públicas de grande vulto, o programa é exigência do edital (Lei nº 14.133/2021, art. 25, § 4º). Revisar o programa a partir dos processos críticos do negócio mostra o que é efetivo e o que é apenas formal.
 ae6d111	<1>Base legal:</1> Lei nº 12.846/2013, arts. 2º, 6º e 7º, VIII; Decreto nº 11.129/2022, arts. 56 e 57; Lei nº 14.133/2021, art. 25, § 4º.
+272e89c	Lei nº 12.846/2013
+760ac5a	Decreto nº 11.129/2022
+fdab387	Lei nº 14.133/2021
 7eb7a56	O programa de integridade da sua empresa funcionaria diante de um caso real?
 11e6bf2	O canal de denúncias já recebeu algum relato, e ele foi apurado?
 d3a4b00	Ativos intangíveis em empresas de tecnologia
 57625b8	Em empresas de tecnologia, o principal patrimônio está em código, dados, marcas e conhecimento da equipe. O programa de computador é protegido pelo regime de direito autoral e, salvo ajuste em contrário, pertence a quem contratou o desenvolvimento no âmbito de vínculo de emprego ou de serviço (Lei nº 9.609/1998, arts. 2º e 4º), e o uso por terceiros depende de licença (art. 9º). A marca se adquire pelo registro (Lei nº 9.279/1996, art. 129), as invenções de empregados têm regras próprias (arts. 88 a 91) e a informação confidencial é protegida contra uso desleal (art. 195, XI). Sem contratos que definam titularidade, sigilo e licenças, esse patrimônio fica exposto, sobretudo em rodadas de investimento e na saída de sócios. Regularizar a cadeia de direitos dá segurança ao negócio.
 09ab9f3	<1>Base legal:</1> Lei nº 9.609/1998, arts. 2º, 4º e 9º; Lei nº 9.279/1996, arts. 88 a 91, 129 e 195, XI; Lei nº 13.709/2018, art. 46.
+4b66d85	Lei nº 9.609/1998
 5673c17	O código da sua empresa foi escrito por empregados, sócios ou terceiros?
 e2c3a6b	Há contrato que diga a quem ele pertence?
 3be7b4d	Reorganização societária como instrumento de recuperação
@@ -472,26 +516,32 @@ c49656b	O contrato permite mediação, comitê de disputas ou arbitragem, ou pod
 076f71b	Cidades inteligentes: tecnologia, contratação pública e dados
 0673dc4	Projetos de cidades inteligentes combinam fornecimento de tecnologia, prestação continuada de serviços e tratamento de dados de cidadãos. A legislação oferece caminhos próprios para contratar inovação: diálogo competitivo (Lei nº 14.133/2021, art. 32), procedimento de manifestação de interesse (art. 81) e contrato público para solução inovadora (LC nº 182/2021, arts. 13 a 15). O tratamento de dados pelo poder público deve atender à finalidade pública (Lei nº 13.709/2018, arts. 23 e 26), e a interoperabilidade entre órgãos é exigência legal (Lei nº 14.129/2021, arts. 38 a 41). O modelo de contratação, a titularidade das informações e as regras de interoperabilidade precisam ser definidos desde a modelagem, sob pena de inviabilizar a operação ou sua expansão.
 fff978a	<1>Base legal:</1> Lei nº 14.133/2021, arts. 32 e 81; LC nº 182/2021, arts. 12 a 15; Lei nº 13.709/2018, arts. 23 e 26; Lei nº 14.129/2021, arts. 38 a 41.
+054cd02	Lei Complementar nº 182/2021
+b684195	Lei nº 14.129/2021
 ca7f688	No projeto que a sua empresa pretende oferecer a um município, quem será o titular dos dados coletados?
 04c0693	O modelo de contratação escolhido comporta a expansão da solução?
 a4f2010	Infraestrutura portuária e segurança dos investimentos privados
 49dc048	Investir em portos exige lidar com arrendamentos, autorizações, regulação setorial e autoridades diversas. Dentro do porto organizado, a exploração se dá por concessão ou arrendamento, sempre mediante contrato precedido de licitação (Lei nº 12.815/2013, arts. 2º, XI, e 4º); fora dele, por autorização, como no terminal de uso privado (arts. 2º, IV e XII, e 8º). Ao poder concedente cabem o planejamento do setor e a celebração dos contratos (art. 16). A segurança do investimento depende da coerência entre o contrato, as normas regulatórias e os atos administrativos que o cercam. Mapear essas interfaces antes do aporte reduz o risco de paralisação e de disputas.
 053de40	<1>Base legal:</1> Lei nº 12.815/2013, arts. 2º, 4º, 5º, 8º, 16 e 17.
+2d93252	Lei nº 12.815/2013
 e23be6c	O investimento portuário da sua empresa está dentro ou fora do porto organizado?
 5748c26	O contrato, a regulação e os atos da autoridade portuária dizem a mesma coisa?
 7e3b568	Parcerias público-privadas e financiabilidade dos projetos
 56027d8	Um projeto de parceria público-privada só sai do papel se for financiável. A lei exige repartição objetiva de riscos (Lei nº 11.079/2004, arts. 4º, VI, e 5º, III), permite que financiadores assumam o controle ou a administração temporária da sociedade de propósito específico (arts. 5º, § 2º, e 5º-A) e relaciona as garantias das obrigações do parceiro público, como vinculação de receitas, fundos, seguro-garantia e fundo garantidor (art. 8º). Esses pontos são examinados pelos financiadores antes de qualquer desembolso. Estruturá-los com clareza é condição para a viabilidade do empreendimento.
 9bc5368	<1>Base legal:</1> Lei nº 11.079/2004, arts. 4º, 5º, 5º-A, 6º, 8º e 9º; Lei nº 8.987/1995, art. 27-A.
+1b52b46	Lei nº 11.079/2004
 8a625df	O projeto de que a sua empresa participa convenceria um financiador?
 1cad18e	As garantias do parceiro público são executáveis na prática?
 ce9e947	Tribunais de Contas e a posição do contratado privado
 44eb0a6	Decisões dos Tribunais de Contas alcançam, cada vez mais, empresas contratadas pela administração: retenções, suspensões e determinações de ajuste. Há discussão sobre os limites dessa atuação. A Constituição atribui ao Congresso a sustação de contratos, cabendo ao Tribunal decidir se não houver providência em noventa dias (art. 71, §§ 1º e 2º; Lei nº 8.443/1992, art. 45), e a lei de licitações fixa prazo para o julgamento do mérito quando o Tribunal suspende cautelarmente uma licitação (Lei nº 14.133/2021, art. 171, § 1º). As decisões de controle devem considerar as consequências práticas (LINDB, arts. 20 e 21). Conhecer esses limites e participar do processo desde cedo, com defesa técnica, pode resguardar a execução do contrato e o contraditório, conforme as circunstâncias de cada caso.
 787d101	<1>Base legal:</1> Constituição Federal, arts. 5º, LV, e 71; Lei nº 8.443/1992, art. 45; Lei nº 14.133/2021, arts. 169 a 171; LINDB, arts. 20 e 21.
+1bf0313	Lei nº 8.443/1992
 1261ac9	Um Tribunal de Contas já determinou retenção ou suspensão em contrato da sua empresa?
 088f9b1	Ela foi ouvida antes da decisão?
 ea23c34	Comissões parlamentares de inquérito: como a empresa convocada se posiciona
 c027acd	Empresas e entidades podem ser chamadas a prestar informações a comissões parlamentares de inquérito, também em assembleias legislativas e câmaras municipais, onde a comissão segue a constituição estadual, a lei orgânica e o regimento da casa. No plano federal, as comissões têm poderes de investigação próprios das autoridades judiciais e apuram fato determinado, por prazo certo (Constituição Federal, art. 58, § 3º; Lei nº 1.579/1952, art. 1º); podem determinar diligências, inquirir testemunhas e requisitar informações e documentos da administração pública (art. 2º), e o depoente pode ser acompanhado de advogado (art. 3º, § 2º). O relatório pode seguir ao Ministério Público (art. 6º-A). Delimitar o fato investigado, organizar documentos e apresentar manifestação técnica são passos plausíveis para contribuir com a apuração e resguardar direitos.
 b9ee67b	<1>Base legal:</1> Constituição Federal, art. 58, § 3º; Lei nº 1.579/1952, arts. 1º, 2º, 3º, § 2º, e 6º-A.
+98cd436	Lei nº 1.579/1952
 4d8fc56	Sua empresa ou entidade foi convidada ou convocada por uma comissão parlamentar?
 6d9d3bb	Sabe o que a comissão pode exigir e o que você pode apresentar?
 0d04579	Eleitoral
@@ -544,7 +594,6 @@ ed0001c	STJ, Tema 1.412 (REsp 2.221.794/PR)
 2ae9bde	IN RFB nº 2.055/2021, art. 160
 e07f998	Edital PGDAU nº 10/2026
 44fe0db	Edital PGDAU nº 6/2026
-4d3888a	Lei nº 13.988/2020
 fea3235	Portaria PGFN nº 6.757/2022
 49529dc	Súmula CARF nº 246
 207069f	Súmula CARF nº 248
@@ -677,7 +726,6 @@ f3cd304	Em recuperação judicial, o crédito tributário reconhecido em juízo 
 8ae6c03	Links oficiais
 61f87ce	IN RFB nº 2.055/2021 (texto compilado, com as alterações da IN nº 2.314/2026)
 d07a374	Receita Federal, créditos e débitos que não podem ser informados em declaração de compensação
-1c39d78	Lei nº 9.430/1996
 ba5b328	Conferência
 d620637	Número, data e publicação da IN RFB nº 2.314/2026 conferidos no sistema de normas da Receita Federal. Arts. 101-A a 106 lidos no texto compilado da IN nº 2.055/2021, e o art. 74-A, na página do Planalto. As faixas do cronograma vêm de análise publicada sobre a instrução e devem ser conferidas na portaria ministerial.
 19549d8	Marque o andamento das providências e os documentos já reunidos. Fica salvo apenas neste navegador; nada é enviado ao escritório.
@@ -769,7 +817,6 @@ d90638a	Os créditos de devedores em recuperação judicial estão entre os que 
 d6b0c2d	PGFN, transação tributária na dívida ativa (editais vigentes)
 94d444b	PGFN, transação por adesão
 5cd7eba	Portal Regularize
-e54de86	Lei nº 10.522/2002
 f3c1d53	Prorrogação, prazo final e modalidades conferidos na página da PGFN. Data de corte das inscrições, limite de valor, descontos por faixa e teto para empresas em recuperação vêm de guias publicados sobre o edital, cujo texto integral não foi aberto na conferência.
 86a2cf4	Consultar a capacidade de pagamento e as inscrições no Regularize
 b3c77ef	Decidir sobre o pedido de revisão da capacidade de pagamento
@@ -885,7 +932,6 @@ b9eaa69	Planejar o uso do crédito antes de ajuizar, considerados o prazo de cin
 1be581a	Para empresas em recuperação judicial, o crédito compensável reduz a saída de caixa com tributos correntes e ajuda a manter a regularidade fiscal exigida após a aprovação do plano (Lei nº 11.101/2005, art. 57). Convém avaliar, em conjunto, o uso de direito creditório transitado em julgado para amortizar dívida transacionada (Lei nº 13.988/2020, art. 11, V).
 cc0e0ee	STF, página do Tema 1.500 da repercussão geral
 f50549c	STF, Tema 1.262 (restituição administrativa e precatório)
-5061666	Código Tributário Nacional
 31a0bd0	Processo, relator, data e placar conferidos em noticiário jurídico de 18 a 25/11/2026, concordante entre si. A página oficial do tema no STF não pôde ser aberta na conferência, e o acórdão ainda não havia sido publicado. A tese do Tema 1.262 foi lida na página do STF.
 e724116	Levantar os recolhimentos dos últimos cinco anos, por tributo
 970540f	Verificar ações em curso e o período abrangido pelo pedido

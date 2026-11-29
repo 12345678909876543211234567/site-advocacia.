@@ -23,6 +23,8 @@ Regras:
   valores ficam exatamente como no português.
 - Datas por extenso, "N registros", "até DD/MM/AAAA" e a linha "Monitor tributário · Informe de ..." são
   traduzidas por regra pelo gerador; não precisam de linha nos arquivos.
+- Rótulos das fontes ("Lei nº 13.988/2020", "Decreto nº ...", "Lei Complementar nº ...", "Emenda Constitucional nº ...",
+  "IN RFB nº ...") também são traduzidos por regra.
 - Unidade do Monitor sem tradução fica em português na página do idioma (o idioma não sai do ar), mas deve
   ser traduzida na mesma ronda.
 

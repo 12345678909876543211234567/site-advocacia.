@@ -287,3 +287,24 @@ function tr(s, v) { var t = (window.FP_T && window.FP_T[s]) || s; if (v) for (va
   dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
 })();
 
+// Palavra de fundo das seções e dos painéis (decorativa): copia o título, sem mudar o HTML
+(function () {
+  var d = document;
+  function eco(pai, texto) {
+    if (!texto) return;
+    var e = d.createElement('span');
+    e.className = 'eco'; e.setAttribute('aria-hidden', 'true'); e.textContent = texto;
+    pai.insertBefore(e, pai.firstChild);
+  }
+  [].forEach.call(d.querySelectorAll('.secao'), function (s) {
+    if (/^eixo-/.test(s.id)) return;
+    var h = s.querySelector('.contido > h2');
+    if (h) eco(s, h.textContent.trim());
+  });
+  [].forEach.call(d.querySelectorAll('.frentes .frente'), function (f) {
+    var h = f.querySelector('h3'); if (!h) return;
+    var t = (h.firstChild && h.firstChild.nodeType === 3 ? h.firstChild.textContent : h.textContent).trim();
+    var m = t.match(/B2[BG]/);
+    eco(f, m ? m[0] : t);
+  });
+})();

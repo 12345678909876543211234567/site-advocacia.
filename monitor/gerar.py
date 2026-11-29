@@ -154,6 +154,20 @@ def pagina(titulo, descricao, caminho, corpo, cabecalho, nivel=0, extra_head='',
 
 
 # ---------- página do Monitor
+# site de origem de cada link oficial: o CSS mostra a pré-visualização (assets/fontes/<chave>.jpg) e o domínio
+SITIOS = [('planalto.gov.br', 'planalto'), ('stf.jus.br', 'stf'), ('stj.jus.br', 'stj'),
+          ('normas.receita.fazenda.gov.br', 'receita-normas'), ('gov.br/receitafederal', 'receita'),
+          ('regularize.pgfn.gov.br', 'regularize'), ('gov.br/pgfn', 'pgfn'), ('gov.br/carf', 'carf')]
+
+
+def sitio(url):
+    dominio = re.sub(r'^www\.', '', re.match(r'https?://([^/]+)', url).group(1))
+    for trecho, chave in SITIOS:
+        if trecho in url:
+            return chave, dominio
+    return '', dominio
+
+
 def opcoes(valores):
     return ''.join('<option>%s</option>' % e(v) for v in valores)
 
@@ -290,8 +304,9 @@ def informe(r):
         a = r['alerta']
         prazo = (' <span class="prazo" data-prazo="%s">Prazo: %s</span>' % (a['prazo'], curta(a['prazo']))) if a.get('prazo') else ''
         alerta = '<p class="alerta-caixa"><b>Alerta.</b> %s%s</p>' % (e(a['texto']), prazo)
-    links = '<ul class="links">\n%s\n</ul>' % '\n'.join(
-        '  <li><a href="%s" rel="noopener">%s</a></li>' % (html.escape(l['url'], quote=True), e(l['rotulo'])) for l in r['links'])
+    links = '<ul class="links fontes">\n%s\n</ul>' % '\n'.join(
+        '  <li><a href="%s" data-site="%s" data-dominio="%s" target="_blank" rel="noopener noreferrer">%s</a></li>' % (
+            (html.escape(l['url'], quote=True),) + sitio(l['url']) + (e(l['rotulo']),)) for l in r['links'])
     prov = '\n'.join(
         '  <li data-prov="%d"><span>%s</span><label>Situação <select><option value="0">A fazer</option>'
         '<option value="1">Em andamento</option><option value="2">Concluída</option></select></label>'

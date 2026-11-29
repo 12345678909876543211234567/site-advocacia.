@@ -400,3 +400,100 @@ button.elo{font:inherit;font-weight:500;color:inherit;background:none;border:0;p
 @media print{.filtros-botao,.filtros-caixa{display:none!important}}
 /* menu no celular: links de primeiro nível do mesmo tamanho de "Atuação" */
 @media (max-width:1139px){ .nav>a:not(.botao){font-size:20px} }
+
+/* ===== Camadas, cinzas e arte (29/11/2026): cabeçalho em relevo, faixas com nuances de cor e arte abstrata própria ===== */
+:root{--nevoa:#f6f5f4;--pedra:#e9e7e6;--cinza:#8b8a88;--grafite:#414141;--agua:#e8f1f4;--areia:#f3eee2;--lavanda:#eeecf8;
+  --relevo:0 1px 0 rgba(0,0,0,.07),0 12px 24px -12px rgba(0,0,0,.42);--relevo-leve:0 1px 0 rgba(0,0,0,.06),0 18px 30px -22px rgba(0,0,0,.45)}
+
+/* marca registrada, muito discreta, sobre a ponta direita do nome */
+.timbre-nome b{position:relative}
+.timbre-nome b::after{content:"\00AE";position:absolute;left:calc(100% - .07em);top:-.36em;font-size:.4em;font-weight:400;letter-spacing:0;line-height:1;color:#7b7a78}
+
+/* cabeçalho: folha branca em relevo sobre o restante da página */
+.topo{border-bottom:0;box-shadow:var(--relevo)}
+.idiomas-faixa{background:var(--nevoa);border-bottom-color:#e4e2e0}
+
+/* abertura: palco cinza-claro com a obra */
+.abertura{position:relative;overflow:hidden;background:linear-gradient(180deg,#f8f7f6 0%,#e9e7e5 100%)}
+@media (min-width:900px){
+  .abertura{background-image:url(arte/abertura.svg),linear-gradient(180deg,#f8f7f6 0%,#e9e7e5 100%);background-repeat:no-repeat;background-position:right max(var(--margem),calc(50vw - 610px)) center,0 0;background-size:min(42%,520px) auto,auto;min-height:min(72vh,620px);display:flex;align-items:center}
+  .abertura .contido>*{max-width:52%}
+}
+@media (max-width:899px){
+  .abertura .contido::after{content:"";display:block;aspect-ratio:10/9;width:min(100%,440px);margin:20px auto -12px;background:url(arte/abertura.svg) center/contain no-repeat}
+}
+
+/* seções: faixas com nuances e a palavra de fundo, em cinza */
+.secao{position:relative;overflow:hidden}
+.secao>.contido{position:relative;z-index:1}
+.eco{position:absolute;z-index:0;right:calc(var(--margem) - .03em);top:clamp(8px,2vw,26px);max-width:calc(100% - var(--margem));overflow:hidden;font-weight:700;font-size:clamp(54px,11.5vw,172px);line-height:.92;letter-spacing:-.03em;text-transform:uppercase;white-space:nowrap;color:rgba(0,0,0,.045);pointer-events:none;-webkit-user-select:none;user-select:none}
+#atuacao,#socio{background:var(--nevoa)}
+#monitor{background:linear-gradient(180deg,var(--agua) 0%,#fff 88%)}
+#alertas{background:linear-gradient(180deg,var(--areia) 0%,#fff 90%)}
+#acompanhamento.secao{background:var(--nevoa)}
+#atuacao .eco,#socio .eco,#monitor .eco,#alertas .eco,#contato .eco,#acompanhamento .eco{color:rgba(255,255,255,.92)}
+#contato{background:var(--lavanda)}
+@media (min-width:900px){
+  #contato{background-image:url(arte/contato.svg);background-repeat:no-repeat;background-position:right max(var(--margem),calc(50vw - 610px)) center;background-size:auto 78%}
+  #contato .contido>div,#contato .contido>p{max-width:38em}
+}
+
+/* frentes da Atuação: painéis em relevo, cada um com seu tom e sua obra */
+.frentes{gap:clamp(20px,2.6vw,34px)}
+.frente{--p:clamp(20px,2.4vw,32px);position:relative;overflow:hidden;background:#fff;padding:var(--p);box-shadow:var(--relevo-leve)}
+.frente::before{content:"";display:block;height:clamp(118px,14vw,176px);margin:calc(var(--p)*-1) calc(var(--p)*-1) var(--p);background:var(--agua) url(arte/b2b.svg) center/cover no-repeat}
+.frentes .frente:nth-child(2)::before{background-color:var(--areia);background-image:url(arte/b2g.svg)}
+.frentes .frente:nth-child(3)::before{background-color:var(--lavanda);background-image:url(arte/eleitoral.svg)}
+.frente .eco{left:var(--p);right:auto;top:clamp(10px,1.4vw,18px);font-size:clamp(46px,6.4vw,88px);color:rgba(255,255,255,.94)}
+
+/* página de Atuação: faixa de cada frente */
+.frente-faixa{position:relative;overflow:hidden;border-top:0;background:var(--agua);box-shadow:inset 0 14px 22px -18px rgba(0,0,0,.4)}
+.frente-faixa .contido{padding-block:clamp(30px,4.4vw,60px)}
+#frente-b2g{background-color:var(--areia)}
+#frente-eleitoral{background-color:var(--lavanda)}
+@media (min-width:800px){
+  .frente-faixa{background-repeat:no-repeat;background-position:right max(var(--margem),calc(50vw - 610px)) center;background-size:auto 165%}
+  #frente-b2b{background-image:url(arte/b2b.svg)}
+  #frente-b2g{background-image:url(arte/b2g.svg)}
+  #frente-eleitoral{background-image:url(arte/eleitoral.svg)}
+}
+
+/* cabeçalho das páginas internas */
+.interna{position:relative;background:linear-gradient(180deg,#f8f7f6 0%,#eceae8 100%);padding-bottom:clamp(30px,4.4vw,56px)}
+@media (min-width:1000px){
+  main:has(#historico)>.interna,main:has(#frente-b2b)>.interna{background-repeat:no-repeat;background-position:right max(var(--margem),calc(50vw - 610px)) center,0 0;background-size:min(43%,540px) auto,auto}
+  main:has(#historico)>.interna{background-image:url(arte/monitor.svg),linear-gradient(180deg,#f8f7f6 0%,#eceae8 100%)}
+  main:has(#frente-b2b)>.interna{background-image:url(arte/atuacao.svg),linear-gradient(180deg,#f8f7f6 0%,#eceae8 100%)}
+  main:has(#historico)>.interna .contido>*,main:has(#frente-b2b)>.interna .contido>*{max-width:48%}
+}
+
+/* botão secundário em cinza; rodapé recuado sob a página */
+.botao-linha{background:var(--pedra);border-color:var(--pedra);font-weight:600}
+.botao-linha:hover{background:var(--tinta);border-color:var(--tinta);color:var(--papel)}
+.rodape{border-top:0;background:var(--nevoa);box-shadow:inset 0 14px 22px -18px rgba(0,0,0,.4)}
+@media print{.eco,.frente::before,.abertura .contido::after{display:none!important}.topo{box-shadow:none}.abertura,.secao,.interna,.frente-faixa,.rodape{background:none!important;box-shadow:none!important}}
+
+/* fontes oficiais: links com a pré-visualização do site de origem */
+.fontes{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.fontes li{display:block;min-width:0}
+.fontes a{display:grid;grid-template-columns:96px minmax(0,1fr);align-content:center;gap:2px 12px;min-height:60px;max-width:330px;padding-right:14px;overflow:hidden;background:#fff;box-shadow:var(--relevo-leve);text-decoration:none;font-size:15px;font-weight:500;line-height:1.25}
+.fontes a::before{content:"";grid-row:1 / span 2;align-self:stretch;min-height:60px;background:var(--pedra) left top/cover no-repeat;border-right:1px solid var(--fio)}
+.fontes a::after{content:attr(data-dominio);grid-column:2;font-size:12.5px;font-weight:400;color:var(--cinza);overflow-wrap:anywhere}
+.fontes a:hover{box-shadow:var(--relevo);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.fontes a[data-site="planalto"]::before{background-image:url(fontes/planalto.jpg)}
+.fontes a[data-site="stf"]::before{background-image:url(fontes/stf.jpg)}
+.fontes a[data-site="stj"]::before{background-image:url(fontes/stj.jpg)}
+.fontes a[data-site="receita-normas"]::before{background-image:url(fontes/receita-normas.jpg)}
+.fontes a[data-site="receita"]::before{background-image:url(fontes/receita.jpg)}
+.fontes a[data-site="pgfn"]::before{background-image:url(fontes/pgfn.jpg)}
+.fontes a[data-site="carf"]::before{background-image:url(fontes/carf.jpg)}
+.fontes a[data-site="regularize"]::before{background-image:url(fontes/regularize.jpg)}
+/* nos informes do Monitor: cartões maiores, com a imagem em cima */
+.bloco .links.fontes{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.bloco .links.fontes a{display:flex;flex-direction:column;gap:0;max-width:none;min-height:0;height:100%;padding:0 14px 14px;font-size:15.5px}
+.bloco .links.fontes a::before{aspect-ratio:16/10;min-height:0;margin:0 -14px 12px;border-right:0;border-bottom:1px solid var(--fio)}
+.bloco .links.fontes a::after{margin-top:6px}
+@media (max-width:520px){.fontes a{max-width:none}.fontes li{flex:1 1 100%}}
+@media print{.fontes a{box-shadow:none;min-height:0}.fontes a::before{display:none}}
+.bloco .links.fontes li{padding-left:0}
+.bloco .links.fontes li::before{content:none;display:none}
