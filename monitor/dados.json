@@ -1,0 +1,463 @@
+{
+  "atualizado": "2026-11-29",
+  "registros": [
+    {
+      "id": "2026-11-13-stf-tema-1500",
+      "data": "2026-11-13",
+      "registro": "2026-11-29",
+      "orgao": "STF",
+      "tipo": "Precedente qualificado",
+      "temas": ["Compensação", "Mandado de segurança", "Créditos tributários", "Habilitação de crédito"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "STF afasta a repercussão geral e deixa com o STJ a compensação, por mandado de segurança, de tributos pagos antes da impetração",
+      "resumo": "No Tema 1.500 (RE 1.617.746/PR, relator ministro Dias Toffoli), o Plenário Virtual concluiu em 13/11/2026, por seis votos a quatro, que a discussão é infraconstitucional e não tem repercussão geral. Prevalece a orientação do STJ: o mandado de segurança é via adequada para declarar o direito à compensação (Súmula 213), e a declaração pode alcançar os recolhimentos indevidos dos cinco anos anteriores à impetração, desde que não prescritos (EREsp 1.770.495).",
+      "precedentes": ["STF, Tema 1.500 (RE 1.617.746/PR)", "STJ, Súmula 213", "STJ, EREsp 1.770.495", "STF, Tema 1.262"],
+      "alerta": null,
+      "antes": "Fazendas públicas sustentavam que o mandado de segurança não produz efeitos patrimoniais sobre período anterior à impetração (Súmulas 269 e 271 do STF) e que valores pretéritos dependeriam de ação de repetição e de precatório (Tema 1.262). Enquanto o Supremo não decidia se examinaria o tema, havia incerteza sobre o alcance das sentenças.",
+      "agora": "O STF declarou não haver questão constitucional. A palavra final fica com o STJ, cuja jurisprudência admite que a sentença em mandado de segurança declare o direito de compensar o que foi pago nos cinco anos anteriores à impetração. O Supremo não julgou o mérito nem criou regra nova: apenas não conheceu do tema.",
+      "aplicar": [
+        "Levantar, tributo a tributo, os recolhimentos possivelmente indevidos dos últimos cinco anos e conferir a prescrição (CTN, art. 168).",
+        "Avaliar o mandado de segurança com pedido de declaração do direito à compensação que alcance expressamente o período anterior à impetração.",
+        "Transitada em julgado a decisão (CTN, art. 170-A), pedir a habilitação do crédito na Receita Federal (IN RFB nº 2.055/2021, arts. 100 a 108).",
+        "Apresentar a primeira declaração de compensação em até cinco anos do trânsito em julgado (Lei nº 9.430/1996, art. 74-A; IN RFB nº 2.055/2021, art. 106) e observar o limite mensal, se o crédito for igual ou superior a R$ 10 milhões.",
+        "Guardar a memória de cálculo, com a atualização pela Selic (Lei nº 9.250/1995, art. 39, § 4º): a Receita tem cinco anos para homologar (Lei nº 9.430/1996, art. 74, § 5º)."
+      ],
+      "fundamentacao": [
+        "STJ, Súmula 213: o mandado de segurança é ação adequada para a declaração do direito à compensação tributária.",
+        "CTN, arts. 165 e 168: direito à restituição do indébito e prazo de cinco anos.",
+        "CTN, arts. 170 e 170-A: compensação nas condições da lei e somente após o trânsito em julgado.",
+        "Lei nº 9.430/1996, arts. 74 e 74-A: compensação por declaração, homologação em cinco anos e regras para crédito de decisão judicial.",
+        "STF, Tema 1.262: a restituição administrativa, em dinheiro, de indébito reconhecido em juízo é inadmissível; exige precatório (CF, art. 100)."
+      ],
+      "analise": [
+        "A distinção que sustenta a orientação do STJ é entre compensar e receber. A sentença em mandado de segurança declara o direito; o encontro de contas é feito depois, na via administrativa, sob fiscalização da Receita Federal. Não há ordem de pagamento retroativo contra a Fazenda, o que afasta as Súmulas 269 e 271 do STF. Já a restituição em dinheiro continua sujeita a precatório, como fixado no Tema 1.262.",
+        "O placar apertado e a natureza da decisão pedem cautela. O Supremo não afirmou que a compensação retroativa é devida: disse apenas que o assunto não é constitucional. A estabilidade do entendimento depende, daqui em diante, do STJ. Para tributos estaduais e municipais, a compensação depende também de lei local que a autorize (CTN, art. 170)."
+      ],
+      "riscos": [
+        "Revisão da orientação pelo próprio STJ, que passa a ser o único tribunal a definir o tema.",
+        "Exigência de lei autorizadora para compensar tributos estaduais e municipais.",
+        "Prescrição dos recolhimentos mais antigos enquanto a medida não é proposta.",
+        "Glosa na fase de homologação, se o crédito não estiver documentado valor a valor."
+      ],
+      "oportunidades": [
+        "Recuperar por compensação, e não por precatório, o que foi pago indevidamente nos cinco anos anteriores à ação.",
+        "Rever mandados de segurança em curso cujo pedido ficou limitado ao período posterior à impetração.",
+        "Usar o crédito para reduzir o desembolso com tributos correntes."
+      ],
+      "estrategia_principal": "Mandado de segurança com pedido expresso de declaração do direito à compensação dos recolhimentos dos cinco anos anteriores, seguido de habilitação e declarações de compensação dentro do prazo.",
+      "estrategias_subsidiarias": [
+        "Ação de repetição de indébito, quando a prova depender de perícia ou quando se pretender receber por precatório.",
+        "Pedido administrativo direto, por PER/DCOMP, quando o indébito não depender de discussão de direito.",
+        "Para tributos estaduais e municipais, conferir antes a lei local de compensação."
+      ],
+      "recomendacoes": [
+        "Não tratar a decisão como autorização automática: o cabimento depende do tributo, do ente e da prova.",
+        "Redigir o pedido de modo a mencionar o período anterior à impetração.",
+        "Planejar o uso do crédito antes de ajuizar, considerados o prazo de cinco anos e o limite mensal."
+      ],
+      "rj": "Para empresas em recuperação judicial, o crédito compensável reduz a saída de caixa com tributos correntes e ajuda a manter a regularidade fiscal exigida após a aprovação do plano (Lei nº 11.101/2005, art. 57). Convém avaliar, em conjunto, o uso de direito creditório transitado em julgado para amortizar dívida transacionada (Lei nº 13.988/2020, art. 11, V).",
+      "links": [
+        {"rotulo": "STF, página do Tema 1.500 da repercussão geral", "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1500"},
+        {"rotulo": "STF, Tema 1.262 (restituição administrativa e precatório)", "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6569023&numeroProcesso=1420691&classeProcesso=RE&numeroTema=1262"},
+        {"rotulo": "Código Tributário Nacional", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"},
+        {"rotulo": "Lei nº 9.430/1996", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"},
+        {"rotulo": "IN RFB nº 2.055/2021 (texto compilado)", "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=122002"}
+      ],
+      "providencias": [
+        "Levantar os recolhimentos dos últimos cinco anos, por tributo",
+        "Verificar ações em curso e o período abrangido pelo pedido",
+        "Definir a via: mandado de segurança, repetição ou pedido administrativo",
+        "Após o trânsito em julgado, protocolar a habilitação do crédito",
+        "Programar a primeira declaração de compensação dentro de cinco anos"
+      ],
+      "documentos": [
+        "Comprovantes de recolhimento (DARF, GPS e guias)",
+        "Declarações do período (DCTF ou DCTFWeb, EFD)",
+        "Planilha de apuração do indébito, com atualização",
+        "Atos constitutivos e procuração"
+      ],
+      "conferencia": "Processo, relator, data e placar conferidos em noticiário jurídico de 18 a 25/11/2026, concordante entre si. A página oficial do tema no STF não pôde ser aberta na conferência, e o acórdão ainda não havia sido publicado. A tese do Tema 1.262 foi lida na página do STF."
+    },
+    {
+      "id": "2026-11-11-stj-tema-1412",
+      "data": "2026-11-11",
+      "registro": "2026-11-29",
+      "orgao": "STJ",
+      "tipo": "Precedente qualificado",
+      "temas": ["PIS/Cofins", "Créditos tributários", "Restituição", "Compensação", "PER/DCOMP"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "STJ, em recurso repetitivo, exclui da base do PIS e da Cofins do varejista os descontos e as bonificações de acordos comerciais com fornecedores",
+      "resumo": "No Tema 1.412, a Primeira Seção decidiu em 11/11/2026, por unanimidade (REsp 2.221.794/PR, 2.221.800/RS e 2.223.143/RS, relator ministro Afrânio Vilela), que os descontos e as bonificações recebidos pelo adquirente varejista, em acordos comerciais vinculados à compra e venda, não integram a base de cálculo do PIS e da Cofins a cargo do adquirente. O julgamento consta do Informativo de Jurisprudência nº 910, de 17/11/2026.",
+      "precedentes": ["STJ, Tema 1.412 (REsp 2.221.794/PR)"],
+      "alerta": null,
+      "antes": "A fiscalização tratava as verbas recebidas de fornecedores como receita do varejista e as autuava. A Primeira Turma do STJ já afastava a cobrança desde 2023, mas não havia precedente de observância obrigatória.",
+      "agora": "Há tese em recurso repetitivo, a ser seguida por juízes e tribunais. Segundo o noticiário do julgamento, ficaram ressalvadas as bonificações pagas em dinheiro que representem ingresso definitivo, e não houve modulação de efeitos. A redação final deve ser conferida no acórdão.",
+      "aplicar": [
+        "Reunir os acordos comerciais dos últimos cinco anos e identificar descontos, bonificações em mercadoria e demais verbas de fornecedor.",
+        "Separar o que reduziu o custo de aquisição do que remunerou serviço prestado ao fornecedor ou entrou em dinheiro: o segundo grupo pode continuar tributado.",
+        "Recalcular o PIS e a Cofins do período e medir o efeito sobre os créditos de aquisição no regime não cumulativo.",
+        "Havendo pagamento indevido espontâneo, retificar as declarações e pedir restituição ou compensação por PER/DCOMP (Lei nº 9.430/1996, art. 74).",
+        "Havendo auto de infração, invocar a tese na impugnação, no recurso ou em juízo."
+      ],
+      "fundamentacao": [
+        "Leis nº 10.637/2002 e nº 10.833/2003, art. 1º, § 3º, V, a: exclusão dos descontos incondicionais da base de cálculo, dispositivo indicado na questão submetida a julgamento.",
+        "CTN, arts. 165 e 168: restituição do pagamento indevido e prazo de cinco anos.",
+        "Lei nº 9.430/1996, art. 74: compensação por declaração."
+      ],
+      "analise": [
+        "O ponto central é a natureza da verba. Quando o desconto ou a bonificação reduz o preço da mercadoria comprada, o que há é custo menor, e não receita nova. Por isso a exclusão alcança o adquirente, que é o varejista. A ressalva noticiada, para pagamentos em dinheiro que ingressam de forma definitiva, indica que contraprestações por serviços, como publicidade ou espaço em loja, podem ter tratamento diverso.",
+        "O efeito econômico não é só de recuperação. No regime não cumulativo, se o custo de aquisição é menor, o crédito calculado sobre a compra também pode ser. A conta precisa considerar os dois lados antes de qualquer pedido. A prova está nos contratos e nos documentos fiscais que mostram o vínculo da verba com a compra e venda."
+      ],
+      "riscos": [
+        "Ajuste da tese em embargos de declaração ou diferença entre o noticiado e o acórdão publicado.",
+        "Requalificação de verbas como remuneração de serviços, tributáveis.",
+        "Redução dos créditos de aquisição, que pode diminuir ou anular o ganho.",
+        "Falta de documentos que liguem cada verba à operação de compra."
+      ],
+      "oportunidades": [
+        "Recuperar o que foi recolhido a maior nos últimos cinco anos.",
+        "Cancelar ou reduzir autuações em curso sobre o mesmo tema.",
+        "Rever provisões e ajustar contratos de fornecimento para deixar clara a natureza de cada verba."
+      ],
+      "estrategia_principal": "Diagnóstico das verbas por contrato, seguido de retificação das declarações e de pedido administrativo de restituição ou compensação do que foi pago a maior.",
+      "estrategias_subsidiarias": [
+        "Mandado de segurança para declarar o direito à compensação, quando houver resistência administrativa.",
+        "Defesa administrativa ou judicial das autuações, com base na tese.",
+        "Revisão dos contratos para os fatos futuros."
+      ],
+      "recomendacoes": [
+        "Aguardar a publicação do acórdão antes de retificar grandes volumes.",
+        "Documentar o critério usado para classificar cada verba.",
+        "Avaliar o tema junto com a transição para a CBS e o IBS, que muda a base a partir de 2027."
+      ],
+      "rj": "Varejistas em recuperação judicial com autuações sobre o tema podem ter o passivo fiscal revisto, com reflexo no plano e na negociação com a Fazenda. O crédito apurado ajuda o caixa, mas o ritmo de uso depende da via escolhida.",
+      "links": [
+        {"rotulo": "STJ, página do Tema Repetitivo 1.412", "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1412&cod_tema_final=1412"},
+        {"rotulo": "STJ, notícia da afetação do tema (13/03/2026)", "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/13032026-Primeira-Secao-discute-se-bonificacoes-e-descontos-entram-na-base-de-calculo-do-PISPasep-e-da-Cofins.aspx"},
+        {"rotulo": "STJ, decisão da Primeira Turma de 2023 sobre o mesmo tema", "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2023/21062023-Varejista-nao-tem-de-pagar-PIS-e-Cofins-sobre-valor-de-descontos-concedidos-por-fornecedores.aspx"},
+        {"rotulo": "Lei nº 9.430/1996", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"}
+      ],
+      "providencias": [
+        "Reunir contratos e acordos comerciais dos últimos cinco anos",
+        "Classificar as verbas: redução de custo ou remuneração de serviço",
+        "Recalcular PIS, Cofins e créditos de aquisição",
+        "Conferir o acórdão publicado",
+        "Definir a via e protocolar o pedido ou a defesa"
+      ],
+      "documentos": [
+        "Contratos de fornecimento e aditivos",
+        "Notas fiscais e notas de débito ou de crédito das verbas",
+        "EFD-Contribuições e DCTF do período",
+        "Razão contábil das contas de verbas de fornecedor",
+        "Autos de infração e decisões, se houver"
+      ],
+      "conferencia": "Processos, relator, data, resultado e destaque conferidos no Informativo de Jurisprudência nº 910 do STJ. A ressalva para bonificações em dinheiro e a ausência de modulação vêm de noticiário de 25/11/2026 e devem ser confirmadas no acórdão."
+    },
+    {
+      "id": "2026-10-05-rfb-per-dcomp-processo",
+      "data": "2026-10-05",
+      "registro": "2026-11-29",
+      "orgao": "RFB",
+      "tipo": "Orientação operacional",
+      "temas": ["PER/DCOMP", "Compensação", "Restituição", "Créditos tributários"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "Receita publica roteiro para pedir restituição ou compensar por processo administrativo quando o PER/DCOMP não atende",
+      "resumo": "O roteiro \"Obter Restituição, Ressarcimento ou Reembolso e Compensar Tributos Federais por Processo Administrativo\", de 05/10/2026, descreve quando o pedido ou a declaração de compensação pode ser feito em processo: se a hipótese não está prevista nos sistemas ou se há falha que impeça a geração eletrônica, a ser comprovada pelo contribuinte. A base é o art. 160 da IN RFB nº 2.055/2021.",
+      "precedentes": ["IN RFB nº 2.055/2021, art. 160"],
+      "alerta": null,
+      "antes": "A regra do art. 160 já existia, mas sem um passo a passo consolidado. Na prática, quem encontrava o sistema travado ficava sem saber como formalizar o pedido e como provar a falha.",
+      "agora": "Há roteiro oficial com as hipóteses, os formulários (Anexos I a IV da IN), a forma de abrir o processo e de juntar documentos pelo portal de serviços, e a indicação de que as telas que comprovam a falha instruem o pedido. A Receita ressalva que não é falha a restrição incorporada ao sistema para cumprir a legislação.",
+      "aplicar": [
+        "Quando o sistema recusar a transmissão, registrar as telas, com data, hora e mensagem exibida.",
+        "Verificar em qual hipótese o caso se enquadra: ausência de previsão no programa ou falha na geração do pedido.",
+        "Preencher o formulário correspondente: Anexo I (restituição ou ressarcimento), Anexo II (declaração de importação), Anexo III (reembolso) ou Anexo IV (declaração de compensação).",
+        "Solicitar a formalização do processo pelo portal Serviços da Receita Federal e juntar os documentos do crédito.",
+        "Na compensação, gerar o Discriminativo de Débitos no site da Receita e anexar o arquivo sem alterações.",
+        "Guardar o protocolo: a data conta para a prescrição e para os prazos da compensação."
+      ],
+      "fundamentacao": [
+        "IN RFB nº 2.055/2021, art. 160, caput e § 1º: uso de formulário quando a hipótese não está prevista no programa ou quando há falha que impeça a geração do pedido.",
+        "IN RFB nº 2.055/2021, art. 160, § 2º: a falha deve ser demonstrada na entrega do formulário.",
+        "IN RFB nº 2.055/2021, art. 64, § 1º, e art. 163: formulário de declaração de compensação (Anexo IV) e demais anexos.",
+        "Lei nº 9.430/1996, art. 74, e CTN, arts. 97 e 170: a compensação é disciplinada em lei."
+      ],
+      "analise": [
+        "O roteiro não cria direito novo, mas dá forma a um caminho que a norma já previa. O efeito prático é de prova e de prazo: quem documenta a falha e protocola o formulário deixa de depender do conserto do sistema para exercer o direito.",
+        "Resta a zona de discussão indicada pela própria Receita: a restrição que o sistema traz de propósito. Se a trava reproduz uma vedação legal, não há falha. Se o contribuinte entende que a trava não tem apoio em lei, é possível sustentar que um impedimento de sistema não basta para afastar um direito previsto em lei. Nesse caso, o protocolo fundamentado do formulário registra a tentativa e abre caminho para a discussão administrativa ou judicial, conforme as circunstâncias."
+      ],
+      "riscos": [
+        "Pedido desconsiderado, se a falha não for demonstrada no momento da entrega.",
+        "Enquadramento do caso, pela Receita, como restrição legal incorporada ao sistema.",
+        "Perda de prazo, se a formalização demorar."
+      ],
+      "oportunidades": [
+        "Preservar prazos mesmo com o sistema indisponível.",
+        "Registrar, de forma oficial, o impedimento encontrado.",
+        "Levar à análise créditos que o programa não contempla."
+      ],
+      "estrategia_principal": "Documentar a falha e protocolar o formulário em processo administrativo, com os documentos do crédito, dentro do prazo.",
+      "estrategias_subsidiarias": [
+        "Se a trava for restrição sem apoio em lei, protocolar o formulário com fundamentação e avaliar medida judicial.",
+        "Acompanhar novas versões do programa e migrar para o meio eletrônico quando a hipótese for incluída."
+      ],
+      "recomendacoes": [
+        "Adotar um procedimento interno de registro de telas sempre que a transmissão falhar.",
+        "Não aguardar o último dia do prazo para transmitir.",
+        "Conferir, a cada caso, qual anexo se aplica."
+      ],
+      "rj": "Empresas em recuperação judicial que contam com créditos para compor o caixa não precisam aguardar a solução do sistema: o protocolo em processo preserva a data do pedido. Convém registrar a pendência nos relatórios ao administrador judicial.",
+      "links": [
+        {"rotulo": "Receita Federal, roteiro \"PER/DCOMP por processo administrativo\" (05/10/2026)", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/per_dcomp-por-processo-administrativo.pdf"},
+        {"rotulo": "Receita Federal, como solicitar ou compensar o crédito", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/creditos/pagamento/darf/como-solicitar-ou-compensar-o-credito"},
+        {"rotulo": "IN RFB nº 2.055/2021 (texto compilado)", "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=122002"}
+      ],
+      "providencias": [
+        "Registrar as telas da falha, com data e hora",
+        "Enquadrar a hipótese: sem previsão no programa ou falha",
+        "Preencher o formulário do anexo aplicável",
+        "Protocolar o processo e juntar os documentos",
+        "Acompanhar o andamento do processo"
+      ],
+      "documentos": [
+        "Telas do sistema que comprovam a falha",
+        "Formulário do anexo da IN RFB nº 2.055/2021",
+        "Documentos que comprovam o crédito",
+        "Discriminativo de Débitos (na compensação)",
+        "Decisão judicial ou administrativa, se houver"
+      ],
+      "conferencia": "Conteúdo conferido no roteiro publicado pela Receita Federal, datado de 05/10/2026, e no texto compilado da IN RFB nº 2.055/2021."
+    },
+    {
+      "id": "2026-10-01-pgfn-edital-10",
+      "data": "2026-10-01",
+      "registro": "2026-11-29",
+      "orgao": "PGFN",
+      "tipo": "Edital de transação",
+      "temas": ["Transação tributária", "CAPAG", "Recuperação judicial"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "PGFN prorroga até 29 de janeiro de 2027 a transação por adesão, incluída a modalidade por capacidade de pagamento",
+      "resumo": "O Edital PGDAU nº 10/2026 prorrogou o Edital nº 6/2026. A adesão vai até as 19h de 29/01/2027 (horário de Brasília), nas modalidades por capacidade de pagamento, de débitos de difícil recuperação ou irrecuperáveis, de pequeno valor e de inscrições garantidas por seguro garantia ou carta fiança.",
+      "precedentes": ["Edital PGDAU nº 10/2026", "Edital PGDAU nº 6/2026", "Lei nº 13.988/2020", "Portaria PGFN nº 6.757/2022"],
+      "alerta": {"texto": "Adesão à transação da PGFN (Edital nº 6/2026, prorrogado pelo nº 10/2026)", "prazo": "2027-01-29"},
+      "antes": "A adesão ao Edital nº 6/2026 terminaria em 30/09/2026.",
+      "agora": "A adesão foi reaberta de 1º/10/2026 a 29/01/2027. Segundo guias publicados sobre o edital, passaram a ser aceitas inscrições feitas até 03/07/2026 nas modalidades gerais, com limite de R$ 45 milhões em valor consolidado, mantidos descontos, entradas e parcelas. Esses números devem ser conferidos no texto do edital antes da adesão.",
+      "aplicar": [
+        "Consultar, no portal Regularize, a capacidade de pagamento atribuída à empresa e as inscrições elegíveis.",
+        "Se a classificação não corresponder à situação real, avaliar o pedido de revisão antes de aderir (Portaria PGFN nº 6.757/2022, arts. 29 a 34-A).",
+        "Conferir a composição de cada inscrição: origem, período, encargos e pagamentos já feitos.",
+        "Simular as modalidades e comparar pelo valor presente, e não só pelo desconto.",
+        "Medir o que se abandona: a adesão exige desistir de impugnações e renunciar a alegações de direito sobre os débitos incluídos (Lei nº 13.988/2020, art. 3º, IV e V).",
+        "Aderir pelo Regularize até 29/01/2027 e pagar a primeira parcela no prazo."
+      ],
+      "fundamentacao": [
+        "Lei nº 13.988/2020, art. 11, §§ 2º e 3º: limites de 65% de desconto e 120 meses, ou 70% e 145 meses em hipóteses específicas, vedada a redução do principal.",
+        "Lei nº 13.988/2020, art. 12: a proposta de transação não suspende a exigibilidade nem as execuções fiscais.",
+        "Portaria PGFN nº 6.757/2022, arts. 21 a 25: capacidade de pagamento e classificação dos créditos de A a D.",
+        "Edital nº 6/2026, art. 3º, § 1º: desconto e prazo superior a 60 meses para quem tem capacidade de pagamento insuficiente."
+      ],
+      "analise": [
+        "A prorrogação tem valor prático para quem discorda da capacidade de pagamento presumida. O desconto depende da classificação, e a revisão exige laudo, demonstrações e tempo de análise. Com o prazo maior, o pedido de revisão pode ser decidido antes da adesão, em vez de a empresa aderir em condições piores para não perder a janela.",
+        "A transação por adesão é padronizada. Passivos acima do limite do edital, ou situações que pedem garantias e prazos próprios, podem comportar proposta individual. A escolha depende do fluxo de caixa projetado e do valor dos litígios de que a empresa teria de abrir mão."
+      ],
+      "riscos": [
+        "Rescisão por descumprimento, com perda dos benefícios (Lei nº 13.988/2020, art. 4º).",
+        "Renúncia a discussões com boa perspectiva.",
+        "Protesto e atos de cobrança durante a negociação, pois a proposta não suspende a exigibilidade.",
+        "Adesão com capacidade de pagamento desatualizada, que reduz ou elimina o desconto."
+      ],
+      "oportunidades": [
+        "Tempo para revisar a capacidade de pagamento antes de aderir.",
+        "Inclusão de inscrições mais recentes.",
+        "Reorganização do passivo fiscal em conjunto com o plano de caixa."
+      ],
+      "estrategia_principal": "Auditar a capacidade de pagamento e a composição das inscrições, pedir a revisão quando cabível e aderir à modalidade que o caixa comporta, dentro do prazo.",
+      "estrategias_subsidiarias": [
+        "Proposta de transação individual, quando o passivo ou a situação da empresa não cabe no edital.",
+        "Discussão administrativa ou judicial de inscrições com inconsistências, antes de incluí-las.",
+        "Parcelamento ordinário para débitos não elegíveis."
+      ],
+      "recomendacoes": [
+        "Ler o edital antes de qualquer simulação: datas de corte e limites definem a elegibilidade.",
+        "Não deixar o pedido de revisão para as últimas semanas do prazo.",
+        "Registrar a decisão de aderir, com os números que a embasaram."
+      ],
+      "rj": "Os créditos de devedores em recuperação judicial estão entre os que a Portaria PGFN nº 6.757/2022 trata como irrecuperáveis (art. 25), o que amplia o desconto possível; guias sobre o edital indicam teto de 70% nessa hipótese. A Lei nº 10.522/2002, art. 10-C, prevê transação própria para a empresa em recuperação, com reduções de até 70% e prazo de até 120 meses. A comparação entre as duas vias deve considerar o plano aprovado e a exigência de regularidade fiscal (Lei nº 11.101/2005, art. 57).",
+      "links": [
+        {"rotulo": "PGFN, transação tributária na dívida ativa (editais vigentes)", "url": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao"},
+        {"rotulo": "PGFN, transação por adesão", "url": "https://www.gov.br/pgfn/pt-br/servicos/editais-de-notificacao/acordo-de-transacao-por-adesao-1"},
+        {"rotulo": "Portal Regularize", "url": "https://www.regularize.pgfn.gov.br/"},
+        {"rotulo": "Lei nº 13.988/2020", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13988.htm"},
+        {"rotulo": "Lei nº 10.522/2002", "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10522.htm"}
+      ],
+      "providencias": [
+        "Consultar a capacidade de pagamento e as inscrições no Regularize",
+        "Decidir sobre o pedido de revisão da capacidade de pagamento",
+        "Conferir a composição de cada inscrição",
+        "Simular as modalidades e comparar pelo valor presente",
+        "Aderir até 29/01/2027 e pagar a primeira parcela"
+      ],
+      "documentos": [
+        "Relatório de inscrições em dívida ativa",
+        "Extrato da capacidade de pagamento",
+        "Demonstrações contábeis e fluxo de caixa",
+        "Laudo técnico, se houver pedido de revisão",
+        "Relação dos processos sobre os débitos a incluir"
+      ],
+      "conferencia": "Prorrogação, prazo final e modalidades conferidos na página da PGFN. Data de corte das inscrições, limite de valor, descontos por faixa e teto para empresas em recuperação vêm de guias publicados sobre o edital, cujo texto integral não foi aberto na conferência."
+    },
+    {
+      "id": "2026-09-14-carf-sumulas-246-248",
+      "data": "2026-09-14",
+      "registro": "2026-11-29",
+      "orgao": "CARF",
+      "tipo": "Súmula",
+      "temas": ["Restituição", "Compensação", "PER/DCOMP", "Homologação", "IRPJ/CSLL"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "CARF aprova súmulas que reconhecem os expurgos inflacionários na atualização de indébitos e admitem estimativas parceladas no saldo negativo",
+      "resumo": "Em 14/09/2026, o CARF aprovou oito enunciados (Súmulas nº 246 a 253), em vigor desde 21/09/2026 e de observância obrigatória pelo próprio CARF e pelas Delegacias de Julgamento da Receita Federal. Dois favorecem quem tem crédito a recuperar: o que manda computar os expurgos inflacionários na atualização de indébitos sujeitos a restituição ou a compensação administrativa, e o que admite, no saldo negativo de IRPJ ou de CSLL, as estimativas incluídas em parcelamento regularmente formalizado.",
+      "precedentes": ["Súmula CARF nº 246", "Súmula CARF nº 248", "Súmula CARF nº 177"],
+      "alerta": null,
+      "antes": "Não havia enunciado vinculante sobre os dois pontos. Era comum a glosa do saldo negativo formado por estimativas não quitadas, e a aplicação dos expurgos dependia do entendimento de cada turma.",
+      "agora": "Pelo enunciado aprovado pelo Pleno, a atualização de indébitos inclui os índices expurgados pelos planos econômicos constantes da Tabela Única da Justiça Federal. Pelo enunciado da 1ª Turma da Câmara Superior, as estimativas incluídas em parcelamento formalizado compõem o saldo negativo, ainda que o parcelamento não esteja quitado na data da declaração de compensação.",
+      "aplicar": [
+        "Listar os processos administrativos em curso com glosa de saldo negativo por estimativas parceladas e invocar a súmula na manifestação de inconformidade ou no recurso.",
+        "Rever despachos decisórios recentes que não homologaram compensações pelo mesmo motivo.",
+        "Em pedidos de restituição de períodos alcançados pelos planos econômicos, refazer a atualização com os expurgos.",
+        "Em novos PER/DCOMP de saldo negativo, comprovar que o parcelamento das estimativas foi regularmente formalizado."
+      ],
+      "fundamentacao": [
+        "Súmula CARF nº 246 (Pleno): expurgos inflacionários na atualização de indébitos.",
+        "Súmula CARF nº 248 (1ª Turma da CSRF): estimativas parceladas no saldo negativo.",
+        "Súmula CARF nº 177: estimativas compensadas e confessadas em declaração de compensação integram o saldo negativo, ainda que não homologadas.",
+        "Lei nº 9.430/1996, art. 74: compensação por declaração e prazo de homologação."
+      ],
+      "analise": [
+        "A súmula sobre estimativas parceladas segue a lógica da Súmula nº 177: o débito de estimativa confessado, seja em declaração de compensação, seja em parcelamento, é exigível por título próprio, de modo que desconsiderá-lo no saldo negativo levaria a cobrar duas vezes. O ponto de atenção é a regularidade do parcelamento.",
+        "A súmula sobre expurgos tem alcance mais restrito no tempo, pois interessa a indébitos antigos ainda em discussão, mas elimina a necessidade de decisão judicial para aplicar os índices. Em ambos os casos, a vinculação alcança o CARF e as Delegacias de Julgamento; a unidade que profere o despacho decisório pode manter entendimento diverso até que o caso chegue ao julgamento."
+      ],
+      "riscos": [
+        "Glosa mantida na primeira análise, exigindo manifestação de inconformidade para aplicar a súmula.",
+        "Discussão sobre a regularidade ou a rescisão do parcelamento das estimativas.",
+        "Numeração dos enunciados a confirmar no quadro oficial de súmulas."
+      ],
+      "oportunidades": [
+        "Reverter glosas de saldo negativo em processos em curso.",
+        "Aumentar o valor de indébitos antigos com a aplicação dos expurgos.",
+        "Dar mais previsibilidade a novas compensações de saldo negativo."
+      ],
+      "estrategia_principal": "Invocar as súmulas nos processos administrativos em andamento e instruir os novos pedidos com a prova do parcelamento e a memória de atualização.",
+      "estrategias_subsidiarias": [
+        "Pedido de revisão de ofício de despachos recentes, quando ainda cabível.",
+        "Medida judicial, se a glosa for mantida em contrariedade ao enunciado."
+      ],
+      "recomendacoes": [
+        "Conferir o texto e os acórdãos precedentes de cada súmula antes de citá-la.",
+        "Juntar o termo e o extrato do parcelamento das estimativas.",
+        "Manter a memória de cálculo da atualização."
+      ],
+      "rj": "Empresas em recuperação judicial costumam ter estimativas parceladas e saldos negativos acumulados. O enunciado dá base para aproveitar esses saldos em compensações, o que alivia o caixa durante o cumprimento do plano.",
+      "links": [
+        {"rotulo": "CARF, notícia da aprovação dos oito enunciados (14/09/2026)", "url": "https://www.gov.br/carf/pt-br/assuntos/novas-noticias/carf-aprova-oito-novos-enunciados-de-sumulas-em-sessao-realizada-nesta-segunda-feira-14-9"},
+        {"rotulo": "CARF, súmulas", "url": "https://www.gov.br/carf/pt-br/jurisprudencia/sumulas-carf"},
+        {"rotulo": "CARF, súmulas consolidadas com os acórdãos precedentes", "url": "https://www.gov.br/carf/pt-br/jurisprudencia/sumulas-carf/sumulas-consolidadas-com-os-acordaos-precedentes"},
+        {"rotulo": "Lei nº 9.430/1996", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"}
+      ],
+      "providencias": [
+        "Listar processos administrativos com glosa de saldo negativo",
+        "Peticionar com base na súmula aplicável",
+        "Refazer a atualização de indébitos antigos com os expurgos",
+        "Reunir a prova do parcelamento das estimativas",
+        "Conferir o texto oficial das súmulas"
+      ],
+      "documentos": [
+        "Despachos decisórios e intimações",
+        "Termo e extrato do parcelamento das estimativas",
+        "Declarações de compensação transmitidas",
+        "ECF e demonstrativo do saldo negativo",
+        "Memória de atualização do indébito"
+      ],
+      "conferencia": "Data da sessão, quantidade de enunciados (nº 246 a 253), vigência e efeito vinculante conferidos nas páginas do CARF. O conteúdo dos dois enunciados vem de relatos concordantes da sessão; a atribuição dos números 246 e 248 segue a ordem de aprovação divulgada e deve ser confirmada no quadro oficial."
+    },
+    {
+      "id": "2026-03-18-rfb-in-2314",
+      "data": "2026-03-18",
+      "registro": "2026-11-29",
+      "orgao": "RFB",
+      "tipo": "Ato normativo",
+      "temas": ["PER/DCOMP", "Compensação", "Habilitação de crédito", "Créditos tributários"],
+      "impacto": "Alto",
+      "favoravel": false,
+      "titulo": "IN RFB nº 2.314/2026 altera a IN nº 2.055/2021: a compensação de crédito judicial segue limite mensal e prazo de cinco anos para a primeira declaração",
+      "resumo": "A Instrução Normativa RFB nº 2.314, de 18/03/2026 (publicada em 19/03/2026), alterou a IN RFB nº 2.055/2021. No texto compilado, a compensação de crédito reconhecido por decisão judicial transitada em julgado observa limite mensal fixado em ato do Ministro da Fazenda (art. 101-A), e a primeira declaração deve ser apresentada em até cinco anos (art. 106), como prevê o art. 74-A da Lei nº 9.430/1996.",
+      "precedentes": ["IN RFB nº 2.314/2026", "IN RFB nº 2.055/2021, arts. 101-A e 106", "Lei nº 9.430/1996, art. 74-A"],
+      "alerta": {"texto": "Créditos judiciais a partir de R$ 10 milhões: a compensação segue cronograma mensal. Conferir se o saldo pode ser usado dentro do prazo.", "prazo": null},
+      "antes": "O limite mensal constava da lei e de portaria ministerial, mas a instrução normativa que rege o PER/DCOMP ainda não o trazia de forma consolidada.",
+      "agora": "A regra passou a integrar a IN nº 2.055/2021. A lei garante que o limite mensal não seja inferior a 1/60 do crédito e dispensa o limite para créditos abaixo de R$ 10 milhões. Pelo cronograma da portaria ministerial, o número mínimo de meses cresce com o valor: 12 meses de R$ 10 milhões a R$ 99,9 milhões, até 60 meses a partir de R$ 500 milhões. O roteiro da Receita inclui, entre os débitos que não podem ser informados, o que superar o limite mensal.",
+      "aplicar": [
+        "Apurar o valor atualizado do crédito na data da primeira declaração de compensação e identificar a faixa aplicável.",
+        "Montar o cronograma mensal de uso e conferir se o saldo se esgota dentro do prazo.",
+        "Apresentar a primeira declaração em até cinco anos do trânsito em julgado ou da homologação da desistência da execução; o prazo fica suspenso entre o pedido de habilitação e a ciência do deferimento (IN RFB nº 2.055/2021, art. 106).",
+        "Se o limite inviabilizar o uso integral, avaliar alternativas antes de o prazo correr."
+      ],
+      "fundamentacao": [
+        "Lei nº 9.430/1996, art. 74-A (redação da Lei nº 14.873/2024): limite mensal para crédito de decisão judicial, nunca inferior a 1/60, sem limite abaixo de R$ 10 milhões, e primeira declaração em cinco anos.",
+        "IN RFB nº 2.055/2021, art. 101-A: limite mensal conforme ato do Ministro da Fazenda.",
+        "IN RFB nº 2.055/2021, arts. 102 a 106: habilitação prévia, requisitos, efeitos e prazo.",
+        "CTN, arts. 168 e 170-A: prazo de cinco anos e vedação de compensar antes do trânsito em julgado."
+      ],
+      "analise": [
+        "A mudança é operacional, mas altera o valor econômico do crédito: o que antes podia ser usado de uma vez passa a ser realizado em parcelas, e o tempo de realização entra na conta. Para créditos elevados, o cronograma mínimo pode aproximar-se do prazo de cinco anos, e o planejamento da primeira declaração deixa de ser formalidade.",
+        "Há pontos que, em tese, comportam discussão. É possível questionar a aplicação do limite a créditos cujo trânsito em julgado ou cuja habilitação antecederam a regra, e há fundamentos para debater o destino do saldo que não puder ser compensado no prazo por força do próprio limite. O cabimento depende das datas e dos valores de cada caso."
+      ],
+      "riscos": [
+        "Declaração acima do limite mensal não recepcionada pelo sistema.",
+        "Perda de saldo, se o cronograma não couber no prazo.",
+        "Erro na data de valoração ou na atualização do crédito.",
+        "Novas vedações e prazos trazidos pela mesma instrução, a conferir no texto."
+      ],
+      "oportunidades": [
+        "Planejar o uso do crédito com previsibilidade mensal.",
+        "Empregar o direito creditório transitado em julgado na amortização de dívida transacionada (Lei nº 13.988/2020, art. 11, V).",
+        "Avaliar a restituição por precatório para a parcela que não couber na compensação."
+      ],
+      "estrategia_principal": "Planejar a compensação pelo cronograma legal, com a primeira declaração apresentada cedo e controle mensal do saldo.",
+      "estrategias_subsidiarias": [
+        "Discussão, administrativa ou judicial, da aplicação do limite a créditos anteriores à regra.",
+        "Uso do crédito em transação tributária.",
+        "Execução judicial do título, com recebimento por precatório, quando mais vantajosa."
+      ],
+      "recomendacoes": [
+        "Incluir o cronograma de compensação no orçamento de caixa.",
+        "Controlar a suspensão do prazo durante a habilitação.",
+        "Ler o texto atual da instrução antes de cada transmissão."
+      ],
+      "rj": "Em recuperação judicial, o crédito tributário reconhecido em juízo costuma ser apresentado como fonte de caixa do plano. O limite mensal muda o ritmo de realização e deve constar das projeções. A amortização de dívida em transação com direito creditório transitado em julgado é alternativa a comparar.",
+      "links": [
+        {"rotulo": "IN RFB nº 2.055/2021 (texto compilado, com as alterações da IN nº 2.314/2026)", "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=122002"},
+        {"rotulo": "Receita Federal, créditos e débitos que não podem ser informados em declaração de compensação", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/creditos-e-debitos-que-nao-podem-ser-informados-em-declaracao-de-compensacao.pdf"},
+        {"rotulo": "Lei nº 9.430/1996", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"},
+        {"rotulo": "Lei nº 13.988/2020", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13988.htm"}
+      ],
+      "providencias": [
+        "Apurar o valor atualizado do crédito e a faixa do cronograma",
+        "Montar o cronograma mensal de compensação",
+        "Controlar o prazo de cinco anos e a suspensão na habilitação",
+        "Apresentar a primeira declaração de compensação",
+        "Avaliar alternativas para o saldo que não couber no prazo"
+      ],
+      "documentos": [
+        "Decisão judicial e certidão de trânsito em julgado",
+        "Despacho de habilitação do crédito",
+        "Memória de cálculo atualizada",
+        "Projeção de débitos a compensar",
+        "Declarações de compensação já transmitidas"
+      ],
+      "conferencia": "Número, data e publicação da IN RFB nº 2.314/2026 conferidos no sistema de normas da Receita Federal. Arts. 101-A a 106 lidos no texto compilado da IN nº 2.055/2021, e o art. 74-A, na página do Planalto. As faixas do cronograma vêm de análise publicada sobre a instrução e devem ser conferidas na portaria ministerial."
+    }
+  ]
+}
