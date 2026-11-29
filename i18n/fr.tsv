@@ -642,3 +642,245 @@ a8a880d Analyse technique
 de8dc08 Déclaration au-delà de la limite mensuelle non acceptée par le système.
 007dc92 Perte de solde, si le calendrier ne tient pas dans le délai.
 3a994aa Erreur sur la date de valorisation ou sur l’actualisation du crédit.
+# ---- monitor (3)
+29281cc Nouvelles interdictions et nouveaux délais introduits par la même instruction, à vérifier dans le texte.
+47c9ef5 Opportunités
+3f71969 Planifier l’utilisation du crédit avec une prévisibilité mensuelle.
+8f7066d Employer le droit de créance reconnu par décision définitive à l’amortissement de la dette faisant l’objet d’une transaction (loi n° 13.988/2020, art. 11, V).
+ca767bc Évaluer la restitution par precatório pour la part qui ne tient pas dans la compensation.
+c4a6ae9 Stratégies
+f8d3738 <1>Principale.</1> Planifier la compensation selon le calendrier légal, avec une première déclaration présentée tôt et un contrôle mensuel du solde.
+e863f0c Subsidiaires.
+19b75b9 Discussion, administrative ou judiciaire, de l’application de la limite aux crédits antérieurs à la règle.
+3d4b980 Utilisation du crédit dans une transaction fiscale.
+5660c26 Exécution judiciaire du titre, avec paiement par precatório, lorsqu’elle est plus avantageuse.
+0631acf Recommandations pratiques
+090c5a1 Intégrer le calendrier de compensation au budget de trésorerie.
+339e7e8 Suivre la suspension du délai pendant l’habilitation.
+369a49b Lire le texte en vigueur de l’instruction avant chaque transmission.
+a934e1a Entreprises en redressement judiciaire
+f3cd304 En redressement judiciaire, le crédit fiscal reconnu en justice est en général présenté comme une source de trésorerie du plan. La limite mensuelle modifie le rythme de réalisation et doit figurer dans les projections. L’amortissement de la dette en transaction au moyen d’un droit de créance reconnu par décision définitive est une alternative à comparer.
+8ae6c03 Liens officiels
+61f87ce IN RFB n° 2.055/2021 (texte consolidé, avec les modifications de l’IN n° 2.314/2026)
+d07a374 Receita Federal, crédits et dettes qui ne peuvent pas être déclarés dans une déclaration de compensation
+1c39d78 Loi n° 9.430/1996
+ba5b328 Vérification
+d620637 Numéro, date et publication de l’IN RFB n° 2.314/2026 vérifiés dans le système de normes de la Receita Federal. Art. 101-A à 106 lus dans le texte consolidé de l’IN n° 2.055/2021, et l’art. 74-A sur le site du Planalto. Les tranches du calendrier proviennent d’une analyse publiée sur l’instruction et doivent être vérifiées dans la portaria ministérielle.
+19549d8 Cochez l’avancement des démarches et les documents déjà réunis. Cela n’est enregistré que dans ce navigateur ; rien n’est envoyé au cabinet.
+b9c83b9 Démarches
+2c3eec3 Déterminer la valeur actualisée du crédit et la tranche du calendrier
+2d3abf3 Statut
+aac1f55 À faire
+5ca3739 En cours
+c384beb Terminée
+1fb06cd Échéance interne
+c32e558 Établir le calendrier mensuel de compensation
+cd779fb Suivre le délai de cinq ans et la suspension pendant l’habilitation
+82be909 Présenter la première déclaration de compensation
+7c75b56 Évaluer les alternatives pour le solde qui ne tient pas dans le délai
+364da6c Documents
+be33787 Décision de justice et certificat de décision définitive
+03a9f9d Décision d’habilitation du crédit
+f138c95 Décompte de calcul actualisé
+fa0449b Projection des dettes à compenser
+765074c Déclarations de compensation déjà transmises
+ef5824b Effacer les coches
+ce925c0 Imprimer ou enregistrer en PDF
+37c22d4 Retour à la veille
+56d8403 Fernando Pinto Advogados. Note à caractère informatif, qui ne remplace pas l’analyse de chaque cas. Les stratégies sont des hypothèses à évaluer selon le contexte. Les sources et les limites de la vérification sont indiquées ci-dessus.
+c40dc97 Le CARF approuve des súmulas qui reconnaissent les indices d’inflation écartés dans l’actualisation des indus et admettent les acomptes échelonnés dans le solde négatif | Fernando Pinto Advogados
+1f412ad Le 14/09/2026, le CARF a approuvé huit énoncés (Súmulas n° 246 à 253), en vigueur depuis le 21/09/2026 et d’observation obligatoire par le CARF lui-même et par les Délégations de jugement de la Receita Federal. Deux favorisent ceux qui ont un crédit à récupérer.
+1a094ef <1>Veille fiscale</1> · Note du 14 septembre 2026
+b6d6d6f 14 septembre 2026
+94fc243 Súmula CARF n° 246 ; Súmula CARF n° 248 ; Súmula CARF n° 177
+6ea22a3 Súmula CARF n° 246 (Assemblée plénière) : indices d’inflation écartés dans l’actualisation des indus.
+da248fc Súmula CARF n° 248 (1re Chambre de la CSRF) : acomptes échelonnés dans le solde négatif.
+ecf3ab6 Súmula CARF n° 177 : les acomptes compensés et reconnus dans une déclaration de compensation font partie du solde négatif, même non homologués.
+b1b6b60 Loi n° 9.430/1996, art. 74 : compensation par déclaration et délai d’homologation.
+10e9d04 La súmula sur les acomptes échelonnés suit la logique de la Súmula n° 177 : la dette d’acompte reconnue, que ce soit dans une déclaration de compensation ou dans un échelonnement, est exigible en vertu d’un titre propre, de sorte que l’ignorer dans le solde négatif reviendrait à réclamer deux fois. Le point d’attention est la régularité de l’échelonnement.
+3019de9 La súmula sur les indices écartés a une portée plus restreinte dans le temps, puisqu’elle intéresse des indus anciens encore en discussion, mais elle supprime la nécessité d’une décision de justice pour appliquer les indices. Dans les deux cas, l’effet contraignant atteint le CARF et les Délégations de jugement ; l’unité qui rend la décision initiale peut maintenir une position différente jusqu’à ce que l’affaire arrive en jugement.
+c8998f4 Rejet maintenu lors du premier examen, ce qui impose une réclamation pour faire appliquer la súmula.
+4fb4cf4 Discussion sur la régularité ou la résiliation de l’échelonnement des acomptes.
+3f032b7 Numérotation des énoncés à confirmer dans le tableau officiel des súmulas.
+aab37fd Faire annuler des rejets de solde négatif dans les procédures en cours.
+0e63a41 Augmenter la valeur d’indus anciens par l’application des indices écartés.
+53108db Donner plus de prévisibilité aux nouvelles compensations de solde négatif.
+d3a5831 <1>Principale.</1> Invoquer les súmulas dans les procédures administratives en cours et étayer les nouvelles demandes par la preuve de l’échelonnement et le décompte d’actualisation.
+8f947d6 Demande de révision d’office de décisions récentes, lorsqu’elle est encore recevable.
+c71be06 Mesure judiciaire, si le rejet est maintenu en contradiction avec l’énoncé.
+19cce63 Vérifier le texte et les arrêts précédents de chaque súmula avant de la citer.
+8462306 Joindre l’acte et le relevé de l’échelonnement des acomptes.
+7b097df Conserver le décompte de calcul de l’actualisation.
+cbdb801 Les entreprises en redressement judiciaire ont souvent des acomptes échelonnés et des soldes négatifs accumulés. L’énoncé fournit une base pour utiliser ces soldes en compensation, ce qui soulage la trésorerie pendant l’exécution du plan.
+27e8264 CARF, annonce de l’approbation des huit énoncés (14/09/2026)
+ee7d854 CARF, súmulas
+19243a0 CARF, súmulas consolidées avec les arrêts précédents
+de79066 Date de la séance, nombre d’énoncés (n° 246 à 253), entrée en vigueur et effet contraignant vérifiés sur les pages du CARF. Le contenu des deux énoncés provient de comptes rendus concordants de la séance ; l’attribution des numéros 246 et 248 suit l’ordre d’approbation divulgué et doit être confirmée dans le tableau officiel.
+375c645 Recenser les procédures administratives comportant un rejet de solde négatif
+2b7e566 Déposer une requête fondée sur la súmula applicable
+6d00185 Refaire l’actualisation des indus anciens avec les indices écartés
+e09cbc5 Réunir la preuve de l’échelonnement des acomptes
+2e6b5aa Vérifier le texte officiel des súmulas
+77dea48 Décisions et notifications
+9607d29 Acte et relevé de l’échelonnement des acomptes
+2a68200 Déclarations de compensation transmises
+750cd3a ECF et état du solde négatif
+4076ea3 Décompte d’actualisation de l’indu
+ae0e8e1 La PGFN proroge jusqu’au 29 janvier 2027 la transaction par adhésion, y compris la modalité fondée sur la capacité de paiement | Fernando Pinto Advogados
+b192bd0 <1>Veille fiscale</1> · Note du 1er octobre 2026
+# ---- monitor (4)
+7778b4c 1er octobre 2026
+f7c71bd Edital PGDAU n° 10/2026 ; Edital PGDAU n° 6/2026 ; loi n° 13.988/2020 ; Portaria PGFN n° 6.757/2022
+9f597e4 <1>Alerte.</1> Adhésion à la transaction de la PGFN (Edital n° 6/2026, prorogé par le n° 10/2026) <2>Échéance : 29/01/2027</2>
+e00e851 Loi n° 13.988/2020, art. 11, §§ 2 et 3 : limites de 65 % de remise et 120 mois, ou 70 % et 145 mois dans des cas précis, la réduction du principal étant interdite.
+c0c98af Loi n° 13.988/2020, art. 12 : la proposition de transaction ne suspend ni l’exigibilité ni les exécutions fiscales.
+ae0247d Portaria PGFN n° 6.757/2022, art. 21 à 25 : capacité de paiement et classement des créances de A à D.
+1bd8f46 Edital n° 6/2026, art. 3, § 1 : remise et délai supérieur à 60 mois pour ceux dont la capacité de paiement est insuffisante.
+6383636 La prorogation a une valeur pratique pour ceux qui contestent la capacité de paiement présumée. La remise dépend du classement, et la révision exige un rapport d’expert, des états financiers et un temps d’examen. Avec un délai plus long, la demande de révision peut être tranchée avant l’adhésion, au lieu que l’entreprise adhère à de moins bonnes conditions pour ne pas manquer la fenêtre.
+b5ab470 La transaction par adhésion est standardisée. Les passifs supérieurs à la limite de l’avis, ou les situations qui appellent des garanties et des délais propres, peuvent se prêter à une proposition individuelle. Le choix dépend des flux de trésorerie prévisionnels et de la valeur des litiges auxquels l’entreprise devrait renoncer.
+7bb23f4 Résiliation pour inexécution, avec perte des avantages (loi n° 13.988/2020, art. 4).
+7134c8c Renonciation à des litiges offrant de bonnes perspectives.
+1f78990 Protêt et actes de recouvrement pendant la négociation, la proposition ne suspendant pas l’exigibilité.
+6463c1d Adhésion avec une capacité de paiement non actualisée, qui réduit ou supprime la remise.
+fb98b11 Du temps pour faire réviser la capacité de paiement avant d’adhérer.
+cce4516 Inclusion d’inscriptions plus récentes.
+d851bda Réorganisation du passif fiscal en lien avec le plan de trésorerie.
+d1bcf7c <1>Principale.</1> Auditer la capacité de paiement et la composition des inscriptions, demander la révision lorsqu’elle est recevable et adhérer à la modalité que la trésorerie peut supporter, dans le délai.
+12cc30d Proposition de transaction individuelle, lorsque le passif ou la situation de l’entreprise n’entre pas dans l’avis.
+9b5e207 Contestation administrative ou judiciaire des inscriptions présentant des incohérences, avant de les inclure.
+207e3d7 Échelonnement ordinaire pour les dettes non éligibles.
+24039f4 Lire l’avis avant toute simulation : les dates limites et les plafonds définissent l’éligibilité.
+4336e7d Ne pas laisser la demande de révision pour les dernières semaines du délai.
+5594818 Consigner la décision d’adhérer, avec les chiffres qui l’ont fondée.
+d90638a Les créances sur des débiteurs en redressement judiciaire comptent parmi celles que la Portaria PGFN n° 6.757/2022 traite comme irrécouvrables (art. 25), ce qui élargit la remise possible ; des guides sur l’avis indiquent un plafond de 70 % dans ce cas. La loi n° 10.522/2002, art. 10-C, prévoit une transaction propre à l’entreprise en redressement, avec des réductions allant jusqu’à 70 % et un délai allant jusqu’à 120 mois. La comparaison entre les deux voies doit tenir compte du plan approuvé et de l’exigence de régularité fiscale (loi n° 11.101/2005, art. 57).
+d6b0c2d PGFN, transaction fiscale sur la dette active (avis en vigueur)
+94d444b PGFN, transaction par adhésion
+5cd7eba Portail Regularize
+e54de86 Loi n° 10.522/2002
+f3c1d53 Prorogation, date limite et modalités vérifiées sur la page de la PGFN. La date limite des inscriptions, le plafond de valeur, les remises par tranche et le plafond pour les entreprises en redressement proviennent de guides publiés sur l’avis, dont le texte intégral n’a pas été ouvert lors de la vérification.
+86a2cf4 Consulter la capacité de paiement et les inscriptions sur Regularize
+b3c77ef Décider de la demande de révision de la capacité de paiement
+93dc155 Vérifier la composition de chaque inscription
+4eacc83 Simuler les modalités et les comparer à leur valeur actuelle
+82efe9f Adhérer jusqu’au 29/01/2027 et payer la première échéance
+411b2f7 Relevé des inscriptions en dette active
+d4213db Relevé de la capacité de paiement
+870dea1 États comptables et flux de trésorerie
+f7f4978 Rapport technique, en cas de demande de révision
+d01cf2a Liste des procédures portant sur les dettes à inclure
+277f819 La Receita publie un guide pour demander la restitution ou compenser par procédure administrative lorsque le PER/DCOMP ne le permet pas | Fernando Pinto Advogados
+17dfa9a Le guide « Obtenir une restitution, un remboursement ou un reversement et compenser des impôts fédéraux par procédure administrative », du 05/10/2026, décrit les cas où la demande ou la déclaration de compensation peut être faite par voie de procédure : si l’hypothèse n’est pas prévue dans les systèmes ou s’il existe une défaillance empêchant la génération électronique.
+6f3f295 <1>Veille fiscale</1> · Note du 5 octobre 2026
+50bc223 5 octobre 2026
+cd56325 IN RFB n° 2.055/2021, art. 160, caput et § 1 : recours au formulaire lorsque l’hypothèse n’est pas prévue dans le programme ou lorsqu’une défaillance empêche la génération de la demande.
+9f85eb5 IN RFB n° 2.055/2021, art. 160, § 2 : la défaillance doit être démontrée lors de la remise du formulaire.
+4092344 IN RFB n° 2.055/2021, art. 64, § 1, et art. 163 : formulaire de déclaration de compensation (annexe IV) et autres annexes.
+c093775 Loi n° 9.430/1996, art. 74, et CTN, art. 97 et 170 : la compensation est régie par la loi.
+65e47dc Le guide ne crée pas de droit nouveau, mais donne forme à une voie que la norme prévoyait déjà. L’effet pratique porte sur la preuve et sur le délai : celui qui documente la défaillance et dépose le formulaire ne dépend plus de la réparation du système pour exercer son droit.
+9837870 Reste la zone de discussion signalée par la Receita elle-même : la restriction que le système comporte à dessein. Si le blocage reproduit une interdiction légale, il n’y a pas de défaillance. Si le contribuable estime que le blocage n’a pas d’appui dans la loi, il est possible de soutenir qu’un empêchement de système ne suffit pas à écarter un droit prévu par la loi. Dans ce cas, le dépôt motivé du formulaire consigne la tentative et ouvre la voie à la discussion administrative ou judiciaire, selon les circonstances.
+f1537da Demande écartée, si la défaillance n’est pas démontrée au moment de la remise.
+502ec89 Qualification du cas, par la Receita, comme restriction légale intégrée au système.
+b02529c Perte de délai, si la formalisation tarde.
+12de0fb Préserver les délais même lorsque le système est indisponible.
+88e131f Faire constater officiellement l’empêchement rencontré.
+21be4e3 Soumettre à l’examen des crédits que le programme ne prévoit pas.
+73712c8 <1>Principale.</1> Documenter la défaillance et déposer le formulaire dans une procédure administrative, avec les documents du crédit, dans le délai.
+22487a0 Si le blocage est une restriction sans appui dans la loi, déposer le formulaire avec motivation et évaluer une mesure judiciaire.
+5c5a014 Suivre les nouvelles versions du programme et passer à la voie électronique lorsque l’hypothèse y est intégrée.
+8cb486b Adopter une procédure interne d’enregistrement des écrans chaque fois que la transmission échoue.
+585896a Ne pas attendre le dernier jour du délai pour transmettre.
+4d46f4d Vérifier, dans chaque cas, quelle annexe s’applique.
+006dce9 Les entreprises en redressement judiciaire qui comptent sur des crédits pour constituer leur trésorerie n’ont pas à attendre la résolution du système : le dépôt par voie de procédure préserve la date de la demande. Il convient de mentionner ce point en suspens dans les rapports à l’administrateur judiciaire.
+6d9d669 Receita Federal, guide « PER/DCOMP par procédure administrative » (05/10/2026)
+3902c4c Receita Federal, comment demander ou compenser le crédit
+6046c8c IN RFB n° 2.055/2021 (texte consolidé)
+254ee9b Contenu vérifié dans le guide publié par la Receita Federal, daté du 05/10/2026, et dans le texte consolidé de l’IN RFB n° 2.055/2021.
+f0a83b2 Enregistrer les écrans de la défaillance, avec date et heure
+641019e Qualifier l’hypothèse : absence de prévision dans le programme ou défaillance
+bdddd58 Remplir le formulaire de l’annexe applicable
+d73a661 Déposer la procédure et joindre les documents
+ba7b19e Suivre l’avancement de la procédure
+bf4e61e Écrans du système prouvant la défaillance
+939b8cd Formulaire de l’annexe de l’IN RFB n° 2.055/2021
+e0e7f45 Documents prouvant le crédit
+64b9c46 Relevé détaillé des dettes (pour la compensation)
+c8f1aa5 Décision judiciaire ou administrative, le cas échéant
+eb2d3db Le STJ, en recours répétitif, exclut de la base du PIS et de la Cofins du détaillant les remises et les bonifications des accords commerciaux avec les fournisseurs | Fernando Pinto Advogados
+cc0d319 Dans le Thème 1.412, la Première Section a décidé le 11/11/2026, à l’unanimité (REsp 2.221.794/PR, 2.221.800/RS et 2.223.143/RS, rapporteur le ministre Afrânio Vilela), que les remises et les bonifications reçues par l’acquéreur détaillant, dans le cadre d’accords commerciaux liés à la vente, n’entrent pas dans la base du PIS et de la Cofins.
+e92c16d <1>Veille fiscale</1> · Note du 11 novembre 2026
+9f04695 11 novembre 2026
+0f41f22 Lois n° 10.637/2002 et n° 10.833/2003, art. 1er, § 3, V, a : exclusion des remises inconditionnelles de la base de calcul, disposition indiquée dans la question soumise à jugement.
+b20a166 CTN, art. 165 et 168 : restitution du paiement indu et délai de cinq ans.
+4acaeef Loi n° 9.430/1996, art. 74 : compensation par déclaration.
+efe7901 Le point central est la nature de la somme. Lorsque la remise ou la bonification réduit le prix de la marchandise achetée, il s’agit d’un coût moindre, et non d’une recette nouvelle. C’est pourquoi l’exclusion vise l’acquéreur, c’est-à-dire le détaillant. La réserve rapportée, pour les paiements en argent qui entrent de manière définitive, indique que les contreparties de services, comme la publicité ou l’espace en magasin, peuvent recevoir un traitement différent.
+a736a32 L’effet économique n’est pas seulement de récupération. Dans le régime non cumulatif, si le coût d’acquisition est moindre, le crédit calculé sur l’achat peut l’être aussi. Le calcul doit considérer les deux côtés avant toute demande. La preuve se trouve dans les contrats et les documents fiscaux qui montrent le lien entre la somme et la vente.
+# ---- monitor (5)
+3e95147 Ajustement de la thèse à la suite d’une demande d’éclaircissement (embargos de declaração) ou écart entre ce qui a été rapporté et l’arrêt publié.
+59ce6db Requalification de sommes en rémunération de services, imposable.
+7151165 Réduction des crédits d’acquisition, qui peut diminuer ou annuler le gain.
+da75866 Absence de documents rattachant chaque somme à l’opération d’achat.
+1f930e5 Récupérer ce qui a été payé en trop au cours des cinq dernières années.
+09ae03d Faire annuler ou réduire les redressements en cours sur le même thème.
+6b9b03a Revoir les provisions et ajuster les contrats de fourniture pour rendre claire la nature de chaque somme.
+a04d561 <1>Principale.</1> Diagnostic des sommes contrat par contrat, suivi de la rectification des déclarations et d’une demande administrative de restitution ou de compensation de ce qui a été payé en trop.
+bfaa216 Mandado de segurança pour faire déclarer le droit à compensation, en cas de résistance de l’administration.
+efa88a0 Défense administrative ou judiciaire contre les redressements, sur le fondement de la thèse.
+4691abd Révision des contrats pour l’avenir.
+e90f6f1 Attendre la publication de l’arrêt avant de rectifier de grands volumes.
+bc6cf03 Documenter le critère utilisé pour classer chaque somme.
+3f477c2 Évaluer le thème avec la transition vers la CBS et l’IBS, qui modifie la base à partir de 2027.
+c750778 Les détaillants en redressement judiciaire faisant l’objet de redressements sur ce thème peuvent voir leur passif fiscal révisé, avec un effet sur le plan et sur la négociation avec le Trésor. Le crédit établi aide la trésorerie, mais le rythme d’utilisation dépend de la voie choisie.
+a5014aa STJ, page du Thème répétitif 1.412
+d9629d4 STJ, annonce de la sélection du thème (13/03/2026)
+c819cdf STJ, décision de la Première Chambre de 2023 sur le même thème
+890dff4 Affaires, rapporteur, date, résultat et point saillant vérifiés dans l’Informativo de Jurisprudência n° 910 du STJ. La réserve relative aux bonifications en argent et l’absence de modulation proviennent de comptes rendus de presse du 25/11/2026 et doivent être confirmées dans l’arrêt.
+5664869 Réunir les contrats et accords commerciaux des cinq dernières années
+10d1a7f Classer les sommes : réduction de coût ou rémunération de service
+6c0aa23 Recalculer le PIS, la Cofins et les crédits d’acquisition
+2d5fdaf Vérifier l’arrêt publié
+1fddaa1 Définir la voie et déposer la demande ou la défense
+50c90fd Contrats de fourniture et avenants
+bbc4582 Factures et notes de débit ou de crédit relatives aux sommes
+4b29fc3 EFD-Contribuições et DCTF de la période
+bb2ea00 Grand livre des comptes de sommes versées par les fournisseurs
+4f74ef8 Avis de redressement et décisions, le cas échéant
+e7b9c63 Le STF écarte la répercussion générale et laisse au STJ la compensation, par mandado de segurança, des impôts payés avant l’introduction du recours | Fernando Pinto Advogados
+e699a08 Dans le Thème 1.500 (RE 1.617.746/PR, rapporteur le ministre Dias Toffoli), l’Assemblée plénière virtuelle a conclu le 13/11/2026, par six voix contre quatre, que la question est infraconstitutionnelle et n’a pas de répercussion générale. La position du STJ prévaut : le mandado de segurança est une voie adéquate pour faire déclarer le droit à compensation.
+9030cfe <1>Veille fiscale</1> · Note du 13 novembre 2026
+69a47f2 13 novembre 2026
+8ef6c68 STF, Thème 1.500 (RE 1.617.746/PR) ; STJ, Súmula 213 ; STJ, EREsp 1.770.495 ; STF, Thème 1.262
+4c640e3 STJ, Súmula 213 : le mandado de segurança est une action adéquate pour faire déclarer le droit à la compensation fiscale.
+d6d5aa6 CTN, art. 165 et 168 : droit à la restitution de l’indu et délai de cinq ans.
+073387d CTN, art. 170 et 170-A : compensation dans les conditions de la loi et seulement après la décision définitive.
+df3e590 Loi n° 9.430/1996, art. 74 et 74-A : compensation par déclaration, homologation dans les cinq ans et règles applicables au crédit issu d’une décision de justice.
+27be4c6 STF, Thème 1.262 : la restitution administrative, en argent, d’un indu reconnu en justice est irrecevable ; elle exige un precatório (Constitution fédérale, art. 100).
+a6132bb La distinction qui fonde la position du STJ est celle entre compenser et percevoir. Le jugement rendu sur mandado de segurança déclare le droit ; l’apurement des comptes se fait ensuite, par la voie administrative, sous le contrôle de la Receita Federal. Il n’y a pas d’ordre de paiement rétroactif contre le Trésor, ce qui écarte les Súmulas 269 et 271 du STF. La restitution en argent, elle, reste soumise au precatório, comme fixé dans le Thème 1.262.
+33da285 Le score serré et la nature de la décision appellent à la prudence. La Cour suprême n’a pas affirmé que la compensation rétroactive est due : elle a seulement dit que la question n’est pas constitutionnelle. La stabilité de la position dépend désormais du STJ. Pour les impôts des États et des communes, la compensation dépend aussi d’une loi locale qui l’autorise (CTN, art. 170).
+833861b Révision de la position par le STJ lui-même, qui devient le seul tribunal à définir le thème.
+1960deb Exigence d’une loi d’autorisation pour compenser les impôts des États et des communes.
+be7f9ef Prescription des paiements les plus anciens tant que l’action n’est pas engagée.
+8c2bcf4 Rejet au stade de l’homologation, si le crédit n’est pas documenté montant par montant.
+3e5f846 Récupérer par compensation, et non par precatório, ce qui a été indûment payé au cours des cinq années précédant l’action.
+6b84645 Revoir les mandados de segurança en cours dont la demande est restée limitée à la période postérieure à l’introduction du recours.
+9317322 Utiliser le crédit pour réduire le décaissement lié aux impôts courants.
+5303be9 <1>Principale.</1> Mandado de segurança comportant une demande expresse de déclaration du droit à compensation des paiements des cinq années précédentes, suivi de l’habilitation et de déclarations de compensation dans le délai.
+9843823 Action en répétition de l’indu, lorsque la preuve dépend d’une expertise ou lorsque l’on entend être payé par precatório.
+9e76ae4 Demande administrative directe, par PER/DCOMP, lorsque l’indu ne dépend pas d’une discussion de droit.
+18d9289 Pour les impôts des États et des communes, vérifier au préalable la loi locale de compensation.
+3926672 Ne pas traiter la décision comme une autorisation automatique : la recevabilité dépend de l’impôt, de la collectivité et de la preuve.
+03980f5 Rédiger la demande de manière à mentionner la période antérieure à l’introduction du recours.
+b9eaa69 Planifier l’utilisation du crédit avant d’agir en justice, en tenant compte du délai de cinq ans et de la limite mensuelle.
+1be581a Pour les entreprises en redressement judiciaire, le crédit compensable réduit la sortie de trésorerie liée aux impôts courants et aide à maintenir la régularité fiscale exigée après l’approbation du plan (loi n° 11.101/2005, art. 57). Il convient d’évaluer, conjointement, l’utilisation d’un droit de créance reconnu par décision définitive pour amortir la dette faisant l’objet d’une transaction (loi n° 13.988/2020, art. 11, V).
+cc0e0ee STF, page du Thème 1.500 de la répercussion générale
+f50549c STF, Thème 1.262 (restitution administrative et precatório)
+5061666 Code fiscal national
+31a0bd0 Affaire, rapporteur, date et score vérifiés dans la presse juridique du 18 au 25/11/2026, concordante. La page officielle du thème sur le site du STF n’a pas pu être ouverte lors de la vérification, et l’arrêt n’avait pas encore été publié. La thèse du Thème 1.262 a été lue sur la page du STF.
+e724116 Recenser les paiements des cinq dernières années, par impôt
+970540f Vérifier les actions en cours et la période couverte par la demande
+0d317f0 Définir la voie : mandado de segurança, répétition ou demande administrative
+d10829c Après la décision définitive, déposer la demande d’habilitation du crédit
+0b660bb Programmer la première déclaration de compensation dans les cinq ans
+c9e084a Justificatifs de paiement (DARF, GPS et bordereaux)
+4e4871e Déclarations de la période (DCTF ou DCTFWeb, EFD)
+ae2e650 Tableau de calcul de l’indu, avec actualisation
+14f5f1c Actes constitutifs et procuration

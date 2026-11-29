@@ -642,3 +642,245 @@ a8a880d Technical analysis
 de8dc08 Return above the monthly limit not accepted by the system.
 007dc92 Loss of balance, if the schedule does not fit within the time limit.
 3a994aa Error in the valuation date or in the updating of the credit.
+# ---- monitor (3)
+29281cc New prohibitions and time limits introduced by the same instruction, to be checked in the text.
+47c9ef5 Opportunities
+3f71969 Plan the use of the credit with monthly predictability.
+8f7066d Use the credit right confirmed by final judgment to amortise settled debt (Law No. 13.988/2020, art. 11, V).
+ca767bc Consider a refund by court-ordered payment (precatório) for the portion that does not fit into offsetting.
+c4a6ae9 Strategies
+f8d3738 <1>Main.</1> Plan the offsetting according to the statutory schedule, with the first return filed early and monthly control of the balance.
+e863f0c Subsidiary.
+19b75b9 Administrative or judicial discussion of the application of the limit to credits that predate the rule.
+3d4b980 Use of the credit in a tax settlement.
+5660c26 Judicial enforcement of the judgment, with payment by precatório, where more advantageous.
+0631acf Practical recommendations
+090c5a1 Include the offsetting schedule in the cash budget.
+339e7e8 Track the suspension of the time limit during qualification.
+369a49b Read the current text of the instruction before each transmission.
+a934e1a Companies in court-supervised reorganisation
+f3cd304 In court-supervised reorganisation, a tax credit recognised in court is usually presented as a source of cash for the plan. The monthly limit changes the pace of realisation and should appear in the projections. Amortising settled debt with a credit right confirmed by final judgment is an alternative to compare.
+8ae6c03 Official links
+61f87ce IN RFB No. 2.055/2021 (consolidated text, with the amendments of IN No. 2.314/2026)
+d07a374 Federal Revenue Service, credits and debts that cannot be entered in an offset return
+1c39d78 Law No. 9.430/1996
+ba5b328 Verification
+d620637 Number, date and publication of IN RFB No. 2.314/2026 checked in the Federal Revenue Service’s rules system. Arts. 101-A to 106 read in the consolidated text of IN No. 2.055/2021, and art. 74-A on the Planalto website. The bands of the schedule come from a published analysis of the instruction and should be checked in the ministerial ordinance.
+19549d8 Tick the progress of the actions and the documents already gathered. This is saved only in this browser; nothing is sent to the firm.
+b9c83b9 Actions
+2c3eec3 Work out the updated value of the credit and the band of the schedule
+2d3abf3 Status
+aac1f55 To do
+5ca3739 In progress
+c384beb Completed
+1fb06cd Internal deadline
+c32e558 Draw up the monthly offsetting schedule
+cd779fb Track the five-year time limit and the suspension during qualification
+82be909 File the first offset return
+7c75b56 Consider alternatives for the balance that does not fit within the time limit
+364da6c Documents
+be33787 Court decision and certificate of final judgment
+03a9f9d Order granting qualification of the credit
+f138c95 Updated calculation statement
+fa0449b Projection of debts to be offset
+765074c Offset returns already filed
+ef5824b Clear the ticks
+ce925c0 Print or save as PDF
+37c22d4 Back to the Monitor
+56d8403 Fernando Pinto Advogados. This report is for information purposes and does not replace the analysis of each case. The strategies are hypotheses to be assessed according to the context. Sources and the limits of the verification are indicated above.
+c40dc97 CARF approves súmulas that recognise purged inflation indices in updating undue payments and accept instalment-plan estimates in the negative balance | Fernando Pinto Advogados
+1f412ad On 14/09/2026, CARF approved eight statements (Súmulas No. 246 to 253), in force since 21/09/2026 and binding on CARF itself and on the Federal Revenue Service’s Judgment Offices. Two favour those with credits to recover.
+1a094ef <1>Tax Monitor</1> · Report of 14 September 2026
+b6d6d6f 14 September 2026
+94fc243 CARF Súmula No. 246; CARF Súmula No. 248; CARF Súmula No. 177
+6ea22a3 CARF Súmula No. 246 (Full Board): purged inflation indices in the updating of undue payments.
+da248fc CARF Súmula No. 248 (1st Panel of the CSRF): instalment-plan estimates in the negative balance.
+ecf3ab6 CARF Súmula No. 177: estimates offset and acknowledged in an offset return form part of the negative balance, even if not ratified.
+b1b6b60 Law No. 9.430/1996, art. 74: offsetting by return and time limit for ratification.
+10e9d04 The súmula on instalment-plan estimates follows the logic of Súmula No. 177: an estimate debt that has been acknowledged, whether in an offset return or in an instalment plan, is enforceable on its own title, so that disregarding it in the negative balance would lead to charging twice. The point to watch is the regularity of the instalment plan.
+3019de9 The súmula on purged indices has a narrower reach in time, since it concerns old undue payments still under discussion, but it removes the need for a court decision in order to apply the indices. In both cases, the binding effect reaches CARF and the Judgment Offices; the unit that issues the decision order may hold a different view until the case reaches judgment.
+c8998f4 Disallowance upheld at first review, requiring a statement of disagreement in order to apply the súmula.
+4fb4cf4 Discussion over the regularity or termination of the instalment plan for the estimates.
+3f032b7 Numbering of the statements to be confirmed in the official table of súmulas.
+aab37fd Reverse disallowances of negative balance in proceedings under way.
+0e63a41 Increase the value of old undue payments by applying the purged indices.
+53108db Give more predictability to new offsets of negative balance.
+d3a5831 <1>Main.</1> Rely on the súmulas in the administrative proceedings under way and support new claims with proof of the instalment plan and the update statement.
+8f947d6 Request for ex officio review of recent orders, where still available.
+c71be06 Court action, if the disallowance is upheld contrary to the statement.
+19cce63 Check the text and the underlying judgments of each súmula before citing it.
+8462306 Attach the agreement and the statement of the instalment plan for the estimates.
+7b097df Keep the calculation statement for the update.
+cbdb801 Companies in court-supervised reorganisation often have instalment-plan estimates and accumulated negative balances. The statement provides a basis for using those balances in offsets, which eases cash flow while the plan is being performed.
+27e8264 CARF, news of the approval of the eight statements (14/09/2026)
+ee7d854 CARF, súmulas
+19243a0 CARF, consolidated súmulas with the underlying judgments
+de79066 Date of the session, number of statements (No. 246 to 253), entry into force and binding effect checked on CARF’s pages. The content of the two statements comes from concordant accounts of the session; the attribution of numbers 246 and 248 follows the published order of approval and should be confirmed in the official table.
+375c645 List administrative proceedings with disallowance of negative balance
+2b7e566 File a petition based on the applicable súmula
+6d00185 Redo the update of old undue payments with the purged indices
+e09cbc5 Gather proof of the instalment plan for the estimates
+2e6b5aa Check the official text of the súmulas
+77dea48 Decision orders and notices
+9607d29 Agreement and statement of the instalment plan for the estimates
+2a68200 Offset returns filed
+750cd3a ECF and statement of the negative balance
+4076ea3 Calculation statement for the update of the undue payment
+ae0e8e1 PGFN extends settlement by adhesion until 29 January 2027, including the payment-capacity type | Fernando Pinto Advogados
+b192bd0 <1>Tax Monitor</1> · Report of 1 October 2026
+# ---- monitor (4)
+7778b4c 1 October 2026
+f7c71bd PGDAU Notice No. 10/2026; PGDAU Notice No. 6/2026; Law No. 13.988/2020; PGFN Ordinance No. 6.757/2022
+9f597e4 <1>Alert.</1> Adhesion to the PGFN settlement (Notice No. 6/2026, extended by No. 10/2026) <2>Deadline: 29/01/2027</2>
+e00e851 Law No. 13.988/2020, art. 11, §§ 2 and 3: limits of a 65% discount and 120 months, or 70% and 145 months in specific cases, reduction of the principal being prohibited.
+c0c98af Law No. 13.988/2020, art. 12: the settlement proposal does not suspend enforceability or tax enforcement proceedings.
+ae0247d PGFN Ordinance No. 6.757/2022, arts. 21 to 25: payment capacity and rating of the credits from A to D.
+1bd8f46 Notice No. 6/2026, art. 3, § 1: discount and a term of more than 60 months for those with insufficient payment capacity.
+6383636 The extension has practical value for those who disagree with the presumed payment capacity. The discount depends on the rating, and review requires an expert report, financial statements and time for analysis. With the longer time limit, the request for review can be decided before adhesion, instead of the company adhering on worse terms so as not to miss the window.
+b5ab470 Settlement by adhesion is standardised. Liabilities above the limit in the notice, or situations calling for specific security and terms, may warrant an individual proposal. The choice depends on the projected cash flow and on the value of the disputes the company would have to give up.
+7bb23f4 Termination for non-compliance, with loss of the benefits (Law No. 13.988/2020, art. 4).
+7134c8c Waiver of disputes with good prospects.
+1f78990 Protest and collection measures during the negotiation, since the proposal does not suspend enforceability.
+6463c1d Adhesion with an out-of-date payment capacity, which reduces or eliminates the discount.
+fb98b11 Time to review the payment capacity before adhering.
+cce4516 Inclusion of more recently registered debts.
+d851bda Reorganisation of the tax liabilities together with the cash plan.
+d1bcf7c <1>Main.</1> Audit the payment capacity and the make-up of the registered debts, request review where available and adhere to the type the cash flow can bear, within the time limit.
+12cc30d Individual settlement proposal, where the liabilities or the company’s situation do not fit the notice.
+9b5e207 Administrative or judicial challenge of registered debts with inconsistencies, before including them.
+207e3d7 Ordinary instalment plan for ineligible debts.
+24039f4 Read the notice before any simulation: cut-off dates and limits define eligibility.
+4336e7d Do not leave the request for review to the last weeks of the time limit.
+5594818 Record the decision to adhere, with the figures that supported it.
+d90638a Credits owed by debtors in court-supervised reorganisation are among those that PGFN Ordinance No. 6.757/2022 treats as irrecoverable (art. 25), which increases the possible discount; guides to the notice indicate a ceiling of 70% in that case. Law No. 10.522/2002, art. 10-C, provides a specific settlement for the company in reorganisation, with reductions of up to 70% and a term of up to 120 months. The comparison between the two routes should take into account the approved plan and the requirement of tax compliance (Law No. 11.101/2005, art. 57).
+d6b0c2d PGFN, tax settlement of enrolled debt (notices in force)
+94d444b PGFN, settlement by adhesion
+5cd7eba Regularize portal
+e54de86 Law No. 10.522/2002
+f3c1d53 Extension, final deadline and types checked on the PGFN page. The cut-off date for registered debts, the value limit, the discounts by band and the ceiling for companies in reorganisation come from published guides to the notice, the full text of which was not opened during verification.
+86a2cf4 Check the payment capacity and the registered debts on Regularize
+b3c77ef Decide on the request for review of the payment capacity
+93dc155 Check the make-up of each registered debt
+4eacc83 Simulate the types and compare them by present value
+82efe9f Adhere by 29/01/2027 and pay the first instalment
+411b2f7 Report of debts registered as overdue tax debt
+d4213db Payment capacity statement
+870dea1 Financial statements and cash flow
+f7f4978 Expert report, if a review is requested
+d01cf2a List of the proceedings concerning the debts to be included
+277f819 Revenue Service publishes a guide to claiming a refund or offsetting by administrative proceeding when PER/DCOMP does not serve | Fernando Pinto Advogados
+17dfa9a The guide “Obtaining a Refund, Reimbursement or Repayment and Offsetting Federal Taxes by Administrative Proceeding”, of 05/10/2026, describes when the claim or the offset return may be made in a proceeding: where the case is not provided for in the systems or where there is a failure preventing electronic generation.
+6f3f295 <1>Tax Monitor</1> · Report of 5 October 2026
+50bc223 5 October 2026
+cd56325 IN RFB No. 2.055/2021, art. 160, head provision and § 1: use of a form where the case is not provided for in the program or where there is a failure preventing generation of the claim.
+9f85eb5 IN RFB No. 2.055/2021, art. 160, § 2: the failure must be demonstrated when the form is delivered.
+4092344 IN RFB No. 2.055/2021, art. 64, § 1, and art. 163: offset return form (Annex IV) and other annexes.
+c093775 Law No. 9.430/1996, art. 74, and CTN, arts. 97 and 170: offsetting is governed by statute.
+65e47dc The guide does not create a new right, but gives shape to a route the rule already provided for. The practical effect concerns proof and time limits: whoever documents the failure and files the form no longer depends on the system being fixed in order to exercise the right.
+9837870 There remains the area of debate pointed out by the Revenue Service itself: the restriction the system contains on purpose. If the block reproduces a statutory prohibition, there is no failure. If the taxpayer considers that the block has no basis in statute, it may be argued that a system impediment is not enough to set aside a right provided by statute. In that case, a reasoned filing of the form records the attempt and opens the way to administrative or judicial discussion, depending on the circumstances.
+f1537da Claim disregarded, if the failure is not demonstrated at the time of delivery.
+502ec89 Classification of the case, by the Revenue Service, as a statutory restriction built into the system.
+b02529c Missed time limit, if formalisation takes too long.
+12de0fb Preserve time limits even with the system unavailable.
+88e131f Record officially the impediment encountered.
+21be4e3 Bring to review credits the program does not cover.
+73712c8 <1>Main.</1> Document the failure and file the form in an administrative proceeding, with the documents supporting the credit, within the time limit.
+22487a0 If the block is a restriction with no basis in statute, file the form with reasons and consider court action.
+5c5a014 Follow new versions of the program and move to the electronic route once the case is included.
+8cb486b Adopt an internal procedure for recording screens whenever transmission fails.
+585896a Do not wait for the last day of the time limit to transmit.
+4d46f4d Check, case by case, which annex applies.
+006dce9 Companies in court-supervised reorganisation that rely on credits to make up their cash do not need to wait for the system to be fixed: filing in a proceeding preserves the date of the claim. It is advisable to record the pending matter in the reports to the court-appointed administrator.
+6d9d669 Federal Revenue Service, guide “PER/DCOMP by administrative proceeding” (05/10/2026)
+3902c4c Federal Revenue Service, how to claim or offset the credit
+6046c8c IN RFB No. 2.055/2021 (consolidated text)
+254ee9b Content checked in the guide published by the Federal Revenue Service, dated 05/10/2026, and in the consolidated text of IN RFB No. 2.055/2021.
+f0a83b2 Record the failure screens, with date and time
+641019e Classify the case: no provision in the program or a failure
+bdddd58 Complete the form in the applicable annex
+d73a661 File the proceeding and attach the documents
+ba7b19e Follow the progress of the proceeding
+bf4e61e System screens proving the failure
+939b8cd Form from the annex to IN RFB No. 2.055/2021
+e0e7f45 Documents proving the credit
+64b9c46 Statement of Debts (for offsetting)
+c8f1aa5 Court or administrative decision, if any
+eb2d3db STJ, in a repetitive appeal, excludes discounts and bonuses under commercial agreements with suppliers from the retailer’s PIS and Cofins base | Fernando Pinto Advogados
+cc0d319 In Theme 1.412, the First Section decided on 11/11/2026, unanimously (REsp 2.221.794/PR, 2.221.800/RS and 2.223.143/RS, reporting Justice Afrânio Vilela), that discounts and bonuses received by the retail purchaser under commercial agreements tied to the purchase and sale do not form part of the PIS and Cofins base.
+e92c16d <1>Tax Monitor</1> · Report of 11 November 2026
+9f04695 11 November 2026
+0f41f22 Laws No. 10.637/2002 and No. 10.833/2003, art. 1, § 3, V, a: exclusion of unconditional discounts from the calculation base, the provision indicated in the question submitted for judgment.
+b20a166 CTN, arts. 165 and 168: refund of undue payment and five-year time limit.
+4acaeef Law No. 9.430/1996, art. 74: offsetting by return.
+efe7901 The central point is the nature of the amount. Where the discount or bonus reduces the price of the goods purchased, what there is is a lower cost, not new revenue. That is why the exclusion reaches the purchaser, which is the retailer. The reported exception, for cash payments that come in definitively, indicates that consideration for services, such as advertising or in-store space, may be treated differently.
+a736a32 The economic effect is not only one of recovery. Under the non-cumulative regime, if the acquisition cost is lower, the credit calculated on the purchase may be lower too. The calculation needs to consider both sides before any claim. The proof lies in the contracts and tax documents that show the link between the amount and the purchase and sale.
+# ---- monitor (5)
+3e95147 Adjustment of the ruling on a motion for clarification, or a difference between what was reported and the published judgment.
+59ce6db Reclassification of amounts as remuneration for services, which is taxable.
+7151165 Reduction of the acquisition credits, which may reduce or cancel out the gain.
+da75866 Lack of documents linking each amount to the purchase transaction.
+1f930e5 Recover what was overpaid in the last five years.
+09ae03d Cancel or reduce pending assessments on the same subject.
+6b9b03a Review provisions and adjust supply contracts to make the nature of each amount clear.
+a04d561 <1>Main.</1> Diagnosis of the amounts contract by contract, followed by amendment of the returns and an administrative claim for refund or offset of what was overpaid.
+bfaa216 Writ of mandamus to declare the right to offset, where there is administrative resistance.
+efa88a0 Administrative or judicial defence against the assessments, based on the ruling.
+4691abd Review of the contracts for future events.
+e90f6f1 Wait for the judgment to be published before amending large volumes.
+bc6cf03 Document the criterion used to classify each amount.
+3f477c2 Assess the subject together with the transition to the CBS and the IBS, which changes the base from 2027.
+c750778 Retailers in court-supervised reorganisation with assessments on this subject may have their tax liabilities revised, with an effect on the plan and on the negotiation with the Treasury. The credit established helps cash flow, but the pace of use depends on the route chosen.
+a5014aa STJ, page of Repetitive Theme 1.412
+d9629d4 STJ, news of the selection of the theme for judgment (13/03/2026)
+c819cdf STJ, decision of the First Panel of 2023 on the same subject
+890dff4 Cases, reporting Justice, date, outcome and headnote checked in STJ Case Law Bulletin No. 910. The exception for cash bonuses and the absence of modulation come from press reports of 25/11/2026 and should be confirmed in the judgment.
+5664869 Gather contracts and commercial agreements of the last five years
+10d1a7f Classify the amounts: cost reduction or remuneration for a service
+6c0aa23 Recalculate PIS, Cofins and acquisition credits
+2d5fdaf Check the published judgment
+1fddaa1 Define the route and file the claim or the defence
+50c90fd Supply contracts and amendments
+bbc4582 Invoices and debit or credit notes for the amounts
+4b29fc3 EFD-Contribuições and DCTF for the period
+bb2ea00 General ledger of the supplier-amount accounts
+4f74ef8 Tax assessment notices and decisions, if any
+e7b9c63 STF finds no general repercussion and leaves to the STJ the offsetting, by writ of mandamus, of taxes paid before the filing | Fernando Pinto Advogados
+e699a08 In Theme 1.500 (RE 1.617.746/PR, reporting Justice Dias Toffoli), the Virtual Plenary concluded on 13/11/2026, by six votes to four, that the question is infra-constitutional and has no general repercussion. The STJ’s position prevails: the writ of mandamus is a proper route for declaring the right to offset.
+9030cfe <1>Tax Monitor</1> · Report of 13 November 2026
+69a47f2 13 November 2026
+8ef6c68 STF, Theme 1.500 (RE 1.617.746/PR); STJ, Súmula 213; STJ, EREsp 1.770.495; STF, Theme 1.262
+4c640e3 STJ, Súmula 213: the writ of mandamus is a proper action for declaring the right to tax offsetting.
+d6d5aa6 CTN, arts. 165 and 168: right to a refund of the undue payment and five-year time limit.
+073387d CTN, arts. 170 and 170-A: offsetting on the conditions laid down by statute and only after final judgment.
+df3e590 Law No. 9.430/1996, arts. 74 and 74-A: offsetting by return, ratification within five years and rules for credits arising from a court decision.
+27be4c6 STF, Theme 1.262: administrative refund, in cash, of an undue payment recognised in court is not allowed; it requires a court-ordered payment (Federal Constitution, art. 100).
+a6132bb The distinction underpinning the STJ’s position is between offsetting and receiving. The judgment in a writ of mandamus declares the right; the setting-off of accounts is done afterwards, at administrative level, under the supervision of the Federal Revenue Service. There is no order for retroactive payment against the Treasury, which keeps STF Súmulas 269 and 271 from applying. A cash refund, on the other hand, remains subject to a court-ordered payment, as established in Theme 1.262.
+33da285 The narrow vote and the nature of the decision call for caution. The Supreme Court did not say that retroactive offsetting is due: it said only that the matter is not constitutional. The stability of the position depends, from now on, on the STJ. For state and municipal taxes, offsetting also depends on a local statute authorising it (CTN, art. 170).
+833861b Revision of the position by the STJ itself, which becomes the only court to define the subject.
+1960deb Requirement of an authorising statute to offset state and municipal taxes.
+be7f9ef Limitation of the oldest payments while the action is not brought.
+8c2bcf4 Disallowance at the ratification stage, if the credit is not documented amount by amount.
+3e5f846 Recover by offsetting, and not by court-ordered payment, what was unduly paid in the five years before the action.
+6b84645 Review pending writs of mandamus in which the claim was limited to the period after the filing.
+9317322 Use the credit to reduce the outlay on current taxes.
+5303be9 <1>Main.</1> Writ of mandamus expressly seeking a declaration of the right to offset the payments of the previous five years, followed by qualification and offset returns within the time limit.
+9843823 Action for recovery of undue payment, where the proof depends on expert evidence or where payment by court order is sought.
+9e76ae4 Direct administrative claim, through PER/DCOMP, where the undue payment does not depend on a dispute of law.
+18d9289 For state and municipal taxes, check the local offsetting statute first.
+3926672 Do not treat the decision as an automatic authorisation: availability depends on the tax, on the level of government and on the proof.
+03980f5 Draft the claim so that it mentions the period before the filing.
+b9eaa69 Plan the use of the credit before filing suit, taking into account the five-year time limit and the monthly limit.
+1be581a For companies in court-supervised reorganisation, the offsettable credit reduces the cash outflow on current taxes and helps maintain the tax compliance required after approval of the plan (Law No. 11.101/2005, art. 57). It is advisable to assess, at the same time, the use of a credit right confirmed by final judgment to amortise settled debt (Law No. 13.988/2020, art. 11, V).
+cc0e0ee STF, page of Theme 1.500 of general repercussion
+f50549c STF, Theme 1.262 (administrative refund and court-ordered payment)
+5061666 National Tax Code
+31a0bd0 Case, reporting Justice, date and vote checked in legal press reports of 18 to 25/11/2026, which agree with one another. The official page of the theme on the STF website could not be opened during verification, and the judgment had not yet been published. The ruling in Theme 1.262 was read on the STF page.
+e724116 Survey the payments of the last five years, by tax
+970540f Check pending actions and the period covered by the claim
+0d317f0 Define the route: writ of mandamus, recovery action or administrative claim
+d10829c After final judgment, file for qualification of the credit
+0b660bb Schedule the first offset return within five years
+c9e084a Proof of payment (DARF, GPS and payment slips)
+4e4871e Returns for the period (DCTF or DCTFWeb, EFD)
+ae2e650 Spreadsheet calculating the undue payment, with updating
+14f5f1c Constitutional documents and power of attorney
