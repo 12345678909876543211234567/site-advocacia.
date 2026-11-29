@@ -69,15 +69,13 @@ svg{display:block}
 .elo:hover{text-decoration-thickness:4px}
 
 /* Abertura */
-.abertura{padding-block:clamp(40px,5vw,72px) clamp(64px,8vw,120px)}
-.abertura .contido{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:center}
+.abertura{padding-block:clamp(44px,6vw,88px) clamp(56px,7vw,104px)}
 .abertura h1{font-weight:600;font-size:clamp(20px,2.1vw,29px);line-height:1.2;margin-bottom:clamp(14px,1.8vw,24px)}
-.lema{font-weight:500;font-size:clamp(46px,7.2vw,104px);line-height:.98;letter-spacing:-.025em}
-.lema span{display:block}
+.lema{font-weight:500;font-size:clamp(46px,8vw,116px);line-height:.98;letter-spacing:-.025em}
+.lema .linha{display:block}
+.lema .linha span{display:inline-block}
 .resumo{font-size:clamp(19px,1.7vw,23px);line-height:1.5;max-width:31em;margin-top:clamp(24px,3vw,40px)}
 .acoes{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;margin-top:clamp(26px,2.8vw,38px)}
-.marca-grande{justify-self:end;width:min(100%,400px)}
-.marca-grande svg{width:100%;height:auto;overflow:visible}
 
 /* Seções: o título fica na margem, como rubrica de documento */
 .secao{padding-block:clamp(64px,8vw,120px) clamp(48px,6.5vw,96px)}
@@ -124,13 +122,6 @@ svg{display:block}
 .rodape .fisicos{flex:0 0 100%;display:flex;flex-wrap:wrap;gap:6px 44px;margin-top:6px;padding-top:18px;border-top:1px solid var(--fio);font-size:13px;line-height:1.5}
 .rodape .fisicos p{flex:0 0 100%}
 
-/* Um único movimento: as duas letras do monograma se encaixam ao carregar */
-@media (prefers-reduced-motion:no-preference){
-  .marca-grande .f{animation:encaixe-f .9s cubic-bezier(.2,.7,.2,1) both}
-  .marca-grande .p{animation:encaixe-p .9s cubic-bezier(.2,.7,.2,1) .12s both}
-}
-@keyframes encaixe-f{from{transform:translate(-14px,-14px);opacity:0}to{transform:none;opacity:1}}
-@keyframes encaixe-p{from{transform:translate(14px,14px);opacity:0}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.botao{transition:none}}
 
 @media (max-width:1040px){
@@ -146,14 +137,13 @@ svg{display:block}
   .nav.aberto{display:flex}
   .nav a:not(.botao){font-size:20px;padding-block:8px}
   .nav .botao{margin-top:12px;font-size:17px;padding:14px 28px 14px 22px}
-  .abertura .contido{grid-template-columns:minmax(0,1fr)}
-  .marca-grande{display:none}
   .secao .contido{grid-template-columns:minmax(0,1fr)}
   .frentes{grid-template-columns:minmax(0,1fr)}
   .canais dd a.email{font-size:clamp(15.5px,4.6vw,34px)}
 }
 @media (max-width:600px){
   body{font-size:17px}
+  .lema .linha span{display:block}
   .principios,.area-principal ul{grid-template-columns:minmax(0,1fr)}
   .principios{gap:26px}
   .acoes{flex-direction:column;align-items:flex-start}
@@ -212,18 +202,13 @@ svg{display:block}
 
   <section class="abertura" id="inicio">
     <div class="contido">
-      <div>
-        <h1>Advocacia Empresarial Estratégica</h1>
-        <p class="lema"><span>Direito.</span><span>Estratégia.</span><span>Risco.</span><span>Resultado.</span></p>
+      <h1>Advocacia Empresarial Estratégica</h1>
+        <p class="lema"><span class="linha"><span>Direito.</span> <span>Estratégia.</span></span><span class="linha"><span>Risco.</span> <span>Resultado.</span></span></p>
         <p class="resumo">Direito Tributário Empresarial e assessoria jurídica para empresas que negociam entre si (B2B) e que contratam com o poder público (B2G), no Brasil e no exterior.</p>
         <div class="acoes">
           <a class="botao" href="https://wa.me/5581975007007" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
           <a class="elo" href="mailto:fernandopinto@fernandopintoadv.com.br">Enviar e-mail</a>
         </div>
-      </div>
-      <div class="marca-grande" aria-hidden="true">
-        <svg viewBox="0 0 84 81"><path class="f" d="M0 0H72L84 12H12V57L0 45Z"/><path class="p" d="M24 24H84V60H36V81L24 69V48H72V36H24Z"/></svg>
-      </div>
     </div>
   </section>
 
@@ -234,8 +219,16 @@ svg{display:block}
         <p class="destaque">Fernando Pinto Advogados atua em duas frentes: nas relações entre empresas (B2B) e nas relações das empresas com o poder público (B2G). Em ambas, o trabalho une conhecimento técnico, visão de negócios e tecnologia, e cada demanda é conduzida de forma personalizada.</p>
         <div class="principios">
           <div>
+            <h3>Foco no resultado</h3>
+            <p>Cada demanda parte de objetivos definidos com o cliente e é conduzida com planejamento, acompanhamento e prestação de contas em todas as etapas.</p>
+          </div>
+          <div>
             <h3>Ética e lealdade</h3>
             <p>Atuação ética, leal e responsável, orientada pelos interesses de quem confia o caso ao escritório.</p>
+          </div>
+          <div>
+            <h3>Apartidarismo, discrição e sigilo</h3>
+            <p>Atuação profissional apartidária, com discrição, decoro, guarda e sigilo das informações dos clientes e parceiros.</p>
           </div>
           <div>
             <h3>Tecnologia e inovação</h3>
