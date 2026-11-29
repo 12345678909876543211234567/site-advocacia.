@@ -95,7 +95,8 @@ js = re.search(r'<script src="([^"]+)" defer></script>', base).group(1)
 assert 'href="monitor.html"' in cab, 'o menu de temas.html precisa do link para monitor.html'
 cab = cab.replace('<a href="temas.html" aria-current="page">', '<a href="temas.html">')
 cab = cab.replace('<div class="sub" data-atual>', '<div class="sub">')
-assert cab.count('aria-current') == 0, 'cabeçalho copiado ainda marca uma página como atual'
+# a faixa de idiomas marca o idioma atual (aria-current) e é reescrita depois por i18n/gerar_idiomas.py; não conta aqui
+assert re.sub(r'<!-- idiomas:inicio -->.*?<!-- idiomas:fim -->', '', cab, flags=re.S).count('aria-current') == 0, 'cabeçalho copiado ainda marca uma página como atual'
 cab_monitor = cab.replace('<a href="monitor.html">', '<a href="monitor.html" aria-current="page">')
 
 

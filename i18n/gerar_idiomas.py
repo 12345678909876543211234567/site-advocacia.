@@ -344,7 +344,7 @@ def main():
     ps = paginas()
     fontes = {p: open(os.path.join(RAIZ, p), encoding='utf-8').read() for p in ps}
     # 1) catálogo das unidades em português
-    catalogo, onde = {}, {}
+    catalogo, onde, no_monitor = {}, {}, set()   # no_monitor: unidades que aparecem em páginas do Monitor
 
     def coleta(pag):
         def achar(tipo, fonte, marcas):
@@ -353,6 +353,8 @@ def main():
             k = cod(fonte)
             if k not in catalogo:
                 catalogo[k] = fonte; onde[k] = pag
+            if pag.startswith('monitor'):
+                no_monitor.add(k)
             return None
         return achar
     for p in ps:
@@ -390,7 +392,7 @@ def main():
                     ok[k] = r
         trad[c] = ok
         faltas[c] = [k for k in catalogo if k not in ok]
-        fora = [k for k in faltas[c] if not onde[k].startswith('monitor')]
+        fora = [k for k in faltas[c] if k not in no_monitor]   # o título de um registro também aparece na página inicial
         if not fora and len(faltas[c]) <= MAX_PENDENTES_MONITOR:
             prontos.append(c)
         print('  %s: %d de %d unidades traduzidas%s' % (c, len(ok), len(catalogo), '' if not faltas[c] else ' — faltam: ' + ' '.join(faltas[c][:12]) + (' …' if len(faltas[c]) > 12 else '')))
