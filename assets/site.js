@@ -232,6 +232,13 @@
     var pt = nav.querySelector('.idioma-pt');
     if (pt) { pt.hidden = false; pt.href = pagina; }
     elos.forEach(function (a) { if (a.getAttribute('data-idioma') === atual) a.setAttribute('aria-current', 'true'); });
+    // "Atuação", sozinha, sai mal na tradução automática ("Performance"): rótulo fixo por idioma
+    var R = { en: 'Practice areas', ru: 'Области практики', es: 'Áreas de práctica', fr: 'Domaines d’activité' }[atual];
+    if (R) {
+      var alvos = Array.prototype.slice.call(document.querySelectorAll('.sub-botao, #atuacao > .contido > h2, .abertura .botao-linha'));
+      if (document.querySelector('.sub[data-atual]')) alvos = alvos.concat(Array.prototype.slice.call(document.querySelectorAll('.interna h1')));
+      alvos.forEach(function (e) { e.setAttribute('translate', 'no'); e.classList.add('notranslate'); e.textContent = R; });
+    }
     var main = document.getElementById('conteudo');
     if (main) {
       var nota = document.createElement('p');
