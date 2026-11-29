@@ -1,32 +1,400 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fernando Pinto Advocacia | Empresarial B2B e B2G</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fernando Pinto Advogados | Advocacia empresarial estratégica B2B e B2G</title>
+<meta name="description" content="Direito tributário empresarial e advocacia empresarial estratégica para empresas (B2B) e nas relações com o poder público (B2G). Escritórios em Recife e Natal.">
+<link rel="canonical" href="https://fernandopintoadv.com.br/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Fernando Pinto Advogados">
+<meta property="og:title" content="Fernando Pinto Advogados">
+<meta property="og:description" content="Direito tributário empresarial e advocacia empresarial estratégica B2B e B2G. Recife e Natal.">
+<meta property="og:url" content="https://fernandopintoadv.com.br/">
+<meta property="og:image" content="https://fernandopintoadv.com.br/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Jost";font-style:normal;font-display:swap;font-weight:100 900;src:url(assets/fonts/jost-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Jost";font-style:normal;font-display:swap;font-weight:100 900;src:url(assets/fonts/jost-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+/* Papel branco, tinta preta. A unidade (--u) é a espessura do traço do monograma FP;
+   o corte a 45° do monograma reaparece nos botões e nos marcadores de seção. */
+:root{
+  --papel:#fff;
+  --tinta:#000;
+  --fio:#d6d6d6;
+  --u:12px;
+  --margem:clamp(20px,5vw,72px);
+  --largura:1240px;
+  --fonte:"Jost","Century Gothic","Futura","Avenir Next",Avenir,"Segoe UI",Arial,sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:96px}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:var(--fonte);font-size:18px;line-height:1.6;font-weight:400;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,p,ul,dl,dd,address{margin:0;padding:0}
+ul{list-style:none}
+address{font-style:normal}
+a{color:inherit}
+svg{display:block}
+:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.contido{width:100%;max-width:var(--largura);margin-inline:auto;padding-inline:var(--margem)}
+.pular{position:absolute;left:var(--margem);top:-100px;background:var(--tinta);color:var(--papel);padding:10px 16px;z-index:20;text-decoration:none}
+.pular:focus{top:12px}
+
+/* Cabeçalho (timbre) */
+.topo{position:sticky;top:0;z-index:10;background:var(--papel);border-bottom:1px solid var(--tinta)}
+.topo .contido{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:80px}
+.timbre{display:flex;align-items:center;gap:14px;text-decoration:none}
+.timbre svg{width:40px;height:auto;flex:none}
+.timbre-nome{display:flex;flex-direction:column;align-items:flex-start;font-size:17px;line-height:1;text-transform:uppercase;white-space:nowrap}
+.timbre-nome b{font-weight:600;font-size:1em;letter-spacing:.12em;margin-right:-.12em}
+.timbre-nome span{font-weight:400;font-size:.706em;letter-spacing:1.069em;margin-top:.62em;margin-right:-1.069em}
+.nav{display:flex;align-items:center;gap:clamp(16px,2.2vw,34px)}
+.nav a{font-size:16px;text-decoration:none;padding-block:6px;border-bottom:2px solid transparent}
+.nav a:hover,.nav a[aria-current="true"]{border-bottom-color:var(--tinta)}
+.menu-botao{display:none;font:inherit;font-size:16px;font-weight:500;background:none;border:1px solid var(--tinta);color:var(--tinta);padding:8px 16px;cursor:pointer}
+
+/* Botões: canto superior direito cortado a 45°, como o traço do F */
+.botao{display:inline-block;font:inherit;font-size:17px;font-weight:500;line-height:1.2;text-decoration:none;color:var(--papel);background:var(--tinta);padding:16px 30px 16px 24px;clip-path:polygon(0 0,calc(100% - var(--u)) 0,100% var(--u),100% 100%,0 100%);transition:padding .18s ease}
+.botao:hover{padding-right:38px}
+.botao:focus-visible{outline-offset:6px}
+.nav .botao{font-size:15px;padding:11px 24px 11px 18px;border:0}
+.nav .botao:hover{border:0;padding-right:30px}
+.elo{font-weight:500;text-underline-offset:5px;text-decoration-thickness:2px}
+.elo:hover{text-decoration-thickness:4px}
+
+/* Abertura */
+.abertura{padding-block:clamp(40px,5vw,72px) clamp(64px,8vw,120px)}
+.abertura .contido{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,5vw,80px);align-items:center}
+.abertura h1{font-weight:600;font-size:clamp(20px,2.1vw,29px);line-height:1.2;margin-bottom:clamp(14px,1.8vw,24px)}
+.lema{font-weight:500;font-size:clamp(46px,7.2vw,104px);line-height:.98;letter-spacing:-.025em}
+.lema span{display:block}
+.resumo{font-size:clamp(19px,1.7vw,23px);line-height:1.5;max-width:31em;margin-top:clamp(24px,3vw,40px)}
+.acoes{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px;margin-top:clamp(26px,2.8vw,38px)}
+.marca-grande{justify-self:end;width:min(100%,400px)}
+.marca-grande svg{width:100%;height:auto;overflow:visible}
+
+/* Seções: o título fica na margem, como rubrica de documento */
+.secao{padding-block:clamp(64px,8vw,120px) clamp(48px,6.5vw,96px)}
+.secao .contido{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:28px clamp(24px,5vw,80px)}
+.secao h2{position:relative;font-weight:500;font-size:clamp(26px,2.5vw,34px);line-height:1.15;letter-spacing:-.01em}
+.secao h2::before{content:"";position:absolute;left:0;top:calc(var(--u)*-3);width:calc(var(--u)*6);height:var(--u);background:var(--tinta);clip-path:polygon(0 0,calc(100% - var(--u)) 0,100% 100%,0 100%)}
+.destaque{font-size:clamp(22px,2.3vw,30px);line-height:1.38;max-width:28em;letter-spacing:-.005em}
+
+.principios{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,4vw,64px);margin-top:clamp(40px,5vw,64px)}
+.principios h3{font-size:20px;font-weight:600;line-height:1.3}
+.principios p{margin-top:6px;max-width:26em}
+
+.area-principal{border-top:2px solid var(--tinta);padding-top:22px;margin-bottom:clamp(48px,5.5vw,76px)}
+.area-principal h3{font-size:clamp(28px,3.2vw,44px);font-weight:500;line-height:1.1;letter-spacing:-.015em}
+.area-principal p{font-size:clamp(18px,1.6vw,21px);line-height:1.5;max-width:33em;margin-top:14px}
+.area-principal ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(24px,4vw,64px);margin-top:20px}
+.area-principal li{padding-block:12px;border-bottom:1px solid var(--fio);font-size:18px;font-weight:500;line-height:1.35}
+.frentes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(24px,4vw,64px)}
+.frente h3{font-size:clamp(22px,2vw,26px);font-weight:600;line-height:1.2}
+.frente h3 small{display:block;font-size:16px;font-weight:400;margin-top:4px}
+.frente dl{margin-top:22px;border-top:2px solid var(--tinta)}
+.frente dl div{padding-block:15px 16px;border-bottom:1px solid var(--fio)}
+.frente dt{font-size:19px;font-weight:500;line-height:1.3}
+.frente dd{font-size:16.5px;line-height:1.5;margin-top:3px}
+
+.setores{font-size:clamp(24px,3.1vw,42px);line-height:1.3;font-weight:400;letter-spacing:-.012em;max-width:22em}
+.nota{margin-top:28px;max-width:34em}
+
+.socio h3{font-size:clamp(26px,3vw,40px);font-weight:500;line-height:1.12;letter-spacing:-.015em}
+.socio .cargo{font-size:19px;margin-top:8px}
+.socio .bio{max-width:34em;margin-top:26px}
+
+.canais{display:grid;gap:22px}
+.canais dt{font-size:15px;font-weight:600}
+.canais dd{display:flex;flex-wrap:wrap;gap:4px clamp(24px,3vw,44px)}
+.canais dd a{font-size:clamp(24px,2.9vw,34px);font-weight:500;line-height:1.25;letter-spacing:-.01em;text-decoration-thickness:2px;text-underline-offset:6px;overflow-wrap:anywhere}
+.canais dd a:hover{text-decoration-thickness:4px}
+.enderecos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(24px,4vw,64px);margin-top:40px;padding-top:24px;border-top:2px solid var(--tinta)}
+.enderecos h3{font-size:20px;font-weight:600;line-height:1.3;margin-bottom:6px}
+.contato .acoes{margin-top:clamp(36px,4vw,52px)}
+
+.rodape{border-top:1px solid var(--tinta);padding-block:36px 44px;font-size:15.5px;line-height:1.55}
+.rodape .contido{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:20px 48px}
+.rodape .id{display:flex;gap:16px;align-items:flex-start;max-width:36em}
+.rodape svg{width:30px;height:auto;flex:none;margin-top:3px}
+
+/* Um único movimento: as duas letras do monograma se encaixam ao carregar */
+@media (prefers-reduced-motion:no-preference){
+  .marca-grande .f{animation:encaixe-f .9s cubic-bezier(.2,.7,.2,1) both}
+  .marca-grande .p{animation:encaixe-p .9s cubic-bezier(.2,.7,.2,1) .12s both}
+}
+@keyframes encaixe-f{from{transform:translate(-14px,-14px);opacity:0}to{transform:none;opacity:1}}
+@keyframes encaixe-p{from{transform:translate(14px,14px);opacity:0}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.botao{transition:none}}
+
+@media (max-width:1040px){
+  .nav a:not(.botao){font-size:15px}
+}
+@media (max-width:900px){
+  html{scroll-padding-top:84px}
+  .topo .contido{min-height:68px}
+  .timbre svg{width:34px}
+  .timbre-nome{font-size:15px}
+  .menu-botao{display:block}
+  .nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--papel);border-bottom:1px solid var(--tinta);flex-direction:column;align-items:flex-start;gap:4px;padding:16px var(--margem) 24px}
+  .nav.aberto{display:flex}
+  .nav a:not(.botao){font-size:20px;padding-block:8px}
+  .nav .botao{margin-top:12px;font-size:17px;padding:14px 28px 14px 22px}
+  .abertura .contido{grid-template-columns:minmax(0,1fr)}
+  .marca-grande{display:none}
+  .secao .contido{grid-template-columns:minmax(0,1fr)}
+  .frentes{grid-template-columns:minmax(0,1fr)}
+  .canais dd a.email{font-size:clamp(15.5px,4.6vw,34px)}
+}
+@media (max-width:600px){
+  body{font-size:17px}
+  .principios,.enderecos,.area-principal ul{grid-template-columns:minmax(0,1fr)}
+  .principios{gap:26px}
+  .acoes{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:380px){
+  .topo .contido{gap:12px}
+  .timbre{gap:10px}
+  .timbre svg{width:30px}
+  .timbre-nome{font-size:13px}
+  .menu-botao{padding:8px 12px}
+}
+@media print{.topo{position:static}.nav,.menu-botao,.acoes{display:none}.secao{padding-block:28px;break-inside:avoid}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Fernando Pinto Advogados",
+  "legalName": "Fernando Pinto Advogados Associados",
+  "url": "https://fernandopintoadv.com.br/",
+  "logo": "https://fernandopintoadv.com.br/assets/icon-512.png",
+  "image": "https://fernandopintoadv.com.br/assets/og.png",
+  "email": "fernandopinto@fernandopintoadv.com.br",
+  "knowsLanguage": ["pt-BR", "es", "en"],
+  "areaServed": "BR",
+  "founder": {"@type": "Person", "name": "Fernando Pinto de Araújo Neto"},
+  "address": [
+    {"@type": "PostalAddress", "streetAddress": "Av. Conselheiro Aguiar, 4599, Boa Viagem", "addressLocality": "Recife", "addressRegion": "PE", "postalCode": "51021-020", "addressCountry": "BR"},
+    {"@type": "PostalAddress", "streetAddress": "Rua Coronel Francisco Borges, 111, Tirol", "addressLocality": "Natal", "addressRegion": "RN", "postalCode": "59020-270", "addressCountry": "BR"}
+  ]
+}
+</script>
 </head>
-<body class="bg-slate-50 text-slate-900 font-sans">
-    <header class="bg-white shadow-md sticky top-0 z-50">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="text-2xl font-bold text-blue-900 uppercase tracking-wider">Fernando Pinto <span class="font-light text-slate-500">Advocacia</span></div>
-            <div class="hidden md:flex space-x-8 font-medium">
-                <a href="https://wa.me/5581982374192" class="bg-blue-900 text-white px-6 py-2 rounded-full hover:bg-blue-800 transition">Falar com Advogado</a>
-            </div>
-        </nav>
-    </header>
-    <section class="bg-gradient-to-r from-blue-900 to-slate-800 text-white py-24 px-6 text-center">
-        <div class="container mx-auto max-w-4xl">
-            <h1 class="text-4xl md:text-6xl font-bold mb-6">Advocacia Empresarial Estratégica</h1>
-            <p class="text-xl mb-10 text-blue-100">Consultoria Jurídica de alta performance B2B e B2G.</p>
-            <a href="https://wa.me/5581982374192" class="bg-emerald-500 text-white font-bold py-4 px-8 rounded-lg hover:bg-emerald-600 transition text-lg">Atendimento via WhatsApp</a>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<header class="topo">
+  <div class="contido">
+    <a class="timbre" href="#inicio" aria-label="Fernando Pinto Advogados, início">
+      <svg viewBox="0 0 84 81" aria-hidden="true"><path d="M0 0H72L84 12H12V57L0 45Z"/><path d="M24 24H84V60H36V81L24 69V48H72V36H24Z"/></svg>
+      <span class="timbre-nome"><b>Fernando Pinto</b><span>Advogados</span></span>
+    </a>
+    <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav class="nav" id="menu" aria-label="Seções do site">
+      <a href="#escritorio">O escritório</a>
+      <a href="#atuacao">Atuação</a>
+      <a href="#setores">Setores</a>
+      <a href="#socio">Sócio-fundador</a>
+      <a href="#contato">Contato</a>
+      <a class="botao" href="https://wa.me/5581975007007" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <section class="abertura" id="inicio">
+    <div class="contido">
+      <div>
+        <h1>Advocacia Empresarial Estratégica</h1>
+        <p class="lema"><span>Direito.</span><span>Estratégia.</span><span>Risco.</span><span>Resultado.</span></p>
+        <p class="resumo">Direito Tributário Empresarial e assessoria jurídica para empresas que negociam entre si (B2B) e que contratam com o poder público (B2G).</p>
+        <div class="acoes">
+          <a class="botao" href="https://wa.me/5581975007007" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+          <a class="elo" href="mailto:fernandopinto@fernandopintoadv.com.br">Enviar e-mail</a>
         </div>
-    </section>
-    <footer class="bg-slate-900 text-slate-400 py-16 px-6 text-center">
-        <p class="text-white font-bold mb-2 uppercase">Fernando Pinto Advogados</p>
-        <p>Av. Conselheiro Aguiar, 4599, 10º Andar - Recife/PE</p>
-        <p class="mt-4">&copy; 2026 Fernando Pinto Advogados. OAB/PE nº 25.231.</p>
-    </footer>
+      </div>
+      <div class="marca-grande" aria-hidden="true">
+        <svg viewBox="0 0 84 81"><path class="f" d="M0 0H72L84 12H12V57L0 45Z"/><path class="p" d="M24 24H84V60H36V81L24 69V48H72V36H24Z"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="escritorio">
+    <div class="contido">
+      <h2>O escritório</h2>
+      <div>
+        <p class="destaque">Fernando Pinto Advogados atua em duas frentes: nas relações entre empresas (B2B) e nas relações das empresas com o poder público (B2G). Em ambas, o trabalho une conhecimento técnico, visão de negócios e tecnologia, e cada demanda é conduzida de forma personalizada.</p>
+        <div class="principios">
+          <div>
+            <h3>Ética e lealdade</h3>
+            <p>Atuação ética, leal e responsável, orientada pelos interesses de quem confia o caso ao escritório.</p>
+          </div>
+          <div>
+            <h3>Tecnologia e inovação</h3>
+            <p>Inteligência artificial, jurimetria e gestão de processos integradas à prática jurídica.</p>
+          </div>
+          <div>
+            <h3>Relações duradouras</h3>
+            <p>Confiança e cooperação com clientes, parceiros e colaboradores, pensadas para o longo prazo.</p>
+          </div>
+          <div>
+            <h3>Sem limites territoriais</h3>
+            <p>Escritórios em Recife e Natal e atuação onde estiverem os interesses dos clientes, no Brasil e no exterior.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="atuacao">
+    <div class="contido">
+      <h2>Áreas de atuação</h2>
+      <div>
+      <div class="area-principal">
+        <h3>Direito Tributário Empresarial</h3>
+        <p>Atuação consultiva, preventiva e contenciosa voltada à gestão fiscal das empresas, em conjunto com a contabilidade e a auditoria de cada cliente.</p>
+        <ul>
+          <li>Planejamento fiscal estratégico</li>
+          <li>Recuperação de tributos e créditos</li>
+          <li>Transação tributária e regularização fiscal</li>
+          <li>Contencioso administrativo e judicial</li>
+          <li>Pareceres e consultas</li>
+          <li>Gestão de riscos fiscais</li>
+        </ul>
+      </div>
+      <div class="frentes">
+        <div class="frente">
+          <h3>Empresas <small>B2B, business to business</small></h3>
+          <dl>
+            <div><dt>Societário</dt><dd>Constituição e reorganização de sociedades, holdings, acordos de sócios, governança e sucessão.</dd></div>
+            <div><dt>Contratos</dt><dd>Elaboração, negociação e revisão de contratos empresariais.</dd></div>
+            <div><dt>Fusões e aquisições</dt><dd>Auditoria jurídica, estruturação e documentação de operações de compra, venda e investimento.</dd></div>
+            <div><dt>Contencioso estratégico</dt><dd>Litígios empresariais complexos nas esferas judicial e administrativa.</dd></div>
+            <div><dt>Arbitragem e solução de conflitos</dt><dd>Arbitragem, mediação e negociação.</dd></div>
+            <div><dt>Recuperação de ativos</dt><dd>Cobrança e recuperação de créditos, execuções e medidas patrimoniais.</dd></div>
+            <div><dt>Compliance</dt><dd>Programas de integridade, políticas internas e adequação à legislação anticorrupção.</dd></div>
+            <div><dt>Trabalhista empresarial</dt><dd>Consultoria preventiva e contencioso para empregadores.</dd></div>
+            <div><dt>Internacional</dt><dd>Apoio a empresas brasileiras no exterior e a empresas estrangeiras no Brasil.</dd></div>
+          </dl>
+        </div>
+        <div class="frente">
+          <h3>Poder público <small>B2G, business to government</small></h3>
+          <dl>
+            <div><dt>Licitações</dt><dd>Análise de editais, propostas, impugnações e recursos.</dd></div>
+            <div><dt>Concessões e PPPs</dt><dd>Estruturação e acompanhamento de concessões e parcerias público-privadas.</dd></div>
+            <div><dt>Relações governamentais</dt><dd>Interlocução institucional com órgãos e entidades públicas.</dd></div>
+            <div><dt>Regulação setorial</dt><dd>Atuação perante agências e órgãos reguladores.</dd></div>
+            <div><dt>Tribunais de Contas</dt><dd>Defesas e acompanhamento de processos de controle externo.</dd></div>
+            <div><dt>Gestão de contratos públicos</dt><dd>Execução contratual, aditivos e reequilíbrio econômico-financeiro.</dd></div>
+            <div><dt>Direito administrativo sancionador</dt><dd>Defesa em processos sancionatórios e de responsabilização.</dd></div>
+            <div><dt>PMIs e modelagens</dt><dd>Procedimentos de manifestação de interesse e modelagem jurídica de projetos.</dd></div>
+            <div><dt>Contencioso público</dt><dd>Ações judiciais que envolvem a administração pública.</dd></div>
+          </dl>
+        </div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="setores">
+    <div class="contido">
+      <h2>Setores</h2>
+      <div>
+        <p class="setores">Infraestrutura, energia, saúde, tecnologia, segurança, cidades inteligentes, urbanismo, mobilidade, portos e logística, agronegócio, desporto, imobiliário e serviços.</p>
+        <p class="nota">São os setores em que o escritório concentra sua atuação, tanto em operações privadas quanto em projetos com o poder público.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao socio" id="socio">
+    <div class="contido">
+      <h2>Sócio-fundador</h2>
+      <div>
+        <h3>Fernando Pinto de Araújo Neto</h3>
+        <p class="cargo">Advogado, OAB/PE nº 25.231 e OAB/RN nº 992-A</p>
+        <p class="bio">Atua em direito tributário empresarial, advocacia empresarial B2B e B2G, direito público e eleitoral, com experiência na representação de empresas do setor de infraestrutura, em Recife e em Natal. Foi Conselheiro Federal da Ordem dos Advogados do Brasil no triênio 2019/2022.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao contato" id="contato">
+    <div class="contido">
+      <h2>Contato</h2>
+      <div>
+        <dl class="canais">
+          <div><dt>WhatsApp</dt><dd>
+            <a href="https://wa.me/5581975007007" target="_blank" rel="noopener" aria-label="WhatsApp do escritório de Recife">Recife</a>
+            <a href="https://wa.me/5584991599339" target="_blank" rel="noopener" aria-label="WhatsApp do escritório de Natal">Natal</a>
+          </dd></div>
+          <div><dt>E-mail</dt><dd><a class="email" href="mailto:fernandopinto@fernandopintoadv.com.br">fernandopinto@fernandopintoadv.com.br</a></dd></div>
+        </dl>
+        <div class="enderecos">
+          <div>
+            <h3>Recife</h3>
+            <address>Av. Conselheiro Aguiar, 4599<br>Boa Viagem, Recife/PE<br>CEP 51021-020</address>
+          </div>
+          <div>
+            <h3>Natal</h3>
+            <address>Rua Coronel Francisco Borges, 111<br>Tirol, Natal/RN<br>CEP 59020-270</address>
+          </div>
+        </div>
+        <div class="acoes">
+          <a class="botao" href="https://wa.me/5581975007007" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
+          <a class="elo" href="mailto:fernandopinto@fernandopintoadv.com.br">Enviar e-mail</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="contido">
+    <div class="id">
+      <svg viewBox="0 0 84 81" aria-hidden="true"><path d="M0 0H72L84 12H12V57L0 45Z"/><path d="M24 24H84V60H36V81L24 69V48H72V36H24Z"/></svg>
+      <p>Fernando Pinto Advogados Associados<br>Sociedade de advocacia inscrita na OAB/PE sob o nº 3.792</p>
+    </div>
+    <p>© <span id="ano">2026</span> Fernando Pinto Advogados</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var botao = document.querySelector('.menu-botao');
+  var nav = document.getElementById('menu');
+  function fechar() { nav.classList.remove('aberto'); botao.setAttribute('aria-expanded', 'false'); botao.textContent = 'Menu'; }
+  botao.addEventListener('click', function () {
+    var aberto = nav.classList.toggle('aberto');
+    botao.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+    botao.textContent = aberto ? 'Fechar' : 'Menu';
+  });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) fechar(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fechar(); });
+
+  // Marca no menu a seção que está na tela
+  var elos = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        elos.forEach(function (a) {
+          if (a.getAttribute('href') === '#' + en.target.id) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    elos.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) obs.observe(s); });
+  }
+  document.getElementById('ano').textContent = new Date().getFullYear();
+})();
+</script>
 </body>
 </html>
