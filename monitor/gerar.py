@@ -94,6 +94,8 @@ css = re.search(r'<link rel="stylesheet" href="([^"]+)">', base).group(1)
 js = re.search(r'<script src="([^"]+)" defer></script>', base).group(1)
 assert 'href="monitor.html"' in cab, 'o menu de temas.html precisa do link para monitor.html'
 cab = cab.replace('<a href="temas.html" aria-current="page">', '<a href="temas.html">')
+cab = cab.replace('<a class="temas-topo" href="temas.html" aria-current="page">', '<a class="temas-topo" href="temas.html">')
+assert 'class="temas-topo" href="temas.html">' in cab and cab.count('aria-current') == 0, 'cabeçalho: botão Temas'
 cab_monitor = cab.replace('<a href="monitor.html">', '<a href="monitor.html" aria-current="page">')
 
 
