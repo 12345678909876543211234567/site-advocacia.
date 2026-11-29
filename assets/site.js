@@ -43,7 +43,7 @@
       var href = a.getAttribute('href');
       var mail = href.indexOf('mailto:') === 0 ? href : emPadrao;
       var assunto = decodeURIComponent((mail.split('subject=')[1] || '').split('&')[0]);
-      var tema = /^(Tema \d+|Monitor):/.test(assunto) ? assunto : '';
+      var tema = /^(Tema \d+|Monitor|Atuação):/.test(assunto) ? assunto : '';
       em.setAttribute('href', mail + (mail.indexOf('?') < 0 ? '?' : '&') + 'body=' + encodeURIComponent(corpo));
       wa.setAttribute('href', waBase + (tema ? '?text=' + encodeURIComponent('Olá. Escrevo a respeito do ' + tema + '.') : ''));
       endereco.textContent = mail.slice(7).split('?')[0];
@@ -193,4 +193,18 @@
     });
     mostrar();
   }
+})();
+
+// Submenu "Atuação" (frentes e áreas): abre e fecha por clique; fecha com Esc, clique fora ou ao escolher uma área
+(function () {
+  var subs = Array.prototype.slice.call(document.querySelectorAll('.sub'));
+  if (!subs.length) return;
+  function fechar(s) { s.classList.remove('aberto'); s.querySelector('.sub-botao').setAttribute('aria-expanded', 'false'); }
+  subs.forEach(function (s) {
+    var b = s.querySelector('.sub-botao');
+    b.addEventListener('click', function () { var a = s.classList.toggle('aberto'); b.setAttribute('aria-expanded', a ? 'true' : 'false'); });
+    s.querySelector('.sub-painel').addEventListener('click', function (e) { if (e.target.closest('a')) fechar(s); });
+  });
+  document.addEventListener('click', function (e) { subs.forEach(function (s) { if (!s.contains(e.target)) fechar(s); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') subs.forEach(fechar); });
 })();

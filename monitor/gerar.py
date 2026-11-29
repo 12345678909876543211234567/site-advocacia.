@@ -94,6 +94,7 @@ css = re.search(r'<link rel="stylesheet" href="([^"]+)">', base).group(1)
 js = re.search(r'<script src="([^"]+)" defer></script>', base).group(1)
 assert 'href="monitor.html"' in cab, 'o menu de temas.html precisa do link para monitor.html'
 cab = cab.replace('<a href="temas.html" aria-current="page">', '<a href="temas.html">')
+cab = cab.replace('<div class="sub" data-atual>', '<div class="sub">')
 assert cab.count('aria-current') == 0, 'cabeçalho copiado ainda marca uma página como atual'
 cab_monitor = cab.replace('<a href="monitor.html">', '<a href="monitor.html" aria-current="page">')
 

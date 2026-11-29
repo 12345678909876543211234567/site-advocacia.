@@ -18,7 +18,7 @@
 <meta property="og:image" content="https://fernandopintoadv.com.br/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site-10.css">
+<link rel="stylesheet" href="assets/site-11.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -51,8 +51,33 @@
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="nav" id="menu" aria-label="Seções do site">
       <a href="#escritorio">O escritório</a>
-      <a href="#atuacao">Atuação</a>
-      <a href="temas.html">Temas</a>
+      <!-- sub:inicio -->
+      <div class="sub">
+        <button class="sub-botao" type="button" aria-expanded="false" aria-controls="sub-atuacao">Atuação</button>
+        <div class="sub-painel" id="sub-atuacao">
+          <div class="sub-grupo">
+            <b>B2B <small>Relações entre empresas</small></b>
+            <a href="temas.html#eixo-fiscal-creditos">Fiscal: créditos e compensação</a>
+            <a href="temas.html#eixo-fiscal-transacao">Fiscal: transação e passivo</a>
+            <a href="temas.html#eixo-auditoria">Auditoria jurídica</a>
+            <a href="temas.html#eixo-regulatorio">Regulatório, saúde suplementar e consumo</a>
+            <a href="temas.html#eixo-societario">Societário, contratos e imobiliário</a>
+            <a href="temas.html#eixo-estrategia">Estratégia empresarial</a>
+          </div>
+          <div class="sub-col">
+            <div class="sub-grupo">
+              <b>B2G <small>Relações com o poder público</small></b>
+              <a href="temas.html#eixo-poder-publico">Licitações, contratos públicos e infraestrutura</a>
+            </div>
+            <div class="sub-grupo">
+              <b>Eleitoral <small>Candidaturas, partidos e período eleitoral</small></b>
+              <a href="temas.html#eixo-eleitoral">Candidaturas, campanhas e Justiça Eleitoral</a>
+            </div>
+          </div>
+          <a class="sub-tudo" href="#atuacao">Todas as áreas e serviços</a>
+        </div>
+      </div>
+      <!-- sub:fim -->
       <a href="monitor.html">Monitor</a>
       <a href="#setores">Setores</a>
       <a href="#socio">Sócio-fundador</a>
@@ -70,7 +95,7 @@
         <p class="resumo">Fiscal, societário, contratos, cível e consumo para empresas que negociam entre si (B2B). Licitações, concessões e regulação para as que contratam com o poder público (B2G). No Brasil e no exterior.</p>
         <div class="acoes">
           <a class="botao js-contato" href="#contato">Contato</a>
-          <a class="botao-linha" href="temas.html">Temas</a>
+          <a class="botao-linha" href="#atuacao">Atuação</a>
         </div>
     </div>
   </section>
@@ -112,11 +137,11 @@
 
   <section class="secao" id="atuacao">
     <div class="contido">
-      <h2>Áreas de atuação</h2>
+      <h2>Atuação</h2>
       <div>
       <div class="area-principal">
         <h3>Advocacia empresarial estratégica B2B&nbsp;e&nbsp;B2G</h3>
-        <p>A atuação se divide em duas frentes. Na B2B, o escritório cuida das relações entre empresas e da gestão jurídica do negócio. Na B2G, assessora empresas em tudo o que envolve o poder público.</p>
+        <p>A atuação se organiza em três frentes. Na B2B, o escritório cuida das relações entre empresas e da gestão jurídica do negócio. Na B2G, assessora empresas em tudo o que envolve o poder público. Na eleitoral, assessora candidatos, partidos e empresas no período eleitoral. Em cada área, os temas mostram situações recorrentes e caminhos possíveis.</p>
       </div>
       <div class="frentes">
         <div class="frente">
@@ -153,24 +178,34 @@
             <div><dt>Contencioso público</dt><dd>Ações judiciais que envolvem a administração pública.</dd></div>
           </dl>
         </div>
-      </div>
+        <div class="frente frente-larga">
+            <h3>Eleitoral <small>Candidaturas, partidos e período eleitoral</small></h3>
+            <dl>
+              <div><dt>Candidaturas, campanhas e Justiça Eleitoral</dt><dd>Assessoria a candidatos, partidos, federações e coligações, e a empresas e entidades alcançadas pelas regras do período eleitoral: registro de candidatura, propaganda, arrecadação e gastos de campanha, prestação de contas e contencioso na Justiça Eleitoral.</dd></div>
+            </dl>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
   <section class="secao" id="temas">
     <div class="contido">
-      <h2>Temas</h2>
+      <h2>Temas por área</h2>
       <div>
-        <p class="destaque">Situações recorrentes na vida das empresas e caminhos jurídicos possíveis para tratá-las: 64 temas, organizados em sete eixos.</p>
-        <nav class="eixos" aria-label="Eixos de temas">
+        <p class="destaque">Em cada área de atuação, os temas mostram situações recorrentes na vida das empresas e caminhos jurídicos possíveis para tratá-las. São 64 temas.</p>
+        <nav class="eixos por-frente" aria-label="Áreas de atuação e temas">
+          <p class="grupo">B2B <small>Relações entre empresas</small></p>
           <a href="temas.html#eixo-fiscal-creditos"><b>Fiscal: créditos e compensação</b><span>10 temas</span></a>
           <a href="temas.html#eixo-fiscal-transacao"><b>Fiscal: transação tributária e reestruturação do passivo</b><span>13 temas</span></a>
           <a href="temas.html#eixo-auditoria"><b>Auditoria jurídica, contábil e financeira</b><span>6 temas</span></a>
           <a href="temas.html#eixo-regulatorio"><b>Regulatório, saúde suplementar e consumo</b><span>9 temas</span></a>
           <a href="temas.html#eixo-societario"><b>Societário, contratos, patrimônio e imobiliário</b><span>9 temas</span></a>
-          <a href="temas.html#eixo-poder-publico"><b>Empresa e poder público (B2G): contratações e infraestrutura</b><span>9 temas</span></a>
           <a href="temas.html#eixo-estrategia"><b>Estratégia empresarial: operações, ativos e governança</b><span>8 temas</span></a>
+          <p class="grupo">B2G <small>Relações com o poder público</small></p>
+          <a href="temas.html#eixo-poder-publico"><b>Licitações, contratos públicos e infraestrutura</b><span>9 temas</span></a>
+          <p class="grupo">Eleitoral <small>Candidaturas, partidos e período eleitoral</small></p>
+          <a href="temas.html#eixo-eleitoral"><b>Candidaturas, campanhas e Justiça Eleitoral</b><span>serviços</span></a>
         </nav>
         <div class="acoes"><a class="botao" href="temas.html">Ver todos os temas</a></div>
       </div>
@@ -261,6 +296,6 @@
   </ul>
   <button class="elo" type="button" id="contato-fechar">Fechar</button>
 </dialog>
-<script src="assets/site-6.js" defer></script>
+<script src="assets/site-7.js" defer></script>
 </body>
 </html>

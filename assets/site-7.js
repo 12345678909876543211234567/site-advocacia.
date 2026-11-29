@@ -1,0 +1,210 @@
+(function () {
+  var botao = document.querySelector('.menu-botao');
+  var nav = document.getElementById('menu');
+  function fechar() { nav.classList.remove('aberto'); botao.setAttribute('aria-expanded', 'false'); botao.textContent = 'Menu'; }
+  botao.addEventListener('click', function () {
+    var aberto = nav.classList.toggle('aberto');
+    botao.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+    botao.textContent = aberto ? 'Fechar' : 'Menu';
+  });
+  nav.addEventListener('click', function (e) { if (e.target.closest('a')) fechar(); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fechar(); });
+
+  // Marca no menu a seção que está na tela (apenas links para âncoras da própria página)
+  var elos = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]:not(.botao)'));
+  if (elos.length && 'IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (entradas) {
+      entradas.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        elos.forEach(function (a) {
+          if (a.getAttribute('href') === '#' + en.target.id) a.setAttribute('aria-current', 'true');
+          else a.removeAttribute('aria-current');
+        });
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    elos.forEach(function (a) { var s = document.querySelector(a.getAttribute('href')); if (s) obs.observe(s); });
+  }
+
+  // Contato: um único botão; a escolha entre WhatsApp e e-mail acontece depois do clique,
+  // junto com o aviso de ética e de tratamento de dados
+  var dlg = document.getElementById('contato-dialogo');
+  if (dlg && typeof dlg.showModal === 'function') {
+    var wa = document.getElementById('contato-whatsapp');
+    var em = document.getElementById('contato-email');
+    var linha = document.getElementById('contato-assunto');
+    var endereco = document.getElementById('contato-endereco');
+    var waBase = wa.getAttribute('href').split('?')[0];
+    var emPadrao = em.getAttribute('href');
+    var corpo = 'Nome:\nEmpresa:\nTelefone:\n\nMensagem (sem documentos sigilosos neste primeiro contato):\n';
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest('a.js-contato');
+      if (!a) return;
+      e.preventDefault();
+      var href = a.getAttribute('href');
+      var mail = href.indexOf('mailto:') === 0 ? href : emPadrao;
+      var assunto = decodeURIComponent((mail.split('subject=')[1] || '').split('&')[0]);
+      var tema = /^(Tema \d+|Monitor|Atuação):/.test(assunto) ? assunto : '';
+      em.setAttribute('href', mail + (mail.indexOf('?') < 0 ? '?' : '&') + 'body=' + encodeURIComponent(corpo));
+      wa.setAttribute('href', waBase + (tema ? '?text=' + encodeURIComponent('Olá. Escrevo a respeito do ' + tema + '.') : ''));
+      endereco.textContent = mail.slice(7).split('?')[0];
+      linha.textContent = tema; linha.hidden = !tema;
+      dlg.showModal();
+    });
+    [wa, em].forEach(function (b) { b.addEventListener('click', function () { setTimeout(function () { dlg.close(); }, 60); }); });
+    document.getElementById('contato-fechar').addEventListener('click', function () { dlg.close(); });
+    dlg.addEventListener('click', function (e) { if (e.target === dlg) dlg.close(); });
+  }
+
+  // Página de temas: abre o tema indicado no endereço (#tema-11)
+  function abrirTema() {
+    var id = location.hash.slice(1);
+    if (!/^tema-\d+$/.test(id)) return;
+    var el = document.getElementById(id);
+    if (el && el.tagName === 'DETAILS') { el.open = true; el.scrollIntoView(); }
+  }
+  abrirTema();
+  window.addEventListener('hashchange', abrirTema);
+
+  var ano = document.getElementById('ano');
+  if (ano) ano.textContent = new Date().getFullYear();
+})();
+
+// Monitor tributário: prazos, filtros e acompanhamento (salvo apenas no navegador)
+(function () {
+  var doc = document;
+  function ler(id) { try { return JSON.parse(localStorage.getItem('fp-monitor:' + id)) || {}; } catch (e) { return {}; } }
+  function gravar(id, v) { try { localStorage.setItem('fp-monitor:' + id, JSON.stringify(v)); } catch (e) {} }
+  function apagar(id) { try { localStorage.removeItem('fp-monitor:' + id); } catch (e) {} }
+  function dias(iso) { var p = iso.split('-'), alvo = new Date(+p[0], p[1] - 1, +p[2]), h = new Date(); h.setHours(0, 0, 0, 0); return Math.round((alvo - h) / 864e5); }
+  function br(iso) { var p = iso.split('-'); return p[2] + '/' + p[1] + '/' + p[0]; }
+  function resumo(est, nProv, nDocs) {
+    var p = est.p || {}, d = est.d || {}, feitas = 0, andando = 0, docs = 0, prox = '';
+    Object.keys(p).forEach(function (k) {
+      if (p[k].s === '2') feitas++; else { if (p[k].s === '1') andando++; if (p[k].d && (!prox || p[k].d < prox)) prox = p[k].d; }
+    });
+    Object.keys(d).forEach(function (k) { if (d[k]) docs++; });
+    var usado = feitas + andando + docs > 0 || !!prox;
+    var t = feitas + ' de ' + nProv + ' providências concluídas';
+    if (andando) t += ', ' + andando + ' em andamento';
+    t += ' · ' + docs + ' de ' + nDocs + ' documentos';
+    if (prox) t += ' · próximo prazo interno: ' + br(prox);
+    return { usado: usado, texto: t };
+  }
+
+  [].forEach.call(doc.querySelectorAll('[data-prazo]'), function (el) {
+    var d = dias(el.getAttribute('data-prazo'));
+    var s = doc.createElement('span');
+    s.className = 'restam';
+    s.textContent = ' (' + (d > 1 ? 'faltam ' + d + ' dias' : d === 1 ? 'falta 1 dia' : d === 0 ? 'vence hoje' : 'prazo encerrado') + ')';
+    el.appendChild(s);
+    if (d < 0) el.classList.add('encerrado');
+  });
+
+  [].forEach.call(doc.querySelectorAll('[data-imprimir]'), function (b) { b.addEventListener('click', function () { window.print(); }); });
+
+  var form = doc.getElementById('filtros');
+  if (form) {
+    var regs = [].slice.call(doc.querySelectorAll('.registro'));
+    var contagem = doc.getElementById('contagem'), vazio = doc.getElementById('vazio');
+    var norm = function (s) { return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+    var tem = function (lista, v) { return ('|' + lista + '|').indexOf('|' + v + '|') > -1; };
+    var aplicar = function () {
+      var f = form.elements, n = 0, q = norm(f.q.value.trim());
+      regs.forEach(function (r) {
+        var d = r.dataset;
+        var ok = (!f.orgao.value || d.orgao === f.orgao.value) &&
+          (!f.tipo.value || d.tipo === f.tipo.value) &&
+          (!f.impacto.value || d.impacto === f.impacto.value) &&
+          (!f.tema.value || tem(d.temas, f.tema.value)) &&
+          (!f.precedente.value || tem(d.precedentes, f.precedente.value)) &&
+          (!f.favoravel.checked || d.favoravel === '1') &&
+          (!q || norm(r.textContent).indexOf(q) > -1);
+        r.hidden = !ok;
+        if (ok) n++;
+      });
+      var total = regs.length;
+      contagem.textContent = n === total ? total + (total === 1 ? ' registro' : ' registros') : n + ' de ' + total + ' registros';
+      vazio.hidden = n > 0;
+    };
+    form.addEventListener('input', aplicar);
+    form.addEventListener('change', aplicar);
+    form.addEventListener('reset', function () { setTimeout(aplicar, 0); });
+    form.addEventListener('submit', function (e) { e.preventDefault(); });
+    try {
+      new URLSearchParams(location.search).forEach(function (v, k) {
+        var c = form.elements[k];
+        if (c && c.type !== 'checkbox') c.value = v;
+      });
+    } catch (e) {}
+    aplicar();
+
+    var painel = doc.getElementById('painel'), linhas = [];
+    regs.forEach(function (r) {
+      var res = resumo(ler(r.dataset.id), +r.dataset.prov, +r.dataset.docs);
+      if (!res.usado) return;
+      var titulo = r.querySelector('h3 a');
+      var a = doc.createElement('a'), b = doc.createElement('b'), s = doc.createElement('span');
+      a.href = titulo.getAttribute('href') + '#acompanhamento';
+      b.textContent = titulo.textContent;
+      s.textContent = res.texto;
+      a.appendChild(b); a.appendChild(s);
+      linhas.push(a);
+      var pr = r.querySelector('.progresso');
+      pr.textContent = res.texto.split(' · ')[0];
+      pr.hidden = false;
+    });
+    if (painel && linhas.length) { painel.textContent = ''; linhas.forEach(function (a) { painel.appendChild(a); }); }
+  }
+
+  var acomp = doc.getElementById('acompanhamento');
+  if (acomp && acomp.dataset.id) {
+    var id = acomp.dataset.id, est = ler(id);
+    est.p = est.p || {}; est.d = est.d || {};
+    var provs = [].slice.call(acomp.querySelectorAll('[data-prov]'));
+    var docs = [].slice.call(acomp.querySelectorAll('[data-doc]'));
+    var situacao = doc.getElementById('situacao');
+    var mostrar = function () {
+      var res = resumo(est, provs.length, docs.length);
+      situacao.textContent = res.usado ? res.texto + '.' : '';
+    };
+    provs.forEach(function (li) {
+      var i = li.dataset.prov, sel = li.querySelector('select'), dt = li.querySelector('input');
+      var e0 = est.p[i] || {};
+      sel.value = e0.s || '0'; dt.value = e0.d || ''; li.dataset.estado = sel.value;
+      var salvar = function () {
+        if (sel.value === '0' && !dt.value) delete est.p[i]; else est.p[i] = { s: sel.value, d: dt.value };
+        li.dataset.estado = sel.value;
+        gravar(id, est); mostrar();
+      };
+      sel.addEventListener('change', salvar);
+      dt.addEventListener('change', salvar);
+    });
+    docs.forEach(function (c) {
+      var i = c.dataset.doc;
+      c.checked = !!est.d[i];
+      c.addEventListener('change', function () { if (c.checked) est.d[i] = 1; else delete est.d[i]; gravar(id, est); mostrar(); });
+    });
+    doc.getElementById('limpar-acomp').addEventListener('click', function () {
+      est = { p: {}, d: {} };
+      apagar(id);
+      provs.forEach(function (li) { li.querySelector('select').value = '0'; li.querySelector('input').value = ''; li.dataset.estado = '0'; });
+      docs.forEach(function (c) { c.checked = false; });
+      mostrar();
+    });
+    mostrar();
+  }
+})();
+
+// Submenu "Atuação" (frentes e áreas): abre e fecha por clique; fecha com Esc, clique fora ou ao escolher uma área
+(function () {
+  var subs = Array.prototype.slice.call(document.querySelectorAll('.sub'));
+  if (!subs.length) return;
+  function fechar(s) { s.classList.remove('aberto'); s.querySelector('.sub-botao').setAttribute('aria-expanded', 'false'); }
+  subs.forEach(function (s) {
+    var b = s.querySelector('.sub-botao');
+    b.addEventListener('click', function () { var a = s.classList.toggle('aberto'); b.setAttribute('aria-expanded', a ? 'true' : 'false'); });
+    s.querySelector('.sub-painel').addEventListener('click', function (e) { if (e.target.closest('a')) fechar(s); });
+  });
+  document.addEventListener('click', function (e) { subs.forEach(function (s) { if (!s.contains(e.target)) fechar(s); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') subs.forEach(fechar); });
+})();

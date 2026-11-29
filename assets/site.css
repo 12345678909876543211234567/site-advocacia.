@@ -317,3 +317,49 @@ button.elo{font:inherit;font-weight:500;color:inherit;background:none;border:0;p
 }
 @media print{.topo{position:static}.nav,.menu-botao,.acoes{display:none}.secao{padding-block:28px;break-inside:avoid}}
 @media print{.contato-topo{display:none}}
+
+/* Atuação: submenu de frentes e áreas no topo */
+.sub{position:relative}
+.sub-botao{font:inherit;font-size:16px;color:inherit;background:none;border:0;border-bottom:2px solid transparent;padding:6px 0;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.sub-botao::after{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.sub-botao[aria-expanded="true"]::after{transform:translateY(2px) rotate(-135deg)}
+.sub-botao:hover,.sub[data-atual] .sub-botao,.sub.aberto .sub-botao{border-bottom-color:var(--tinta)}
+.sub-painel{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);z-index:11;width:min(780px,calc(100vw - 2*var(--margem)));margin-top:22px;background:var(--papel);border:1px solid var(--tinta);padding:26px 30px 22px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:22px 44px}
+.sub.aberto .sub-painel{display:grid}
+.sub-col{display:grid;gap:24px;align-content:start}
+.sub-grupo b{display:block;font-size:18px;font-weight:600;line-height:1.25;padding-bottom:9px;margin-bottom:6px;border-bottom:2px solid var(--tinta)}
+.sub-grupo b small{font-size:14.5px;font-weight:400;margin-left:6px}
+.nav .sub-painel a{display:block;font-size:16px;line-height:1.35;padding-block:7px;border-bottom:0}
+.nav .sub-painel a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.nav .sub-painel .sub-tudo{grid-column:1/-1;border-top:1px solid var(--fio);padding-top:15px;font-weight:500}
+
+/* Página de atuação: frentes, áreas e serviços */
+.frente-faixa{border-top:2px solid var(--tinta);margin-top:clamp(28px,3.4vw,44px)}
+.frente-faixa .contido{padding-block:clamp(24px,3vw,38px) 0}
+.frente-faixa h2{font-weight:500;font-size:clamp(34px,5.2vw,64px);line-height:1.02;letter-spacing:-.025em}
+.frente-faixa p{font-size:clamp(18px,1.6vw,21px);margin-top:6px}
+.frente-faixa+.secao{padding-top:clamp(52px,6vw,84px)}
+.frente-faixa,.secao[id^="eixo-"]{scroll-margin-top:8px}
+.servicos{font-size:18px;line-height:1.5;padding-block:16px 18px;border-bottom:1px solid var(--tinta)}
+#eixo-eleitoral .temas .botao{margin-top:22px}
+.eixos.por-frente{border-top:0}
+.eixos .grupo{font-size:19px;font-weight:600;line-height:1.25;padding-block:26px 10px;border-bottom:2px solid var(--tinta)}
+.eixos .grupo:first-child{padding-top:0}
+.eixos .grupo small{font-size:15.5px;font-weight:400;margin-left:6px}
+.frente-larga{grid-column:1/-1}
+.frente-larga dl{max-width:calc(50% - clamp(12px,2vw,32px))}
+
+@media (max-width:1240px){ .sub-botao{font-size:15px} }
+@media (max-width:1139px){
+  .nav{max-height:calc(100vh - 110px);max-height:calc(100dvh - 110px);overflow-y:auto}
+  .sub{width:100%}
+  .sub-botao{font-size:20px;padding-block:8px;border-bottom:0;width:100%;justify-content:space-between}
+  .sub-painel{position:static;transform:none;width:auto;margin:2px 0 10px;border:0;border-left:2px solid var(--tinta);padding:4px 0 6px 16px;grid-template-columns:minmax(0,1fr);gap:16px}
+  .sub-col{gap:16px}
+  .sub-grupo b{font-size:16.5px;border-bottom:0;padding-bottom:0;margin-bottom:2px}
+  .nav .sub-painel a{font-size:17px;padding-block:6px}
+  .nav .sub-painel .sub-tudo{border-top:0;padding-top:0}
+}
+@media (max-width:900px){ .frente-larga dl{max-width:none} }
+@media print{.sub-painel{display:none!important}}
+

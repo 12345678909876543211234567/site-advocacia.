@@ -18,7 +18,7 @@
 <meta property="og:image" content="https://fernandopintoadv.com.br/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="assets/fonts/jost-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site-10.css">
+<link rel="stylesheet" href="assets/site-11.css">
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
@@ -32,8 +32,33 @@
     <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav class="nav" id="menu" aria-label="Seções do site">
       <a href="index.html#escritorio">O escritório</a>
-      <a href="index.html#atuacao">Atuação</a>
-      <a href="temas.html">Temas</a>
+      <!-- sub:inicio -->
+      <div class="sub">
+        <button class="sub-botao" type="button" aria-expanded="false" aria-controls="sub-atuacao">Atuação</button>
+        <div class="sub-painel" id="sub-atuacao">
+          <div class="sub-grupo">
+            <b>B2B <small>Relações entre empresas</small></b>
+            <a href="temas.html#eixo-fiscal-creditos">Fiscal: créditos e compensação</a>
+            <a href="temas.html#eixo-fiscal-transacao">Fiscal: transação e passivo</a>
+            <a href="temas.html#eixo-auditoria">Auditoria jurídica</a>
+            <a href="temas.html#eixo-regulatorio">Regulatório, saúde suplementar e consumo</a>
+            <a href="temas.html#eixo-societario">Societário, contratos e imobiliário</a>
+            <a href="temas.html#eixo-estrategia">Estratégia empresarial</a>
+          </div>
+          <div class="sub-col">
+            <div class="sub-grupo">
+              <b>B2G <small>Relações com o poder público</small></b>
+              <a href="temas.html#eixo-poder-publico">Licitações, contratos públicos e infraestrutura</a>
+            </div>
+            <div class="sub-grupo">
+              <b>Eleitoral <small>Candidaturas, partidos e período eleitoral</small></b>
+              <a href="temas.html#eixo-eleitoral">Candidaturas, campanhas e Justiça Eleitoral</a>
+            </div>
+          </div>
+          <a class="sub-tudo" href="index.html#atuacao">Todas as áreas e serviços</a>
+        </div>
+      </div>
+      <!-- sub:fim -->
       <a href="monitor.html" aria-current="page">Monitor</a>
       <a href="index.html#setores">Setores</a>
       <a href="index.html#socio">Sócio-fundador</a>
@@ -281,6 +306,6 @@
   </ul>
   <button class="elo" type="button" id="contato-fechar">Fechar</button>
 </dialog>
-<script src="assets/site-6.js" defer></script>
+<script src="assets/site-7.js" defer></script>
 </body>
 </html>
