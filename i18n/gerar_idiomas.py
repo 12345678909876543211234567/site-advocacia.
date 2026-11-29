@@ -11,9 +11,11 @@ Como funciona:
   Marcas internas viram <1>...</1>, <2/> etc. e precisam aparecer iguais na tradução.
 - i18n/fonte.tsv lista as unidades (código e texto em português). i18n/<idioma>.tsv traz "código<TAB>tradução".
 - Unidade sem tradução fica em português na página do idioma e é listada ao final.
-- Um idioma só ganha link próprio na faixa do topo quando não falta nenhuma unidade; até lá o link abre
-  a tradução automática do Google, com aviso.
-- A faixa de idiomas de todas as páginas (inclusive as em português) é reescrita aqui.
+- Um idioma só ganha link próprio na faixa do topo quando não falta nenhuma unidade fora do Monitor; até lá
+  o link abre a tradução automática do Google, com aviso. Unidades novas do Monitor (registro do dia ainda
+  não traduzido) não derrubam o idioma: ficam em português até a tradução entrar em i18n/<idioma>.tsv.
+- Datas, contagens e rótulos previsíveis do Monitor são traduzidos por regra (função regra), sem arquivo.
+- A faixa de idiomas e os links hreflang de todas as páginas (inclusive as em português) são reescritos aqui.
 """
 import glob, hashlib, html, json, os, re, sys
 from html.parser import HTMLParser
@@ -224,6 +226,63 @@ def marcas_de(txt):
     return sorted(MARCA.findall(txt))
 
 
+MESES_PT = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
+MESES = {
+ 'en': ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'],
+ 'es': ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
+ 'fr': ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'],
+ 'ru': ['января', 'февраля', 'марта', 'апреля', 'мая', 'июня', 'июля', 'августа', 'сентября', 'октября', 'ноября', 'декабря'],
+}
+DATA = r'(\d{1,2})º? de (%s) de (\d{4})' % '|'.join(MESES_PT)
+MAX_PENDENTES_MONITOR = 60   # acima disso o idioma volta ao link de tradução automática
+
+
+def data_em(c, dia, mes, ano):
+    d, m = int(dia), MESES[c][MESES_PT.index(mes)]
+    if c == 'en':
+        return '%d %s %s' % (d, m, ano)
+    if c == 'es':
+        return '%s de %s de %s' % ('1.º' if d == 1 else d, m, ano)
+    if c == 'fr':
+        return '%s %s %s' % ('1er' if d == 1 else d, m, ano)
+    return '%d %s %s г.' % (d, m, ano)
+
+
+def contagem(c, n):
+    n = int(n)
+    if c == 'en':
+        return '1 entry' if n == 1 else '%d entries' % n
+    if c == 'es':
+        return '1 registro' if n == 1 else '%d registros' % n
+    if c == 'fr':
+        return '1 entrée' if n == 1 else '%d entrées' % n
+    return '1 запись' if n == 1 else 'записей: %d' % n
+
+
+def regra(fonte, c):
+    """Tradução por regra de textos previsíveis do Monitor (datas, contagens). None se não houver regra."""
+    m = re.match('^%s$' % DATA, fonte)
+    if m:
+        return data_em(c, *m.groups())
+    m = re.match(r'^Atualizado em %s · (\d+) registros?$' % DATA, fonte)
+    if m:
+        d = data_em(c, *m.groups()[:3])
+        return {'en': 'Updated on %s · %s', 'es': 'Actualizado el %s · %s', 'fr': 'Mis à jour le %s · %s', 'ru': 'Обновлено %s · %s'}[c] % (d, contagem(c, m.group(4)))
+    m = re.match(r'^(\d+) registros?$', fonte)
+    if m:
+        return contagem(c, m.group(1))
+    m = re.match(r'^<1>Monitor tributário</1> · Informe de %s$' % DATA, fonte)
+    if m:
+        d = data_em(c, *m.groups())
+        return {'en': '<1>Tax Monitor</1> · Report of %s', 'es': '<1>Monitor tributario</1> · Informe del %s', 'fr': '<1>Veille fiscale</1> · Note du %s', 'ru': '<1>Налоговый монитор</1> · Обзор от %s'}[c] % d
+    m = re.match(r'^até (\d\d)/(\d\d)/(\d{4})$', fonte)
+    if m:
+        return {'en': 'until %s/%s/%s', 'es': 'hasta el %s/%s/%s', 'fr': 'jusqu’au %s/%s/%s', 'ru': 'до %s.%s.%s'}[c] % m.groups()
+    if re.match(r'^\d\d/\d\d/\d{4} · [A-Z]{2,6}$', fonte):
+        return fonte
+    return None
+
+
 def paginas():
     ps = ['index.html', 'temas.html', 'monitor.html'] + sorted('monitor/' + os.path.basename(p) for p in glob.glob(os.path.join(RAIZ, 'monitor', '*.html')))
     return [p for p in ps if os.path.exists(os.path.join(RAIZ, p))]
@@ -264,6 +323,21 @@ def por_faixa(txt, nova):
     txt, k = re.subn(r'<!-- idiomas:inicio -->.*?<!-- idiomas:fim -->', lambda m: nova, txt, count=1, flags=re.S)
     assert k == 1, 'página sem a faixa de idiomas'
     return txt
+
+
+def alternativas(rel, prontos):
+    """Links hreflang da página `rel` (iguais em todas as versões dela)."""
+    alvo = '' if rel == 'index.html' else rel
+    l = ['<!-- hreflang:inicio -->', '<link rel="alternate" hreflang="pt-BR" href="%s%s">' % (ORIGEM, alvo)]
+    l += ['<link rel="alternate" hreflang="%s" href="%s%s/%s">' % (c, ORIGEM, c, alvo) for c, *_ in IDIOMAS if c in prontos]
+    return '\n'.join(l + ['<link rel="alternate" hreflang="x-default" href="%s%s">' % (ORIGEM, alvo), '<!-- hreflang:fim -->'])
+
+
+def por_hreflang(txt, bloco):
+    if '<!-- hreflang:inicio -->' in txt:
+        return re.sub(r'<!-- hreflang:inicio -->.*?<!-- hreflang:fim -->', lambda m: bloco, txt, count=1, flags=re.S)
+    novo, k = re.subn(r'(<link rel="canonical"[^>]*>)', lambda m: m.group(1) + '\n' + bloco, txt, count=1)
+    return novo if k else txt.replace('</head>', bloco + '\n</head>', 1)
 
 
 def main():
@@ -309,15 +383,23 @@ def main():
                 ok[k] = v
             elif k in catalogo:
                 print('  [%s] marcas diferentes em %s: %s' % (c, k, v[:60]))
+        for k, fonte in catalogo.items():   # datas e contagens: por regra, quando o arquivo não traz
+            if k not in ok:
+                r = regra(fonte, c)
+                if r:
+                    ok[k] = r
         trad[c] = ok
         faltas[c] = [k for k in catalogo if k not in ok]
-        if not faltas[c]:
+        fora = [k for k in faltas[c] if not onde[k].startswith('monitor')]
+        if not fora and len(faltas[c]) <= MAX_PENDENTES_MONITOR:
             prontos.append(c)
         print('  %s: %d de %d unidades traduzidas%s' % (c, len(ok), len(catalogo), '' if not faltas[c] else ' — faltam: ' + ' '.join(faltas[c][:12]) + (' …' if len(faltas[c]) > 12 else '')))
+        if faltas[c] and c in prontos:
+            print('     (só unidades do Monitor: ficam em português até serem traduzidas em i18n/%s.tsv)' % c)
 
     # 3) faixa de idiomas nas páginas em português
     for p in ps:
-        novo = por_faixa(fontes[p], faixa(p, 'pt', prontos))
+        novo = por_hreflang(por_faixa(fontes[p], faixa(p, 'pt', prontos)), alternativas(p, prontos))
         if novo != fontes[p]:
             open(os.path.join(RAIZ, p), 'w', encoding='utf-8').write(novo)
 
@@ -339,7 +421,7 @@ def main():
             out = out.replace('href="%s%s"' % (ORIGEM, alvo), 'href="%s%s/%s"' % (ORIGEM, c, alvo), 1)                      # canonical
             out = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + ORIGEM + c + '/' + alvo, out, count=1)
             out = re.sub(r'(<meta property="og:locale" content=")[^"]*', lambda m: m.group(1) + locale, out, count=1)
-            out = por_faixa(out, faixa(p, c, prontos))
+            out = por_hreflang(por_faixa(out, faixa(p, c, prontos)), alternativas(p, prontos))
             aviso = '<p class="aviso-traducao">%s <a href="%s%s">%s</a></p>' % (html.escape(nota, quote=False), '../' * prof, alvo or './', elo)
             out, k = re.subn(r'(<main id="conteudo">)', lambda m: m.group(1) + '\n' + aviso, out, count=1)
             assert k == 1, p

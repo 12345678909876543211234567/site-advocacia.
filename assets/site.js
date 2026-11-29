@@ -121,7 +121,6 @@ function tr(s, v) { var t = (window.FP_T && window.FP_T[s]) || s; if (v) for (va
           (!f.impacto.value || d.impacto === f.impacto.value) &&
           (!f.tema.value || tem(d.temas, f.tema.value)) &&
           (!f.precedente.value || tem(d.precedentes, f.precedente.value)) &&
-          (!f.favoravel.checked || d.favoravel === '1') &&
           (!q || norm(r.textContent).indexOf(q) > -1);
         r.hidden = !ok;
         if (ok) n++;
@@ -134,11 +133,21 @@ function tr(s, v) { var t = (window.FP_T && window.FP_T[s]) || s; if (v) for (va
     form.addEventListener('change', aplicar);
     form.addEventListener('reset', function () { setTimeout(aplicar, 0); });
     form.addEventListener('submit', function (e) { e.preventDefault(); });
+    // quadro de filtros: recolhido; "Pesquisar histórico" abre e fecha
+    var botaoF = doc.getElementById('filtros-botao'), caixaF = doc.getElementById('filtros-caixa');
+    var abrirF = function (abre) {
+      if (!botaoF || !caixaF) return;
+      caixaF.classList.toggle('aberto', abre);
+      botaoF.setAttribute('aria-expanded', abre ? 'true' : 'false');
+    };
+    if (botaoF) botaoF.addEventListener('click', function () { abrirF(botaoF.getAttribute('aria-expanded') !== 'true'); });
     try {
+      var usou = false;
       new URLSearchParams(location.search).forEach(function (v, k) {
         var c = form.elements[k];
-        if (c && c.type !== 'checkbox') c.value = v;
+        if (c && c.type !== 'checkbox' && v) { c.value = v; if (c.value) usou = true; }
       });
+      if (usou) abrirF(true);   // link com filtro já aplicado: mostra o quadro aberto
     } catch (e) {}
     aplicar();
 

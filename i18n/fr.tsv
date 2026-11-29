@@ -4,9 +4,9 @@
 04e0410 Téléphone
 99a429c Message (sans documents confidentiels lors de ce premier contact)
 f8249c1 Bonjour. Je vous écris au sujet de {tema}.
-690d83d {a} démarches sur {b} terminées
+690d83d démarches terminées : {a} sur {b}
 42afadc {n} en cours
-3cfd4b4 {a} documents sur {b}
+3cfd4b4 documents : {a} sur {b}
 27c71f1 prochaine échéance interne : {d}
 4bb3970 {n} jours restants
 9dcf598 1 jour restant
@@ -14,7 +14,7 @@ f8249c1 Bonjour. Je vous écris au sujet de {tema}.
 24aff2d délai expiré
 b7ff7f0 1 entrée
 af48fb2 {n} entrées
-266e516 {a} entrées sur {b}
+266e516 {a} sur {b} entrées
 1060bd8 Fernando Pinto Advogados | Conseil juridique stratégique aux entreprises, B2B et B2G
 4aa8836 Conseil juridique stratégique aux entreprises, B2B et B2G : fiscal, sociétés, contrats, civil, consommation, marchés publics, concessions et PPP. Une activité sans limites territoriales, au Brésil et à l’étranger.
 a7fecf2 Conseil juridique stratégique aux entreprises, B2B et B2G : fiscal, sociétés, contrats, marchés publics et concessions, au Brésil et à l’étranger.
@@ -884,3 +884,4 @@ c9e084a Justificatifs de paiement (DARF, GPS et bordereaux)
 4e4871e Déclarations de la période (DCTF ou DCTFWeb, EFD)
 ae2e650 Tableau de calcul de l’indu, avec actualisation
 14f5f1c Actes constitutifs et procuration
+49b58de Rechercher dans l’historique

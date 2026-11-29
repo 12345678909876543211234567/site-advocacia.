@@ -385,3 +385,18 @@ button.elo{font:inherit;font-weight:500;color:inherit;background:none;border:0;p
 .idiomas .sigla{display:none}
 @media (max-width:520px){ .idiomas .nome{display:none} .idiomas .sigla{display:inline;letter-spacing:.05em} .idiomas{gap:clamp(12px,4.2vw,20px)} }
 
+
+/* Monitor: quadro de filtros recolhido; "Pesquisar histórico" abre e fecha (desce) */
+.filtros-botao{display:flex;justify-content:space-between;align-items:center;gap:20px;width:100%;font:inherit;font-size:17px;font-weight:500;line-height:1.2;color:var(--tinta);background:none;border:0;border-top:2px solid var(--tinta);border-bottom:1px solid var(--fio);border-radius:0;padding:17px 0 16px;cursor:pointer;text-align:left}
+.filtros-botao::after{content:"+";font-weight:400;font-size:24px;line-height:.8;flex:none}
+.filtros-botao[aria-expanded="true"]::after{content:"\2212"}
+@media (hover:hover){.filtros-botao:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}}
+.filtros-caixa{display:grid;grid-template-rows:0fr;transition:grid-template-rows .36s ease}
+.filtros-caixa.aberto{grid-template-rows:1fr}
+.filtros-dentro{min-height:0;overflow:hidden;visibility:hidden;transition:visibility 0s .36s;padding-inline:6px;margin-inline:-6px}
+.filtros-caixa.aberto .filtros-dentro{visibility:visible;transition-delay:0s}
+.filtros-caixa .filtros{border-top:0;padding:22px 0 8px}
+@media (prefers-reduced-motion:reduce){.filtros-caixa,.filtros-dentro{transition:none}}
+@media print{.filtros-botao,.filtros-caixa{display:none!important}}
+/* menu no celular: links de primeiro nível do mesmo tamanho de "Atuação" */
+@media (max-width:1139px){ .nav>a:not(.botao){font-size:20px} }

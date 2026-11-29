@@ -226,6 +226,9 @@ corpo_monitor = '''
     <div class="contido">
       <h2>Histórico</h2>
       <div>
+        <button type="button" class="filtros-botao" id="filtros-botao" aria-expanded="false" aria-controls="filtros-caixa">Pesquisar histórico</button>
+        <div class="filtros-caixa" id="filtros-caixa">
+          <div class="filtros-dentro">
         <form class="filtros" id="filtros" aria-label="Filtrar os registros">
           <label>Órgão <select name="orgao"><option value="">Todos</option>{o_orgao}</select></label>
           <label>Tema <select name="tema"><option value="">Todos</option>{o_tema}</select></label>
@@ -233,9 +236,10 @@ corpo_monitor = '''
           <label>Precedente ou ato <select name="precedente"><option value="">Todos</option>{o_prec}</select></label>
           <label>Impacto <select name="impacto"><option value="">Todos</option><option>Alto</option><option>Médio</option></select></label>
           <label class="busca">Buscar <input type="search" name="q" placeholder="palavra, tema ou número do ato"></label>
-          <label class="caixa"><input type="checkbox" name="favoravel"> Só favoráveis ao contribuinte</label>
           <button type="reset" class="elo">Limpar filtros</button>
         </form>
+          </div>
+        </div>
         <p class="contagem" id="contagem" aria-live="polite">{n} registro{s}</p>
         <div class="registros">
 {cartoes}
@@ -263,7 +267,9 @@ corpo_monitor = '''
 gravar('monitor.html', pagina(
     'Monitor tributário',
     'Precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, STJ, CARF, Receita Federal e PGFN, com fonte oficial e aplicação prática.',
-    'monitor.html', corpo_monitor, cab_monitor))
+    'monitor.html', corpo_monitor, cab_monitor,
+    # sem JavaScript, o quadro de filtros fica aberto e o botão some
+    extra_head='<noscript><style>.filtros-caixa{grid-template-rows:1fr}.filtros-dentro{visibility:visible}.filtros-botao{display:none}</style></noscript>\n'))
 
 
 # ---------- informes (um por registro)
