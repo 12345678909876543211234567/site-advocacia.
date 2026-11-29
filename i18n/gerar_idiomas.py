@@ -1,0 +1,371 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""Gera as versões do site em outros idiomas (/en, /ru, /es, /fr) a partir das páginas em português.
+
+Uso, na raiz do site (só a biblioteca padrão do Python):
+  python3 i18n/gerar_idiomas.py           gera tudo e lista o que falta traduzir
+  python3 i18n/gerar_idiomas.py --fonte   só atualiza i18n/fonte.tsv
+
+Como funciona:
+- Cada página em português é lida e dividida em unidades de texto (um parágrafo, um título, um botão).
+  Marcas internas viram <1>...</1>, <2/> etc. e precisam aparecer iguais na tradução.
+- i18n/fonte.tsv lista as unidades (código e texto em português). i18n/<idioma>.tsv traz "código<TAB>tradução".
+- Unidade sem tradução fica em português na página do idioma e é listada ao final.
+- Um idioma só ganha link próprio na faixa do topo quando não falta nenhuma unidade; até lá o link abre
+  a tradução automática do Google, com aviso.
+- A faixa de idiomas de todas as páginas (inclusive as em português) é reescrita aqui.
+"""
+import glob, hashlib, html, json, os, re, sys
+from html.parser import HTMLParser
+from urllib.parse import quote, unquote
+
+RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ORIGEM = 'https://fernandopintoadv.com.br/'
+# código, nome no próprio idioma, og:locale, rótulo da faixa, nota de tradução, texto do link para o original
+IDIOMAS = [
+ ('en', 'English', 'en_GB', 'Languages',
+  'Translation produced by artificial intelligence. It may contain errors of interpretation; the Portuguese text is the reference version.',
+  'Portuguese version'),
+ ('ru', 'Русский', 'ru_RU', 'Языки',
+  'Перевод выполнен искусственным интеллектом. Возможны ошибки толкования; исходной версией является текст на португальском языке.',
+  'Версия на португальском'),
+ ('es', 'Español', 'es_ES', 'Idiomas',
+  'Traducción realizada por inteligencia artificial. Puede contener errores de interpretación; el texto en portugués es la versión de referencia.',
+  'Versión en portugués'),
+ ('fr', 'Français', 'fr_FR', 'Langues',
+  'Traduction réalisée par intelligence artificielle. Elle peut contenir des erreurs d’interprétation ; le texte en portugais est la version de référence.',
+  'Version en portugais'),
+]
+B = '<svg viewBox="0 0 18 12" aria-hidden="true">%s</svg>'
+BANDEIRAS = {
+ 'pt': B % '<rect width="18" height="12" fill="#009b3a"/><path d="M9 1.3 16.2 6 9 10.7 1.8 6z" fill="#fedf00"/><circle cx="9" cy="6" r="2.5" fill="#002776"/>',
+ 'en': B % '<rect width="18" height="12" fill="#012169"/><path d="M0 0 18 12M18 0 0 12" stroke="#fff" stroke-width="2.4"/><path d="M0 0 18 12M18 0 0 12" stroke="#c8102e" stroke-width="1"/><path d="M9 0v12M0 6h18" stroke="#fff" stroke-width="4"/><path d="M9 0v12M0 6h18" stroke="#c8102e" stroke-width="2.2"/>',
+ 'ru': B % '<rect width="18" height="12" fill="#fff"/><rect y="4" width="18" height="4" fill="#0039a6"/><rect y="8" width="18" height="4" fill="#d52b1e"/>',
+ 'es': B % '<rect width="18" height="12" fill="#aa151b"/><rect y="3" width="18" height="6" fill="#f1bf00"/>',
+ 'fr': B % '<rect width="6" height="12" fill="#0055a4"/><rect x="6" width="6" height="12" fill="#fff"/><rect x="12" width="6" height="12" fill="#ef4135"/>',
+}
+NOME = '<span class="nome">%s</span><span class="sigla">%s</span>'   # nome por extenso; sigla nas telas estreitas
+# textos usados pelo JavaScript (assets/site-N.js, função tr)
+JS_TEXTOS = ['Menu', 'Fechar', 'Nome', 'Empresa', 'Telefone', 'Mensagem (sem documentos sigilosos neste primeiro contato)',
+             'Olá. Escrevo a respeito do {tema}.', 'Tema', 'Atuação',
+             '{a} de {b} providências concluídas', '{n} em andamento', '{a} de {b} documentos', 'próximo prazo interno: {d}',
+             'faltam {n} dias', 'falta 1 dia', 'vence hoje', 'prazo encerrado', '1 registro', '{n} registros', '{a} de {b} registros']
+
+VAZIOS = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
+EM_LINHA = {'a', 'b', 'i', 'em', 'strong', 'small', 'span', 'br', 'abbr', 'sup', 'sub', 'u', 'mark', 'time', 'wbr'}
+PULAR = {'script', 'style', 'svg', 'template'}
+ATRIBUTOS = ('aria-label', 'alt', 'title', 'placeholder')
+LETRA = re.compile(r'[A-Za-zÀ-ÿА-яЁё]')
+MARCA = re.compile(r'(</?\d+/?>)')
+NB = re.compile(r'(nº|n°|n\.º|No\.|Nos\.|№|\barts?\.|\bArts?\.|§§?|\bст\.|\bстт\.|\bitens|\bitems) ')
+
+
+class Arvore(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=False)
+        self.raiz = {'t': 'el', 'tag': '#raiz', 'f': [], 'attrs': []}
+        self.pilha = [self.raiz]
+
+    def _add(self, n):
+        self.pilha[-1]['f'].append(n)
+
+    def handle_decl(self, d): self._add({'t': 'cru', 'v': '<!%s>' % d})
+    def handle_comment(self, d): self._add({'t': 'cru', 'v': '<!--%s-->' % d})
+    def handle_pi(self, d): self._add({'t': 'cru', 'v': '<?%s>' % d})
+    def handle_data(self, d): self._add({'t': 'txt', 'v': d})
+    def handle_entityref(self, n): self._add({'t': 'txt', 'v': '&%s;' % n})
+    def handle_charref(self, n): self._add({'t': 'txt', 'v': '&#%s;' % n})
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'option' and self.pilha[-1]['tag'] == 'option':
+            self.pilha.pop()
+        n = {'t': 'el', 'tag': tag, 'ini': self.get_starttag_text(), 'attrs': list(attrs), 'f': [], 'vazio': tag in VAZIOS}
+        self._add(n)
+        if tag not in VAZIOS:
+            self.pilha.append(n)
+
+    def handle_startendtag(self, tag, attrs):
+        self._add({'t': 'el', 'tag': tag, 'ini': self.get_starttag_text(), 'attrs': list(attrs), 'f': [], 'vazio': True})
+
+    def handle_endtag(self, tag):
+        for i in range(len(self.pilha) - 1, 0, -1):
+            if self.pilha[i]['tag'] == tag:
+                for n in self.pilha[i:]:
+                    n['fim'] = True
+                del self.pilha[i:]
+                return
+
+
+def ler(html_txt):
+    a = Arvore(); a.feed(html_txt); a.close()
+    return a.raiz
+
+
+def escrever(n):
+    if n['t'] != 'el':
+        return n['v']
+    dentro = ''.join(escrever(f) for f in n['f'])
+    if n['tag'] == '#raiz':
+        return dentro
+    if n.get('vazio'):
+        return n['ini']
+    return n['ini'] + dentro + ('</%s>' % n['tag'] if n.get('fim') else '')
+
+
+def attr(n, nome):
+    for k, v in n['attrs']:
+        if k == nome:
+            return v
+    return None
+
+
+def refaz_ini(n):
+    partes = ['<' + n['tag']]
+    for k, v in n['attrs']:
+        partes.append(' %s' % k if v is None else ' %s="%s"' % (k, html.escape(v, quote=True)))
+    n['ini'] = ''.join(partes) + '>'
+
+
+def cod(txt):
+    return hashlib.sha1(txt.encode('utf-8')).hexdigest()[:7]
+
+
+def limpa(txt):
+    txt = txt.replace('&nbsp;', ' ').replace('\xa0', ' ')
+    return re.sub(r'\s+', ' ', html.unescape(txt)).strip()
+
+
+def tem_texto(n):
+    if n['t'] == 'txt':
+        return bool(LETRA.search(html.unescape(n['v'])))
+    if n['t'] != 'el' or n['tag'] in PULAR:
+        return False
+    return any(tem_texto(f) for f in n['f'])
+
+
+def serie(nos, marcas):
+    """Texto de uma sequência em linha, com marcas numeradas no lugar das etiquetas."""
+    out = []
+    for n in nos:
+        if n['t'] == 'txt':
+            out.append(n['v'])
+        elif n['t'] == 'el':
+            marcas.append(n); k = len(marcas)
+            if n.get('vazio') or n['tag'] in PULAR:
+                out.append('<%d/>' % k)
+            else:
+                out.append('<%d>%s</%d>' % (k, serie(n['f'], marcas), k))
+    return ''.join(out)
+
+
+def unidades(n, achar):
+    """Percorre a árvore; achar(tipo, fonte, dados) recebe cada unidade e devolve a tradução ou None."""
+    if n['t'] != 'el' or n['tag'] in PULAR or attr(n, 'translate') == 'no':
+        return
+    if n['tag'] != '#raiz':
+        mudou = False
+        if n['tag'] == 'meta' and (attr(n, 'name') == 'description' or attr(n, 'property') in ('og:title', 'og:description')):
+            nomes = ('content',)
+        else:
+            nomes = ATRIBUTOS
+        for i, (k, v) in enumerate(n['attrs']):
+            if k in nomes and v and LETRA.search(v):
+                t = achar('atributo', limpa(v), None)
+                if t is not None:
+                    n['attrs'][i] = (k, t); mudou = True
+        if n['tag'] == 'option' and attr(n, 'value') is None:
+            n['attrs'].append(('value', limpa(''.join(f['v'] for f in n['f'] if f['t'] == 'txt')))); mudou = True
+        if mudou:
+            refaz_ini(n)
+    # divide os filhos em sequências em linha, separadas por elementos de bloco e comentários
+    filhos, seqs, atual = n['f'], [], []
+    for f in filhos:
+        em_linha = f['t'] == 'txt' or (f['t'] == 'el' and f['tag'] in EM_LINHA and attr(f, 'translate') != 'no')
+        if em_linha:
+            atual.append(f)
+        else:
+            if atual: seqs.append(atual); atual = []
+            seqs.append(f)
+    if atual: seqs.append(atual)
+    novos = []
+    for s in seqs:
+        if isinstance(s, dict):
+            unidades(s, achar); novos.append(s); continue
+        texto_direto = any(f['t'] == 'txt' and LETRA.search(html.unescape(f['v'])) for f in s)
+        if not texto_direto:
+            for f in s:
+                unidades(f, achar)
+            novos.extend(s); continue
+        marcas = []
+        bruto = serie(s, marcas)
+        fonte = limpa(bruto)
+        t = achar('texto', fonte, marcas)
+        if t is None:
+            novos.extend(s); continue
+        ini = re.match(r'\s*', bruto).group(0); fim = re.search(r'\s*$', bruto).group(0)
+        partes = []
+        for p in MARCA.split(t):
+            m = re.fullmatch(r'<(/?)(\d+)(/?)>', p)
+            if not m:
+                partes.append(NB.sub(lambda x: x.group(1) + '&nbsp;', html.escape(p, quote=False)))
+                continue
+            no = marcas[int(m.group(2)) - 1]
+            if m.group(1):
+                partes.append('</%s>' % no['tag'])
+            elif m.group(3):
+                partes.append(escrever(no))
+            else:
+                partes.append(no['ini'])
+        novos.append({'t': 'cru', 'v': ini + ''.join(partes) + fim})
+    n['f'] = novos
+
+
+def marcas_de(txt):
+    return sorted(MARCA.findall(txt))
+
+
+def paginas():
+    ps = ['index.html', 'temas.html', 'monitor.html'] + sorted('monitor/' + os.path.basename(p) for p in glob.glob(os.path.join(RAIZ, 'monitor', '*.html')))
+    return [p for p in ps if os.path.exists(os.path.join(RAIZ, p))]
+
+
+def carregar(lang):
+    p = os.path.join(RAIZ, 'i18n', lang + '.tsv')
+    d = {}
+    if os.path.exists(p):
+        for linha in open(p, encoding='utf-8'):
+            linha = linha.rstrip('\n')
+            m = re.match(r'^([0-9a-f]{7})\s+(\S.*)$', linha)
+            if m:   # "código tradução" (separados por tabulação ou espaço); o resto é comentário
+                d[m.group(1)] = m.group(2).strip()
+    return d
+
+
+def faixa(rel, lang, prontos):
+    """Faixa de idiomas da página `rel` (caminho em português), na versão `lang` ('pt' ou idioma)."""
+    prof = rel.count('/') + (0 if lang == 'pt' else 1)
+    base = '../' * prof
+    alvo = '' if rel == 'index.html' else rel
+    rotulo = 'Idiomas' if lang == 'pt' else [i[3] for i in IDIOMAS if i[0] == lang][0]
+    l = ['<!-- idiomas:inicio -->', '  <div class="idiomas-faixa">',
+         '    <nav class="idiomas" aria-label="%s" translate="no">' % rotulo,
+         '      <a class="idioma-pt" href="%s" lang="pt-BR" hreflang="pt-BR" title="Português"%s>%s</a>' % (
+             (base + alvo) or './', ' aria-current="true"' if lang == 'pt' else '', BANDEIRAS['pt'] + NOME % ('Português', 'PT'))]
+    for c, nome in [(i[0], i[1]) for i in IDIOMAS]:
+        if c in prontos:
+            l.append('      <a href="%s%s/%s" lang="%s" hreflang="%s" title="%s"%s>%s%s</a>' % (base, c, alvo, c, c, nome, ' aria-current="true"' if lang == c else '', BANDEIRAS[c], NOME % (nome, c.upper())))
+        else:
+            u = quote(ORIGEM + alvo, safe='')
+            l.append('      <a href="https://translate.google.com/translate?sl=pt&amp;tl=%s&amp;u=%s" data-idioma="%s" data-auto lang="%s" hreflang="%s" title="%s" rel="nofollow">%s%s</a>' % (c, u, c, c, c, nome, BANDEIRAS[c], NOME % (nome, c.upper())))
+    return '\n'.join(l + ['    </nav>', '  </div>', '  <!-- idiomas:fim -->'])
+
+
+def por_faixa(txt, nova):
+    txt, k = re.subn(r'<!-- idiomas:inicio -->.*?<!-- idiomas:fim -->', lambda m: nova, txt, count=1, flags=re.S)
+    assert k == 1, 'página sem a faixa de idiomas'
+    return txt
+
+
+def main():
+    ps = paginas()
+    fontes = {p: open(os.path.join(RAIZ, p), encoding='utf-8').read() for p in ps}
+    # 1) catálogo das unidades em português
+    catalogo, onde = {}, {}
+
+    def coleta(pag):
+        def achar(tipo, fonte, marcas):
+            if not fonte or not LETRA.search(fonte):
+                return None
+            k = cod(fonte)
+            if k not in catalogo:
+                catalogo[k] = fonte; onde[k] = pag
+            return None
+        return achar
+    for p in ps:
+        unidades(ler(fontes[p]), coleta(p))
+    for s in JS_TEXTOS:
+        catalogo.setdefault(cod(s), s); onde.setdefault(cod(s), 'javascript')
+    grupos = {}
+    for k, pag in onde.items():
+        grupos.setdefault('monitor' if pag.startswith('monitor') else pag, []).append(k)
+    with open(os.path.join(RAIZ, 'i18n', 'fonte.tsv'), 'w', encoding='utf-8') as f:
+        f.write('# Unidades de texto do site em português. Gerado por i18n/gerar_idiomas.py; não editar.\n')
+        for g in ('javascript', 'index.html', 'temas.html', 'monitor'):
+            if g in grupos:
+                f.write('# ---- %s\n' % g)
+                for k in grupos[g]:
+                    f.write('%s\t%s\n' % (k, catalogo[k]))
+    print('unidades em português: %d (%d palavras)' % (len(catalogo), sum(len(v.split()) for v in catalogo.values())))
+    if '--fonte' in sys.argv:
+        return
+
+    # 2) traduções e idiomas completos
+    trad, faltas, prontos = {}, {}, []
+    for c, *_ in IDIOMAS:
+        d = carregar('comum'); d.update(carregar(c))   # comum.tsv: unidades iguais em todos os idiomas (nomes, endereços, datas)
+        ok = {}
+        for k, v in d.items():
+            if k in catalogo and marcas_de(v) == marcas_de(catalogo[k]):
+                ok[k] = v
+            elif k in catalogo:
+                print('  [%s] marcas diferentes em %s: %s' % (c, k, v[:60]))
+        trad[c] = ok
+        faltas[c] = [k for k in catalogo if k not in ok]
+        if not faltas[c]:
+            prontos.append(c)
+        print('  %s: %d de %d unidades traduzidas%s' % (c, len(ok), len(catalogo), '' if not faltas[c] else ' — faltam: ' + ' '.join(faltas[c][:12]) + (' …' if len(faltas[c]) > 12 else '')))
+
+    # 3) faixa de idiomas nas páginas em português
+    for p in ps:
+        novo = por_faixa(fontes[p], faixa(p, 'pt', prontos))
+        if novo != fontes[p]:
+            open(os.path.join(RAIZ, p), 'w', encoding='utf-8').write(novo)
+
+    # 4) páginas de cada idioma completo
+    urls = []
+    for c, nome, locale, rotulo, nota, elo in IDIOMAS:
+        if c not in prontos:
+            continue
+        d = trad[c]
+        js = json.dumps({s: d[cod(s)] for s in JS_TEXTOS}, ensure_ascii=False).replace('</', '<\\/')
+        for p in ps:
+            arv = ler(fontes[p])
+            unidades(arv, lambda tipo, fonte, marcas: d.get(cod(fonte)) if fonte and LETRA.search(fonte) else None)
+            out = escrever(arv)
+            prof = p.count('/') + 1
+            alvo = '' if p == 'index.html' else p
+            out = re.sub(r'<html lang="[^"]*"', '<html lang="%s"' % c, out, count=1)
+            out = re.sub(r'((?:href|src)=")((?:\.\./)*assets/)', r'\1../\2', out)
+            out = out.replace('href="%s%s"' % (ORIGEM, alvo), 'href="%s%s/%s"' % (ORIGEM, c, alvo), 1)                      # canonical
+            out = re.sub(r'(<meta property="og:url" content=")[^"]*', lambda m: m.group(1) + ORIGEM + c + '/' + alvo, out, count=1)
+            out = re.sub(r'(<meta property="og:locale" content=")[^"]*', lambda m: m.group(1) + locale, out, count=1)
+            out = por_faixa(out, faixa(p, c, prontos))
+            aviso = '<p class="aviso-traducao">%s <a href="%s%s">%s</a></p>' % (html.escape(nota, quote=False), '../' * prof, alvo or './', elo)
+            out, k = re.subn(r'(<main id="conteudo">)', lambda m: m.group(1) + '\n' + aviso, out, count=1)
+            assert k == 1, p
+            out, k = re.subn(r'(<script src="[^"]*assets/site-\d+\.js" defer></script>)', lambda m: '<script>window.FP_T=%s;</script>\n%s' % (js, m.group(1)), out, count=1)
+            assert k == 1, p
+
+            def assunto(m):   # assunto do e-mail: mantém "Tema NN:" e "Monitor:", traduz o título
+                s = unquote(m.group(2))
+                x = re.match(r'^(Tema \d+|Monitor): (.+)$', s)
+                t = x and d.get(cod(limpa(x.group(2))))
+                return m.group(1) + quote('%s: %s' % (x.group(1), t), safe='') if t and not MARCA.search(t) else m.group(0)
+            out = re.sub(r'(mailto:[^"?]*\?subject=)([^"&]*)', assunto, out)
+            dest = os.path.join(RAIZ, c, p)
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            open(dest, 'w', encoding='utf-8').write(out)
+            urls.append('%s/%s' % (c, alvo))
+
+    # 5) mapa do site: acrescenta as páginas dos idiomas
+    sm = os.path.join(RAIZ, 'sitemap.xml')
+    if os.path.exists(sm):
+        s = open(sm, encoding='utf-8').read()
+        s = re.sub(r'  <url><loc>%s(?:%s)/[^<]*</loc></url>\n' % (re.escape(ORIGEM), '|'.join(i[0] for i in IDIOMAS)), '', s)
+        s = s.replace('</urlset>', ''.join('  <url><loc>%s%s</loc></url>\n' % (ORIGEM, u) for u in urls) + '</urlset>')
+        open(sm, 'w', encoding='utf-8').write(s)
+    print('idiomas completos: %s; páginas geradas: %d' % (', '.join(prontos) or 'nenhum', len(urls)))
+
+
+if __name__ == '__main__':
+    main()

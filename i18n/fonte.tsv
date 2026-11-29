@@ -1,0 +1,898 @@
+# Unidades de texto do site em português. Gerado por i18n/gerar_idiomas.py; não editar.
+# ---- javascript
+13030dd	Nome
+6eb94b7	Empresa
+04e0410	Telefone
+99a429c	Mensagem (sem documentos sigilosos neste primeiro contato)
+f8249c1	Olá. Escrevo a respeito do {tema}.
+690d83d	{a} de {b} providências concluídas
+42afadc	{n} em andamento
+3cfd4b4	{a} de {b} documentos
+27c71f1	próximo prazo interno: {d}
+4bb3970	faltam {n} dias
+9dcf598	falta 1 dia
+3a29b0a	vence hoje
+24aff2d	prazo encerrado
+b7ff7f0	1 registro
+af48fb2	{n} registros
+266e516	{a} de {b} registros
+# ---- index.html
+1060bd8	Fernando Pinto Advogados | Advocacia empresarial estratégica B2B e B2G
+4aa8836	Advocacia empresarial estratégica B2B e B2G: fiscal, societário, contratos, cível, consumo, licitações, concessões e PPPs. Atuação sem limites territoriais, no Brasil e no exterior.
+f71b4e3	Fernando Pinto Advogados
+a7fecf2	Advocacia empresarial estratégica B2B e B2G: fiscal, societário, contratos, licitações e concessões, no Brasil e no exterior.
+db12a9c	Ir para o conteúdo
+836faa4	Fernando Pinto Advogados, início
+57f5f5e	Menu
+c319875	Seções do site
+7f006da	O escritório
+4f91051	Atuação
+6dd0ac7	B2B <1>Relações entre empresas</1>
+fda0b16	Fiscal: créditos e compensação
+e19d7eb	Fiscal: transação e passivo
+211d24c	Auditoria jurídica
+b42d66b	Regulatório, saúde suplementar e consumo
+68ebf51	Societário, contratos e imobiliário
+13bf523	Estratégia empresarial
+aefbe57	B2G <1>Relações com o poder público</1>
+d1d4745	Licitações, contratos públicos e infraestrutura
+8d6276c	Eleitoral <1>Candidaturas, partidos e período eleitoral</1>
+697e9dd	Candidaturas, campanhas e Justiça Eleitoral
+0fbb1d6	Todas as áreas e serviços
+ec0f106	Monitor
+bc1412d	Setores
+225ec52	Sócio-fundador
+56661c0	Contato
+e4b85da	Advocacia Empresarial Estratégica
+cf1e8c7	Estratégia.
+7c4987c	Risco.
+6d6a705	Resultado.
+d2a4c8a	Fiscal, societário, contratos, cível e consumo para empresas que negociam entre si (B2B). Licitações, concessões e regulação para as que contratam com o poder público (B2G). No Brasil e no exterior.
+b41aca5	Fernando Pinto Advogados atua em duas frentes: nas relações entre empresas (B2B) e nas relações das empresas com o poder público (B2G). Em ambas, o trabalho une conhecimento técnico, visão de negócios e tecnologia, e cada demanda é conduzida de forma personalizada.
+05f734f	Foco no resultado
+582e092	Cada demanda parte de objetivos definidos com o cliente e é conduzida com planejamento, acompanhamento e prestação de contas em todas as etapas.
+c414975	Ética e lealdade
+bcb3302	Atuação ética, leal e responsável, orientada pelos interesses de quem confia o caso ao escritório.
+7a73aea	Apartidarismo, discrição e sigilo
+4f9b05b	Atuação profissional apartidária, com discrição, decoro, guarda e sigilo das informações dos clientes e parceiros.
+3b03114	Tecnologia e inovação
+b4da5ed	Inteligência artificial, jurimetria e gestão de processos integradas à prática jurídica.
+d6eeb11	Relações duradouras
+2ff94d2	Confiança e cooperação com clientes, parceiros e colaboradores, pensadas para o longo prazo.
+cfc6e96	Sem limites territoriais
+14c14c7	O escritório atua onde estiverem os interesses dos clientes, no Brasil e no exterior.
+a297337	Advocacia empresarial estratégica B2B e B2G
+5d41a1a	A atuação se organiza em três frentes. Na B2B, o escritório cuida das relações entre empresas e da gestão jurídica do negócio. Na B2G, assessora empresas em tudo o que envolve o poder público. Na eleitoral, assessora candidatos, partidos e empresas no período eleitoral. Em cada área, os temas mostram situações recorrentes e caminhos possíveis.
+2a4db64	Advocacia empresarial B2B <1>Relações entre empresas</1>
+8ac0cd9	Fiscal
+e080800	Planejamento e gestão fiscal, recuperação de tributos e créditos, transação e regularização fiscal, pareceres e contencioso administrativo e judicial.
+2bc6b1c	Levantamento de contingências, créditos a recuperar e revisão de cálculos, em conjunto com contabilidade e finanças.
+1db3481	Reestruturação de passivos
+4d517e4	Negociação com o Fisco e com credores, transação tributária e apoio a empresas em recuperação judicial.
+529406e	Societário
+a6010c6	Constituição e reorganização de sociedades, holdings, acordos de sócios, governança e sucessão.
+b9e2b49	Contratos
+6849d1c	Elaboração, negociação e revisão de contratos empresariais.
+aff2b9e	Cível
+7b705bb	Responsabilidade civil, obrigações e litígios cíveis de interesse da empresa.
+e93affe	Consumo
+eedb618	Defesa da empresa nas relações de consumo, perante Procon, Ministério Público, agências e Judiciário.
+d599d43	Imobiliário
+92c9e09	Estruturação de investimentos, garantias, locações empresariais e contratos de longa duração.
+b726436	Fusões e aquisições
+441bc9e	Auditoria jurídica, estruturação e documentação de operações de compra, venda e investimento.
+2f25f59	Contencioso estratégico
+3ff6de2	Litígios empresariais complexos nas esferas judicial e administrativa.
+085a30d	Arbitragem e solução de conflitos
+ab76220	Arbitragem, mediação e negociação.
+b923f6f	Recuperação de ativos
+17e0a64	Cobrança e recuperação de créditos, execuções e medidas patrimoniais.
+68f0ae4	Compliance
+d5309d1	Programas de integridade, políticas internas e adequação à legislação anticorrupção.
+61cf071	Trabalhista
+63ae259	Consultoria preventiva e contencioso para empregadores.
+e926ecc	Internacional
+943dec5	Apoio a empresas brasileiras no exterior e a empresas estrangeiras no Brasil.
+c32ee57	Advocacia empresarial B2G <1>Relações com o poder público</1>
+829d1d5	Licitações
+9772e53	Análise de editais, propostas, impugnações e recursos.
+96076eb	Contratos públicos
+e533825	Execução contratual, aditivos e reequilíbrio econômico-financeiro.
+c6b5448	Concessões e PPPs
+753bb1e	Estruturação e acompanhamento de concessões e parcerias público-privadas.
+3a04634	PMIs e modelagens
+bd50a26	Procedimentos de manifestação de interesse e modelagem jurídica de projetos.
+b1b86b1	Regulatório
+af35055	Atuação perante agências e órgãos reguladores.
+ea8942b	Relações governamentais
+608a528	Interlocução institucional com órgãos e entidades públicas.
+378a1c2	Tribunais de Contas
+4047533	Defesas e acompanhamento de processos de controle externo.
+26bb1fa	Administrativo sancionador
+8a391f7	Defesa em processos sancionatórios e de responsabilização.
+ae3b0cb	Contencioso público
+d2042f4	Ações judiciais que envolvem a administração pública.
+7d84843	Assessoria a candidatos, partidos, federações e coligações, e a empresas e entidades alcançadas pelas regras do período eleitoral: registro de candidatura, propaganda, arrecadação e gastos de campanha, prestação de contas e contencioso na Justiça Eleitoral.
+0223ee1	Temas por área
+7380eca	Em cada área de atuação, os temas mostram situações recorrentes na vida das empresas e caminhos jurídicos possíveis para tratá-las. São 64 temas.
+2e9576c	Áreas de atuação e temas
+087b7a8	10 temas
+bda4940	Fiscal: transação tributária e reestruturação do passivo
+486ff8d	13 temas
+3b3dbae	Auditoria jurídica, contábil e financeira
+76ecb87	6 temas
+e849a66	9 temas
+be34813	Societário, contratos, patrimônio e imobiliário
+95e47fc	Estratégia empresarial: operações, ativos e governança
+337d91c	8 temas
+377ce15	serviços
+7d60ee3	Ver todos os temas
+992a0fd	Monitor tributário
+ebed990	Precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, do STJ, do CARF, da Receita Federal e da PGFN, registrados com a fonte oficial e com o que fazer na prática.
+6bf2378	Últimos registros do monitor
+139c58d	STF afasta a repercussão geral e deixa com o STJ a compensação, por mandado de segurança, de tributos pagos antes da impetração
+016021f	13/11/2026 · STF
+88bdd01	STJ, em recurso repetitivo, exclui da base do PIS e da Cofins do varejista os descontos e as bonificações de acordos comerciais com fornecedores
+b1c2141	11/11/2026 · STJ
+5e3ea59	Receita publica roteiro para pedir restituição ou compensar por processo administrativo quando o PER/DCOMP não atende
+148d1b2	05/10/2026 · RFB
+65c5213	Abrir o monitor
+5ce2178	Infraestrutura, energia, saúde, tecnologia, segurança, cidades inteligentes, urbanismo, mobilidade, portos e logística, agronegócio, desporto, imobiliário e serviços.
+c739b91	São os setores em que o escritório concentra sua atuação, tanto em operações privadas quanto em projetos com o poder público.
+ada36ff	Fernando Pinto de Araújo Neto
+bf77325	Advogado, OAB/PE nº 25.231 e OAB/RN nº 992-A
+212f0c0	Atua em advocacia empresarial estratégica B2B e B2G, com ênfase nas áreas fiscal, societária, pública e eleitoral, e tem experiência na representação de empresas do setor de infraestrutura. Foi Conselheiro Federal da Ordem dos Advogados do Brasil no triênio 2019/2022.
+e4112e6	Sem limites territoriais: o escritório atende onde estiverem os interesses dos clientes, no Brasil e no exterior.
+2a64294	WhatsApp: <1>linha principal</1> ou <2>segunda linha</2>. E-mail: <3>fernandopinto@fernandopintoadv.com.br</3>.
+95e625a	Fernando Pinto Advogados Associados<1/>Sociedade de advocacia inscrita na OAB/PE sob o nº 3.792
+52130a5	© <1>2026</1> Fernando Pinto Advogados
+c019360	Conteúdo de caráter informativo, nos termos do Provimento nº 205/2021 do Conselho Federal da OAB. Este site não usa cookies nem ferramentas de rastreamento; o provedor de hospedagem pode registrar dados técnicos de acesso. Dados enviados por e-mail ou WhatsApp são usados apenas para responder ao contato, sob sigilo profissional e conforme a Lei nº 13.709/2018 (LGPD).
+62366d4	Endereços físicos
+e33ed22	Recife<1/>Av. Conselheiro Aguiar, 4599<2/>Boa Viagem, Recife/PE<3/>CEP 51021-020
+fe69334	Natal<1/>Rua Coronel Francisco Borges, 111<2/>Tirol, Natal/RN<3/>CEP 59020-270
+862ee62	Falar pelo WhatsApp
+7515e4a	Enviar e-mail
+f08935e	Se o e-mail não abrir, escreva para <1>fernandopinto@fernandopintoadv.com.br</1>.<2/>Há também uma <3>segunda linha de WhatsApp</3>.
+27029c2	O conteúdo deste site é informativo e não substitui a análise de cada caso.
+4b4aa87	Sua mensagem é recebida sob sigilo profissional. O envio não estabelece, por si só, a contratação do escritório.
+a14221f	Seus dados são usados apenas para responder ao contato, não são compartilhados com terceiros e podem ser excluídos a seu pedido (Lei nº 13.709/2018).
+7b2006f	Fechar
+# ---- temas.html
+7bf5751	Atuação: áreas e temas | Fernando Pinto Advogados
+23bc6c5	Atuação do escritório por frente e por área (B2B, B2G e eleitoral) e os temas de cada área: fiscal, transação tributária, auditoria jurídica, regulatório, societário, contratos e contratações públicas.
+5c8cd3a	Os serviços do escritório, por frente e por área. Em cada área estão os temas: situações recorrentes na vida das empresas e caminhos jurídicos possíveis, com resumo, base legal e perguntas para reflexão. São 64 temas. Os caminhos são apresentados como hipóteses, e não como afirmações de resultado: a análise do contexto, caso a caso, define a melhor estratégia. As referências legais foram conferidas em novembro de 2026.
+79771be	B2B
+a47fe3b	Relações entre empresas
+26d1686	Planejamento e gestão fiscal, recuperação de tributos e créditos, pareceres e contencioso administrativo e judicial.
+f093eb7	Complementações, mudanças de sistema e instruções normativas: créditos que deixaram de ser aproveitados
+76a99db	Durante anos, foi comum que empresas precisassem complementar ou retificar pedidos de restituição, habilitações e declarações de compensação, porque as regras e os sistemas da Receita Federal mudaram seguidas vezes: a IN RFB nº 1.717/2017 deu lugar à IN RFB nº 2.055/2021, já alterada pelas IN RFB nº 2.288/2025 e nº 2.314/2026, e o PER/DCOMP passou por sucessivas versões. As regras atuais restringem a retificação (IN RFB nº 2.055/2021, arts. 110 a 112). Parte dessas mudanças criou exigências que, em tese, não têm apoio em lei, o que permite questionar sua validade (CTN, arts. 97, 99 e 100). Nesse percurso, muitas empresas deixaram de aproveitar créditos que podem configurar direito creditório válido (CTN, arts. 165, 168 e 170; Lei nº 9.430/1996, art. 74). Reconstituir pedidos, retificações e saldos, período a período, indica o que ainda pode ser aproveitado e por qual via; o contexto de cada caso define a estratégia.
+0830529	<1>Base legal:</1> CTN, arts. 97, 99, 100, 165, 168 e 170; Lei nº 9.430/1996, art. 74; IN RFB nº 2.055/2021, arts. 109 a 117 e 160.
+4d8a905	Perguntas para reflexão
+3f7b413	Já precisou complementar ou retificar um pedido de restituição ou uma declaração de compensação porque a regra ou o sistema mudou no meio do caminho?
+ee67ff3	Algum crédito da sua empresa ficou sem uso depois disso?
+88ad008	O que você poderia fazer?
+225101b	Fale conosco
+4ad701a	Prazo de cinco anos para compensar créditos reconhecidos em juízo
+6fad55a	A contagem do prazo para usar um crédito reconhecido em juízo não se resume à data do trânsito em julgado. A primeira declaração de compensação deve ser apresentada em até cinco anos do trânsito em julgado ou da homologação da desistência da execução (Lei nº 9.430/1996, art. 74-A; IN RFB nº 2.055/2021, art. 106), e o prazo fica suspenso entre o pedido de habilitação e a ciência do deferimento (art. 106, parágrafo único). Há fundamentos para discutir se o saldo remanescente pode ser compensado depois desse período, à luz do art. 168 do CTN e do art. 1º do Decreto nº 20.910/1932. Mapear os marcos de cada caso mostra o risco de perda de saldo e a medida cabível para resguardá-lo.
+c5bfaec	<1>Base legal:</1> CTN, art. 168; Decreto nº 20.910/1932, art. 1º; Lei nº 9.430/1996, arts. 74 e 74-A; IN RFB nº 2.055/2021, arts. 102 e 106.
+4320e5f	Sabe em que data vence o prazo para usar o crédito que a sua empresa obteve em juízo?
+7ebb447	O valor que consegue compensar por mês permite esgotar o saldo a tempo?
+7cfb38d	Compensação cruzada: restrições que vão além da lei
+59706c4	A compensação entre contribuições previdenciárias e os demais tributos federais é admitida para quem utiliza o eSocial (Lei nº 11.457/2007, art. 26-A, incluído pela Lei nº 13.670/2018), mas não alcança débitos e créditos de períodos anteriores ao uso desse sistema, nas combinações descritas no § 1º do mesmo artigo. A regulamentação acrescenta vedações próprias (IN RFB nº 2.055/2021, art. 76), e é possível discutir, em certas hipóteses, se alguma delas vai além do que a lei prevê. Conferir o fundamento de cada restrição, período a período, indica o que pode ser compensado de imediato e o que comporta discussão, a depender do contexto da empresa.
+c3e3bf9	<1>Base legal:</1> Lei nº 11.457/2007, art. 26-A; Lei nº 9.430/1996, art. 74; IN RFB nº 2.055/2021, art. 76.
+2b09b96	Sua empresa recolhe contribuições previdenciárias todo mês e, ao mesmo tempo, acumula créditos de outros tributos federais?
+4c8ff0f	Já teve uma compensação desse tipo recusada sem entender o motivo?
+29dff3e	Habilitação de crédito judicial na Receita Federal: o que pode ser revisto
+4f3d077	A habilitação é etapa obrigatória antes da compensação de crédito reconhecido em juízo (IN RFB nº 2.055/2021, art. 102). A norma relaciona o que deve ser conferido: se o contribuinte é parte na ação, se o tributo é administrado pela Receita Federal, se houve trânsito em julgado, se o prazo de cinco anos foi observado e se não há execução judicial do mesmo título (art. 103), com despacho em até 30 dias (art. 102, § 3º). O deferimento não reconhece o crédito nem homologa a compensação (art. 104). É defensável, por isso, que a análise se limite a esses requisitos formais, sem reabrir o mérito da decisão judicial. Conhecer esses limites orienta a instrução do pedido e a avaliação, caso a caso, de exigências que pareçam extrapolá-los.
+c31bb40	<1>Base legal:</1> CTN, art. 170-A; IN RFB nº 2.055/2021, arts. 100 a 108.
+d3a74f6	O pedido de habilitação da sua empresa recebeu exigências que vão além da lista da norma?
+56c73cf	Passou do prazo sem resposta?
+3972b6b	Quando o sistema impede o que a lei permite
+ff720b6	Algumas restrições ao uso de créditos podem não estar em lei nem em ato normativo, mas na programação dos sistemas da administração tributária, que não aceitam a transmissão. A própria regulamentação reconhece a situação: quando o PER/DCOMP não prevê a hipótese ou apresenta falha que impeça gerar o pedido, admite-se o uso de formulário (IN RFB nº 2.055/2021, art. 160, § 1º; para a compensação, art. 64, § 1º, e Anexo IV), cabendo demonstrar a falha (art. 160, § 2º). É possível sustentar que, sendo a compensação matéria de lei (CTN, arts. 97 e 170; Lei nº 9.430/1996, art. 74), um impedimento de sistema não basta para afastá-la. Registrar o impedimento, formalizar o pedido pela via alternativa e demonstrar a ausência de base legal são passos possíveis para discutir o obstáculo, conforme as circunstâncias.
+dc22c8e	<1>Base legal:</1> CTN, arts. 97 e 170; Lei nº 9.430/1996, art. 74; IN RFB nº 2.055/2021, arts. 64, § 1º, 160 e 163.
+f878260	Já se deparou com o sistema da Receita Federal, como o PER/DCOMP, travando ou recusando a transmissão?
+69e7f83	O impedimento vinha do sistema ou do manual, e não da lei?
+8f6db87	Juros sobre capital próprio de exercícios anteriores: dedução e limites
+79e75b5	A empresa que deixou de deliberar juros sobre capital próprio em determinados exercícios pode avaliar a dedução em período posterior. A lei que criou o instituto não traz restrição temporal expressa (Lei nº 9.249/1995, art. 9º); a vedação veio por norma infralegal (IN RFB nº 1.700/2017, art. 75, § 4º). O Superior Tribunal de Justiça, em recurso repetitivo (Tema 1.319), fixou tese que admite a dedução, observados os requisitos legais. Ainda assim, o cabimento varia: a análise exige revisão do patrimônio líquido ano a ano, dos limites do art. 9º, § 1º, e do risco fiscal antes da deliberação.
+ceb285b	<1>Base legal:</1> Lei nº 9.249/1995, art. 9º, caput e § 1º; IN RFB nº 1.700/2017, art. 75, § 4º; CTN, art. 97; STJ, Tema 1.319.
+4f10d07	Sua empresa deixou de deliberar juros sobre capital próprio em algum exercício?
+4208b04	Sabe quanto essa dedução representaria hoje no IRPJ e na CSLL?
+a15fcfd	Reservas de incentivos fiscais e a base dos juros sobre capital próprio
+cee1f59	A composição do patrimônio líquido define a base de cálculo dos juros sobre capital próprio. A lei enumera as contas admitidas: capital social integralizado, reservas de capital, reservas de lucros (exceto a reserva de incentivos fiscais), ações em tesouraria e lucros ou prejuízos acumulados (Lei nº 9.249/1995, art. 9º, § 8º, com a redação da Lei nº 14.789/2023), e desconsidera variações do patrimônio líquido sem efetivo ingresso de ativos em operações entre partes dependentes (§ 8º-A). A forma como incentivos foram contabilizados e capitalizados (Lei nº 6.404/1976, art. 195-A) tornou-se, assim, ponto sensível. Revisar a composição do patrimônio líquido e o histórico das reservas permite avaliar, em cada caso, qual base é sustentável e documentar os critérios adotados.
+2a8b4ad	<1>Base legal:</1> Lei nº 9.249/1995, art. 9º, §§ 8º e 8º-A; Lei nº 6.404/1976, art. 195-A.
+c589a7b	Sua empresa tem reservas de incentivos fiscais no patrimônio líquido?
+519d064	A base usada para calcular os juros sobre capital próprio foi revista depois da mudança da lei?
+22a97f3	Auditoria de créditos tributários reconhecidos em juízo
+320c881	Entre a decisão favorável e o aproveitamento efetivo do crédito há um trabalho de apuração: períodos alcançados, bases de cálculo, atualização pela taxa Selic (Lei nº 9.250/1995, art. 39, § 4º) e documentos de suporte. A compensação só é possível depois do trânsito em julgado (CTN, art. 170-A) e da habilitação (IN RFB nº 2.055/2021, arts. 102 e 103), e a Receita Federal dispõe de cinco anos para homologar ou questionar o que foi declarado (Lei nº 9.430/1996, art. 74, § 5º). Uma metodologia rastreável, que ligue cada valor à sua origem contábil e fiscal, reduz o risco de questionamento e dá previsibilidade ao uso do crédito.
+fb9599b	<1>Base legal:</1> CTN, art. 170-A; Lei nº 9.250/1995, art. 39, § 4º; Lei nº 9.430/1996, art. 74, § 5º; IN RFB nº 2.055/2021, arts. 102, 103 e 107.
+94ab3f8	Se a Receita Federal pedisse hoje a memória de cálculo do crédito, a sua empresa conseguiria ligar cada valor a um documento?
+7529350	Quem conferiu a conta, além de quem a elaborou?
+df5316e	O crédito tributário recuperável como ativo da empresa
+e1102ed	Um crédito tributário reconhecido tem valor econômico, mas só se converte em caixa quando reúne três condições: registro contábil adequado, disponibilidade jurídica e possibilidade real de uso. A norma contábil trata o tema como ativo contingente, cujo reconhecimento depende do grau de certeza da realização (CPC 25, itens 31 a 35). Há, ainda, o limite mensal para a compensação de créditos judiciais de maior valor (Lei nº 9.430/1996, art. 74-A; IN RFB nº 2.055/2021, art. 101-A), que afeta o ritmo de realização. Avaliar cada condição orienta o momento do reconhecimento no balanço e o planejamento da compensação ou da restituição.
+90c25f5	<1>Base legal:</1> Lei nº 6.404/1976, arts. 176 e 177; CPC 25, itens 31 a 35; Lei nº 9.430/1996, arts. 74 e 74-A; IN RFB nº 2.055/2021, art. 101-A.
+5315231	O crédito tributário da sua empresa está no balanço?
+2fe87a8	Em quanto tempo ele se converte em caixa, considerado o limite mensal de compensação?
+b10b4fe	Revisão de decisões fiscais favoráveis ao contribuinte: até onde a administração pode ir
+e44ee1f	Decisões administrativas que reconhecem um direito do contribuinte podem ser revistas, mas, em tese, dentro de limites. A administração deve anular os atos ilegais (Lei nº 9.784/1999, art. 53), porém o direito de anular atos favoráveis decai em cinco anos, salvo má-fé (art. 54), e a decisão precisa ser motivada (art. 50). A mudança de critério jurídico só alcança fatos posteriores (CTN, art. 146), a nova interpretação não retroage (Lei nº 9.784/1999, art. 2º, parágrafo único, XIII) e a revisão deve considerar as orientações gerais da época (LINDB, art. 24). Verificar como esses limites se aplicam a cada situação orienta a defesa da estabilidade do ato e a resposta a eventual tentativa de revisão.
+7c8e9fe	<1>Base legal:</1> Lei nº 9.784/1999, arts. 2º, 50, 53 e 54; CTN, arts. 146 e 149; LINDB, art. 24.
+3a3b59b	Sua empresa já recebeu uma decisão favorável que, tempos depois, a administração quis rever?
+0eae359	Sabe há quanto tempo essa decisão foi proferida?
+3d8ceed	Transação e regularização fiscal, negociação com o Fisco e com credores e apoio a empresas em recuperação judicial.
+33c8a7c	Capacidade de pagamento na transação tributária: quando a classificação não reflete a empresa
+12b4a14	A capacidade de pagamento atribuída pela Fazenda define descontos e prazos na transação (Lei nº 13.988/2020, art. 11). Ela é estimada a partir de informações cadastrais, patrimoniais e econômico-fiscais (Portaria PGFN nº 6.757/2022, arts. 20 e 21) e resulta na classificação dos créditos de A a D, conforme a perspectiva de recuperação (art. 24). Essa estimativa pode se afastar da situação financeira real. Quando isso ocorre, a própria norma prevê pedido de revisão, instruído com laudo técnico e demonstrações contábeis (arts. 29 a 34-A); a viabilidade depende dos números de cada empresa.
+b843b1b	<1>Base legal:</1> Lei nº 13.988/2020, arts. 11 e 14; Portaria PGFN nº 6.757/2022, arts. 19 a 25 e 29 a 34-A.
+7e1cc14	Sabe qual é a capacidade de pagamento que a Fazenda atribui à sua empresa?
+9b6499c	Esse número corresponde ao que o caixa de fato comporta?
+6b4a6c6	Auditoria do fluxo de caixa para revisão da capacidade de pagamento
+88dce48	O pedido de revisão da capacidade de pagamento depende de prova e tem prazo próprio. A norma relaciona os documentos: laudo técnico, balanço, demonstrações e, se for o caso, fluxo de caixa (Portaria PGFN nº 6.757/2022, arts. 29 a 33); da decisão cabe recurso em dez dias (art. 34-A). Uma auditoria que reconstitua o fluxo de caixa, separe receitas não recorrentes e evidencie obrigações já assumidas pode traduzir a realidade da empresa em termos que a Fazenda consiga conferir. O alcance desse trabalho varia conforme os dados de cada caso.
+3bccfb6	<1>Base legal:</1> Lei nº 13.988/2020, art. 14; Portaria PGFN nº 6.757/2022, arts. 21 a 23 e 29 a 34-A.
+997166a	Se tivesse de provar à Fazenda, com documentos, quanto a sua empresa consegue pagar por mês, o que apresentaria?
+265c2df	O fluxo de caixa dos últimos anos sustenta essa conta?
+59a4a1b	Empresa viável, classificação desfavorável: o paradoxo da solvência presumida
+8b30d43	Quando a estimativa presume que a empresa pode pagar mais do que de fato pode, a negociação oferecida tende a não ser suportável, e uma atividade viável passa a correr risco. A lei da transação adota, entre seus princípios, a capacidade contributiva e a transparência (Lei nº 13.988/2020, art. 1º, § 2º), e a capacidade de pagamento estima se o devedor quitaria o passivo em cinco anos, sem descontos (Portaria PGFN nº 6.757/2022, art. 21). Expor a contradição entre essa estimativa e números auditáveis é um caminho possível para recolocar a discussão sobre bases reais; o contexto de cada caso indica se e como fazê-lo.
+cfb7c78	<1>Base legal:</1> Lei nº 13.988/2020, arts. 1º, § 2º, e 11; Portaria PGFN nº 6.757/2022, arts. 21, 23 e 24.
+526e659	A parcela proposta cabe no caixa sem comprometer salários, fornecedores e tributos correntes?
+2527036	Por quanto tempo?
+7c4476c	Prejuízo fiscal e base negativa de CSLL na transação tributária
+fe6842a	A lei admite o uso de prejuízo fiscal e de base de cálculo negativa da CSLL para quitar parte da dívida transacionada, até o limite de 70% do saldo remanescente após os descontos (Lei nº 13.988/2020, art. 11, IV), como medida excepcional e a critério da Fazenda (art. 11, § 1º-A); nem toda modalidade o admite. O Tribunal de Contas da União, que havia restringido esse uso no Acórdão nº 2.670/2025-Plenário, reviu a leitura no Acórdão nº 990/2026-Plenário e distinguiu os descontos dos instrumentos de liquidação da dívida. A Receita Federal dispõe de cinco anos para analisar os créditos utilizados (art. 11, § 10), o que mantém o risco de glosa depois da assinatura. Conferir a escrituração, os saldos e as regras da modalidade antes da proposta ajuda a prevenir glosas e a dimensionar o efeito sobre a dívida.
+dd1df48	<1>Base legal:</1> Lei nº 13.988/2020, art. 11, IV e §§ 1º-A, 8º e 10; TCU, Acórdãos nº 2.670/2025 e nº 990/2026, ambos do Plenário.
+ad6d2ef	Sua empresa acumula prejuízo fiscal e base negativa de CSLL?
+f270a74	Esses saldos estão escriturados de forma que resistam a uma conferência da Receita Federal?
+78881b3	Transação tributária como instrumento de reestruturação
+23c4084	Tratar a transação como simples parcelamento desperdiça parte do seu alcance. A lei permite combinar descontos em multas, juros e encargos, prazos e formas especiais de pagamento, oferta ou substituição de garantias, uso de prejuízo fiscal e de precatórios (Lei nº 13.988/2020, art. 11, I a V), dentro de limites como 65% de desconto e 120 meses, ampliados em hipóteses específicas (art. 11, §§ 2º e 3º). Planejar a proposta a partir do fluxo de caixa projetado aproxima a negociação fiscal do plano de recuperação do negócio.
+3ea6adf	<1>Base legal:</1> Lei nº 13.988/2020, arts. 3º e 11; Portaria PGFN nº 6.757/2022.
+5e12416	Sua empresa encara a transação apenas como um parcelamento?
+d4c39de	Quais instrumentos da lei entraram, de fato, na sua proposta?
+8594fd3	Consolidação da dívida: conferir antes de assinar
+c2bc626	Na transação, o contribuinte adere a um valor consolidado pela Fazenda, nem sempre com acesso prévio à composição de cada inscrição. A lei exige que o termo de inscrição indique o devedor, o valor originário, a forma de calcular juros e encargos e a origem, a natureza e o fundamento da dívida (Lei nº 6.830/1980, art. 2º, § 5º; CTN, art. 202), e a presunção de certeza e liquidez é relativa (Lei nº 6.830/1980, art. 3º). Conferir origem, período, encargos e pagamentos eventualmente não computados permite corrigir inconsistências antes da assinatura, para que a negociação recaia sobre o valor efetivamente devido.
+4a9ff08	<1>Base legal:</1> Lei nº 6.830/1980, arts. 2º, §§ 5º e 8º, e 3º; CTN, art. 202; Lei nº 13.988/2020, art. 3º.
+311ede8	Sabe do que é composta cada inscrição incluída na sua negociação?
+290b704	Todos os pagamentos já feitos foram computados?
+52c3b2e	Grupos econômicos em recuperação judicial e a negociação da dívida fiscal
+a2b8134	Grupos em recuperação judicial precisam equacionar o passivo fiscal de várias empresas ao mesmo tempo. A lei admite a recuperação sob consolidação processual (Lei nº 11.101/2005, art. 69-G) e, em caráter excepcional, a consolidação substancial, quando há confusão entre ativos e passivos (arts. 69-J a 69-L). Para a dívida com a União, há parcelamento e transação próprios da empresa em recuperação (Lei nº 10.522/2002, arts. 10-A e 10-C). Negociar em conjunto traz eficiência, mas exige cuidado para não misturar patrimônios nem ampliar responsabilidades (CTN, art. 124). A estrutura da proposta deve refletir a autonomia de cada sociedade e a realidade do grupo.
+825818b	<1>Base legal:</1> Lei nº 11.101/2005, arts. 69-G a 69-L; Lei nº 10.522/2002, arts. 10-A e 10-C; CTN, art. 124.
+2eecbf7	As empresas do grupo têm dívidas fiscais de natureza e porte diferentes?
+4f7c176	Negociar em conjunto pode fazer uma responder pela dívida da outra?
+17b2065	Protesto de certidão de dívida ativa durante a negociação
+3d978e5	O protesto de certidão de dívida ativa é admitido em lei (Lei nº 9.492/1997, art. 1º, parágrafo único) e, quando ocorre enquanto a empresa negocia com a Fazenda, restringe crédito e pressiona o caixa. O prazo é curto: o protesto é registrado em três dias úteis da protocolização do título (art. 12), e a lei disciplina a sustação judicial (art. 17) e o cancelamento (art. 26). A simples proposta de transação não suspende a exigibilidade (Lei nº 13.988/2020, art. 12); as hipóteses de suspensão são as do art. 151 do CTN, entre elas o parcelamento. A regularidade da cobrança, o estágio da negociação e os requisitos para sustar ou cancelar o protesto são elementos que, examinados em cada caso, indicam se há espaço para pedido administrativo ou medida judicial.
+8ea7095	<1>Base legal:</1> Lei nº 9.492/1997, arts. 1º, parágrafo único, 12, 17 e 26; Lei nº 13.988/2020, art. 12; CTN, art. 151.
+c9f6ead	Sua empresa recebeu intimação de protesto enquanto ainda negociava com a Fazenda?
+ca22e06	O protesto travou crédito bancário ou a participação em licitações?
+4c03322	Recuperação judicial e Fazenda Pública: como coordenar as duas frentes
+a1bebc9	A empresa em recuperação responde a dois interlocutores com lógicas distintas. As execuções fiscais não se suspendem, mas o juízo da recuperação pode substituir constrições sobre bens de capital essenciais à atividade (Lei nº 11.101/2005, art. 6º, § 7º-B). A lei pede certidões de regularidade fiscal após a aprovação do plano (art. 57; CTN, art. 191-A) e remete a parcelamento e transação específicos, esta com reduções de até 70% e prazo de até 120 meses (art. 68; Lei nº 10.522/2002, arts. 10-A e 10-C). Alinhar prazos, garantias e regularidade fiscal entre as duas frentes evita medidas contraditórias e preserva o plano aprovado.
+67738f2	<1>Base legal:</1> Lei nº 11.101/2005, arts. 6º, § 7º-B, 47, 57 e 68; CTN, art. 191-A; Lei nº 10.522/2002, arts. 10-A e 10-C.
+d49e575	O plano de recuperação da sua empresa considera a dívida fiscal?
+b8be17c	O que acontece com os bens essenciais se uma execução fiscal avançar?
+ccb3201	Quanto vale o litígio de que se abre mão na transação
+4e5a248	Aderir à transação exige desistir das impugnações e dos recursos administrativos e renunciar às alegações de direito nas ações judiciais sobre os créditos incluídos, com extinção do processo com resolução de mérito (Lei nº 13.988/2020, art. 3º, IV e V; CPC, art. 487, III, c). Antes de renunciar, convém medir o que se abandona: perspectiva de cada disputa, valor envolvido e tempo estimado. A comparação com os descontos oferecidos mostra se a renúncia compensa.
+a33bfc6	<1>Base legal:</1> Lei nº 13.988/2020, arts. 3º, IV e V, e 4º; CPC, art. 487, III, c.
+ae71018	Sabe quanto valem, hoje, as discussões de que a sua empresa abriria mão para aderir?
+42d6fe3	Alguma delas tem boa perspectiva de êxito?
+1474551	A conta da transação: descontos, créditos, prazo e valor presente
+289aff7	Duas propostas com o mesmo desconto nominal podem ter custos muito diferentes. A lei limita o desconto a 65% e o prazo a 120 meses, ou a 70% e 145 meses em hipóteses específicas, e veda a redução do principal (Lei nº 13.988/2020, art. 11, §§ 2º e 3º); dentro desses limites, entrada, prazo, índice de correção e uso de créditos alteram o valor presente da dívida. O descumprimento leva à rescisão (art. 4º). Simular os cenários com critérios financeiros permite comparar as modalidades e verificar qual delas cabe no caixa da empresa.
+cc1bdd0	<1>Base legal:</1> Lei nº 13.988/2020, arts. 4º e 11, §§ 2º e 3º; Portaria PGFN nº 6.757/2022.
+833ef25	Já comparou duas modalidades de transação pelo valor presente, e não só pelo desconto anunciado?
+0c6b444	Qual delas a sua empresa conseguiria cumprir até o fim?
+b0919d7	Adesão ou transação individual: o que cada via permite
+ae3560d	A transação na cobrança da dívida ativa pode ocorrer por adesão a edital ou por proposta individual, inclusive de iniciativa do devedor (Lei nº 13.988/2020, arts. 2º, I, e 10). Na adesão, as condições vêm prontas no edital; cabe ao Procurador-Geral da Fazenda Nacional definir os casos em que só se admite adesão e os parâmetros da transação individual (art. 14). Uma simulação pré-aprovada pode alongar o prazo sem reduzir a dívida, enquanto a proposta individual admite combinar descontos, prazo, garantias e prejuízo fiscal (art. 11, I a V). Comparar as duas vias, débito a débito, antes de aderir é uma forma plausível de não abrir mão de condições que a empresa poderia negociar, conforme o perfil da dívida e o caso concreto.
+92e9850	<1>Base legal:</1> Lei nº 13.988/2020, arts. 2º, I, 10, 11, I a V, e 14.
+642c5b1	Sua empresa recebeu uma proposta pronta de adesão ou de parcelamento no portal da Fazenda?
+700bed9	Sabe o que deixaria de negociar ao aceitá-la?
+82b5b75	Débitos ainda em discussão na Receita Federal: a transação antes da dívida ativa
+348f1ee	A transação não se limita à dívida inscrita. A Receita Federal pode propor, de forma individual ou por adesão, ou receber do devedor, proposta de transação de créditos tributários em contencioso administrativo fiscal (Lei nº 13.988/2020, art. 10-A). A matéria é regulada pela Portaria RFB nº 555/2025, cujo art. 20, alterado pela Portaria RFB nº 676/2026, passou a prever o uso de prejuízo fiscal e de base de cálculo negativa da CSLL também para amortizar o valor principal. Empresas com passivo dividido entre a Receita e a Procuradoria podem ter duas frentes de negociação, autônomas e não excludentes. Definir quais débitos seguem por cada via, e em que ordem, é decisão que depende do estágio de cada processo e do caso concreto.
+672cca0	<1>Base legal:</1> Lei nº 13.988/2020, arts. 10-A e 11, IV e § 1º-A; Portaria RFB nº 555/2025, art. 20 (redação da Portaria RFB nº 676/2026).
+621a538	Sua empresa discute autos de infração ou compensações não homologadas na Receita Federal?
+fd8076d	Já avaliou negociar esses débitos antes da inscrição em dívida ativa?
+c530c0d	Auditoria jurídica como instrumento de gestão
+c95da14	A auditoria jurídica costuma ser lembrada para apontar riscos. Feita com método, ela também localiza créditos a recuperar, cobranças indevidas, contratos desequilibrados e provisões superestimadas. É, ainda, uma forma de documentar o dever de diligência de quem administra (Lei nº 6.404/1976, art. 153; Código Civil, art. 1.011) e de dar suporte às demonstrações financeiras (Lei nº 6.404/1976, art. 176; CPC 25). O produto é um mapa de contingências e oportunidades, com prioridades e valores, que apoia as decisões da administração.
+7f1d63d	<1>Base legal:</1> Lei nº 6.404/1976, arts. 153 e 176; Código Civil, arts. 1.011 e 1.020; CPC 25.
+a637452	Quando foi a última vez que alguém conferiu, de ponta a ponta, contratos, processos e tributos da sua empresa?
+eb6a3ff	O que apareceria se essa conferência fosse feita hoje?
+791cfe9	Juros e correção cobrados em duplicidade na execução
+1983ff1	Cálculos de execução que somam a taxa Selic a outro índice de correção, como o IPCA, podem atualizar o mesmo valor duas vezes, na medida em que a Selic já reúne juros e correção monetária. A legislação recente caminha nesse sentido: nas obrigações civis, a taxa legal de juros corresponde à Selic deduzida do IPCA (Código Civil, arts. 389, parágrafo único, e 406, § 1º, com a redação da Lei nº 14.905/2024); nos requisitórios federais, aplica-se o IPCA com juros simples de 2% ao ano, limitados à Selic (EC nº 113/2021, art. 3º, com a redação da EC nº 136/2025). Refazer a conta, mês a mês, mostra se há diferença e, havendo, pode fundamentar impugnação por excesso de execução (CPC, arts. 525, § 1º, V, e 917, III), conforme o título e o período.
+a9fb1dd	<1>Base legal:</1> Código Civil, arts. 389 e 406; EC nº 113/2021, art. 3º; CPC, arts. 525, § 1º, V, e 917, III.
+9521061	Já conferiu, mês a mês, a conta de uma execução movida contra a sua empresa?
+5a24a2c	A correção e os juros estão sendo aplicados uma única vez?
+c0e14a2	O direito de conferir o cálculo judicial
+a9b5f92	Quem é cobrado tem o direito de conferir a conta. A lei exige de quem executa um demonstrativo discriminado e atualizado, com índice de correção, juros, termos inicial e final e descontos (CPC, arts. 524 e 798, I, b). A quem impugna cabe apontar o valor que entende correto, sob pena de rejeição (arts. 525, §§ 4º e 5º, e 917, § 3º). Quando o cálculo apresentado não traz memória suficiente, a defesa fica prejudicada. Exigir a demonstração completa e reconstruir os valores permite identificar excessos e discutir o montante com objetividade.
+18547dc	<1>Base legal:</1> CPC, arts. 524, 525, § 1º, V, e §§ 4º e 5º, 798, I, b, e 917, § 3º; Constituição Federal, art. 5º, LV.
+671a116	A última cobrança judicial que a sua empresa recebeu trazia a memória de cálculo completa?
+dadde0c	Alguém refez a conta antes de pagar ou de impugnar?
+3596b22	Passivos contingentes: como medir o que ainda não aconteceu
+bf56053	Provisões definidas apenas pela classificação de risco do processo dizem pouco à administração. A norma contábil separa o que deve ser provisionado do que deve apenas ser divulgado (CPC 25, itens 14 a 30), trata da mensuração a valor presente (itens 45 a 47) e da divulgação em notas explicativas (itens 84 a 92; Lei nº 6.404/1976, art. 176, § 5º). Integrar probabilidade de perda, valor atualizado, prazo esperado e efeito no caixa transforma a carteira de processos em informação gerencial e dá base consistente às demonstrações financeiras e às decisões de governança.
+d98f718	<1>Base legal:</1> CPC 25, itens 14 a 30, 36 a 52 e 84 a 92; Lei nº 6.404/1976, art. 176.
+1833df2	As provisões da sua empresa refletem o valor atualizado e o prazo provável de cada processo?
+a0e99a3	Quanto do caixa dos próximos anos já está comprometido com essas disputas?
+03e4ed9	Acordo, provisão ou litígio: o custo econômico de cada caminho
+5b22285	Litigar tem custo: garantias, tempo da gestão e incerteza. Compor também tem. A lei estimula a solução consensual (CPC, art. 3º, §§ 2º e 3º), admite a transação por concessões recíprocas (Código Civil, art. 840) e permite às partes ajustar o próprio procedimento (CPC, art. 190). Comparar os cenários com números, incluindo o valor do dinheiro no tempo, permite decidir, em cada situação, entre acordo, provisionamento e manutenção da disputa, com critério e registro da decisão.
+1a13466	<1>Base legal:</1> CPC, arts. 3º, §§ 2º e 3º, e 190; Código Civil, art. 840; Lei nº 13.140/2015, arts. 1º e 3º.
+7cd4e8e	Sabe quanto custa manter, por ano, cada processo relevante da sua empresa?
+9a1f79e	Já comparou esse custo com o de um acordo?
+ca6ddd8	Quando a contabilidade societária e a informação fiscal não coincidem
+175620b	Divergências entre os números da contabilidade societária e os dados enviados ao Fisco são comuns e nem sempre indicam erro: a própria lei manda manter em livros ou registros auxiliares os ajustes exigidos pela legislação tributária (Lei nº 6.404/1976, art. 177, § 2º; Decreto-Lei nº 1.598/1977, art. 8º, I e § 2º). Sem explicação, porém, elas afetam certidões, classificações e decisões administrativas. Conciliar as duas bases e documentar as diferenças previne autuações e sustenta pedidos de revisão.
+ded8d4e	<1>Base legal:</1> Lei nº 6.404/1976, art. 177, § 2º; Decreto-Lei nº 1.598/1977, arts. 6º a 8º.
+38a028e	O lucro do balanço e o lucro informado ao Fisco pela sua empresa coincidem?
+64ceb89	Se não coincidem, alguém consegue explicar a diferença com documentos?
+82c0992	Atuação perante agências e órgãos reguladores e defesa da empresa nas relações de consumo, perante Procon, Ministério Público, agências e Judiciário.
+f2d4ab9	Responsabilidade solidária na saúde suplementar e seus limites
+c53d758	Nas relações de saúde suplementar, operadoras, administradoras e estipulantes exercem funções diferentes, mas costumam ser tratadas como um bloco único de responsáveis, com base na solidariedade do Código de Defesa do Consumidor (arts. 7º, parágrafo único, e 25, § 1º). É admissível sustentar que a responsabilidade acompanhe o papel efetivamente desempenhado por cada agente e o nexo entre a conduta e o dano alegado, já que a solidariedade não se presume (Código Civil, art. 265) e a lei afasta a responsabilidade quando a culpa é exclusiva de terceiro (CDC, art. 14, § 3º, II). A prova dessas circunstâncias, caso a caso, define o alcance dessa linha.
+5c96fdc	<1>Base legal:</1> CDC, arts. 7º, parágrafo único, 14 e 25, § 1º; Código Civil, art. 265; Lei nº 9.656/1998, art. 1º.
+f66176a	Sua empresa já foi chamada a responder por um ato que cabia a outro agente da cadeia?
+7519df7	O contrato e os registros mostram com clareza quem faz o quê?
+9518a0d	Administradoras de benefícios: o que fazem e pelo que respondem
+a5ba87d	A regulação define a administradora de benefícios como a pessoa jurídica que propõe a contratação de plano coletivo na condição de estipulante ou presta serviços às pessoas jurídicas contratantes (RN ANS nº 515/2022, art. 2º) e a proíbe de atuar como representante da operadora ou de executar atividades típicas da operação de planos (art. 3º). A discussão sobre quem responde pelos reajustes de planos coletivos pode passar por essa distinção entre a gestão administrativa do contrato e a formação do índice (RN ANS nº 565/2022). Documentar as atribuições contratuais e regulatórias de cada agente é um ponto de partida plausível para delimitar responsabilidades, sempre conforme o contrato e os fatos de cada caso.
+464231c	<1>Base legal:</1> Lei nº 9.656/1998, arts. 1º e 16, VII; RN ANS nº 515/2022, arts. 2º e 3º; RN ANS nº 557/2022; RN ANS nº 565/2022.
+20bfa00	Sua empresa já foi questionada por um reajuste que não calculou?
+4a29d64	Os contratos deixam claro quem define o índice e quem apenas o aplica?
+cc610cc	Ações coletivas de consumo: requisitos da tutela coletiva
+98020f4	Nem toda reclamação individual justifica, necessariamente, uma atuação coletiva. A tutela coletiva pressupõe interesses difusos, coletivos ou individuais homogêneos (CDC, art. 81, parágrafo único) e legitimado previsto em lei (CDC, art. 82; Lei nº 7.347/1985, art. 5º); a associação precisa estar constituída há pelo menos um ano e ter a defesa do interesse entre as suas finalidades (Lei nº 7.347/1985, art. 5º, V). Esses requisitos e a existência de prova mínima podem ser examinados desde o início. Avaliar esses pontos em cada procedimento orienta a resposta da empresa e o diálogo com o órgão ou a entidade autora.
+9e4b3da	<1>Base legal:</1> CDC, arts. 81 e 82; Lei nº 7.347/1985, art. 5º.
+2b04434	Sua empresa já recebeu uma ação coletiva originada de poucas reclamações individuais?
+e3ac985	Quem propôs tinha legitimidade e pertinência com o tema?
+b76493a	Inquérito civil e fase pré-processual: a defesa começa antes da ação
+bf97a7f	Procedimentos de Procon e inquéritos civis definem, muitas vezes, o rumo de uma futura ação civil pública. O Ministério Público pode instaurar inquérito civil e requisitar informações (Lei nº 7.347/1985, art. 8º, § 1º), deve arquivá-lo quando não há fundamento para a ação (art. 9º) e pode ajustar compromisso de conduta com o interessado (art. 5º, § 6º). Organizar documentos, delimitar a participação da empresa nos fatos e responder com precisão técnica nessa fase permite esclarecer os fatos antes de eventual ação e abre espaço para solução consensual.
+54eef61	<1>Base legal:</1> Lei nº 7.347/1985, arts. 5º, § 6º, 8º, § 1º, e 9º; Constituição Federal, art. 5º, LV.
+ff205da	Sua empresa recebeu uma requisição do Ministério Público ou uma notificação do Procon?
+3b21063	A resposta foi tratada como defesa técnica ou como simples ofício?
+4dec346	Responsabilidade em mercados regulados: quem faz o quê
+ff3b57d	Em setores regulados, cada agente tem competências definidas em norma. É razoável sustentar que a imputação de responsabilidade acompanhe essa divisão, e não a mera participação na cadeia: a solidariedade não se presume (Código Civil, art. 265), e as agências devem agir com proporcionalidade e indicar os fundamentos de fato e de direito das suas decisões (Lei nº 13.848/2019, arts. 4º e 5º). Mapear as atribuições regulatórias e contratuais de cada um ajuda a esclarecer, em cada caso, o que pode ser exigido da empresa e o que cabe a terceiros.
+2988ffe	<1>Base legal:</1> Lei nº 13.848/2019, arts. 4º e 5º; Código Civil, art. 265; CDC, art. 14, § 3º.
+c704466	A norma do seu setor diz, com clareza, o que cabe à sua empresa e o que cabe aos demais agentes?
+524e5e7	Já foi cobrada por obrigação que a regulação atribui a outro?
+b0684d5	Setor elétrico: gestão integrada de riscos regulatórios e contratuais
+109085b	Empresas do setor elétrico convivem com regulação densa, contratos de longo prazo e fiscalização constante. À ANEEL cabe regular e fiscalizar o serviço, gerir os contratos de concessão e dirimir, na esfera administrativa, divergências entre os agentes e entre estes e os consumidores (Lei nº 9.427/1996, arts. 2º e 3º). A lei de concessões exige serviço adequado e protege o equilíbrio econômico-financeiro do contrato (Lei nº 8.987/1995, arts. 6º, 9º e 10). Tratar esses riscos de forma isolada deixa lacunas. Um acompanhamento que integre obrigações regulatórias, contingências contratuais e planos de continuidade antecipa conflitos e preserva a operação.
+0bbd427	<1>Base legal:</1> Lei nº 9.427/1996, arts. 2º e 3º; Lei nº 8.987/1995, arts. 6º, 9º, 10 e 23-A.
+5813af5	Sua empresa acompanha, em um só lugar, obrigações regulatórias, contratos e processos administrativos?
+440473d	Uma mudança de regra pegaria a operação de surpresa?
+9692d93	Contencioso regulatório preventivo
+bc16001	Esperar a autuação para discutir uma interpretação regulatória nem sempre é a melhor escolha. A lei prevê análise de impacto e consulta pública antes da edição de normas (Lei nº 13.848/2019, arts. 6º e 9º), respostas a consultas como instrumento de segurança jurídica (LINDB, art. 30), compromissos para eliminar incerteza (LINDB, art. 26), termos de ajustamento de conduta com as agências (Lei nº 13.848/2019, art. 32) e a ação declaratória (CPC, art. 19, I). A escolha do instrumento depende do risco envolvido e do grau de incerteza da norma.
+3285028	<1>Base legal:</1> Lei nº 13.848/2019, arts. 6º, 9º e 32; LINDB, arts. 26 e 30; CPC, art. 19, I.
+5d897b5	Há alguma regra do seu setor que a sua empresa aplica sem ter certeza da interpretação correta?
+7cc7d51	Já pensou em esclarecê-la antes de uma autuação?
+d35900b	Reajuste de planos coletivos: o que precisa estar demonstrado
+8d705a2	O reajuste anual dos planos coletivos segue lógica diferente da dos planos individuais. A regulação obriga a operadora a reunir em um agrupamento todos os contratos coletivos com menos de trinta beneficiários e a aplicar a eles um único percentual (RN ANS nº 565/2022); nos demais, o índice é negociado entre a pessoa jurídica contratante e a operadora, como informa a própria ANS. Quando o índice é questionado, o Ministério Público pode requisitar informações em inquérito civil (Lei nº 7.347/1985, art. 8º, § 1º). Reunir a cláusula de reajuste, a memória de cálculo e os registros da negociação, e separar o papel de cada agente, é um caminho plausível para responder com precisão, conforme o contrato e os fatos de cada caso.
+c8ff740	<1>Base legal:</1> RN ANS nº 565/2022; RN ANS nº 515/2022, arts. 2º e 3º; Lei nº 7.347/1985, art. 8º, § 1º.
+5665414	Sua empresa já teve de explicar um reajuste a um órgão de defesa do consumidor ou ao Ministério Público?
+b2fe2f0	A memória de cálculo e os registros da negociação estão organizados?
+97aa020	Geração distribuída: compensação de energia e regras de transição
+cae0333	A Lei nº 14.300/2022 fixou o marco da micro e da minigeração distribuída e do Sistema de Compensação de Energia Elétrica, em que a energia injetada na rede é compensada com o consumo ou registrada como crédito (art. 1º, XI, XIII e XIV). Os créditos expiram em 60 meses (art. 13). Unidades existentes ou com pedido de acesso protocolado em até doze meses da publicação da lei mantêm o regime anterior até 31 de dezembro de 2045 (art. 26); as demais pagam parcela crescente dos componentes de distribuição, de 15% em 2023 a 90% em 2028 (art. 27), até a aplicação das regras tarifárias definitivas (art. 17). Divergências sobre enquadramento, faturamento e perda do regime de transição costumam depender da data do protocolo e do histórico da unidade, a examinar caso a caso.
+a56ba24	<1>Base legal:</1> Lei nº 14.300/2022, arts. 1º, XI, XIII e XIV, 13, 17, 26 e 27.
+646006e	Sua empresa gera a própria energia ou recebe créditos de uma usina?
+e696248	Sabe em que regime a unidade está enquadrada e até quando?
+7339464	Constituição e reorganização de sociedades, acordos de sócios, contratos empresariais, estruturação de investimentos, garantias e locações; apoio a empresas estrangeiras no Brasil e a brasileiras no exterior.
+ff93e54	Sociedade em conta de participação no investimento imobiliário
+2ca17ac	A sociedade em conta de participação permite reunir investidores em um empreendimento com simplicidade e reserva: a atividade é exercida apenas pelo sócio ostensivo, em seu nome, e os demais participam dos resultados (Código Civil, art. 991). O contrato produz efeitos somente entre os sócios e não confere personalidade jurídica à sociedade (art. 993), e a liquidação se faz por prestação de contas (art. 996). Sua eficiência depende de contrato bem redigido, escrituração própria e tratamento fiscal correto. Sem esses cuidados, a separação de riscos esperada pelos sócios pode não se sustentar.
+9375bbb	<1>Base legal:</1> Código Civil, arts. 991 a 996.
+b5c80d6	Sua empresa investe em empreendimentos por meio de sociedade em conta de participação?
+fa66476	O contrato e a escrituração resistiriam a uma fiscalização ou a um conflito entre os sócios?
+929af15	Quando quem investe mais não é quem administra
+90d0080	Em sociedades nas quais os sócios contribuem de forma desigual, poder econômico, gestão do dia a dia e controle societário nem sempre estão nas mesmas mãos. A lei conta os votos pelo valor das quotas (Código Civil, art. 1.010), fixa as matérias e os quóruns de deliberação (arts. 1.071 e 1.076), impõe ao administrador o dever de prestar contas (art. 1.020) e reconhece os acordos sobre voto e controle (Lei nº 6.404/1976, art. 118). Regras claras de voto, administração, prestação de contas e saída previnem impasses e protegem tanto quem investe quanto quem opera.
+1719c23	<1>Base legal:</1> Código Civil, arts. 1.010, 1.020, 1.071 e 1.076; Lei nº 6.404/1976, art. 118.
+5265d1d	Na sua sociedade, quem investe mais é quem decide?
+f18334d	O contrato prevê o que acontece em caso de impasse ou de saída de um sócio?
+63cd9b0	Garantias nos contratos imobiliários empresariais
+64ef196	Em operações imobiliárias de maior valor, o risco está no intervalo entre a assinatura e o cumprimento integral. A alienação fiduciária transfere ao credor a propriedade resolúvel do imóvel e depende de registro para se constituir (Lei nº 9.514/1997, arts. 22 e 23); a cláusula resolutiva expressa opera de pleno direito (Código Civil, art. 474); as garantias reais vinculam o bem à dívida (art. 1.419) e a fiança acrescenta um garantidor pessoal (art. 818). A combinação adequada depende do fluxo de pagamentos e da situação registral do imóvel.
+030040b	<1>Base legal:</1> Lei nº 9.514/1997, arts. 22 a 27; Código Civil, arts. 474, 475, 818 e 1.419.
+20c2536	Se a outra parte deixasse de pagar amanhã, o que a sua empresa conseguiria executar, e em quanto tempo?
+d09471f	A garantia está registrada?
+89630d6	Desfazimento de contratos imobiliários de longa duração
+faa063f	Quando um contrato imobiliário de execução prolongada é desfeito, surgem as contas: o que se devolve, o que se retém, quanto vale o tempo de uso do imóvel. Na incorporação, a lei admite reter a comissão de corretagem e pena convencional de até 25% do que foi pago, ou de até 50% quando há patrimônio de afetação (Lei nº 4.591/1964, art. 67-A); no loteamento, prevê descontos específicos (Lei nº 6.766/1979, art. 32-A). Fora desses regimes, a multa excessiva pode ser reduzida pelo juiz (Código Civil, art. 413). Critérios definidos no contrato e amparados na legislação reduzem a disputa e preservam o equilíbrio entre as partes.
+d27d671	<1>Base legal:</1> Lei nº 4.591/1964, arts. 35-A e 67-A; Lei nº 6.766/1979, arts. 26-A e 32-A; Código Civil, arts. 413 e 475.
+9b1cf36	Os contratos da sua empresa dizem, com números, o que acontece se o negócio for desfeito?
+f6008c6	O quadro-resumo exigido por lei está neles?
+296f8e3	Reforma tributária e contratos de locação empresarial
+50ea971	A substituição dos tributos sobre o consumo pelo IBS e pela CBS (EC nº 132/2023; LC nº 214/2025) tende a alterar o custo das locações empresariais ao longo da transição. A lei prevê regime específico para operações com imóveis (LC nº 214/2025, arts. 251 a 270), com redução de 70% das alíquotas na locação (art. 261), e uma opção transitória de recolhimento sobre a receita bruta para contratos por prazo determinado que atendam às condições legais (art. 487). Contratos em vigor raramente preveem quem arca com a diferença. Revisar cláusulas de preço, reajuste e repasse de tributos, à luz de cada contrato, ajuda a evitar que o impacto recaia de forma imprevista sobre uma das partes.
+7068c4f	<1>Base legal:</1> EC nº 132/2023; LC nº 214/2025, arts. 251 a 270 e 487.
+01ce7b6	Os contratos de locação da sua empresa dizem quem arca com um tributo novo ou com o aumento de um existente?
+19cbd7b	Já calculou o efeito do IBS e da CBS sobre os aluguéis que paga ou recebe?
+7838c85	Segregação patrimonial e risco de desconsideração da personalidade jurídica
+bd17b11	Separar patrimônios em sociedades distintas é prática legítima de organização empresarial: a lei afirma que a autonomia patrimonial da pessoa jurídica é instrumento lícito de segregação de riscos (Código Civil, art. 49-A). A desconsideração exige abuso, por desvio de finalidade ou confusão patrimonial (art. 50, §§ 1º e 2º), não decorre da mera existência de grupo econômico (art. 50, § 4º) e depende de incidente próprio, com contraditório (CPC, arts. 133 a 137). A separação tende a resistir a questionamentos quando é real: contabilidade própria, contratos entre as empresas em condições de mercado e ausência de confusão de caixa. Revisar essas práticas, conforme a estrutura de cada grupo, pode reduzir o risco de desconsideração.
+43a4f3f	<1>Base legal:</1> Código Civil, arts. 49-A e 50; CPC, arts. 133 a 137; CLT, art. 2º, §§ 2º e 3º.
+e944ff1	As empresas do seu grupo pagam contas umas das outras?
+0361b57	Os contratos entre elas existem no papel e seguem condições de mercado?
+94bc8a4	Investimento estrangeiro em setores regulados no Brasil
+f16ce0e	Empresas estrangeiras que ingressam em setores regulados precisam definir representação local, forma societária, registros e licenças antes de operar. A sociedade estrangeira não pode funcionar no País sem autorização do Poder Executivo, ressalvados os casos previstos em lei (Código Civil, art. 1.134); o capital estrangeiro recebe tratamento jurídico idêntico ao do capital nacional, em igualdade de condições (Lei nº 14.286/2021, art. 9º), sob regulamentação e acompanhamento do Banco Central (art. 10). O planejamento conjunto dessas etapas evita retrabalho, reduz o tempo de entrada e alinha a operação às exigências do regulador desde o início.
+5b27d53	<1>Base legal:</1> Código Civil, art. 1.134; Lei nº 14.286/2021, arts. 8º a 10.
+2d89498	Sua empresa pretende operar no Brasil ou receber um sócio estrangeiro?
+3d8082b	Sabe quais registros e autorizações precisam vir antes do primeiro contrato?
+664cfc0	Proteção da informação em operações empresariais internacionais
+a32b52f	Negociações entre empresas de países diferentes envolvem troca de dados sensíveis antes de qualquer contrato definitivo. A lei brasileira trata como concorrência desleal a divulgação ou a exploração, sem autorização, de informação confidencial obtida por relação contratual (Lei nº 9.279/1996, art. 195, XI), rege as obrigações pela lei do país em que se constituírem (LINDB, art. 9º), admite a eleição de foro estrangeiro em contrato internacional (CPC, art. 25) e a arbitragem com regras escolhidas pelas partes (Lei nº 9.307/1996, art. 2º, § 1º), e condiciona a transferência internacional de dados pessoais (Lei nº 13.709/2018, art. 33). Acordos de confidencialidade, mandatos com poderes bem delimitados e regras sobre guarda e devolução de informações protegem as partes e definem a lei e o foro aplicáveis em caso de violação.
+fb02226	<1>Base legal:</1> Lei nº 9.279/1996, art. 195, XI e XII; LINDB, art. 9º; CPC, art. 25; Lei nº 9.307/1996, arts. 1º e 2º; Lei nº 13.709/2018, art. 33.
+d7085a5	Sua empresa já enviou dados sensíveis a um parceiro estrangeiro antes de assinar qualquer documento?
+0830f59	Se houvesse vazamento, qual lei e qual foro se aplicariam?
+faf4ae7	Loteamento: do registro do projeto à escritura do lote
+107ea92	No loteamento, a segurança de quem vende e de quem compra depende de uma sequência de atos. Aprovado o projeto, o loteador tem 180 dias para levá-lo ao registro imobiliário, sob pena de caducidade da aprovação (Lei nº 6.766/1979, art. 18), e é vedado vender lote de loteamento não registrado (art. 37). Os contratos devem começar por um quadro-resumo (art. 26-A); os compromissos são irretratáveis (art. 25) e, com a prova de quitação, valem como título para o registro da propriedade (art. 26, § 6º). O desfazimento por fato do adquirente tem regras próprias de devolução (art. 32-A). Conferir cada etapa, do registro à escritura, reduz o risco de questionamentos, de suspensão de pagamentos pelo adquirente (art. 38) e de atrasos na transferência.
+3d710d7	<1>Base legal:</1> Lei nº 6.766/1979, arts. 18, 25, 26, § 6º, 26-A, 32-A, 37 e 38.
+3f02429	Sua empresa vende lotes ou comprou um lote que ainda não tem escritura?
+67e93c3	O loteamento está registrado e os contratos trazem o quadro-resumo?
+ac49c9c	Fusões e aquisições, recuperação de ativos, compliance, consultoria trabalhista para empregadores, contencioso estratégico, arbitragem e solução de conflitos.
+2f8530a	Due diligence orientada a valor em fusões e aquisições
+185ba48	A auditoria que antecede uma aquisição serve para evitar surpresas e também para formar o preço. A lei transfere passivos a quem adquire: débitos contabilizados do estabelecimento (Código Civil, art. 1.146), tributos (CTN, arts. 132 e 133) e obrigações trabalhistas (CLT, arts. 448 e 448-A); operações de maior porte dependem de submissão prévia ao Cade (Lei nº 12.529/2011, art. 88). Contingências medidas, créditos identificados e contratos relevantes mapeados entram na negociação como ajuste de valor, garantia ou condição. O relatório deixa de ser lista de riscos e passa a orientar a decisão.
+9df6cbd	<1>Base legal:</1> Código Civil, art. 1.146; CTN, arts. 132 e 133; CLT, arts. 10, 448 e 448-A; Lei nº 12.529/2011, arts. 88 e 90.
+f8bafc7	Na última aquisição que a sua empresa avaliou, as contingências viraram ajuste de preço ou garantia?
+239129c	Quais passivos do vendedor passariam a ser seus?
+23764b9	Recuperação estratégica de ativos
+17aff0b	Cobrar um crédito relevante exige mais do que ajuizar a execução. O devedor responde com todos os seus bens, presentes e futuros (CPC, art. 789), mas é preciso encontrá-los: a lei prevê a indisponibilidade de ativos financeiros (art. 854), a ordem de preferência da penhora (art. 835), a ineficácia de alienações em fraude à execução (art. 792), medidas cautelares de constrição (art. 301) e, havendo abuso, a desconsideração da personalidade jurídica (Código Civil, art. 50). Localizar bens por meios lícitos, avaliar garantias e examinar o patrimônio do devedor orientam a escolha da medida e o momento de agir. O planejamento prévio evita gastos com cobranças sem perspectiva e concentra esforços onde há patrimônio.
+ffe8576	<1>Base legal:</1> CPC, arts. 139, IV, 301, 789, 792, 835 e 854; Código Civil, arts. 50 e 158.
+c1eb7af	Sua empresa tem um crédito relevante que não consegue receber?
+21116fa	Sabe onde está o patrimônio do devedor?
+a5889f6	Auditoria trabalhista e medição do passivo
+c869f22	O passivo trabalhista de uma empresa raramente está todo nos processos em curso. Práticas de jornada, remuneração, terceirização e saúde e segurança geram riscos ainda não reclamados. A lei alcança créditos dos últimos cinco anos, até dois anos após o fim do contrato (CLT, art. 11), atribui à contratante responsabilidade subsidiária na terceirização (Lei nº 6.019/1974, art. 5º-A, § 5º), responsabiliza solidariamente as empresas de um mesmo grupo econômico (CLT, art. 2º, § 2º) e transfere as obrigações ao sucessor (art. 448-A). Uma auditoria que quantifique essas exposições orienta correções, provisões e negociações, inclusive em operações societárias.
+1a74d37	<1>Base legal:</1> CLT, arts. 2º, §§ 2º e 3º, 10-A, 11, 448 e 448-A; Lei nº 6.019/1974, arts. 4º-A e 5º-A.
+0feac62	Sabe quanto vale o passivo trabalhista da sua empresa que ainda não virou processo?
+952bd08	As empresas terceirizadas que contrata cumprem as próprias obrigações?
+16090e7	Responsabilidade dos administradores e decisões de negócio
+29355df	Administradores decidem sob incerteza, e nem todo resultado ruim decorre de falha de gestão. A lei impõe deveres de diligência e de lealdade (Lei nº 6.404/1976, arts. 153 e 155; Código Civil, art. 1.011) e veda a atuação em conflito de interesses (Lei nº 6.404/1976, art. 156). O administrador não responde pessoalmente por ato regular de gestão, mas responde quando age com culpa ou dolo, ou viola a lei ou o estatuto (art. 158), e o juiz pode excluir a responsabilidade de quem agiu de boa-fé e no interesse da companhia (art. 159, § 6º). Registrar o processo decisório, com as informações disponíveis à época, é a principal medida para resguardar quem administra.
+eeb55b7	<1>Base legal:</1> Lei nº 6.404/1976, arts. 153 a 159; Código Civil, arts. 1.011 e 1.016.
+4ce984d	As decisões relevantes da sua empresa ficam registradas, com os dados que as embasaram?
+7027716	Se uma delas fosse questionada daqui a cinco anos, o que haveria para mostrar?
+710314c	Compliance que funciona na prática
+76bd87d	Programas de integridade limitados a códigos e treinamentos não previnem contingências. A empresa responde objetivamente por atos lesivos à administração pública praticados em seu interesse (Lei nº 12.846/2013, art. 2º), e a existência de mecanismos efetivos de integridade é considerada na aplicação das sanções (art. 7º, VIII). O regulamento relaciona os parâmetros de avaliação, como comprometimento da alta direção, gestão de riscos, canais de denúncia e diligência sobre terceiros (Decreto nº 11.129/2022, arts. 56 e 57); em contratações públicas de grande vulto, o programa é exigência do edital (Lei nº 14.133/2021, art. 25, § 4º). Revisar o programa a partir dos processos críticos do negócio mostra o que é efetivo e o que é apenas formal.
+ae6d111	<1>Base legal:</1> Lei nº 12.846/2013, arts. 2º, 6º e 7º, VIII; Decreto nº 11.129/2022, arts. 56 e 57; Lei nº 14.133/2021, art. 25, § 4º.
+7eb7a56	O programa de integridade da sua empresa funcionaria diante de um caso real?
+11e6bf2	O canal de denúncias já recebeu algum relato, e ele foi apurado?
+d3a4b00	Ativos intangíveis em empresas de tecnologia
+57625b8	Em empresas de tecnologia, o principal patrimônio está em código, dados, marcas e conhecimento da equipe. O programa de computador é protegido pelo regime de direito autoral e, salvo ajuste em contrário, pertence a quem contratou o desenvolvimento no âmbito de vínculo de emprego ou de serviço (Lei nº 9.609/1998, arts. 2º e 4º), e o uso por terceiros depende de licença (art. 9º). A marca se adquire pelo registro (Lei nº 9.279/1996, art. 129), as invenções de empregados têm regras próprias (arts. 88 a 91) e a informação confidencial é protegida contra uso desleal (art. 195, XI). Sem contratos que definam titularidade, sigilo e licenças, esse patrimônio fica exposto, sobretudo em rodadas de investimento e na saída de sócios. Regularizar a cadeia de direitos dá segurança ao negócio.
+09ab9f3	<1>Base legal:</1> Lei nº 9.609/1998, arts. 2º, 4º e 9º; Lei nº 9.279/1996, arts. 88 a 91, 129 e 195, XI; Lei nº 13.709/2018, art. 46.
+5673c17	O código da sua empresa foi escrito por empregados, sócios ou terceiros?
+e2c3a6b	Há contrato que diga a quem ele pertence?
+3be7b4d	Reorganização societária como instrumento de recuperação
+661d315	Cisões, incorporações e criação de subsidiárias podem separar atividades viáveis de passivos, atrair investidores e simplificar a gestão. A lei disciplina essas operações (Lei nº 6.404/1976, arts. 223 a 229; Código Civil, art. 1.116) e protege os credores: há solidariedade na cisão com extinção (Lei nº 6.404/1976, art. 233), o credor prejudicado pode pedir a anulação em noventa dias (Código Civil, art. 1.122) e o sucessor responde pelos tributos (CTN, art. 132). Na recuperação judicial, a reorganização é meio expressamente admitido (Lei nº 11.101/2005, art. 50, II), e a unidade produtiva alienada no plano não transmite as obrigações do devedor ao adquirente (art. 60, parágrafo único). O desenho correto parte do diagnóstico econômico e de um cronograma seguro.
+30f8f08	<1>Base legal:</1> Lei nº 6.404/1976, arts. 223 a 233; Código Civil, arts. 1.116 e 1.122; CTN, art. 132; Lei nº 11.101/2005, arts. 50, II, e 60.
+54a0969	Há, na sua empresa, uma atividade saudável carregando o passivo de outra?
+39b1748	Uma reorganização resistiria ao questionamento de credores e do Fisco?
+f70486f	Governança jurídica de investimentos e desinvestimentos
+5bcd3fa	Comprar ou vender participações e ativos envolve etapas que se repetem: sigilo, avaliação, negociação, fechamento e obrigações posteriores. A lei distribui competências entre conselho e diretoria (Lei nº 6.404/1976, arts. 138 e 142), impõe diligência, lealdade e abstenção em caso de conflito (arts. 153 a 156), exige boa-fé na conclusão e na execução dos contratos (Código Civil, art. 422) e manda respeitar a alocação de riscos pactuada entre as partes (art. 421-A); certas operações só se concluem após a análise do Cade (Lei nº 12.529/2011, art. 88, § 3º). Definir previamente alçadas, documentos padrão e critérios de aprovação torna cada operação mais ágil e reduz o risco de compromissos assumidos sem a devida análise.
+6309e68	<1>Base legal:</1> Lei nº 6.404/1976, arts. 138, 142 e 153 a 156; Código Civil, arts. 421-A e 422; Lei nº 12.529/2011, art. 88.
+970ceba	Quem pode, na sua empresa, assinar uma carta de intenções ou um acordo de confidencialidade?
+cf44d5d	Existe um roteiro de aprovação para comprar ou vender um ativo relevante?
+2bf4991	B2G
+27ccd11	Relações com o poder público
+7544c4b	Licitações, execução de contratos públicos e reequilíbrio, concessões e PPPs, PMIs e modelagens, relações governamentais, Tribunais de Contas, processos sancionadores e contencioso público.
+74dc9fa	Reequilíbrio econômico-financeiro de contratos administrativos
+89e64ef	Fatos imprevistos, alterações determinadas pela administração e variações extraordinárias de custos podem romper a equação financeira de um contrato público. A lei admite restabelecer o equilíbrio inicial em caso de força maior, fato do príncipe ou fatos imprevisíveis, respeitada a matriz de riscos (Lei nº 14.133/2021, art. 124, II, d), e determina o reequilíbrio quando a alteração unilateral muda os encargos do contratado (art. 130). O pedido deve ser formulado durante a vigência do contrato e antes de eventual prorrogação (art. 131, parágrafo único). O reequilíbrio depende de demonstração: evento, nexo e impacto. Um pedido bem instruído, com memória de cálculo, facilita a análise e preserva a execução.
+59a023f	<1>Base legal:</1> Constituição Federal, art. 37, XXI; Lei nº 14.133/2021, arts. 124, II, d, 130 e 131.
+c3b52e7	Algum contrato público da sua empresa ficou mais caro de executar por fato que não estava na sua conta?
+410df28	O pedido de reequilíbrio foi feito dentro da vigência?
+ef513ad	Matriz de riscos nas contratações públicas
+6c9200b	A matriz de riscos é a cláusula que define quem suporta cada evento que pode afetar o contrato e o seu equilíbrio econômico-financeiro inicial (Lei nº 14.133/2021, art. 6º, XXVII). O edital pode prevê-la, e ela é obrigatória nas contratações de grande vulto e nos regimes de contratação integrada e semi-integrada (art. 22, caput e § 3º). Cumpridas as condições do contrato e da matriz, o equilíbrio é considerado mantido, e as partes renunciam a pedidos sobre os riscos que assumiram, com as exceções legais (art. 103, §§ 4º e 5º). Lida com atenção ainda na fase de licitação, ela orienta a formação do preço e evita surpresas na execução. Depois de assinado o contrato, é a referência para pedidos de reequilíbrio e para a solução de controvérsias.
+be3b46d	<1>Base legal:</1> Lei nº 14.133/2021, arts. 6º, XXVII, 22 e 103.
+55d6950	Sua empresa lê a matriz de riscos antes de formar o preço da proposta?
+97db539	Sabe quais eventos ficaram por sua conta no contrato que está executando?
+ab8d199	Auditoria jurídica antes da licitação
+62922fd	Participar de uma licitação exige mais do que preço competitivo. Exigências de habilitação (Lei nº 14.133/2021, art. 62), critérios de julgamento (art. 33), garantias (art. 96), sanções (art. 156) e condições de pagamento determinam a viabilidade real da proposta. Qualquer pessoa pode impugnar o edital ou pedir esclarecimentos até três dias úteis antes da abertura do certame (art. 164). Uma análise prévia do edital identifica riscos, pontos a esclarecer ou impugnar e o custo jurídico do contrato.
+0b8960f	<1>Base legal:</1> Lei nº 14.133/2021, arts. 22, 33, 62, 96, 156 e 164.
+a8f00db	Sua empresa já assinou um contrato público e só depois percebeu uma cláusula que tornava a execução inviável?
+793c125	O prazo para questionar o edital foi aproveitado?
+464c7d7	Soluções consensuais entre empresas e administração pública
+8002f8d	Nem toda divergência com o poder público precisa terminar em processo. A lei de licitações admite conciliação, mediação, comitê de resolução de disputas e arbitragem para direitos patrimoniais disponíveis, como reequilíbrio e indenizações (Lei nº 14.133/2021, art. 151), inclusive por aditamento a contratos em curso (art. 153). Há, ainda, o compromisso para eliminar irregularidade ou incerteza (LINDB, art. 26) e as câmaras de prevenção e resolução de conflitos da advocacia pública (Lei nº 13.140/2015, art. 32). Avaliar o cabimento desses instrumentos pode abreviar o impasse e manter o contrato em execução.
+75aa063	<1>Base legal:</1> Lei nº 14.133/2021, arts. 151 a 154; LINDB, art. 26; Lei nº 13.140/2015, art. 32; Lei nº 9.307/1996, art. 1º, § 1º.
+4b3d587	Há uma divergência com o poder público que se arrasta sem decisão?
+c49656b	O contrato permite mediação, comitê de disputas ou arbitragem, ou poderia ser aditado para isso?
+076f71b	Cidades inteligentes: tecnologia, contratação pública e dados
+0673dc4	Projetos de cidades inteligentes combinam fornecimento de tecnologia, prestação continuada de serviços e tratamento de dados de cidadãos. A legislação oferece caminhos próprios para contratar inovação: diálogo competitivo (Lei nº 14.133/2021, art. 32), procedimento de manifestação de interesse (art. 81) e contrato público para solução inovadora (LC nº 182/2021, arts. 13 a 15). O tratamento de dados pelo poder público deve atender à finalidade pública (Lei nº 13.709/2018, arts. 23 e 26), e a interoperabilidade entre órgãos é exigência legal (Lei nº 14.129/2021, arts. 38 a 41). O modelo de contratação, a titularidade das informações e as regras de interoperabilidade precisam ser definidos desde a modelagem, sob pena de inviabilizar a operação ou sua expansão.
+fff978a	<1>Base legal:</1> Lei nº 14.133/2021, arts. 32 e 81; LC nº 182/2021, arts. 12 a 15; Lei nº 13.709/2018, arts. 23 e 26; Lei nº 14.129/2021, arts. 38 a 41.
+ca7f688	No projeto que a sua empresa pretende oferecer a um município, quem será o titular dos dados coletados?
+04c0693	O modelo de contratação escolhido comporta a expansão da solução?
+a4f2010	Infraestrutura portuária e segurança dos investimentos privados
+49dc048	Investir em portos exige lidar com arrendamentos, autorizações, regulação setorial e autoridades diversas. Dentro do porto organizado, a exploração se dá por concessão ou arrendamento, sempre mediante contrato precedido de licitação (Lei nº 12.815/2013, arts. 2º, XI, e 4º); fora dele, por autorização, como no terminal de uso privado (arts. 2º, IV e XII, e 8º). Ao poder concedente cabem o planejamento do setor e a celebração dos contratos (art. 16). A segurança do investimento depende da coerência entre o contrato, as normas regulatórias e os atos administrativos que o cercam. Mapear essas interfaces antes do aporte reduz o risco de paralisação e de disputas.
+053de40	<1>Base legal:</1> Lei nº 12.815/2013, arts. 2º, 4º, 5º, 8º, 16 e 17.
+e23be6c	O investimento portuário da sua empresa está dentro ou fora do porto organizado?
+5748c26	O contrato, a regulação e os atos da autoridade portuária dizem a mesma coisa?
+7e3b568	Parcerias público-privadas e financiabilidade dos projetos
+56027d8	Um projeto de parceria público-privada só sai do papel se for financiável. A lei exige repartição objetiva de riscos (Lei nº 11.079/2004, arts. 4º, VI, e 5º, III), permite que financiadores assumam o controle ou a administração temporária da sociedade de propósito específico (arts. 5º, § 2º, e 5º-A) e relaciona as garantias das obrigações do parceiro público, como vinculação de receitas, fundos, seguro-garantia e fundo garantidor (art. 8º). Esses pontos são examinados pelos financiadores antes de qualquer desembolso. Estruturá-los com clareza é condição para a viabilidade do empreendimento.
+9bc5368	<1>Base legal:</1> Lei nº 11.079/2004, arts. 4º, 5º, 5º-A, 6º, 8º e 9º; Lei nº 8.987/1995, art. 27-A.
+8a625df	O projeto de que a sua empresa participa convenceria um financiador?
+1cad18e	As garantias do parceiro público são executáveis na prática?
+ce9e947	Tribunais de Contas e a posição do contratado privado
+44eb0a6	Decisões dos Tribunais de Contas alcançam, cada vez mais, empresas contratadas pela administração: retenções, suspensões e determinações de ajuste. Há discussão sobre os limites dessa atuação. A Constituição atribui ao Congresso a sustação de contratos, cabendo ao Tribunal decidir se não houver providência em noventa dias (art. 71, §§ 1º e 2º; Lei nº 8.443/1992, art. 45), e a lei de licitações fixa prazo para o julgamento do mérito quando o Tribunal suspende cautelarmente uma licitação (Lei nº 14.133/2021, art. 171, § 1º). As decisões de controle devem considerar as consequências práticas (LINDB, arts. 20 e 21). Conhecer esses limites e participar do processo desde cedo, com defesa técnica, pode resguardar a execução do contrato e o contraditório, conforme as circunstâncias de cada caso.
+787d101	<1>Base legal:</1> Constituição Federal, arts. 5º, LV, e 71; Lei nº 8.443/1992, art. 45; Lei nº 14.133/2021, arts. 169 a 171; LINDB, arts. 20 e 21.
+1261ac9	Um Tribunal de Contas já determinou retenção ou suspensão em contrato da sua empresa?
+088f9b1	Ela foi ouvida antes da decisão?
+ea23c34	Comissões parlamentares de inquérito: como a empresa convocada se posiciona
+c027acd	Empresas e entidades podem ser chamadas a prestar informações a comissões parlamentares de inquérito, também em assembleias legislativas e câmaras municipais, onde a comissão segue a constituição estadual, a lei orgânica e o regimento da casa. No plano federal, as comissões têm poderes de investigação próprios das autoridades judiciais e apuram fato determinado, por prazo certo (Constituição Federal, art. 58, § 3º; Lei nº 1.579/1952, art. 1º); podem determinar diligências, inquirir testemunhas e requisitar informações e documentos da administração pública (art. 2º), e o depoente pode ser acompanhado de advogado (art. 3º, § 2º). O relatório pode seguir ao Ministério Público (art. 6º-A). Delimitar o fato investigado, organizar documentos e apresentar manifestação técnica são passos plausíveis para contribuir com a apuração e resguardar direitos.
+b9ee67b	<1>Base legal:</1> Constituição Federal, art. 58, § 3º; Lei nº 1.579/1952, arts. 1º, 2º, 3º, § 2º, e 6º-A.
+4d8fc56	Sua empresa ou entidade foi convidada ou convocada por uma comissão parlamentar?
+6d9d3bb	Sabe o que a comissão pode exigir e o que você pode apresentar?
+0d04579	Eleitoral
+61e99ef	Candidaturas, partidos e período eleitoral
+# ---- monitor
+c3b9768	Monitor tributário | Fernando Pinto Advogados
+6d4da94	Precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, STJ, CARF, Receita Federal e PGFN, com fonte oficial e aplicação prática.
+25e630d	Registro de precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, do STJ, do CARF, da Receita Federal e da PGFN, com efeito prático sobre PER/DCOMP, compensação, habilitação e homologação de créditos, restituição, capacidade de pagamento e transação tributária.
+2128c95	Critério: entram apenas entendimentos favoráveis ao contribuinte, atos interpretativos e mudanças operacionais com impacto concreto. O Monitor não é um panorama completo da jurisprudência. Cada registro indica a fonte oficial, o que foi conferido e o que ainda depende de confirmação. As estratégias são apresentadas como hipóteses: a análise de cada caso define o caminho.
+d51c89d	Atualizado em 29 de novembro de 2026 · 6 registros
+14dce47	Alertas
+ae3b6e1	Adesão à transação da PGFN (Edital nº 6/2026, prorrogado pelo nº 10/2026)
+1f13c64	até 29/01/2027
+539a38e	Créditos judiciais a partir de R$ 10 milhões: a compensação segue cronograma mensal. Conferir se o saldo pode ser usado dentro do prazo.
+bea29e9	Histórico
+e22cc74	Filtrar os registros
+add4c63	Órgão
+a4114a8	Todos
+dbdffcb	STF
+6db0fb3	STJ
+bfe6ce3	CARF
+49a0fb6	RFB
+795fa9d	PGFN
+6ae1bca	Tema
+f3927cb	CAPAG
+29eb1f7	Compensação
+96e67c7	Créditos tributários
+47b36e1	Habilitação de crédito
+e434e1e	Homologação
+404a823	IRPJ/CSLL
+64577ca	Mandado de segurança
+99dab5b	PER/DCOMP
+4b82f60	PIS/Cofins
+370963a	Recuperação judicial
+5a84de5	Restituição
+488abfe	Transação tributária
+29b749f	Tipo de medida
+93d6096	Ato normativo
+ba1b34f	Edital de transação
+e5d0bd0	Orientação operacional
+6dd2d5c	Precedente qualificado
+3394dbd	Súmula
+2dc9485	Precedente ou ato
+7ac3f6c	STF, Tema 1.500 (RE 1.617.746/PR)
+f539a3b	STJ, Súmula 213
+ae3b53c	STJ, EREsp 1.770.495
+0fc4a36	STF, Tema 1.262
+ed0001c	STJ, Tema 1.412 (REsp 2.221.794/PR)
+2ae9bde	IN RFB nº 2.055/2021, art. 160
+e07f998	Edital PGDAU nº 10/2026
+44fe0db	Edital PGDAU nº 6/2026
+4d3888a	Lei nº 13.988/2020
+fea3235	Portaria PGFN nº 6.757/2022
+49529dc	Súmula CARF nº 246
+207069f	Súmula CARF nº 248
+fc1055f	Súmula CARF nº 177
+7c0053a	IN RFB nº 2.314/2026
+00abba7	IN RFB nº 2.055/2021, arts. 101-A e 106
+d53216d	Lei nº 9.430/1996, art. 74-A
+330debb	Impacto
+f46edd0	Alto
+4f48c19	Médio
+a62405e	Buscar
+9450a28	palavra, tema ou número do ato
+d17ce98	Só favoráveis ao contribuinte
+d22f683	Limpar filtros
+ec8caf7	6 registros
+7e82f9b	Favorável ao contribuinte
+03b05c9	Precedente qualificado, impacto alto
+5ff7b59	No Tema 1.500 (RE 1.617.746/PR, relator ministro Dias Toffoli), o Plenário Virtual concluiu em 13/11/2026, por seis votos a quatro, que a discussão é infraconstitucional e não tem repercussão geral. Prevalece a orientação do STJ: o mandado de segurança é via adequada para declarar o direito à compensação (Súmula 213), e a declaração pode alcançar os recolhimentos indevidos dos cinco anos anteriores à impetração, desde que não prescritos (EREsp 1.770.495).
+66db936	Comparar a posição anterior e a atual
+1177e4e	Antes
+a4b24cf	Fazendas públicas sustentavam que o mandado de segurança não produz efeitos patrimoniais sobre período anterior à impetração (Súmulas 269 e 271 do STF) e que valores pretéritos dependeriam de ação de repetição e de precatório (Tema 1.262). Enquanto o Supremo não decidia se examinaria o tema, havia incerteza sobre o alcance das sentenças.
+809cae5	Agora
+35f6a8f	O STF declarou não haver questão constitucional. A palavra final fica com o STJ, cuja jurisprudência admite que a sentença em mandado de segurança declare o direito de compensar o que foi pago nos cinco anos anteriores à impetração. O Supremo não julgou o mérito nem criou regra nova: apenas não conheceu do tema.
+81a23d3	Como aplicar
+ad9eb60	Levantar, tributo a tributo, os recolhimentos possivelmente indevidos dos últimos cinco anos e conferir a prescrição (CTN, art. 168).
+6ba6615	Avaliar o mandado de segurança com pedido de declaração do direito à compensação que alcance expressamente o período anterior à impetração.
+4c6b169	Transitada em julgado a decisão (CTN, art. 170-A), pedir a habilitação do crédito na Receita Federal (IN RFB nº 2.055/2021, arts. 100 a 108).
+c6f4446	Apresentar a primeira declaração de compensação em até cinco anos do trânsito em julgado (Lei nº 9.430/1996, art. 74-A; IN RFB nº 2.055/2021, art. 106) e observar o limite mensal, se o crédito for igual ou superior a R$ 10 milhões.
+228afb1	Guardar a memória de cálculo, com a atualização pela Selic (Lei nº 9.250/1995, art. 39, § 4º): a Receita tem cinco anos para homologar (Lei nº 9.430/1996, art. 74, § 5º).
+76d96c4	Compensação · Mandado de segurança · Créditos tributários · Habilitação de crédito
+7034f3d	Ler o informe completo
+a7d4c8a	No Tema 1.412, a Primeira Seção decidiu em 11/11/2026, por unanimidade (REsp 2.221.794/PR, 2.221.800/RS e 2.223.143/RS, relator ministro Afrânio Vilela), que os descontos e as bonificações recebidos pelo adquirente varejista, em acordos comerciais vinculados à compra e venda, não integram a base de cálculo do PIS e da Cofins a cargo do adquirente. O julgamento consta do Informativo de Jurisprudência nº 910, de 17/11/2026.
+3e898f7	A fiscalização tratava as verbas recebidas de fornecedores como receita do varejista e as autuava. A Primeira Turma do STJ já afastava a cobrança desde 2023, mas não havia precedente de observância obrigatória.
+683476c	Há tese em recurso repetitivo, a ser seguida por juízes e tribunais. Segundo o noticiário do julgamento, ficaram ressalvadas as bonificações pagas em dinheiro que representem ingresso definitivo, e não houve modulação de efeitos. A redação final deve ser conferida no acórdão.
+6fca6c5	Reunir os acordos comerciais dos últimos cinco anos e identificar descontos, bonificações em mercadoria e demais verbas de fornecedor.
+a8bd907	Separar o que reduziu o custo de aquisição do que remunerou serviço prestado ao fornecedor ou entrou em dinheiro: o segundo grupo pode continuar tributado.
+c0d54a2	Recalcular o PIS e a Cofins do período e medir o efeito sobre os créditos de aquisição no regime não cumulativo.
+61261fc	Havendo pagamento indevido espontâneo, retificar as declarações e pedir restituição ou compensação por PER/DCOMP (Lei nº 9.430/1996, art. 74).
+8040147	Havendo auto de infração, invocar a tese na impugnação, no recurso ou em juízo.
+734e122	PIS/Cofins · Créditos tributários · Restituição · Compensação · PER/DCOMP
+fcb8711	Orientação operacional, impacto médio
+a60beb2	O roteiro "Obter Restituição, Ressarcimento ou Reembolso e Compensar Tributos Federais por Processo Administrativo", de 05/10/2026, descreve quando o pedido ou a declaração de compensação pode ser feito em processo: se a hipótese não está prevista nos sistemas ou se há falha que impeça a geração eletrônica, a ser comprovada pelo contribuinte. A base é o art. 160 da IN RFB nº 2.055/2021.
+e2a3eec	A regra do art. 160 já existia, mas sem um passo a passo consolidado. Na prática, quem encontrava o sistema travado ficava sem saber como formalizar o pedido e como provar a falha.
+ec401cd	Há roteiro oficial com as hipóteses, os formulários (Anexos I a IV da IN), a forma de abrir o processo e de juntar documentos pelo portal de serviços, e a indicação de que as telas que comprovam a falha instruem o pedido. A Receita ressalva que não é falha a restrição incorporada ao sistema para cumprir a legislação.
+f76647f	Quando o sistema recusar a transmissão, registrar as telas, com data, hora e mensagem exibida.
+de250a3	Verificar em qual hipótese o caso se enquadra: ausência de previsão no programa ou falha na geração do pedido.
+af50b3e	Preencher o formulário correspondente: Anexo I (restituição ou ressarcimento), Anexo II (declaração de importação), Anexo III (reembolso) ou Anexo IV (declaração de compensação).
+d03ae55	Solicitar a formalização do processo pelo portal Serviços da Receita Federal e juntar os documentos do crédito.
+c654bd2	Na compensação, gerar o Discriminativo de Débitos no site da Receita e anexar o arquivo sem alterações.
+c605348	Guardar o protocolo: a data conta para a prescrição e para os prazos da compensação.
+d467806	PER/DCOMP · Compensação · Restituição · Créditos tributários
+b4a61fa	Edital de transação, impacto alto
+32c8daa	PGFN prorroga até 29 de janeiro de 2027 a transação por adesão, incluída a modalidade por capacidade de pagamento
+5fd9a17	O Edital PGDAU nº 10/2026 prorrogou o Edital nº 6/2026. A adesão vai até as 19h de 29/01/2027 (horário de Brasília), nas modalidades por capacidade de pagamento, de débitos de difícil recuperação ou irrecuperáveis, de pequeno valor e de inscrições garantidas por seguro garantia ou carta fiança.
+f84bb98	A adesão ao Edital nº 6/2026 terminaria em 30/09/2026.
+c15b423	A adesão foi reaberta de 1º/10/2026 a 29/01/2027. Segundo guias publicados sobre o edital, passaram a ser aceitas inscrições feitas até 03/07/2026 nas modalidades gerais, com limite de R$ 45 milhões em valor consolidado, mantidos descontos, entradas e parcelas. Esses números devem ser conferidos no texto do edital antes da adesão.
+b902fc4	Consultar, no portal Regularize, a capacidade de pagamento atribuída à empresa e as inscrições elegíveis.
+39625eb	Se a classificação não corresponder à situação real, avaliar o pedido de revisão antes de aderir (Portaria PGFN nº 6.757/2022, arts. 29 a 34-A).
+cc4133f	Conferir a composição de cada inscrição: origem, período, encargos e pagamentos já feitos.
+cdc804f	Simular as modalidades e comparar pelo valor presente, e não só pelo desconto.
+2071096	Medir o que se abandona: a adesão exige desistir de impugnações e renunciar a alegações de direito sobre os débitos incluídos (Lei nº 13.988/2020, art. 3º, IV e V).
+0ffa0ad	Aderir pelo Regularize até 29/01/2027 e pagar a primeira parcela no prazo.
+a339c1d	Transação tributária · CAPAG · Recuperação judicial
+d2a225c	Súmula, impacto alto
+edaff25	CARF aprova súmulas que reconhecem os expurgos inflacionários na atualização de indébitos e admitem estimativas parceladas no saldo negativo
+7b30758	Em 14/09/2026, o CARF aprovou oito enunciados (Súmulas nº 246 a 253), em vigor desde 21/09/2026 e de observância obrigatória pelo próprio CARF e pelas Delegacias de Julgamento da Receita Federal. Dois favorecem quem tem crédito a recuperar: o que manda computar os expurgos inflacionários na atualização de indébitos sujeitos a restituição ou a compensação administrativa, e o que admite, no saldo negativo de IRPJ ou de CSLL, as estimativas incluídas em parcelamento regularmente formalizado.
+a13bf7c	Não havia enunciado vinculante sobre os dois pontos. Era comum a glosa do saldo negativo formado por estimativas não quitadas, e a aplicação dos expurgos dependia do entendimento de cada turma.
+d1efc15	Pelo enunciado aprovado pelo Pleno, a atualização de indébitos inclui os índices expurgados pelos planos econômicos constantes da Tabela Única da Justiça Federal. Pelo enunciado da 1ª Turma da Câmara Superior, as estimativas incluídas em parcelamento formalizado compõem o saldo negativo, ainda que o parcelamento não esteja quitado na data da declaração de compensação.
+1cf4046	Listar os processos administrativos em curso com glosa de saldo negativo por estimativas parceladas e invocar a súmula na manifestação de inconformidade ou no recurso.
+1d8c987	Rever despachos decisórios recentes que não homologaram compensações pelo mesmo motivo.
+e39ca9e	Em pedidos de restituição de períodos alcançados pelos planos econômicos, refazer a atualização com os expurgos.
+55a5701	Em novos PER/DCOMP de saldo negativo, comprovar que o parcelamento das estimativas foi regularmente formalizado.
+ffadd89	Restituição · Compensação · PER/DCOMP · Homologação · IRPJ/CSLL
+14467e9	Exige atenção
+69793c1	Ato normativo, impacto alto
+4960ba6	IN RFB nº 2.314/2026 altera a IN nº 2.055/2021: a compensação de crédito judicial segue limite mensal e prazo de cinco anos para a primeira declaração
+b3d814d	A Instrução Normativa RFB nº 2.314, de 18/03/2026 (publicada em 19/03/2026), alterou a IN RFB nº 2.055/2021. No texto compilado, a compensação de crédito reconhecido por decisão judicial transitada em julgado observa limite mensal fixado em ato do Ministro da Fazenda (art. 101-A), e a primeira declaração deve ser apresentada em até cinco anos (art. 106), como prevê o art. 74-A da Lei nº 9.430/1996.
+eb0aec6	O limite mensal constava da lei e de portaria ministerial, mas a instrução normativa que rege o PER/DCOMP ainda não o trazia de forma consolidada.
+b724c53	A regra passou a integrar a IN nº 2.055/2021. A lei garante que o limite mensal não seja inferior a 1/60 do crédito e dispensa o limite para créditos abaixo de R$ 10 milhões. Pelo cronograma da portaria ministerial, o número mínimo de meses cresce com o valor: 12 meses de R$ 10 milhões a R$ 99,9 milhões, até 60 meses a partir de R$ 500 milhões. O roteiro da Receita inclui, entre os débitos que não podem ser informados, o que superar o limite mensal.
+c59a19f	Apurar o valor atualizado do crédito na data da primeira declaração de compensação e identificar a faixa aplicável.
+b674916	Montar o cronograma mensal de uso e conferir se o saldo se esgota dentro do prazo.
+4dc7912	Apresentar a primeira declaração em até cinco anos do trânsito em julgado ou da homologação da desistência da execução; o prazo fica suspenso entre o pedido de habilitação e a ciência do deferimento (IN RFB nº 2.055/2021, art. 106).
+689da97	Se o limite inviabilizar o uso integral, avaliar alternativas antes de o prazo correr.
+17acc22	PER/DCOMP · Compensação · Habilitação de crédito · Créditos tributários
+693ab8a	Nenhum registro com esses filtros.
+9eadfda	Acompanhamento
+e40d023	Cada informe traz uma lista de providências, documentos e prazos. O que for marcado aparece aqui, com o andamento de cada item.
+19737e6	Nenhuma providência em acompanhamento. Abra um informe e marque as providências e os documentos.
+f264088	As marcações ficam salvas apenas neste navegador. Nada é enviado ao escritório.
+9016e01	IN RFB nº 2.314/2026 altera a IN nº 2.055/2021: a compensação de crédito judicial segue limite mensal e prazo de cinco anos para a primeira declaração | Fernando Pinto Advogados
+c96d3ce	A Instrução Normativa RFB nº 2.314, de 18/03/2026 (publicada em 19/03/2026), alterou a IN RFB nº 2.055/2021. No texto compilado, a compensação de crédito reconhecido por decisão judicial transitada em julgado observa limite mensal fixado em ato do Ministro da Fazenda (art. 101-A), e a primeira decla
+53ef400	<1>Monitor tributário</1> · Informe de 18 de março de 2026
+5044f64	Data do ato
+ba9f286	18 de março de 2026
+e0ea950	Temas
+782a8cb	Precedentes e atos
+de50a21	IN RFB nº 2.314/2026; IN RFB nº 2.055/2021, arts. 101-A e 106; Lei nº 9.430/1996, art. 74-A
+ccc4e5d	Registrado em
+4221713	29 de novembro de 2026
+2aeafda	<1>Alerta.</1> Créditos judiciais a partir de R$ 10 milhões: a compensação segue cronograma mensal. Conferir se o saldo pode ser usado dentro do prazo.
+6c6471f	O que mudou
+dc074a9	Fundamentação jurídica
+0da7a41	Lei nº 9.430/1996, art. 74-A (redação da Lei nº 14.873/2024): limite mensal para crédito de decisão judicial, nunca inferior a 1/60, sem limite abaixo de R$ 10 milhões, e primeira declaração em cinco anos.
+8d7cb1c	IN RFB nº 2.055/2021, art. 101-A: limite mensal conforme ato do Ministro da Fazenda.
+268eeea	IN RFB nº 2.055/2021, arts. 102 a 106: habilitação prévia, requisitos, efeitos e prazo.
+8492ebe	CTN, arts. 168 e 170-A: prazo de cinco anos e vedação de compensar antes do trânsito em julgado.
+a8a880d	Análise técnica
+888a972	A mudança é operacional, mas altera o valor econômico do crédito: o que antes podia ser usado de uma vez passa a ser realizado em parcelas, e o tempo de realização entra na conta. Para créditos elevados, o cronograma mínimo pode aproximar-se do prazo de cinco anos, e o planejamento da primeira declaração deixa de ser formalidade.
+46cab61	Há pontos que, em tese, comportam discussão. É possível questionar a aplicação do limite a créditos cujo trânsito em julgado ou cuja habilitação antecederam a regra, e há fundamentos para debater o destino do saldo que não puder ser compensado no prazo por força do próprio limite. O cabimento depende das datas e dos valores de cada caso.
+0c0ab13	Riscos
+de8dc08	Declaração acima do limite mensal não recepcionada pelo sistema.
+007dc92	Perda de saldo, se o cronograma não couber no prazo.
+3a994aa	Erro na data de valoração ou na atualização do crédito.
+29281cc	Novas vedações e prazos trazidos pela mesma instrução, a conferir no texto.
+47c9ef5	Oportunidades
+3f71969	Planejar o uso do crédito com previsibilidade mensal.
+8f7066d	Empregar o direito creditório transitado em julgado na amortização de dívida transacionada (Lei nº 13.988/2020, art. 11, V).
+ca767bc	Avaliar a restituição por precatório para a parcela que não couber na compensação.
+c4a6ae9	Estratégias
+f8d3738	<1>Principal.</1> Planejar a compensação pelo cronograma legal, com a primeira declaração apresentada cedo e controle mensal do saldo.
+e863f0c	Subsidiárias.
+19b75b9	Discussão, administrativa ou judicial, da aplicação do limite a créditos anteriores à regra.
+3d4b980	Uso do crédito em transação tributária.
+5660c26	Execução judicial do título, com recebimento por precatório, quando mais vantajosa.
+0631acf	Recomendações práticas
+090c5a1	Incluir o cronograma de compensação no orçamento de caixa.
+339e7e8	Controlar a suspensão do prazo durante a habilitação.
+369a49b	Ler o texto atual da instrução antes de cada transmissão.
+a934e1a	Empresas em recuperação judicial
+f3cd304	Em recuperação judicial, o crédito tributário reconhecido em juízo costuma ser apresentado como fonte de caixa do plano. O limite mensal muda o ritmo de realização e deve constar das projeções. A amortização de dívida em transação com direito creditório transitado em julgado é alternativa a comparar.
+8ae6c03	Links oficiais
+61f87ce	IN RFB nº 2.055/2021 (texto compilado, com as alterações da IN nº 2.314/2026)
+d07a374	Receita Federal, créditos e débitos que não podem ser informados em declaração de compensação
+1c39d78	Lei nº 9.430/1996
+ba5b328	Conferência
+d620637	Número, data e publicação da IN RFB nº 2.314/2026 conferidos no sistema de normas da Receita Federal. Arts. 101-A a 106 lidos no texto compilado da IN nº 2.055/2021, e o art. 74-A, na página do Planalto. As faixas do cronograma vêm de análise publicada sobre a instrução e devem ser conferidas na portaria ministerial.
+19549d8	Marque o andamento das providências e os documentos já reunidos. Fica salvo apenas neste navegador; nada é enviado ao escritório.
+b9c83b9	Providências
+2c3eec3	Apurar o valor atualizado do crédito e a faixa do cronograma
+2d3abf3	Situação
+aac1f55	A fazer
+5ca3739	Em andamento
+c384beb	Concluída
+1fb06cd	Prazo interno
+c32e558	Montar o cronograma mensal de compensação
+cd779fb	Controlar o prazo de cinco anos e a suspensão na habilitação
+82be909	Apresentar a primeira declaração de compensação
+7c75b56	Avaliar alternativas para o saldo que não couber no prazo
+364da6c	Documentos
+be33787	Decisão judicial e certidão de trânsito em julgado
+03a9f9d	Despacho de habilitação do crédito
+f138c95	Memória de cálculo atualizada
+fa0449b	Projeção de débitos a compensar
+765074c	Declarações de compensação já transmitidas
+ef5824b	Limpar as marcações
+ce925c0	Imprimir ou salvar em PDF
+37c22d4	Voltar ao monitor
+56d8403	Fernando Pinto Advogados. Informe de caráter informativo, que não substitui a análise de cada caso. As estratégias são hipóteses a avaliar conforme o contexto. Fontes e limites da conferência estão indicados acima.
+c40dc97	CARF aprova súmulas que reconhecem os expurgos inflacionários na atualização de indébitos e admitem estimativas parceladas no saldo negativo | Fernando Pinto Advogados
+1f412ad	Em 14/09/2026, o CARF aprovou oito enunciados (Súmulas nº 246 a 253), em vigor desde 21/09/2026 e de observância obrigatória pelo próprio CARF e pelas Delegacias de Julgamento da Receita Federal. Dois favorecem quem tem crédito a recuperar: o que manda computar os expurgos inflacionários na atualiza
+1a094ef	<1>Monitor tributário</1> · Informe de 14 de setembro de 2026
+b6d6d6f	14 de setembro de 2026
+94fc243	Súmula CARF nº 246; Súmula CARF nº 248; Súmula CARF nº 177
+6ea22a3	Súmula CARF nº 246 (Pleno): expurgos inflacionários na atualização de indébitos.
+da248fc	Súmula CARF nº 248 (1ª Turma da CSRF): estimativas parceladas no saldo negativo.
+ecf3ab6	Súmula CARF nº 177: estimativas compensadas e confessadas em declaração de compensação integram o saldo negativo, ainda que não homologadas.
+b1b6b60	Lei nº 9.430/1996, art. 74: compensação por declaração e prazo de homologação.
+10e9d04	A súmula sobre estimativas parceladas segue a lógica da Súmula nº 177: o débito de estimativa confessado, seja em declaração de compensação, seja em parcelamento, é exigível por título próprio, de modo que desconsiderá-lo no saldo negativo levaria a cobrar duas vezes. O ponto de atenção é a regularidade do parcelamento.
+3019de9	A súmula sobre expurgos tem alcance mais restrito no tempo, pois interessa a indébitos antigos ainda em discussão, mas elimina a necessidade de decisão judicial para aplicar os índices. Em ambos os casos, a vinculação alcança o CARF e as Delegacias de Julgamento; a unidade que profere o despacho decisório pode manter entendimento diverso até que o caso chegue ao julgamento.
+c8998f4	Glosa mantida na primeira análise, exigindo manifestação de inconformidade para aplicar a súmula.
+4fb4cf4	Discussão sobre a regularidade ou a rescisão do parcelamento das estimativas.
+3f032b7	Numeração dos enunciados a confirmar no quadro oficial de súmulas.
+aab37fd	Reverter glosas de saldo negativo em processos em curso.
+0e63a41	Aumentar o valor de indébitos antigos com a aplicação dos expurgos.
+53108db	Dar mais previsibilidade a novas compensações de saldo negativo.
+d3a5831	<1>Principal.</1> Invocar as súmulas nos processos administrativos em andamento e instruir os novos pedidos com a prova do parcelamento e a memória de atualização.
+8f947d6	Pedido de revisão de ofício de despachos recentes, quando ainda cabível.
+c71be06	Medida judicial, se a glosa for mantida em contrariedade ao enunciado.
+19cce63	Conferir o texto e os acórdãos precedentes de cada súmula antes de citá-la.
+8462306	Juntar o termo e o extrato do parcelamento das estimativas.
+7b097df	Manter a memória de cálculo da atualização.
+cbdb801	Empresas em recuperação judicial costumam ter estimativas parceladas e saldos negativos acumulados. O enunciado dá base para aproveitar esses saldos em compensações, o que alivia o caixa durante o cumprimento do plano.
+27e8264	CARF, notícia da aprovação dos oito enunciados (14/09/2026)
+ee7d854	CARF, súmulas
+19243a0	CARF, súmulas consolidadas com os acórdãos precedentes
+de79066	Data da sessão, quantidade de enunciados (nº 246 a 253), vigência e efeito vinculante conferidos nas páginas do CARF. O conteúdo dos dois enunciados vem de relatos concordantes da sessão; a atribuição dos números 246 e 248 segue a ordem de aprovação divulgada e deve ser confirmada no quadro oficial.
+375c645	Listar processos administrativos com glosa de saldo negativo
+2b7e566	Peticionar com base na súmula aplicável
+6d00185	Refazer a atualização de indébitos antigos com os expurgos
+e09cbc5	Reunir a prova do parcelamento das estimativas
+2e6b5aa	Conferir o texto oficial das súmulas
+77dea48	Despachos decisórios e intimações
+9607d29	Termo e extrato do parcelamento das estimativas
+2a68200	Declarações de compensação transmitidas
+750cd3a	ECF e demonstrativo do saldo negativo
+4076ea3	Memória de atualização do indébito
+ae0e8e1	PGFN prorroga até 29 de janeiro de 2027 a transação por adesão, incluída a modalidade por capacidade de pagamento | Fernando Pinto Advogados
+b192bd0	<1>Monitor tributário</1> · Informe de 1º de outubro de 2026
+7778b4c	1º de outubro de 2026
+f7c71bd	Edital PGDAU nº 10/2026; Edital PGDAU nº 6/2026; Lei nº 13.988/2020; Portaria PGFN nº 6.757/2022
+9f597e4	<1>Alerta.</1> Adesão à transação da PGFN (Edital nº 6/2026, prorrogado pelo nº 10/2026) <2>Prazo: 29/01/2027</2>
+e00e851	Lei nº 13.988/2020, art. 11, §§ 2º e 3º: limites de 65% de desconto e 120 meses, ou 70% e 145 meses em hipóteses específicas, vedada a redução do principal.
+c0c98af	Lei nº 13.988/2020, art. 12: a proposta de transação não suspende a exigibilidade nem as execuções fiscais.
+ae0247d	Portaria PGFN nº 6.757/2022, arts. 21 a 25: capacidade de pagamento e classificação dos créditos de A a D.
+1bd8f46	Edital nº 6/2026, art. 3º, § 1º: desconto e prazo superior a 60 meses para quem tem capacidade de pagamento insuficiente.
+6383636	A prorrogação tem valor prático para quem discorda da capacidade de pagamento presumida. O desconto depende da classificação, e a revisão exige laudo, demonstrações e tempo de análise. Com o prazo maior, o pedido de revisão pode ser decidido antes da adesão, em vez de a empresa aderir em condições piores para não perder a janela.
+b5ab470	A transação por adesão é padronizada. Passivos acima do limite do edital, ou situações que pedem garantias e prazos próprios, podem comportar proposta individual. A escolha depende do fluxo de caixa projetado e do valor dos litígios de que a empresa teria de abrir mão.
+7bb23f4	Rescisão por descumprimento, com perda dos benefícios (Lei nº 13.988/2020, art. 4º).
+7134c8c	Renúncia a discussões com boa perspectiva.
+1f78990	Protesto e atos de cobrança durante a negociação, pois a proposta não suspende a exigibilidade.
+6463c1d	Adesão com capacidade de pagamento desatualizada, que reduz ou elimina o desconto.
+fb98b11	Tempo para revisar a capacidade de pagamento antes de aderir.
+cce4516	Inclusão de inscrições mais recentes.
+d851bda	Reorganização do passivo fiscal em conjunto com o plano de caixa.
+d1bcf7c	<1>Principal.</1> Auditar a capacidade de pagamento e a composição das inscrições, pedir a revisão quando cabível e aderir à modalidade que o caixa comporta, dentro do prazo.
+12cc30d	Proposta de transação individual, quando o passivo ou a situação da empresa não cabe no edital.
+9b5e207	Discussão administrativa ou judicial de inscrições com inconsistências, antes de incluí-las.
+207e3d7	Parcelamento ordinário para débitos não elegíveis.
+24039f4	Ler o edital antes de qualquer simulação: datas de corte e limites definem a elegibilidade.
+4336e7d	Não deixar o pedido de revisão para as últimas semanas do prazo.
+5594818	Registrar a decisão de aderir, com os números que a embasaram.
+d90638a	Os créditos de devedores em recuperação judicial estão entre os que a Portaria PGFN nº 6.757/2022 trata como irrecuperáveis (art. 25), o que amplia o desconto possível; guias sobre o edital indicam teto de 70% nessa hipótese. A Lei nº 10.522/2002, art. 10-C, prevê transação própria para a empresa em recuperação, com reduções de até 70% e prazo de até 120 meses. A comparação entre as duas vias deve considerar o plano aprovado e a exigência de regularidade fiscal (Lei nº 11.101/2005, art. 57).
+d6b0c2d	PGFN, transação tributária na dívida ativa (editais vigentes)
+94d444b	PGFN, transação por adesão
+5cd7eba	Portal Regularize
+e54de86	Lei nº 10.522/2002
+f3c1d53	Prorrogação, prazo final e modalidades conferidos na página da PGFN. Data de corte das inscrições, limite de valor, descontos por faixa e teto para empresas em recuperação vêm de guias publicados sobre o edital, cujo texto integral não foi aberto na conferência.
+86a2cf4	Consultar a capacidade de pagamento e as inscrições no Regularize
+b3c77ef	Decidir sobre o pedido de revisão da capacidade de pagamento
+93dc155	Conferir a composição de cada inscrição
+4eacc83	Simular as modalidades e comparar pelo valor presente
+82efe9f	Aderir até 29/01/2027 e pagar a primeira parcela
+411b2f7	Relatório de inscrições em dívida ativa
+d4213db	Extrato da capacidade de pagamento
+870dea1	Demonstrações contábeis e fluxo de caixa
+f7f4978	Laudo técnico, se houver pedido de revisão
+d01cf2a	Relação dos processos sobre os débitos a incluir
+277f819	Receita publica roteiro para pedir restituição ou compensar por processo administrativo quando o PER/DCOMP não atende | Fernando Pinto Advogados
+17dfa9a	O roteiro "Obter Restituição, Ressarcimento ou Reembolso e Compensar Tributos Federais por Processo Administrativo", de 05/10/2026, descreve quando o pedido ou a declaração de compensação pode ser feito em processo: se a hipótese não está prevista nos sistemas ou se há falha que impeça a geração ele
+6f3f295	<1>Monitor tributário</1> · Informe de 5 de outubro de 2026
+50bc223	5 de outubro de 2026
+cd56325	IN RFB nº 2.055/2021, art. 160, caput e § 1º: uso de formulário quando a hipótese não está prevista no programa ou quando há falha que impeça a geração do pedido.
+9f85eb5	IN RFB nº 2.055/2021, art. 160, § 2º: a falha deve ser demonstrada na entrega do formulário.
+4092344	IN RFB nº 2.055/2021, art. 64, § 1º, e art. 163: formulário de declaração de compensação (Anexo IV) e demais anexos.
+c093775	Lei nº 9.430/1996, art. 74, e CTN, arts. 97 e 170: a compensação é disciplinada em lei.
+65e47dc	O roteiro não cria direito novo, mas dá forma a um caminho que a norma já previa. O efeito prático é de prova e de prazo: quem documenta a falha e protocola o formulário deixa de depender do conserto do sistema para exercer o direito.
+9837870	Resta a zona de discussão indicada pela própria Receita: a restrição que o sistema traz de propósito. Se a trava reproduz uma vedação legal, não há falha. Se o contribuinte entende que a trava não tem apoio em lei, é possível sustentar que um impedimento de sistema não basta para afastar um direito previsto em lei. Nesse caso, o protocolo fundamentado do formulário registra a tentativa e abre caminho para a discussão administrativa ou judicial, conforme as circunstâncias.
+f1537da	Pedido desconsiderado, se a falha não for demonstrada no momento da entrega.
+502ec89	Enquadramento do caso, pela Receita, como restrição legal incorporada ao sistema.
+b02529c	Perda de prazo, se a formalização demorar.
+12de0fb	Preservar prazos mesmo com o sistema indisponível.
+88e131f	Registrar, de forma oficial, o impedimento encontrado.
+21be4e3	Levar à análise créditos que o programa não contempla.
+73712c8	<1>Principal.</1> Documentar a falha e protocolar o formulário em processo administrativo, com os documentos do crédito, dentro do prazo.
+22487a0	Se a trava for restrição sem apoio em lei, protocolar o formulário com fundamentação e avaliar medida judicial.
+5c5a014	Acompanhar novas versões do programa e migrar para o meio eletrônico quando a hipótese for incluída.
+8cb486b	Adotar um procedimento interno de registro de telas sempre que a transmissão falhar.
+585896a	Não aguardar o último dia do prazo para transmitir.
+4d46f4d	Conferir, a cada caso, qual anexo se aplica.
+006dce9	Empresas em recuperação judicial que contam com créditos para compor o caixa não precisam aguardar a solução do sistema: o protocolo em processo preserva a data do pedido. Convém registrar a pendência nos relatórios ao administrador judicial.
+6d9d669	Receita Federal, roteiro "PER/DCOMP por processo administrativo" (05/10/2026)
+3902c4c	Receita Federal, como solicitar ou compensar o crédito
+6046c8c	IN RFB nº 2.055/2021 (texto compilado)
+254ee9b	Conteúdo conferido no roteiro publicado pela Receita Federal, datado de 05/10/2026, e no texto compilado da IN RFB nº 2.055/2021.
+f0a83b2	Registrar as telas da falha, com data e hora
+641019e	Enquadrar a hipótese: sem previsão no programa ou falha
+bdddd58	Preencher o formulário do anexo aplicável
+d73a661	Protocolar o processo e juntar os documentos
+ba7b19e	Acompanhar o andamento do processo
+bf4e61e	Telas do sistema que comprovam a falha
+939b8cd	Formulário do anexo da IN RFB nº 2.055/2021
+e0e7f45	Documentos que comprovam o crédito
+64b9c46	Discriminativo de Débitos (na compensação)
+c8f1aa5	Decisão judicial ou administrativa, se houver
+eb2d3db	STJ, em recurso repetitivo, exclui da base do PIS e da Cofins do varejista os descontos e as bonificações de acordos comerciais com fornecedores | Fernando Pinto Advogados
+cc0d319	No Tema 1.412, a Primeira Seção decidiu em 11/11/2026, por unanimidade (REsp 2.221.794/PR, 2.221.800/RS e 2.223.143/RS, relator ministro Afrânio Vilela), que os descontos e as bonificações recebidos pelo adquirente varejista, em acordos comerciais vinculados à compra e venda, não integram a base de
+e92c16d	<1>Monitor tributário</1> · Informe de 11 de novembro de 2026
+9f04695	11 de novembro de 2026
+0f41f22	Leis nº 10.637/2002 e nº 10.833/2003, art. 1º, § 3º, V, a: exclusão dos descontos incondicionais da base de cálculo, dispositivo indicado na questão submetida a julgamento.
+b20a166	CTN, arts. 165 e 168: restituição do pagamento indevido e prazo de cinco anos.
+4acaeef	Lei nº 9.430/1996, art. 74: compensação por declaração.
+efe7901	O ponto central é a natureza da verba. Quando o desconto ou a bonificação reduz o preço da mercadoria comprada, o que há é custo menor, e não receita nova. Por isso a exclusão alcança o adquirente, que é o varejista. A ressalva noticiada, para pagamentos em dinheiro que ingressam de forma definitiva, indica que contraprestações por serviços, como publicidade ou espaço em loja, podem ter tratamento diverso.
+a736a32	O efeito econômico não é só de recuperação. No regime não cumulativo, se o custo de aquisição é menor, o crédito calculado sobre a compra também pode ser. A conta precisa considerar os dois lados antes de qualquer pedido. A prova está nos contratos e nos documentos fiscais que mostram o vínculo da verba com a compra e venda.
+3e95147	Ajuste da tese em embargos de declaração ou diferença entre o noticiado e o acórdão publicado.
+59ce6db	Requalificação de verbas como remuneração de serviços, tributáveis.
+7151165	Redução dos créditos de aquisição, que pode diminuir ou anular o ganho.
+da75866	Falta de documentos que liguem cada verba à operação de compra.
+1f930e5	Recuperar o que foi recolhido a maior nos últimos cinco anos.
+09ae03d	Cancelar ou reduzir autuações em curso sobre o mesmo tema.
+6b9b03a	Rever provisões e ajustar contratos de fornecimento para deixar clara a natureza de cada verba.
+a04d561	<1>Principal.</1> Diagnóstico das verbas por contrato, seguido de retificação das declarações e de pedido administrativo de restituição ou compensação do que foi pago a maior.
+bfaa216	Mandado de segurança para declarar o direito à compensação, quando houver resistência administrativa.
+efa88a0	Defesa administrativa ou judicial das autuações, com base na tese.
+4691abd	Revisão dos contratos para os fatos futuros.
+e90f6f1	Aguardar a publicação do acórdão antes de retificar grandes volumes.
+bc6cf03	Documentar o critério usado para classificar cada verba.
+3f477c2	Avaliar o tema junto com a transição para a CBS e o IBS, que muda a base a partir de 2027.
+c750778	Varejistas em recuperação judicial com autuações sobre o tema podem ter o passivo fiscal revisto, com reflexo no plano e na negociação com a Fazenda. O crédito apurado ajuda o caixa, mas o ritmo de uso depende da via escolhida.
+a5014aa	STJ, página do Tema Repetitivo 1.412
+d9629d4	STJ, notícia da afetação do tema (13/03/2026)
+c819cdf	STJ, decisão da Primeira Turma de 2023 sobre o mesmo tema
+890dff4	Processos, relator, data, resultado e destaque conferidos no Informativo de Jurisprudência nº 910 do STJ. A ressalva para bonificações em dinheiro e a ausência de modulação vêm de noticiário de 25/11/2026 e devem ser confirmadas no acórdão.
+5664869	Reunir contratos e acordos comerciais dos últimos cinco anos
+10d1a7f	Classificar as verbas: redução de custo ou remuneração de serviço
+6c0aa23	Recalcular PIS, Cofins e créditos de aquisição
+2d5fdaf	Conferir o acórdão publicado
+1fddaa1	Definir a via e protocolar o pedido ou a defesa
+50c90fd	Contratos de fornecimento e aditivos
+bbc4582	Notas fiscais e notas de débito ou de crédito das verbas
+4b29fc3	EFD-Contribuições e DCTF do período
+bb2ea00	Razão contábil das contas de verbas de fornecedor
+4f74ef8	Autos de infração e decisões, se houver
+e7b9c63	STF afasta a repercussão geral e deixa com o STJ a compensação, por mandado de segurança, de tributos pagos antes da impetração | Fernando Pinto Advogados
+e699a08	No Tema 1.500 (RE 1.617.746/PR, relator ministro Dias Toffoli), o Plenário Virtual concluiu em 13/11/2026, por seis votos a quatro, que a discussão é infraconstitucional e não tem repercussão geral. Prevalece a orientação do STJ: o mandado de segurança é via adequada para declarar o direito à compen
+9030cfe	<1>Monitor tributário</1> · Informe de 13 de novembro de 2026
+69a47f2	13 de novembro de 2026
+8ef6c68	STF, Tema 1.500 (RE 1.617.746/PR); STJ, Súmula 213; STJ, EREsp 1.770.495; STF, Tema 1.262
+4c640e3	STJ, Súmula 213: o mandado de segurança é ação adequada para a declaração do direito à compensação tributária.
+d6d5aa6	CTN, arts. 165 e 168: direito à restituição do indébito e prazo de cinco anos.
+073387d	CTN, arts. 170 e 170-A: compensação nas condições da lei e somente após o trânsito em julgado.
+df3e590	Lei nº 9.430/1996, arts. 74 e 74-A: compensação por declaração, homologação em cinco anos e regras para crédito de decisão judicial.
+27be4c6	STF, Tema 1.262: a restituição administrativa, em dinheiro, de indébito reconhecido em juízo é inadmissível; exige precatório (CF, art. 100).
+a6132bb	A distinção que sustenta a orientação do STJ é entre compensar e receber. A sentença em mandado de segurança declara o direito; o encontro de contas é feito depois, na via administrativa, sob fiscalização da Receita Federal. Não há ordem de pagamento retroativo contra a Fazenda, o que afasta as Súmulas 269 e 271 do STF. Já a restituição em dinheiro continua sujeita a precatório, como fixado no Tema 1.262.
+33da285	O placar apertado e a natureza da decisão pedem cautela. O Supremo não afirmou que a compensação retroativa é devida: disse apenas que o assunto não é constitucional. A estabilidade do entendimento depende, daqui em diante, do STJ. Para tributos estaduais e municipais, a compensação depende também de lei local que a autorize (CTN, art. 170).
+833861b	Revisão da orientação pelo próprio STJ, que passa a ser o único tribunal a definir o tema.
+1960deb	Exigência de lei autorizadora para compensar tributos estaduais e municipais.
+be7f9ef	Prescrição dos recolhimentos mais antigos enquanto a medida não é proposta.
+8c2bcf4	Glosa na fase de homologação, se o crédito não estiver documentado valor a valor.
+3e5f846	Recuperar por compensação, e não por precatório, o que foi pago indevidamente nos cinco anos anteriores à ação.
+6b84645	Rever mandados de segurança em curso cujo pedido ficou limitado ao período posterior à impetração.
+9317322	Usar o crédito para reduzir o desembolso com tributos correntes.
+5303be9	<1>Principal.</1> Mandado de segurança com pedido expresso de declaração do direito à compensação dos recolhimentos dos cinco anos anteriores, seguido de habilitação e declarações de compensação dentro do prazo.
+9843823	Ação de repetição de indébito, quando a prova depender de perícia ou quando se pretender receber por precatório.
+9e76ae4	Pedido administrativo direto, por PER/DCOMP, quando o indébito não depender de discussão de direito.
+18d9289	Para tributos estaduais e municipais, conferir antes a lei local de compensação.
+3926672	Não tratar a decisão como autorização automática: o cabimento depende do tributo, do ente e da prova.
+03980f5	Redigir o pedido de modo a mencionar o período anterior à impetração.
+b9eaa69	Planejar o uso do crédito antes de ajuizar, considerados o prazo de cinco anos e o limite mensal.
+1be581a	Para empresas em recuperação judicial, o crédito compensável reduz a saída de caixa com tributos correntes e ajuda a manter a regularidade fiscal exigida após a aprovação do plano (Lei nº 11.101/2005, art. 57). Convém avaliar, em conjunto, o uso de direito creditório transitado em julgado para amortizar dívida transacionada (Lei nº 13.988/2020, art. 11, V).
+cc0e0ee	STF, página do Tema 1.500 da repercussão geral
+f50549c	STF, Tema 1.262 (restituição administrativa e precatório)
+5061666	Código Tributário Nacional
+31a0bd0	Processo, relator, data e placar conferidos em noticiário jurídico de 18 a 25/11/2026, concordante entre si. A página oficial do tema no STF não pôde ser aberta na conferência, e o acórdão ainda não havia sido publicado. A tese do Tema 1.262 foi lida na página do STF.
+e724116	Levantar os recolhimentos dos últimos cinco anos, por tributo
+970540f	Verificar ações em curso e o período abrangido pelo pedido
+0d317f0	Definir a via: mandado de segurança, repetição ou pedido administrativo
+d10829c	Após o trânsito em julgado, protocolar a habilitação do crédito
+0b660bb	Programar a primeira declaração de compensação dentro de cinco anos
+c9e084a	Comprovantes de recolhimento (DARF, GPS e guias)
+4e4871e	Declarações do período (DCTF ou DCTFWeb, EFD)
+ae2e650	Planilha de apuração do indébito, com atualização
+14f5f1c	Atos constitutivos e procuração

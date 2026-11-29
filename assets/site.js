@@ -1,11 +1,14 @@
+// Textos de interface: nas páginas de outros idiomas, window.FP_T traz as traduções
+function tr(s, v) { var t = (window.FP_T && window.FP_T[s]) || s; if (v) for (var k in v) t = t.split('{' + k + '}').join(v[k]); return t; }
+
 (function () {
   var botao = document.querySelector('.menu-botao');
   var nav = document.getElementById('menu');
-  function fechar() { nav.classList.remove('aberto'); botao.setAttribute('aria-expanded', 'false'); botao.textContent = 'Menu'; }
+  function fechar() { nav.classList.remove('aberto'); botao.setAttribute('aria-expanded', 'false'); botao.textContent = tr('Menu'); }
   botao.addEventListener('click', function () {
     var aberto = nav.classList.toggle('aberto');
     botao.setAttribute('aria-expanded', aberto ? 'true' : 'false');
-    botao.textContent = aberto ? 'Fechar' : 'Menu';
+    botao.textContent = aberto ? tr('Fechar') : tr('Menu');
   });
   nav.addEventListener('click', function (e) { if (e.target.closest('a')) fechar(); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fechar(); });
@@ -35,7 +38,7 @@
     var endereco = document.getElementById('contato-endereco');
     var waBase = wa.getAttribute('href').split('?')[0];
     var emPadrao = em.getAttribute('href');
-    var corpo = 'Nome:\nEmpresa:\nTelefone:\n\nMensagem (sem documentos sigilosos neste primeiro contato):\n';
+    var corpo = tr('Nome') + ':\n' + tr('Empresa') + ':\n' + tr('Telefone') + ':\n\n' + tr('Mensagem (sem documentos sigilosos neste primeiro contato)') + ':\n';
     document.addEventListener('click', function (e) {
       var a = e.target.closest('a.js-contato');
       if (!a) return;
@@ -44,10 +47,11 @@
       var mail = href.indexOf('mailto:') === 0 ? href : emPadrao;
       var assunto = decodeURIComponent((mail.split('subject=')[1] || '').split('&')[0]);
       var tema = /^(Tema \d+|Monitor|Atuação):/.test(assunto) ? assunto : '';
+      var rotulo = tema.replace(/^(Tema|Atuação)(?=[ :])/, function (m) { return tr(m); });
       em.setAttribute('href', mail + (mail.indexOf('?') < 0 ? '?' : '&') + 'body=' + encodeURIComponent(corpo));
-      wa.setAttribute('href', waBase + (tema ? '?text=' + encodeURIComponent('Olá. Escrevo a respeito do ' + tema + '.') : ''));
+      wa.setAttribute('href', waBase + (tema ? '?text=' + encodeURIComponent(tr('Olá. Escrevo a respeito do {tema}.', { tema: rotulo })) : ''));
       endereco.textContent = mail.slice(7).split('?')[0];
-      linha.textContent = tema; linha.hidden = !tema;
+      linha.textContent = rotulo; linha.hidden = !tema;
       dlg.showModal();
     });
     [wa, em].forEach(function (b) { b.addEventListener('click', function () { setTimeout(function () { dlg.close(); }, 60); }); });
@@ -84,10 +88,10 @@
     });
     Object.keys(d).forEach(function (k) { if (d[k]) docs++; });
     var usado = feitas + andando + docs > 0 || !!prox;
-    var t = feitas + ' de ' + nProv + ' providências concluídas';
-    if (andando) t += ', ' + andando + ' em andamento';
-    t += ' · ' + docs + ' de ' + nDocs + ' documentos';
-    if (prox) t += ' · próximo prazo interno: ' + br(prox);
+    var t = tr('{a} de {b} providências concluídas', { a: feitas, b: nProv });
+    if (andando) t += ', ' + tr('{n} em andamento', { n: andando });
+    t += ' · ' + tr('{a} de {b} documentos', { a: docs, b: nDocs });
+    if (prox) t += ' · ' + tr('próximo prazo interno: {d}', { d: br(prox) });
     return { usado: usado, texto: t };
   }
 
@@ -95,7 +99,7 @@
     var d = dias(el.getAttribute('data-prazo'));
     var s = doc.createElement('span');
     s.className = 'restam';
-    s.textContent = ' (' + (d > 1 ? 'faltam ' + d + ' dias' : d === 1 ? 'falta 1 dia' : d === 0 ? 'vence hoje' : 'prazo encerrado') + ')';
+    s.textContent = ' (' + (d > 1 ? tr('faltam {n} dias', { n: d }) : d === 1 ? tr('falta 1 dia') : d === 0 ? tr('vence hoje') : tr('prazo encerrado')) + ')';
     el.appendChild(s);
     if (d < 0) el.classList.add('encerrado');
   });
@@ -123,7 +127,7 @@
         if (ok) n++;
       });
       var total = regs.length;
-      contagem.textContent = n === total ? total + (total === 1 ? ' registro' : ' registros') : n + ' de ' + total + ' registros';
+      contagem.textContent = n === total ? (total === 1 ? tr('1 registro') : tr('{n} registros', { n: total })) : tr('{a} de {b} registros', { a: n, b: total });
       vazio.hidden = n > 0;
     };
     form.addEventListener('input', aplicar);
@@ -223,14 +227,14 @@
   var PT = 'Tradução automática feita por inteligência artificial (Google Tradutor). Pode conter erros de interpretação; o texto em português é a versão de referência. Ao continuar, a página é aberta no serviço de tradução do Google.';
   var pagina = ORIGEM + location.pathname.replace(/\/index\.html$/, '/');
   function destino(l) { return 'https://translate.google.com/translate?sl=pt&tl=' + l + '&u=' + encodeURIComponent(pagina); }
-  var elos = Array.prototype.slice.call(nav.querySelectorAll('a[data-idioma]'));
+  var elos = Array.prototype.slice.call(nav.querySelectorAll('a[data-auto]'));
   elos.forEach(function (a) { a.href = destino(a.getAttribute('data-idioma')); });
 
   // página já traduzida (servida por *.translate.goog): nota no início do conteúdo e link para o original
   if (/\.translate\.goog$/.test(location.hostname)) {
     var atual = (location.search.match(/[?&]_x_tr_tl=([A-Za-z-]+)/) || [])[1] || '';
     var pt = nav.querySelector('.idioma-pt');
-    if (pt) { pt.hidden = false; pt.href = pagina; }
+    if (pt) { pt.href = pagina; pt.removeAttribute('aria-current'); }
     elos.forEach(function (a) { if (a.getAttribute('data-idioma') === atual) a.setAttribute('aria-current', 'true'); });
     // "Atuação", sozinha, sai mal na tradução automática ("Performance"): rótulo fixo por idioma
     var R = { en: 'Practice areas', ru: 'Области практики', es: 'Áreas de práctica', fr: 'Domaines d’activité' }[atual];
@@ -257,7 +261,7 @@
   document.body.appendChild(dlg);
   var seguir = dlg.querySelector('#traducao-seguir'), cancelar = dlg.querySelector('#traducao-cancelar');
   nav.addEventListener('click', function (e) {
-    var a = e.target.closest('a[data-idioma]');
+    var a = e.target.closest('a[data-auto]');
     var l = a && a.getAttribute('data-idioma'), t = l && T[l];
     if (!t) return;
     e.preventDefault();

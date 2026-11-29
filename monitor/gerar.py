@@ -377,3 +377,9 @@ gravar('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="ht
     '  <url><loc>%s/%s</loc><lastmod>%s</lastmod></url>' % (SITE, u, d) for u, d in urls))
 
 print('Monitor gerado: %d registros, %d alertas, atualizado em %s' % (n, len(alertas), dados['atualizado']))
+
+# versões em outros idiomas e faixa de idiomas de todas as páginas
+_idiomas = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'i18n', 'gerar_idiomas.py')
+if os.path.exists(_idiomas):
+    import subprocess, sys
+    subprocess.run([sys.executable, _idiomas], check=True)
