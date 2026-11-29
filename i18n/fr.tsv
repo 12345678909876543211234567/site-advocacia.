@@ -490,3 +490,155 @@ b9ee67b <1>Base légale :</1> Constitution fédérale, art. 58, § 3 ; loi n° 1
 6d9d3bb Savez-vous ce que la commission peut exiger et ce que vous pouvez présenter ?
 0d04579 Électoral
 61e99ef Candidatures, partis et période électorale
+# ---- monitor (1)
+c3b9768 Veille fiscale | Fernando Pinto Advogados
+6d4da94 Précédents favorables au contribuable, actes interprétatifs et changements opérationnels du STF, du STJ, du CARF, de la Receita Federal et de la PGFN, avec source officielle et application pratique.
+25e630d Recensement des précédents favorables au contribuable, des actes interprétatifs et des changements opérationnels du STF, du STJ, du CARF, de la Receita Federal et de la PGFN, ayant un effet pratique sur PER/DCOMP, la compensation, l’habilitation et l’homologation des crédits, la restitution, la capacité de paiement et la transaction fiscale.
+2128c95 Critère : n’entrent que les positions favorables au contribuable, les actes interprétatifs et les changements opérationnels ayant un impact concret. La Veille n’est pas un panorama complet de la jurisprudence. Chaque entrée indique la source officielle, ce qui a été vérifié et ce qui reste à confirmer. Les stratégies sont présentées comme des hypothèses : l’analyse de chaque cas définit la voie à suivre.
+d51c89d Mis à jour le 29 novembre 2026 · 6 entrées
+14dce47 Alertes
+ae3b6e1 Adhésion à la transaction de la PGFN (Edital n° 6/2026, prorogé par le n° 10/2026)
+1f13c64 jusqu’au 29/01/2027
+539a38e Crédits judiciaires à partir de 10 millions de R$ : la compensation suit un calendrier mensuel. Vérifier si le solde peut être utilisé dans le délai.
+bea29e9 Historique
+e22cc74 Filtrer les entrées
+add4c63 Organe
+a4114a8 Tous
+6ae1bca Thème
+29eb1f7 Compensation
+96e67c7 Crédits fiscaux
+47b36e1 Habilitation du crédit
+e434e1e Homologation
+64577ca Mandado de segurança
+370963a Redressement judiciaire
+5a84de5 Restitution
+488abfe Transaction fiscale
+29b749f Type de mesure
+93d6096 Acte normatif
+ba1b34f Avis de transaction
+e5d0bd0 Orientation opérationnelle
+6dd2d5c Précédent qualifié
+3394dbd Súmula
+2dc9485 Précédent ou acte
+7ac3f6c STF, Thème 1.500 (RE 1.617.746/PR)
+f539a3b STJ, Súmula 213
+0fc4a36 STF, Thème 1.262
+ed0001c STJ, Thème 1.412 (REsp 2.221.794/PR)
+2ae9bde IN RFB n° 2.055/2021, art. 160
+e07f998 Edital PGDAU n° 10/2026
+44fe0db Edital PGDAU n° 6/2026
+4d3888a Loi n° 13.988/2020
+fea3235 Portaria PGFN n° 6.757/2022
+49529dc Súmula CARF n° 246
+207069f Súmula CARF n° 248
+fc1055f Súmula CARF n° 177
+7c0053a IN RFB n° 2.314/2026
+00abba7 IN RFB n° 2.055/2021, art. 101-A et 106
+d53216d Loi n° 9.430/1996, art. 74-A
+330debb Impact
+f46edd0 Élevé
+4f48c19 Moyen
+a62405e Rechercher
+9450a28 mot, thème ou numéro de l’acte
+d17ce98 Uniquement favorables au contribuable
+d22f683 Effacer les filtres
+ec8caf7 6 entrées
+7e82f9b Favorable au contribuable
+03b05c9 Précédent qualifié, impact élevé
+5ff7b59 Dans le Thème 1.500 (RE 1.617.746/PR, rapporteur le ministre Dias Toffoli), l’Assemblée plénière virtuelle a conclu le 13/11/2026, par six voix contre quatre, que la question est infraconstitutionnelle et n’a pas de répercussion générale. La position du STJ prévaut : le mandado de segurança (recours contre un acte d’autorité) est une voie adéquate pour faire déclarer le droit à compensation (Súmula 213), et la déclaration peut atteindre les paiements indus des cinq années précédant l’introduction du recours, pourvu qu’ils ne soient pas prescrits (EREsp 1.770.495).
+66db936 Comparer la position antérieure et la position actuelle
+1177e4e Avant
+a4b24cf Les Trésors publics soutenaient que le mandado de segurança ne produit pas d’effets patrimoniaux sur la période antérieure à l’introduction du recours (Súmulas 269 et 271 du STF) et que les sommes passées relèveraient d’une action en répétition et d’un precatório (Thème 1.262). Tant que la Cour suprême n’avait pas décidé si elle examinerait le thème, la portée des jugements restait incertaine.
+809cae5 Maintenant
+35f6a8f Le STF a déclaré qu’il n’y a pas de question constitutionnelle. Le dernier mot revient au STJ, dont la jurisprudence admet que le jugement rendu sur mandado de segurança déclare le droit de compenser ce qui a été payé au cours des cinq années précédant l’introduction du recours. La Cour suprême n’a pas statué au fond ni créé de règle nouvelle : elle a simplement refusé de se saisir du thème.
+81a23d3 Comment l’appliquer
+ad9eb60 Recenser, impôt par impôt, les paiements éventuellement indus des cinq dernières années et vérifier la prescription (CTN, art. 168).
+6ba6615 Évaluer le mandado de segurança assorti d’une demande de déclaration du droit à compensation couvrant expressément la période antérieure à l’introduction du recours.
+4c6b169 Une fois la décision devenue définitive (CTN, art. 170-A), demander l’habilitation du crédit auprès de la Receita Federal (IN RFB n° 2.055/2021, art. 100 à 108).
+c6f4446 Présenter la première déclaration de compensation dans les cinq ans suivant la décision définitive (loi n° 9.430/1996, art. 74-A ; IN RFB n° 2.055/2021, art. 106) et respecter la limite mensuelle si le crédit est égal ou supérieur à 10 millions de R$.
+228afb1 Conserver le décompte du calcul, avec l’actualisation au taux Selic (loi n° 9.250/1995, art. 39, § 4) : la Receita dispose de cinq ans pour homologuer (loi n° 9.430/1996, art. 74, § 5).
+76d96c4 Compensation · Mandado de segurança · Crédits fiscaux · Habilitation du crédit
+7034f3d Lire la note complète
+a7d4c8a Dans le Thème 1.412, la Première Section a décidé le 11/11/2026, à l’unanimité (REsp 2.221.794/PR, 2.221.800/RS et 2.223.143/RS, rapporteur le ministre Afrânio Vilela), que les remises et les bonifications reçues par l’acquéreur détaillant, dans le cadre d’accords commerciaux liés à la vente, n’entrent pas dans la base de calcul du PIS et de la Cofins à la charge de l’acquéreur. La décision figure dans l’Informativo de Jurisprudência n° 910, du 17/11/2026.
+3e898f7 L’administration fiscale traitait les sommes reçues des fournisseurs comme une recette du détaillant et les redressait. La Première Chambre du STJ écartait déjà cette imposition depuis 2023, mais il n’existait pas de précédent d’observation obligatoire.
+# ---- monitor (2)
+683476c Il existe une thèse fixée en recours répétitif, à suivre par les juges et les tribunaux. D’après les comptes rendus de presse sur le jugement, les bonifications versées en argent qui représentent une entrée définitive ont été réservées, et les effets n’ont pas été modulés. La rédaction finale doit être vérifiée dans l’arrêt publié.
+6fca6c5 Réunir les accords commerciaux des cinq dernières années et identifier les remises, les bonifications en marchandises et les autres sommes versées par les fournisseurs.
+a8bd907 Séparer ce qui a réduit le coût d’acquisition de ce qui a rémunéré un service rendu au fournisseur ou est entré en argent : le second groupe peut rester imposé.
+c0d54a2 Recalculer le PIS et la Cofins de la période et mesurer l’effet sur les crédits d’acquisition dans le régime non cumulatif.
+61261fc En cas de paiement indu spontané, rectifier les déclarations et demander la restitution ou la compensation par PER/DCOMP (loi n° 9.430/1996, art. 74).
+8040147 En cas de redressement, invoquer la thèse dans la contestation, dans le recours ou en justice.
+734e122 PIS/Cofins · Crédits fiscaux · Restitution · Compensation · PER/DCOMP
+fcb8711 Orientation opérationnelle, impact moyen
+a60beb2 Le guide « Obtenir une restitution, un remboursement ou un reversement et compenser des impôts fédéraux par procédure administrative », du 05/10/2026, décrit les cas où la demande ou la déclaration de compensation peut être faite par voie de procédure : si l’hypothèse n’est pas prévue dans les systèmes ou s’il existe une défaillance empêchant la génération électronique, à prouver par le contribuable. Le fondement est l’art. 160 de l’IN RFB n° 2.055/2021.
+e2a3eec La règle de l’art. 160 existait déjà, mais sans mode d’emploi consolidé. En pratique, celui qui trouvait le système bloqué ne savait ni comment formaliser la demande ni comment prouver la défaillance.
+ec401cd Il existe désormais un guide officiel avec les hypothèses, les formulaires (annexes I à IV de l’IN), la manière d’ouvrir la procédure et de joindre les documents par le portail de services, et l’indication que les écrans prouvant la défaillance étayent la demande. La Receita précise que la restriction intégrée au système pour appliquer la législation n’est pas une défaillance.
+f76647f Lorsque le système refuse la transmission, enregistrer les écrans, avec la date, l’heure et le message affiché.
+de250a3 Vérifier de quelle hypothèse relève le cas : absence de prévision dans le programme ou défaillance dans la génération de la demande.
+af50b3e Remplir le formulaire correspondant : annexe I (restitution ou remboursement), annexe II (déclaration d’importation), annexe III (reversement) ou annexe IV (déclaration de compensation).
+d03ae55 Demander l’ouverture de la procédure par le portail Services de la Receita Federal et joindre les documents du crédit.
+c654bd2 Pour la compensation, générer le relevé détaillé des dettes sur le site de la Receita et joindre le fichier sans modification.
+c605348 Conserver l’accusé de dépôt : la date compte pour la prescription et pour les délais de la compensation.
+d467806 PER/DCOMP · Compensation · Restitution · Crédits fiscaux
+b4a61fa Avis de transaction, impact élevé
+32c8daa La PGFN proroge jusqu’au 29 janvier 2027 la transaction par adhésion, y compris la modalité fondée sur la capacité de paiement
+5fd9a17 L’Edital PGDAU n° 10/2026 a prorogé l’Edital n° 6/2026. L’adhésion est ouverte jusqu’à 19 h le 29/01/2027 (heure de Brasilia), dans les modalités fondées sur la capacité de paiement, sur les dettes difficilement recouvrables ou irrécouvrables, sur les petits montants et sur les inscriptions garanties par assurance-caution ou garantie bancaire.
+f84bb98 L’adhésion à l’Edital n° 6/2026 devait prendre fin le 30/09/2026.
+c15b423 L’adhésion a été rouverte du 1er/10/2026 au 29/01/2027. Selon des guides publiés sur l’avis, sont désormais acceptées les inscriptions effectuées jusqu’au 03/07/2026 dans les modalités générales, avec une limite de 45 millions de R$ en valeur consolidée, les remises, les acomptes et les échéances étant maintenus. Ces chiffres doivent être vérifiés dans le texte de l’avis avant l’adhésion.
+b902fc4 Consulter, sur le portail Regularize, la capacité de paiement attribuée à l’entreprise et les inscriptions éligibles.
+39625eb Si le classement ne correspond pas à la situation réelle, évaluer la demande de révision avant d’adhérer (Portaria PGFN n° 6.757/2022, art. 29 à 34-A).
+cc4133f Vérifier la composition de chaque inscription : origine, période, majorations et paiements déjà effectués.
+cdc804f Simuler les modalités et les comparer à leur valeur actuelle, et pas seulement à la remise.
+2071096 Mesurer ce que l’on abandonne : l’adhésion exige de se désister des contestations et de renoncer aux moyens de droit sur les dettes incluses (loi n° 13.988/2020, art. 3, IV et V).
+0ffa0ad Adhérer par Regularize jusqu’au 29/01/2027 et payer la première échéance dans le délai.
+a339c1d Transaction fiscale · CAPAG · Redressement judiciaire
+d2a225c Súmula, impact élevé
+edaff25 Le CARF approuve des súmulas qui reconnaissent les indices d’inflation écartés dans l’actualisation des indus et admettent les acomptes échelonnés dans le solde négatif
+7b30758 Le 14/09/2026, le CARF a approuvé huit énoncés (Súmulas n° 246 à 253), en vigueur depuis le 21/09/2026 et d’observation obligatoire par le CARF lui-même et par les Délégations de jugement de la Receita Federal. Deux favorisent ceux qui ont un crédit à récupérer : celui qui impose de prendre en compte les indices d’inflation écartés par les plans économiques (expurgos inflacionários) dans l’actualisation des indus soumis à restitution ou à compensation administrative, et celui qui admet, dans le solde négatif d’IRPJ ou de CSLL, les acomptes inclus dans un échelonnement régulièrement formalisé.
+a13bf7c Il n’existait pas d’énoncé contraignant sur ces deux points. Le rejet du solde négatif formé d’acomptes non acquittés était courant, et l’application des indices écartés dépendait de la position de chaque chambre.
+d1efc15 Selon l’énoncé approuvé par l’Assemblée plénière, l’actualisation des indus inclut les indices écartés par les plans économiques figurant dans le Tableau unique de la Justice fédérale. Selon l’énoncé de la 1re Chambre de la Chambre supérieure, les acomptes inclus dans un échelonnement formalisé composent le solde négatif, même si l’échelonnement n’est pas soldé à la date de la déclaration de compensation.
+1cf4046 Recenser les procédures administratives en cours comportant un rejet de solde négatif pour acomptes échelonnés et invoquer la súmula dans la réclamation (manifestação de inconformidade) ou dans le recours.
+1d8c987 Revoir les décisions récentes qui n’ont pas homologué des compensations pour le même motif.
+e39ca9e Dans les demandes de restitution portant sur des périodes touchées par les plans économiques, refaire l’actualisation avec les indices écartés.
+55a5701 Dans les nouveaux PER/DCOMP de solde négatif, prouver que l’échelonnement des acomptes a été régulièrement formalisé.
+ffadd89 Restitution · Compensation · PER/DCOMP · Homologation · IRPJ/CSLL
+14467e9 Appelle l’attention
+69793c1 Acte normatif, impact élevé
+4960ba6 L’IN RFB n° 2.314/2026 modifie l’IN n° 2.055/2021 : la compensation d’un crédit judiciaire suit une limite mensuelle et un délai de cinq ans pour la première déclaration
+b3d814d L’instruction normative RFB n° 2.314, du 18/03/2026 (publiée le 19/03/2026), a modifié l’IN RFB n° 2.055/2021. Dans le texte consolidé, la compensation d’un crédit reconnu par une décision de justice définitive respecte une limite mensuelle fixée par acte du ministre des Finances (art. 101-A), et la première déclaration doit être présentée dans les cinq ans (art. 106), comme le prévoit l’art. 74-A de la loi n° 9.430/1996.
+eb0aec6 La limite mensuelle figurait dans la loi et dans une portaria ministérielle, mais l’instruction normative qui régit le PER/DCOMP ne la reprenait pas encore de manière consolidée.
+b724c53 La règle fait désormais partie de l’IN n° 2.055/2021. La loi garantit que la limite mensuelle n’est pas inférieure à 1/60 du crédit et dispense de limite les crédits inférieurs à 10 millions de R$. Selon le calendrier de la portaria ministérielle, le nombre minimal de mois croît avec le montant : 12 mois de 10 millions à 99,9 millions de R$, jusqu’à 60 mois à partir de 500 millions de R$. Le guide de la Receita inclut, parmi les dettes qui ne peuvent pas être déclarées, ce qui dépasse la limite mensuelle.
+c59a19f Déterminer la valeur actualisée du crédit à la date de la première déclaration de compensation et identifier la tranche applicable.
+b674916 Établir le calendrier mensuel d’utilisation et vérifier si le solde est épuisé dans le délai.
+4dc7912 Présenter la première déclaration dans les cinq ans suivant la décision définitive ou l’homologation du désistement de l’exécution ; le délai est suspendu entre la demande d’habilitation et la notification de son acceptation (IN RFB n° 2.055/2021, art. 106).
+689da97 Si la limite rend l’utilisation intégrale irréalisable, évaluer les alternatives avant que le délai ne coure.
+17acc22 PER/DCOMP · Compensation · Habilitation du crédit · Crédits fiscaux
+693ab8a Aucune entrée avec ces filtres.
+9eadfda Suivi
+e40d023 Chaque note comporte une liste de démarches, de documents et d’échéances. Ce que vous cochez apparaît ici, avec l’avancement de chaque élément.
+19737e6 Aucune démarche en suivi. Ouvrez une note et cochez les démarches et les documents.
+f264088 Les coches ne sont enregistrées que dans ce navigateur. Rien n’est envoyé au cabinet.
+9016e01 L’IN RFB n° 2.314/2026 modifie l’IN n° 2.055/2021 : la compensation d’un crédit judiciaire suit une limite mensuelle et un délai de cinq ans pour la première déclaration | Fernando Pinto Advogados
+c96d3ce L’instruction normative RFB n° 2.314, du 18/03/2026 (publiée le 19/03/2026), a modifié l’IN RFB n° 2.055/2021. Dans le texte consolidé, la compensation d’un crédit reconnu par une décision de justice définitive respecte une limite mensuelle fixée par acte du ministre des Finances (art. 101-A).
+53ef400 <1>Veille fiscale</1> · Note du 18 mars 2026
+5044f64 Date de l’acte
+ba9f286 18 mars 2026
+e0ea950 Thèmes
+782a8cb Précédents et actes
+de50a21 IN RFB n° 2.314/2026 ; IN RFB n° 2.055/2021, art. 101-A et 106 ; loi n° 9.430/1996, art. 74-A
+ccc4e5d Enregistré le
+4221713 29 novembre 2026
+2aeafda <1>Alerte.</1> Crédits judiciaires à partir de 10 millions de R$ : la compensation suit un calendrier mensuel. Vérifier si le solde peut être utilisé dans le délai.
+6c6471f Ce qui a changé
+dc074a9 Fondement juridique
+0da7a41 Loi n° 9.430/1996, art. 74-A (rédaction issue de la loi n° 14.873/2024) : limite mensuelle pour le crédit issu d’une décision de justice, jamais inférieure à 1/60, sans limite en dessous de 10 millions de R$, et première déclaration dans les cinq ans.
+8d7cb1c IN RFB n° 2.055/2021, art. 101-A : limite mensuelle fixée par acte du ministre des Finances.
+268eeea IN RFB n° 2.055/2021, art. 102 à 106 : habilitation préalable, conditions, effets et délai.
+8492ebe CTN, art. 168 et 170-A : délai de cinq ans et interdiction de compenser avant la décision définitive.
+a8a880d Analyse technique
+888a972 Le changement est opérationnel, mais il modifie la valeur économique du crédit : ce qui pouvait auparavant être utilisé en une fois est désormais réalisé par tranches, et le temps de réalisation entre dans le calcul. Pour les crédits élevés, le calendrier minimal peut se rapprocher du délai de cinq ans, et la planification de la première déclaration cesse d’être une formalité.
+46cab61 Certains points se prêtent, en théorie, à la discussion. Il est possible de contester l’application de la limite aux crédits dont la décision définitive ou l’habilitation ont précédé la règle, et il existe des arguments pour débattre du sort du solde qui ne pourrait être compensé dans le délai du fait de la limite elle-même. La recevabilité dépend des dates et des montants de chaque cas.
+0c0ab13 Risques
+de8dc08 Déclaration au-delà de la limite mensuelle non acceptée par le système.
+007dc92 Perte de solde, si le calendrier ne tient pas dans le délai.
+3a994aa Erreur sur la date de valorisation ou sur l’actualisation du crédit.
