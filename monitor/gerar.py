@@ -119,7 +119,7 @@ def pagina(titulo, descricao, caminho, corpo, cabecalho, nivel=0, extra_head='',
 <title>{t} | Fernando Pinto Advogados</title>
 <meta name="description" content="{d}">
 <link rel="canonical" href="{u}">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#f7f7f4">
 <link rel="icon" href="{p}assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{p}assets/apple-touch-icon.png">
 <meta property="og:type" content="{tipo}">
