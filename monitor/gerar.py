@@ -99,6 +99,9 @@ base = ler('temas.html')
 cab = re.search(r'<header class="topo">.*?</header>', base, re.S).group(0)
 rod = re.search(r'<footer class="rodape">.*?</footer>', base, re.S).group(0)
 dlg = re.search(r'<dialog class="aviso".*?</dialog>', base, re.S).group(0)
+# faixa de novidades (logo abaixo do cabeçalho): o JavaScript do site a preenche com os registros do Monitor
+_fita = re.search(r'<!-- fita:inicio -->.*?<!-- fita:fim -->', base, re.S)
+fita = _fita.group(0) if _fita else ''
 css = re.search(r'<link rel="stylesheet" href="([^"]+)">', base).group(1)
 js = re.search(r'<script src="([^"]+)" defer></script>', base).group(1)
 assert 'href="monitor.html"' in cab, 'o menu de temas.html precisa do link para monitor.html'
@@ -147,6 +150,7 @@ def pagina(titulo, descricao, caminho, corpo, cabecalho, nivel=0, extra_head='',
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 
 {cab}
+{fita}
 
 <main id="conteudo">
 {corpo}
@@ -159,7 +163,7 @@ def pagina(titulo, descricao, caminho, corpo, cabecalho, nivel=0, extra_head='',
 </body>
 </html>
 '''.format(t=html.escape(titulo), d=html.escape(descricao, quote=True), u=url, p=p, tipo=tipo, s=SITE,
-           css=css, js=js, extra=extra_head, cab=moldura(cabecalho), corpo=corpo, rod=moldura(rod),
+           css=css, js=js, extra=extra_head, cab=moldura(cabecalho), fita=moldura(fita), corpo=corpo, rod=moldura(rod),
            dlg=moldura(dlg))
 
 
