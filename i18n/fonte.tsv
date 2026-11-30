@@ -551,7 +551,7 @@ c3b9768	Monitor tributário | Fernando Pinto Advogados
 6d4da94	Precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, STJ, CARF, Receita Federal e PGFN, com fonte oficial e aplicação prática.
 25e630d	Registro de precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, do STJ, do CARF, da Receita Federal e da PGFN, com efeito prático sobre PER/DCOMP, compensação, habilitação e homologação de créditos, restituição, capacidade de pagamento e transação tributária.
 2128c95	Critério: entram apenas entendimentos favoráveis ao contribuinte, atos interpretativos e mudanças operacionais com impacto concreto. O Monitor não é um panorama completo da jurisprudência. Cada registro indica a fonte oficial, o que foi conferido e o que ainda depende de confirmação. As estratégias são apresentadas como hipóteses: a análise de cada caso define o caminho.
-d51c89d	Atualizado em 29 de novembro de 2026 · 6 registros
+20a0dcf	Atualizado em 30 de novembro de 2026 · 6 registros
 14dce47	Alertas
 ae3b6e1	Adesão à transação da PGFN (Edital nº 6/2026, prorrogado pelo nº 10/2026)
 1f13c64	até 29/01/2027
@@ -648,7 +648,7 @@ b4a61fa	Edital de transação, impacto alto
 32c8daa	PGFN prorroga até 29 de janeiro de 2027 a transação por adesão, incluída a modalidade por capacidade de pagamento
 5fd9a17	O Edital PGDAU nº 10/2026 prorrogou o Edital nº 6/2026. A adesão vai até as 19h de 29/01/2027 (horário de Brasília), nas modalidades por capacidade de pagamento, de débitos de difícil recuperação ou irrecuperáveis, de pequeno valor e de inscrições garantidas por seguro garantia ou carta fiança.
 f84bb98	A adesão ao Edital nº 6/2026 terminaria em 30/09/2026.
-c15b423	A adesão foi reaberta de 1º/10/2026 a 29/01/2027. Segundo guias publicados sobre o edital, passaram a ser aceitas inscrições feitas até 03/07/2026 nas modalidades gerais, com limite de R$ 45 milhões em valor consolidado, mantidos descontos, entradas e parcelas. Esses números devem ser conferidos no texto do edital antes da adesão.
+e6a6c9a	A adesão foi reaberta de 1º/10/2026 a 29/01/2027. Pelas páginas da PGFN sobre cada modalidade, entram as inscrições feitas até 03/07/2026 na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas por seguro garantia ou carta fiança, com limite de R$ 45 milhões em valor total da dívida; na de pequeno valor, entram as inscritas até 1º/10/2025. A data de corte da modalidade por capacidade de pagamento e os percentuais de desconto devem ser conferidos no texto do edital antes da adesão.
 b902fc4	Consultar, no portal Regularize, a capacidade de pagamento atribuída à empresa e as inscrições elegíveis.
 39625eb	Se a classificação não corresponder à situação real, avaliar o pedido de revisão antes de aderir (Portaria PGFN nº 6.757/2022, arts. 29 a 34-A).
 cc4133f	Conferir a composição de cada inscrição: origem, período, encargos e pagamentos já feitos.
@@ -660,7 +660,7 @@ d2a225c	Súmula, impacto alto
 edaff25	CARF aprova súmulas que reconhecem os expurgos inflacionários na atualização de indébitos e admitem estimativas parceladas no saldo negativo
 7b30758	Em 14/09/2026, o CARF aprovou oito enunciados (Súmulas nº 246 a 253), em vigor desde 21/09/2026 e de observância obrigatória pelo próprio CARF e pelas Delegacias de Julgamento da Receita Federal. Dois favorecem quem tem crédito a recuperar: o que manda computar os expurgos inflacionários na atualização de indébitos sujeitos a restituição ou a compensação administrativa, e o que admite, no saldo negativo de IRPJ ou de CSLL, as estimativas incluídas em parcelamento regularmente formalizado.
 a13bf7c	Não havia enunciado vinculante sobre os dois pontos. Era comum a glosa do saldo negativo formado por estimativas não quitadas, e a aplicação dos expurgos dependia do entendimento de cada turma.
-d1efc15	Pelo enunciado aprovado pelo Pleno, a atualização de indébitos inclui os índices expurgados pelos planos econômicos constantes da Tabela Única da Justiça Federal. Pelo enunciado da 1ª Turma da Câmara Superior, as estimativas incluídas em parcelamento formalizado compõem o saldo negativo, ainda que o parcelamento não esteja quitado na data da declaração de compensação.
+5d51db0	Pela Súmula CARF nº 246, aprovada pelo Pleno, a atualização de indébitos inclui os índices expurgados pelos planos econômicos constantes da Tabela Única da Justiça Federal. Pela Súmula CARF nº 248, da 1ª Turma da Câmara Superior, as estimativas incluídas em parcelamento formalizado compõem o saldo negativo, ainda que o parcelamento não esteja quitado na data da declaração de compensação.
 1cf4046	Listar os processos administrativos em curso com glosa de saldo negativo por estimativas parceladas e invocar a súmula na manifestação de inconformidade ou no recurso.
 1d8c987	Rever despachos decisórios recentes que não homologaram compensações pelo mesmo motivo.
 e39ca9e	Em pedidos de restituição de períodos alcançados pelos planos econômicos, refazer a atualização com os expurgos.
@@ -763,7 +763,7 @@ b1b6b60	Lei nº 9.430/1996, art. 74: compensação por declaração e prazo de h
 3019de9	A súmula sobre expurgos tem alcance mais restrito no tempo, pois interessa a indébitos antigos ainda em discussão, mas elimina a necessidade de decisão judicial para aplicar os índices. Em ambos os casos, a vinculação alcança o CARF e as Delegacias de Julgamento; a unidade que profere o despacho decisório pode manter entendimento diverso até que o caso chegue ao julgamento.
 c8998f4	Glosa mantida na primeira análise, exigindo manifestação de inconformidade para aplicar a súmula.
 4fb4cf4	Discussão sobre a regularidade ou a rescisão do parcelamento das estimativas.
-3f032b7	Numeração dos enunciados a confirmar no quadro oficial de súmulas.
+5bd0817	Afastamento do enunciado quando o caso não reproduzir as circunstâncias dos acórdãos precedentes.
 aab37fd	Reverter glosas de saldo negativo em processos em curso.
 0e63a41	Aumentar o valor de indébitos antigos com a aplicação dos expurgos.
 53108db	Dar mais previsibilidade a novas compensações de saldo negativo.
@@ -777,7 +777,8 @@ cbdb801	Empresas em recuperação judicial costumam ter estimativas parceladas e
 27e8264	CARF, notícia da aprovação dos oito enunciados (14/09/2026)
 ee7d854	CARF, súmulas
 19243a0	CARF, súmulas consolidadas com os acórdãos precedentes
-de79066	Data da sessão, quantidade de enunciados (nº 246 a 253), vigência e efeito vinculante conferidos nas páginas do CARF. O conteúdo dos dois enunciados vem de relatos concordantes da sessão; a atribuição dos números 246 e 248 segue a ordem de aprovação divulgada e deve ser confirmada no quadro oficial.
+7b1e545	CARF, súmulas de IRPJ e CSLL (inclui a Súmula nº 248)
+07584c1	Data da sessão, quantidade de enunciados (nº 246 a 253), vigência e efeito vinculante conferidos nas páginas do CARF. Em 30/11/2026, a numeração foi confirmada na página do CARF de súmulas consolidadas com os acórdãos precedentes: a Súmula nº 246, do Pleno, trata dos expurgos inflacionários, e a Súmula nº 248, da 1ª Turma da Câmara Superior, das estimativas parceladas, ambas aprovadas em 14/09/2026 e em vigor desde 21/09/2026. A Súmula nº 248 consta também da página de súmulas de IRPJ e CSLL. A redação integral de cada enunciado deve ser lida no quadro oficial antes de ser citada.
 375c645	Listar processos administrativos com glosa de saldo negativo
 2b7e566	Peticionar com base na súmula aplicável
 6d00185	Refazer a atualização de indébitos antigos com os expurgos
@@ -815,9 +816,10 @@ d1bcf7c	<1>Principal.</1> Auditar a capacidade de pagamento e a composição das
 5594818	Registrar a decisão de aderir, com os números que a embasaram.
 d90638a	Os créditos de devedores em recuperação judicial estão entre os que a Portaria PGFN nº 6.757/2022 trata como irrecuperáveis (art. 25), o que amplia o desconto possível; guias sobre o edital indicam teto de 70% nessa hipótese. A Lei nº 10.522/2002, art. 10-C, prevê transação própria para a empresa em recuperação, com reduções de até 70% e prazo de até 120 meses. A comparação entre as duas vias deve considerar o plano aprovado e a exigência de regularidade fiscal (Lei nº 11.101/2005, art. 57).
 d6b0c2d	PGFN, transação tributária na dívida ativa (editais vigentes)
+691ece9	PGFN, Edital nº 6/2026 (prorrogado pelo Edital nº 10/2026): modalidades e condições
 94d444b	PGFN, transação por adesão
 5cd7eba	Portal Regularize
-f3c1d53	Prorrogação, prazo final e modalidades conferidos na página da PGFN. Data de corte das inscrições, limite de valor, descontos por faixa e teto para empresas em recuperação vêm de guias publicados sobre o edital, cujo texto integral não foi aberto na conferência.
+0394c50	Prorrogação, prazo final e modalidades conferidos na página da PGFN. Em 30/11/2026 foram lidas as páginas da PGFN de três modalidades: data de corte de 03/07/2026 e limite de R$ 45 milhões na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas; data de corte de 1º/10/2025 na de pequeno valor. O Edital PGDAU nº 10 é datado de 30/09/2026; a data deste registro é a do início do novo período de adesão. A página da modalidade por capacidade de pagamento e o texto integral dos editais não puderam ser abertos: os descontos por faixa e o teto para empresas em recuperação continuam a vir de guias publicados sobre o edital.
 86a2cf4	Consultar a capacidade de pagamento e as inscrições no Regularize
 b3c77ef	Decidir sobre o pedido de revisão da capacidade de pagamento
 93dc155	Conferir a composição de cada inscrição
