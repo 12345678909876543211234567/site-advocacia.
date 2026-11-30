@@ -31,7 +31,8 @@ c319875	Seções do site
 fda0b16	Fiscal: créditos e compensação
 e19d7eb	Fiscal: transação e passivo
 211d24c	Auditoria jurídica
-b42d66b	Regulatório, saúde suplementar e consumo
+4abcdb0	Relações de consumo
+726bbdb	Regulatório e saúde suplementar
 68ebf51	Societário, contratos e imobiliário
 13bf523	Estratégia empresarial
 aefbe57	B2G <1>Relações com o poder público</1>
@@ -68,14 +69,13 @@ e080800	Planejamento e gestão fiscal, recuperação de tributos e créditos, tr
 2bc6b1c	Levantamento de contingências, créditos a recuperar e revisão de cálculos, em conjunto com contabilidade e finanças.
 1db3481	Reestruturação de passivos
 4d517e4	Negociação com o Fisco e com credores, transação tributária e apoio a empresas em recuperação judicial.
+5819ab8	Orientação e defesa da empresa perante consumidores, Procon, Senacon, Ministério Público, agências reguladoras e Judiciário, em demandas individuais e coletivas.
 529406e	Societário
 a6010c6	Constituição e reorganização de sociedades, holdings, acordos de sócios, governança e sucessão.
 b9e2b49	Contratos
 6849d1c	Elaboração, negociação e revisão de contratos empresariais.
 aff2b9e	Cível
 7b705bb	Responsabilidade civil, obrigações e litígios cíveis de interesse da empresa.
-e93affe	Consumo
-eedb618	Defesa da empresa nas relações de consumo, perante Procon, Ministério Público, agências e Judiciário.
 d599d43	Imobiliário
 92c9e09	Estruturação de investimentos, garantias, locações empresariais e contratos de longa duração.
 b726436	Fusões e aquisições
@@ -113,28 +113,30 @@ ae3b0cb	Contencioso público
 d2042f4	Ações judiciais que envolvem a administração pública.
 7d84843	Assessoria a candidatos, partidos, federações e coligações, e a empresas e entidades alcançadas pelas regras do período eleitoral: registro de candidatura, propaganda, arrecadação e gastos de campanha, prestação de contas e contencioso na Justiça Eleitoral.
 0223ee1	Temas por área
-7380eca	Em cada área de atuação, os temas mostram situações recorrentes na vida das empresas e caminhos jurídicos possíveis para tratá-las. São 64 temas.
+4a722cd	Em cada área de atuação, os temas mostram situações recorrentes na vida das empresas e caminhos jurídicos possíveis para tratá-las. São 69 temas.
 2e9576c	Áreas de atuação e temas
 087b7a8	10 temas
 bda4940	Fiscal: transação tributária e reestruturação do passivo
 486ff8d	13 temas
 3b3dbae	Auditoria jurídica, contábil e financeira
 76ecb87	6 temas
-e849a66	9 temas
+718219f	Relações de consumo: a defesa da empresa
+506b0bb	7 temas
 be34813	Societário, contratos, patrimônio e imobiliário
+e849a66	9 temas
 95e47fc	Estratégia empresarial: operações, ativos e governança
 337d91c	8 temas
 377ce15	serviços
 7d60ee3	Ver todos os temas
-992a0fd	Monitor tributário
-ebed990	Precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, do STJ, do CARF, da Receita Federal e da PGFN, registrados com a fonte oficial e com o que fazer na prática.
+981955a	Monitor jurídico
+eb699ff	Precedentes, atos normativos e mudanças operacionais favoráveis à empresa e ao contribuinte, em todas as áreas de atuação do escritório, registrados com os dispositivos legais aplicáveis, a fonte oficial e o que fazer na prática.
 6bf2378	Últimos registros do monitor
+2a42259	STJ admite deduzir a taxa de fruição na devolução ao comprador que desiste de lote, mesmo sem construção
+8e71141	17/11/2026 · STJ
 139c58d	STF afasta a repercussão geral e deixa com o STJ a compensação, por mandado de segurança, de tributos pagos antes da impetração
 016021f	13/11/2026 · STF
 88bdd01	STJ, em recurso repetitivo, exclui da base do PIS e da Cofins do varejista os descontos e as bonificações de acordos comerciais com fornecedores
 b1c2141	11/11/2026 · STJ
-5e3ea59	Receita publica roteiro para pedir restituição ou compensar por processo administrativo quando o PER/DCOMP não atende
-148d1b2	05/10/2026 · RFB
 65c5213	Abrir o monitor
 5ce2178	Infraestrutura, energia, saúde, tecnologia, segurança, cidades inteligentes, urbanismo, mobilidade, portos e logística, agronegócio, desporto, imobiliário e serviços.
 c739b91	São os setores em que o escritório concentra sua atuação, tanto em operações privadas quanto em projetos com o poder público.
@@ -330,11 +332,50 @@ ded8d4e	<1>Base legal:</1> Lei nº 6.404/1976, art. 177, § 2º; Decreto-Lei nº
 b7679f5	Decreto-Lei nº 1.598/1977
 38a028e	O lucro do balanço e o lucro informado ao Fisco pela sua empresa coincidem?
 64ceb89	Se não coincidem, alguém consegue explicar a diferença com documentos?
-82c0992	Atuação perante agências e órgãos reguladores e defesa da empresa nas relações de consumo, perante Procon, Ministério Público, agências e Judiciário.
+655a815	Orientação e defesa da empresa nas relações de consumo: prevenção de litígios e atendimento ao consumidor, processos no Procon e na Senacon, inquéritos do Ministério Público, exigências de agências reguladoras e ações individuais e coletivas no Judiciário.
+3bb27b5	Quando a relação entre empresas não é de consumo
+c8d8179	Nem todo contrato em que uma empresa compra de outra é relação de consumo. O Código de Defesa do Consumidor protege quem adquire ou utiliza produto ou serviço como destinatário final (art. 2º); quando o bem ou o serviço entra na atividade econômica de quem o contrata, é possível sustentar que a relação é empresarial e se rege pelo Código Civil. Nesse campo, os contratos presumem-se paritários e simétricos, a alocação de riscos definida pelas partes deve ser respeitada e a revisão é excepcional e limitada (Código Civil, arts. 421, parágrafo único, e 421-A). Definir o regime aplicável logo no início muda o ônus da prova, os prazos e o alcance das cláusulas, e depende das circunstâncias de cada contrato.
+bc69f97	<1>Base legal:</1> CDC, arts. 2º e 3º; Código Civil, arts. 421 e 421-A; Lei nº 13.874/2019, arts. 1º, § 2º, e 3º, VIII.
+a0aa3a4	Código de Defesa do Consumidor
+1ed5b1a	Lei nº 13.874/2019
+a398ca4	Sua empresa já foi tratada como consumidora, ou como fornecedora de consumo, em um contrato que era de insumo?
+7323430	O contrato deixa claro para que o bem ou o serviço foi contratado?
+ac89b1a	Inversão do ônus da prova: quando cabe e em que momento
+d1c8f1c	A inversão do ônus da prova em favor do consumidor não é automática. A lei a condiciona ao critério do juiz e à verossimilhança da alegação ou à hipossuficiência do consumidor (CDC, art. 6º, VIII), e o processo civil exige decisão fundamentada, que dê à parte a oportunidade de produzir a prova e não torne o encargo impossível ou excessivamente difícil (CPC, art. 373, §§ 1º e 2º). É possível sustentar, por isso, que a distribuição do ônus seja definida no saneamento do processo (CPC, art. 357, III), e não na sentença. Para a empresa, acompanhar esse momento e organizar desde logo registros, contratos e históricos de atendimento costuma pesar mais do que a discussão posterior.
+e75e23c	<1>Base legal:</1> CDC, art. 6º, VIII; CPC, arts. 357, III, e 373, §§ 1º e 2º.
+400c3f3	Sua empresa já foi surpreendida, na sentença, com a inversão do ônus da prova?
+080da9c	Os registros de atendimento e de contratação estariam disponíveis se fossem pedidos hoje?
+a45352c	Quando o fornecedor não responde: defeito inexistente e culpa exclusiva
+7e036e9	A responsabilidade do fornecedor independe de culpa, mas não é ilimitada. A lei afasta o dever de indenizar quando se prova que o defeito não existe ou que o dano decorreu de culpa exclusiva do consumidor ou de terceiro; o fabricante pode demonstrar, ainda, que não colocou o produto no mercado (CDC, arts. 12, § 3º, e 14, § 3º). A prova cabe ao fornecedor. Há também prazos: o direito de reclamar de vícios aparentes caduca em trinta dias, para serviços e produtos não duráveis, e em noventa, para os duráveis, e a pretensão de reparação por fato do produto ou do serviço prescreve em cinco anos (CDC, arts. 26 e 27). Laudos, registros de uso e a cronologia das reclamações são, em cada caso, o que permite sustentar essas defesas.
+c2173d6	<1>Base legal:</1> CDC, arts. 12, § 3º, 14, § 3º, 26 e 27.
+366114b	Sua empresa consegue demonstrar como o produto ou o serviço foi entregue e usado?
+ae524a5	Os prazos de reclamação são conferidos antes da resposta ao consumidor?
+680d76b	Dano moral nas relações de consumo: o que precisa ser demonstrado
+985a3ab	Nem todo descumprimento contratual gera dano moral. A lei assegura ao consumidor a reparação dos danos patrimoniais e morais (CDC, art. 6º, VI), mas a indenização mede-se pela extensão do dano e pode ser reduzida quando há excessiva desproporção entre a gravidade da culpa e o dano (Código Civil, art. 944). É possível sustentar, em muitos casos, que o aborrecimento próprio de uma falha pontual, resolvida em prazo razoável, não configura dano indenizável, e que cabe a quem pede demonstrar o abalo alegado. Na cobrança indevida, a devolução em dobro independe de má-fé, segundo o STJ (Tema 929), mas é afastada pelo engano justificável (CDC, art. 42, parágrafo único). O histórico de atendimento e a prova da solução dada ao consumidor sustentam essa discussão, caso a caso.
+4749d6c	<1>Base legal:</1> CDC, arts. 6º, VI, e 42, parágrafo único; Código Civil, arts. 186, 927 e 944.
+206461f	Sua empresa foi condenada por dano moral em um caso de simples atraso ou falha pontual?
+d158728	Havia registro de que o problema foi resolvido e em quanto tempo?
+0625158	Multas do Procon: defesa e medida da sanção
+e3cbf13	A sanção administrativa nas relações de consumo tem critérios. A multa é graduada pela gravidade da infração, pela vantagem auferida e pela condição econômica do fornecedor (CDC, art. 57), e o regulamento manda considerar as circunstâncias atenuantes e agravantes, os antecedentes e a proporcionalidade entre a falta e a sanção (Decreto nº 2.181/1997, arts. 24 e 28). Entre as atenuantes estão a primariedade e as providências para reparar os efeitos do ato (art. 25), e o rol dessas circunstâncias é taxativo (art. 26-A). O autuado tem vinte dias para a defesa, e o recurso contra a multa tem efeito suspensivo (arts. 42 e 49, § 1º). É possível sustentar, assim, que a multa aplicada sem a indicação desses elementos comporta revisão, administrativa ou judicial, conforme o caso.
+25678d4	<1>Base legal:</1> CDC, arts. 56 e 57; Decreto nº 2.181/1997, arts. 24 a 28, 42, 44, 46 e 49; Constituição Federal, art. 5º, LV.
+f51e9c0	Decreto nº 2.181/1997
+d4b3260	A multa aplicada à sua empresa indicou como o valor foi calculado?
+920e6f1	As providências adotadas para reparar o problema foram levadas ao processo?
+b76493a	Inquérito civil e fase pré-processual: a defesa começa antes da ação
+bf97a7f	Procedimentos de Procon e inquéritos civis definem, muitas vezes, o rumo de uma futura ação civil pública. O Ministério Público pode instaurar inquérito civil e requisitar informações (Lei nº 7.347/1985, art. 8º, § 1º), deve arquivá-lo quando não há fundamento para a ação (art. 9º) e pode ajustar compromisso de conduta com o interessado (art. 5º, § 6º). Organizar documentos, delimitar a participação da empresa nos fatos e responder com precisão técnica nessa fase permite esclarecer os fatos antes de eventual ação e abre espaço para solução consensual.
+54eef61	<1>Base legal:</1> Lei nº 7.347/1985, arts. 5º, § 6º, 8º, § 1º, e 9º; Constituição Federal, art. 5º, LV.
+60eb60e	Lei nº 7.347/1985
+ff205da	Sua empresa recebeu uma requisição do Ministério Público ou uma notificação do Procon?
+3b21063	A resposta foi tratada como defesa técnica ou como simples ofício?
+cc610cc	Ações coletivas de consumo: requisitos da tutela coletiva
+98020f4	Nem toda reclamação individual justifica, necessariamente, uma atuação coletiva. A tutela coletiva pressupõe interesses difusos, coletivos ou individuais homogêneos (CDC, art. 81, parágrafo único) e legitimado previsto em lei (CDC, art. 82; Lei nº 7.347/1985, art. 5º); a associação precisa estar constituída há pelo menos um ano e ter a defesa do interesse entre as suas finalidades (Lei nº 7.347/1985, art. 5º, V). Esses requisitos e a existência de prova mínima podem ser examinados desde o início. Avaliar esses pontos em cada procedimento orienta a resposta da empresa e o diálogo com o órgão ou a entidade autora.
+9e4b3da	<1>Base legal:</1> CDC, arts. 81 e 82; Lei nº 7.347/1985, art. 5º.
+2b04434	Sua empresa já recebeu uma ação coletiva originada de poucas reclamações individuais?
+e3ac985	Quem propôs tinha legitimidade e pertinência com o tema?
+2a457d4	Atuação perante agências e órgãos reguladores, em saúde suplementar e em outros setores regulados: processos administrativos, fiscalização, sanções e contencioso regulatório.
 f2d4ab9	Responsabilidade solidária na saúde suplementar e seus limites
 c53d758	Nas relações de saúde suplementar, operadoras, administradoras e estipulantes exercem funções diferentes, mas costumam ser tratadas como um bloco único de responsáveis, com base na solidariedade do Código de Defesa do Consumidor (arts. 7º, parágrafo único, e 25, § 1º). É admissível sustentar que a responsabilidade acompanhe o papel efetivamente desempenhado por cada agente e o nexo entre a conduta e o dano alegado, já que a solidariedade não se presume (Código Civil, art. 265) e a lei afasta a responsabilidade quando a culpa é exclusiva de terceiro (CDC, art. 14, § 3º, II). A prova dessas circunstâncias, caso a caso, define o alcance dessa linha.
 5c96fdc	<1>Base legal:</1> CDC, arts. 7º, parágrafo único, 14 e 25, § 1º; Código Civil, art. 265; Lei nº 9.656/1998, art. 1º.
-a0aa3a4	Código de Defesa do Consumidor
 593d4b3	Lei nº 9.656/1998
 f66176a	Sua empresa já foi chamada a responder por um ato que cabia a outro agente da cadeia?
 7519df7	O contrato e os registros mostram com clareza quem faz o quê?
@@ -343,17 +384,6 @@ a5ba87d	A regulação define a administradora de benefícios como a pessoa jurí
 464231c	<1>Base legal:</1> Lei nº 9.656/1998, arts. 1º e 16, VII; RN ANS nº 515/2022, arts. 2º e 3º; RN ANS nº 557/2022; RN ANS nº 565/2022.
 20bfa00	Sua empresa já foi questionada por um reajuste que não calculou?
 4a29d64	Os contratos deixam claro quem define o índice e quem apenas o aplica?
-cc610cc	Ações coletivas de consumo: requisitos da tutela coletiva
-98020f4	Nem toda reclamação individual justifica, necessariamente, uma atuação coletiva. A tutela coletiva pressupõe interesses difusos, coletivos ou individuais homogêneos (CDC, art. 81, parágrafo único) e legitimado previsto em lei (CDC, art. 82; Lei nº 7.347/1985, art. 5º); a associação precisa estar constituída há pelo menos um ano e ter a defesa do interesse entre as suas finalidades (Lei nº 7.347/1985, art. 5º, V). Esses requisitos e a existência de prova mínima podem ser examinados desde o início. Avaliar esses pontos em cada procedimento orienta a resposta da empresa e o diálogo com o órgão ou a entidade autora.
-9e4b3da	<1>Base legal:</1> CDC, arts. 81 e 82; Lei nº 7.347/1985, art. 5º.
-60eb60e	Lei nº 7.347/1985
-2b04434	Sua empresa já recebeu uma ação coletiva originada de poucas reclamações individuais?
-e3ac985	Quem propôs tinha legitimidade e pertinência com o tema?
-b76493a	Inquérito civil e fase pré-processual: a defesa começa antes da ação
-bf97a7f	Procedimentos de Procon e inquéritos civis definem, muitas vezes, o rumo de uma futura ação civil pública. O Ministério Público pode instaurar inquérito civil e requisitar informações (Lei nº 7.347/1985, art. 8º, § 1º), deve arquivá-lo quando não há fundamento para a ação (art. 9º) e pode ajustar compromisso de conduta com o interessado (art. 5º, § 6º). Organizar documentos, delimitar a participação da empresa nos fatos e responder com precisão técnica nessa fase permite esclarecer os fatos antes de eventual ação e abre espaço para solução consensual.
-54eef61	<1>Base legal:</1> Lei nº 7.347/1985, arts. 5º, § 6º, 8º, § 1º, e 9º; Constituição Federal, art. 5º, LV.
-ff205da	Sua empresa recebeu uma requisição do Ministério Público ou uma notificação do Procon?
-3b21063	A resposta foi tratada como defesa técnica ou como simples ofício?
 4dec346	Responsabilidade em mercados regulados: quem faz o quê
 ff3b57d	Em setores regulados, cada agente tem competências definidas em norma. É razoável sustentar que a imputação de responsabilidade acompanhe essa divisão, e não a mera participação na cadeia: a solidariedade não se presume (Código Civil, art. 265), e as agências devem agir com proporcionalidade e indicar os fundamentos de fato e de direito das suas decisões (Lei nº 13.848/2019, arts. 4º e 5º). Mapear as atribuições regulatórias e contratuais de cada um ajuda a esclarecer, em cada caso, o que pode ser exigido da empresa e o que cabe a terceiros.
 2988ffe	<1>Base legal:</1> Lei nº 13.848/2019, arts. 4º e 5º; Código Civil, art. 265; CDC, art. 14, § 3º.
@@ -543,18 +573,22 @@ b9ee67b	<1>Base legal:</1> Constituição Federal, art. 58, § 3º; Lei nº 1.57
 0d04579	Eleitoral
 61e99ef	Candidaturas, partidos e período eleitoral
 # ---- monitor
-c3b9768	Monitor tributário | Fernando Pinto Advogados
-6d4da94	Precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, STJ, CARF, Receita Federal e PGFN, com fonte oficial e aplicação prática.
-25e630d	Registro de precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, do STJ, do CARF, da Receita Federal e da PGFN, com efeito prático sobre PER/DCOMP, compensação, habilitação e homologação de créditos, restituição, capacidade de pagamento e transação tributária.
-2128c95	Critério: entram apenas entendimentos favoráveis ao contribuinte, atos interpretativos e mudanças operacionais com impacto concreto. O Monitor não é um panorama completo da jurisprudência. Cada registro indica a fonte oficial, o que foi conferido e o que ainda depende de confirmação. As estratégias são apresentadas como hipóteses: a análise de cada caso define o caminho.
-20a0dcf	Atualizado em 30 de novembro de 2026 · 6 registros
+dfde478	Monitor jurídico | Fernando Pinto Advogados
+552c473	Precedentes, atos normativos e mudanças operacionais favoráveis à empresa e ao contribuinte, nas áreas de atuação do escritório, com os dispositivos legais aplicáveis, a fonte oficial e a aplicação prática.
+40a4f64	Registro de precedentes, atos normativos e mudanças operacionais favoráveis à posição da empresa e do contribuinte, nas áreas em que o escritório atua: fiscal, relações de consumo, regulatório e saúde suplementar, societário, contratos e imobiliário, estratégia empresarial, licitações e contratos públicos e eleitoral.
+e0746b3	Critério editorial: a seleção dos registros e os filtros desta página refletem a posição que o escritório entende favorável aos interesses que considera adequados à sua visão e à sua missão na advocacia. São interpretações breves e próprias do escritório: não reproduzem, necessariamente, a posição de terceiros nem a orientação dominante, e o Monitor não é um panorama completo da jurisprudência.
+a511bd7	O escritório as publica no exercício da liberdade e da independência profissionais (Constituição Federal, art. 133; Lei nº 8.906/1994, arts. 2º, § 3º, 7º, I, e 31, §§ 1º e 2º). Cada registro indica os dispositivos legais aplicáveis, a fonte oficial, o que foi conferido e o que ainda depende de confirmação. As estratégias são apresentadas como hipóteses: a análise de cada caso define o caminho.
+1d1ecce	Atualizado em 30 de novembro de 2026 · 8 registros
 14dce47	Alertas
+c219a32	Novo decreto do SAC em vigor: conferir canais, horário de atendimento humano, prazos de resposta e fluxo de cancelamento.
 ae3b6e1	Adesão à transação da PGFN (Edital nº 6/2026, prorrogado pelo nº 10/2026)
 1f13c64	até 29/01/2027
 539a38e	Créditos judiciais a partir de R$ 10 milhões: a compensação segue cronograma mensal. Conferir se o saldo pode ser usado dentro do prazo.
 bea29e9	Histórico
 49b58de	Pesquisar histórico
 e22cc74	Filtrar os registros
+abb84c0	Área
+8a3c344	Todas
 add4c63	Órgão
 a4114a8	Todos
 dbdffcb	STF
@@ -562,31 +596,44 @@ dbdffcb	STF
 bfe6ce3	CARF
 49a0fb6	RFB
 795fa9d	PGFN
+102c6fb	Presidência
 6ae1bca	Tema
+065ef5a	Atendimento ao consumidor (SAC)
 f3927cb	CAPAG
 29eb1f7	Compensação
+334a777	Contratos imobiliários
 96e67c7	Créditos tributários
+5de4fdf	Distrato
 47b36e1	Habilitação de crédito
 e434e1e	Homologação
 404a823	IRPJ/CSLL
+e95d094	Loteamento
 64577ca	Mandado de segurança
 99dab5b	PER/DCOMP
 4b82f60	PIS/Cofins
+8c8505e	Plataformas digitais
 370963a	Recuperação judicial
 5a84de5	Restituição
+f96b150	Serviços regulados
 488abfe	Transação tributária
 29b749f	Tipo de medida
 93d6096	Ato normativo
 ba1b34f	Edital de transação
 e5d0bd0	Orientação operacional
+4dfefd8	Precedente
 6dd2d5c	Precedente qualificado
 3394dbd	Súmula
 2dc9485	Precedente ou ato
+ad8a1dc	STJ, AREsp 2.653.658/MS
+b1df14c	Lei nº 6.766/1979, art. 32-A
+09f9b86	Lei nº 13.786/2018
 7ac3f6c	STF, Tema 1.500 (RE 1.617.746/PR)
 f539a3b	STJ, Súmula 213
 ae3b53c	STJ, EREsp 1.770.495
 0fc4a36	STF, Tema 1.262
 ed0001c	STJ, Tema 1.412 (REsp 2.221.794/PR)
+485b83b	Decreto nº 13.135/2026
+f1b7175	Decreto nº 11.034/2022
 2ae9bde	IN RFB nº 2.055/2021, art. 160
 e07f998	Edital PGDAU nº 10/2026
 44fe0db	Edital PGDAU nº 6/2026
@@ -603,23 +650,34 @@ f46edd0	Alto
 a62405e	Buscar
 9450a28	palavra, tema ou número do ato
 d22f683	Limpar filtros
-ec8caf7	6 registros
+cb035bf	8 registros
+14e3610	Favorável à empresa
+87836f8	Precedente, impacto médio
+f9028d8	A Quarta Turma decidiu em 17/11/2026, por maioria (AREsp 2.653.658/MS, relator ministro João Otávio de Noronha), que, nos contratos de promessa de compra e venda de lote urbano firmados sob a Lei nº 13.786/2018, é possível deduzir a taxa de fruição dos valores a restituir ao adquirente, inclusive quando o lote não foi edificado e sem exigir prova de exploração econômica, respeitado o teto de 0,75% do valor atualizado do contrato. O julgamento consta do Informativo de Jurisprudência nº 911, de 24/11/2026.
+66db936	Comparar a posição anterior e a atual
+1177e4e	Antes
+6fdb24c	O acórdão recorrido havia afastado a taxa de fruição por se tratar de lote não edificado e por falta de prova de proveito econômico do adquirente. Segundo a própria decisão do STJ, antes da Lei nº 13.786/2018 havia um vazio normativo sobre o tema.
+809cae5	Agora
+2fcb9bc	Para a Quarta Turma, o art. 32-A, I, da Lei nº 6.766/1979 admite a dedução sem distinguir lote edificado de não edificado: o critério é a disponibilidade do lote ao adquirente, da transmissão da posse até a restituição ao loteador, e a palavra "eventual" não exige prova de exploração econômica. Com quadro-resumo que destaque as penalidades, anuência prévia e específica do adquirente e respeito ao teto legal, a dedução não configura perda total das prestações (CDC, art. 53). A decisão é de turma, por maioria, e não tem efeito vinculante.
+81a23d3	Como aplicar
+4762b0c	Conferir se o contrato foi firmado sob a Lei nº 13.786/2018: a tese foi fixada para esses contratos.
+219c674	Verificar o quadro-resumo: as consequências do desfazimento devem estar em destaque, com anuência prévia e específica do adquirente (Lei nº 6.766/1979, art. 26-A, V e § 2º).
+6966f0f	Calcular a fruição da transmissão da posse até a restituição do lote, limitada a 0,75% do valor atualizado do contrato (art. 32-A, I).
+0d6b478	Somar as demais deduções admitidas, como cláusula penal e despesas administrativas até 10% do valor atualizado do contrato, encargos, tributos e corretagem integrada ao preço (art. 32-A, II a V).
+ba1982c	Programar a restituição do saldo em até doze parcelas mensais, depois da carência legal (art. 32-A, § 1º).
+978eedd	Loteamento · Distrato · Contratos imobiliários
+7034f3d	Ler o informe completo
 7e82f9b	Favorável ao contribuinte
 03b05c9	Precedente qualificado, impacto alto
 5ff7b59	No Tema 1.500 (RE 1.617.746/PR, relator ministro Dias Toffoli), o Plenário Virtual concluiu em 13/11/2026, por seis votos a quatro, que a discussão é infraconstitucional e não tem repercussão geral. Prevalece a orientação do STJ: o mandado de segurança é via adequada para declarar o direito à compensação (Súmula 213), e a declaração pode alcançar os recolhimentos indevidos dos cinco anos anteriores à impetração, desde que não prescritos (EREsp 1.770.495).
-66db936	Comparar a posição anterior e a atual
-1177e4e	Antes
 a4b24cf	Fazendas públicas sustentavam que o mandado de segurança não produz efeitos patrimoniais sobre período anterior à impetração (Súmulas 269 e 271 do STF) e que valores pretéritos dependeriam de ação de repetição e de precatório (Tema 1.262). Enquanto o Supremo não decidia se examinaria o tema, havia incerteza sobre o alcance das sentenças.
-809cae5	Agora
 35f6a8f	O STF declarou não haver questão constitucional. A palavra final fica com o STJ, cuja jurisprudência admite que a sentença em mandado de segurança declare o direito de compensar o que foi pago nos cinco anos anteriores à impetração. O Supremo não julgou o mérito nem criou regra nova: apenas não conheceu do tema.
-81a23d3	Como aplicar
 ad9eb60	Levantar, tributo a tributo, os recolhimentos possivelmente indevidos dos últimos cinco anos e conferir a prescrição (CTN, art. 168).
 6ba6615	Avaliar o mandado de segurança com pedido de declaração do direito à compensação que alcance expressamente o período anterior à impetração.
 4c6b169	Transitada em julgado a decisão (CTN, art. 170-A), pedir a habilitação do crédito na Receita Federal (IN RFB nº 2.055/2021, arts. 100 a 108).
 c6f4446	Apresentar a primeira declaração de compensação em até cinco anos do trânsito em julgado (Lei nº 9.430/1996, art. 74-A; IN RFB nº 2.055/2021, art. 106) e observar o limite mensal, se o crédito for igual ou superior a R$ 10 milhões.
 228afb1	Guardar a memória de cálculo, com a atualização pela Selic (Lei nº 9.250/1995, art. 39, § 4º): a Receita tem cinco anos para homologar (Lei nº 9.430/1996, art. 74, § 5º).
 76d96c4	Compensação · Mandado de segurança · Créditos tributários · Habilitação de crédito
-7034f3d	Ler o informe completo
 a7d4c8a	No Tema 1.412, a Primeira Seção decidiu em 11/11/2026, por unanimidade (REsp 2.221.794/PR, 2.221.800/RS e 2.223.143/RS, relator ministro Afrânio Vilela), que os descontos e as bonificações recebidos pelo adquirente varejista, em acordos comerciais vinculados à compra e venda, não integram a base de cálculo do PIS e da Cofins a cargo do adquirente. O julgamento consta do Informativo de Jurisprudência nº 910, de 17/11/2026.
 3e898f7	A fiscalização tratava as verbas recebidas de fornecedores como receita do varejista e as autuava. A Primeira Turma do STJ já afastava a cobrança desde 2023, mas não havia precedente de observância obrigatória.
 683476c	Há tese em recurso repetitivo, a ser seguida por juízes e tribunais. Segundo o noticiário do julgamento, ficaram ressalvadas as bonificações pagas em dinheiro que representem ingresso definitivo, e não houve modulação de efeitos. A redação final deve ser conferida no acórdão.
@@ -629,7 +687,20 @@ c0d54a2	Recalcular o PIS e a Cofins do período e medir o efeito sobre os crédi
 61261fc	Havendo pagamento indevido espontâneo, retificar as declarações e pedir restituição ou compensação por PER/DCOMP (Lei nº 9.430/1996, art. 74).
 8040147	Havendo auto de infração, invocar a tese na impugnação, no recurso ou em juízo.
 734e122	PIS/Cofins · Créditos tributários · Restituição · Compensação · PER/DCOMP
+14467e9	Exige atenção
+69793c1	Ato normativo, impacto alto
+28027da	Novo decreto do SAC revoga o de 2022: atendimento humano das 8h às 20h, inteligência artificial admitida e parâmetros objetivos de atendimento
+4f391be	O Decreto nº 13.135, de 09/10/2026 (DOU de 13/10/2026), regulamenta o Código de Defesa do Consumidor quanto ao Serviço de Atendimento ao Consumidor (SAC) e revoga o Decreto nº 11.034/2022. Alcança fornecedores de produtos e serviços regulados pelo Poder Executivo federal, conforme os critérios do órgão regulador, e serviços financeiros, de pagamento ou de crédito ofertados por plataformas digitais e sujeitos ao Banco Central. Entrou em vigor vinte dias após a publicação (art. 25).
+2607ebf	Valia o Decreto nº 11.034/2022: acesso ao SAC 24 horas por dia, sete dias por semana (art. 4º), resposta às demandas em sete dias corridos (art. 13) e cancelamento com efeitos imediatos (art. 14), para os fornecedores de serviços regulados pelo Poder Executivo federal.
+038ac9e	O Decreto nº 13.135/2026 mantém o canal eletrônico 24 horas e o prazo de sete dias corridos para resposta (arts. 12 e 21) e acrescenta: atendimento humano em tempo real das 8h às 20h (art. 12, § 1º); espera telefônica de até vinte segundos para ao menos 80% das demandas e de até trezentos segundos para as demais (art. 15); conclusão em até 48 horas nos casos de cobrança indevida ou de serviço não solicitado (art. 21, § 3º); cancelamento por todos os canais de contratação (art. 20, § 1º). Admite automação e inteligência artificial na triagem, na distribuição e na resolução das demandas, desde que haja opção de atendimento humano em tempo real (art. 3º, § 3º). Plataformas digitais de intermediação, transporte e entrega devem apresentar à Senacon seus modelos de atendimento (art. 2º).
+37d3212	Confirmar se a empresa está no alcance do decreto: serviço regulado pelo Poder Executivo federal, conforme os critérios do órgão regulador, ou serviço financeiro, de pagamento ou de crédito em plataforma digital sujeito ao Banco Central (art. 1º, parágrafo único).
+f94688d	Comparar a operação atual do SAC com os novos parâmetros: horário de atendimento humano, tempos de espera, níveis de menu, prazos de resposta e fluxo de cancelamento.
+c1d4136	Rever os roteiros automatizados e os sistemas de inteligência artificial para garantir a opção de atendimento humano em tempo real (art. 3º, § 3º).
+adb1d4b	Verificar se a agência do setor editou regra complementar ou específica, que pode alterar prazos e parâmetros (arts. 12, § 3º, e 20, § 2º).
+30b8f85	Guardar gravações, protocolos e históricos pelos prazos do decreto (arts. 18 e 19) e organizar a prova de cumprimento, útil na defesa perante Procon, Senacon e Judiciário.
+3bb93dd	Atendimento ao consumidor (SAC) · Serviços regulados · Plataformas digitais
 fcb8711	Orientação operacional, impacto médio
+5e3ea59	Receita publica roteiro para pedir restituição ou compensar por processo administrativo quando o PER/DCOMP não atende
 a60beb2	O roteiro "Obter Restituição, Ressarcimento ou Reembolso e Compensar Tributos Federais por Processo Administrativo", de 05/10/2026, descreve quando o pedido ou a declaração de compensação pode ser feito em processo: se a hipótese não está prevista nos sistemas ou se há falha que impeça a geração eletrônica, a ser comprovada pelo contribuinte. A base é o art. 160 da IN RFB nº 2.055/2021.
 e2a3eec	A regra do art. 160 já existia, mas sem um passo a passo consolidado. Na prática, quem encontrava o sistema travado ficava sem saber como formalizar o pedido e como provar a falha.
 ec401cd	Há roteiro oficial com as hipóteses, os formulários (Anexos I a IV da IN), a forma de abrir o processo e de juntar documentos pelo portal de serviços, e a indicação de que as telas que comprovam a falha instruem o pedido. A Receita ressalva que não é falha a restrição incorporada ao sistema para cumprir a legislação.
@@ -662,8 +733,6 @@ a13bf7c	Não havia enunciado vinculante sobre os dois pontos. Era comum a glosa 
 e39ca9e	Em pedidos de restituição de períodos alcançados pelos planos econômicos, refazer a atualização com os expurgos.
 55a5701	Em novos PER/DCOMP de saldo negativo, comprovar que o parcelamento das estimativas foi regularmente formalizado.
 ffadd89	Restituição · Compensação · PER/DCOMP · Homologação · IRPJ/CSLL
-14467e9	Exige atenção
-69793c1	Ato normativo, impacto alto
 4960ba6	IN RFB nº 2.314/2026 altera a IN nº 2.055/2021: a compensação de crédito judicial segue limite mensal e prazo de cinco anos para a primeira declaração
 b3d814d	A Instrução Normativa RFB nº 2.314, de 18/03/2026 (publicada em 19/03/2026), alterou a IN RFB nº 2.055/2021. No texto compilado, a compensação de crédito reconhecido por decisão judicial transitada em julgado observa limite mensal fixado em ato do Ministro da Fazenda (art. 101-A), e a primeira declaração deve ser apresentada em até cinco anos (art. 106), como prevê o art. 74-A da Lei nº 9.430/1996.
 eb0aec6	O limite mensal constava da lei e de portaria ministerial, mas a instrução normativa que rege o PER/DCOMP ainda não o trazia de forma consolidada.
@@ -680,7 +749,7 @@ e40d023	Cada informe traz uma lista de providências, documentos e prazos. O que
 f264088	As marcações ficam salvas apenas neste navegador. Nada é enviado ao escritório.
 9016e01	IN RFB nº 2.314/2026 altera a IN nº 2.055/2021: a compensação de crédito judicial segue limite mensal e prazo de cinco anos para a primeira declaração | Fernando Pinto Advogados
 c96d3ce	A Instrução Normativa RFB nº 2.314, de 18/03/2026 (publicada em 19/03/2026), alterou a IN RFB nº 2.055/2021. No texto compilado, a compensação de crédito reconhecido por decisão judicial transitada em julgado observa limite mensal fixado em ato do Ministro da Fazenda (art. 101-A), e a primeira decla
-53ef400	<1>Monitor tributário</1> · Informe de 18 de março de 2026
+a22c8eb	<1>Monitor jurídico</1> · Informe de 18 de março de 2026
 5044f64	Data do ato
 ba9f286	18 de março de 2026
 e0ea950	Temas
@@ -745,10 +814,10 @@ fa0449b	Projeção de débitos a compensar
 ef5824b	Limpar as marcações
 ce925c0	Imprimir ou salvar em PDF
 37c22d4	Voltar ao monitor
-56d8403	Fernando Pinto Advogados. Informe de caráter informativo, que não substitui a análise de cada caso. As estratégias são hipóteses a avaliar conforme o contexto. Fontes e limites da conferência estão indicados acima.
+eb9cf92	Fernando Pinto Advogados. Informe de caráter informativo, com a interpretação do escritório, que não é necessariamente a dominante e não substitui a análise de cada caso. As estratégias são hipóteses a avaliar conforme o contexto. Fontes e limites da conferência estão indicados acima.
 c40dc97	CARF aprova súmulas que reconhecem os expurgos inflacionários na atualização de indébitos e admitem estimativas parceladas no saldo negativo | Fernando Pinto Advogados
 1f412ad	Em 14/09/2026, o CARF aprovou oito enunciados (Súmulas nº 246 a 253), em vigor desde 21/09/2026 e de observância obrigatória pelo próprio CARF e pelas Delegacias de Julgamento da Receita Federal. Dois favorecem quem tem crédito a recuperar: o que manda computar os expurgos inflacionários na atualiza
-1a094ef	<1>Monitor tributário</1> · Informe de 14 de setembro de 2026
+3991087	<1>Monitor jurídico</1> · Informe de 14 de setembro de 2026
 b6d6d6f	14 de setembro de 2026
 94fc243	Súmula CARF nº 246; Súmula CARF nº 248; Súmula CARF nº 177
 6ea22a3	Súmula CARF nº 246 (Pleno): expurgos inflacionários na atualização de indébitos.
@@ -786,7 +855,7 @@ e09cbc5	Reunir a prova do parcelamento das estimativas
 750cd3a	ECF e demonstrativo do saldo negativo
 4076ea3	Memória de atualização do indébito
 ae0e8e1	PGFN prorroga até 29 de janeiro de 2027 a transação por adesão, incluída a modalidade por capacidade de pagamento | Fernando Pinto Advogados
-b192bd0	<1>Monitor tributário</1> · Informe de 1º de outubro de 2026
+44d59f3	<1>Monitor jurídico</1> · Informe de 1º de outubro de 2026
 7778b4c	1º de outubro de 2026
 f7c71bd	Edital PGDAU nº 10/2026; Edital PGDAU nº 6/2026; Lei nº 13.988/2020; Portaria PGFN nº 6.757/2022
 9f597e4	<1>Alerta.</1> Adesão à transação da PGFN (Edital nº 6/2026, prorrogado pelo nº 10/2026) <2>Prazo: 29/01/2027</2>
@@ -828,7 +897,7 @@ f7f4978	Laudo técnico, se houver pedido de revisão
 d01cf2a	Relação dos processos sobre os débitos a incluir
 277f819	Receita publica roteiro para pedir restituição ou compensar por processo administrativo quando o PER/DCOMP não atende | Fernando Pinto Advogados
 17dfa9a	O roteiro "Obter Restituição, Ressarcimento ou Reembolso e Compensar Tributos Federais por Processo Administrativo", de 05/10/2026, descreve quando o pedido ou a declaração de compensação pode ser feito em processo: se a hipótese não está prevista nos sistemas ou se há falha que impeça a geração ele
-6f3f295	<1>Monitor tributário</1> · Informe de 5 de outubro de 2026
+917f16a	<1>Monitor jurídico</1> · Informe de 5 de outubro de 2026
 50bc223	5 de outubro de 2026
 cd56325	IN RFB nº 2.055/2021, art. 160, caput e § 1º: uso de formulário quando a hipótese não está prevista no programa ou quando há falha que impeça a geração do pedido.
 9f85eb5	IN RFB nº 2.055/2021, art. 160, § 2º: a falha deve ser demonstrada na entrega do formulário.
@@ -863,9 +932,50 @@ bf4e61e	Telas do sistema que comprovam a falha
 e0e7f45	Documentos que comprovam o crédito
 64b9c46	Discriminativo de Débitos (na compensação)
 c8f1aa5	Decisão judicial ou administrativa, se houver
+2137693	Novo decreto do SAC revoga o de 2022: atendimento humano das 8h às 20h, inteligência artificial admitida e parâmetros objetivos de atendimento | Fernando Pinto Advogados
+4ac882f	O Decreto nº 13.135, de 09/10/2026 (DOU de 13/10/2026), regulamenta o Código de Defesa do Consumidor quanto ao Serviço de Atendimento ao Consumidor (SAC) e revoga o Decreto nº 11.034/2022. Alcança fornecedores de produtos e serviços regulados pelo Poder Executivo federal, conforme os critérios do ór
+c713358	<1>Monitor jurídico</1> · Informe de 9 de outubro de 2026
+ac59fc0	9 de outubro de 2026
+81f2817	Decreto nº 13.135/2026; Decreto nº 11.034/2022
+83d94be	30 de novembro de 2026
+0f47bd0	<1>Alerta.</1> Novo decreto do SAC em vigor: conferir canais, horário de atendimento humano, prazos de resposta e fluxo de cancelamento.
+560edcd	Decreto nº 13.135/2026, art. 1º, parágrafo único: alcance (serviços regulados pelo Poder Executivo federal e serviços financeiros, de pagamento ou de crédito em plataformas digitais sujeitos ao Banco Central).
+1305047	Decreto nº 13.135/2026, art. 3º, § 3º: automação e inteligência artificial admitidas, com opção de atendimento humano em tempo real.
+39f51c6	Decreto nº 13.135/2026, arts. 12, 15, 20 e 21: horários, tempos de espera, cancelamento e prazos de resposta.
+9476320	Decreto nº 13.135/2026, art. 23: fiscalização e sanção pela Senacon, sem prejuízo dos demais órgãos do Sistema Nacional de Defesa do Consumidor e das agências.
+589af42	CDC, arts. 56 e 57: sanções administrativas e graduação da multa pela gravidade da infração, pela vantagem auferida e pela condição econômica do fornecedor.
+71281a8	Decreto nº 2.181/1997, arts. 24 a 28: atenuantes, agravantes e critérios de fixação da multa.
+4d5edc7	O decreto aumenta o custo de operação do atendimento, sobretudo pelo atendimento humano das 8h às 20h e pelos tempos máximos de espera. Ao mesmo tempo, dá à empresa parâmetros objetivos: quem os cumpre e consegue demonstrá-lo tem uma defesa mais sólida em reclamações e em processos sancionadores. A admissão expressa de automação e de inteligência artificial também reduz a incerteza sobre modelos de atendimento que já estavam em uso.
+11d768c	Há pontos que, em tese, comportam discussão. O alcance depende dos critérios do órgão regulador de cada setor, e é possível sustentar que a empresa fora desses critérios não está sujeita às obrigações do decreto. As regras das agências podem prevalecer em pontos como o prazo de processamento do cancelamento. E a sanção por descumprimento continua submetida aos critérios legais de gradação da multa e ao direito de defesa. O cabimento de cada argumento depende do setor e dos fatos.
+755d2ac	Autuação pela Senacon, pelos Procons ou pela agência do setor por descumprimento dos novos parâmetros.
+bf2b05b	Uso do descumprimento do decreto como fundamento de pedidos de indenização, individuais ou coletivos.
+5420bc8	Roteiros automatizados sem saída para o atendimento humano.
+a68e0b3	Divergência entre a regra da agência e a do decreto, com dúvida sobre qual aplicar.
+383c930	Parâmetros objetivos para demonstrar a regularidade do atendimento.
+3f33fff	Segurança para manter ou ampliar a automação e a inteligência artificial, com a opção de atendimento humano.
+c971d5e	Redução de litígios pela solução de cobranças indevidas em até 48 horas.
+87557c4	<1>Principal.</1> Diagnóstico do SAC frente ao novo decreto, ajuste dos fluxos e dos contratos com prestadores de atendimento e organização da prova de cumprimento.
+684b7ee	Consulta ou manifestação perante a agência reguladora, quando o enquadramento da empresa for duvidoso.
+10f24b1	Defesa administrativa, com base nos critérios de gradação da multa, se houver autuação.
+66dda79	Discussão judicial de exigência que vá além do decreto ou da lei, conforme o caso.
+8435f30	Documentar o diagnóstico e as correções, com datas.
+8607f34	Treinar as equipes e os prestadores sobre cancelamento e cobrança indevida.
+e01f561	Acompanhar os atos da agência do setor e da Senacon sobre o tema.
+c3488f7	Decreto nº 11.034/2022 (revogado)
+1d83992	Texto integral do Decreto nº 13.135/2026 e do Decreto nº 11.034/2022, este com a anotação de revogação, lido no Planalto em 30/11/2026. A data de publicação (DOU de 13/10/2026) é a indicada na página do Planalto; a edição do Diário Oficial não foi aberta. Os critérios de enquadramento dependem de ato do órgão regulador de cada setor, não conferido. Arts. 56 e 57 do CDC e arts. 24 a 28 do Decreto nº 2.181/1997 lidos no Planalto na mesma data.
+6a410f4	Confirmar o enquadramento da empresa no decreto
+dbca3da	Comparar o SAC atual com os novos parâmetros
+a528a9c	Ajustar roteiros automatizados e fluxo de cancelamento
+ed57af9	Verificar regras complementares da agência do setor
+3260aad	Organizar gravações, protocolos e históricos
+3385d73	Mapa dos canais e roteiros de atendimento
+5b74409	Relatórios de tempo de espera e de resposta
+0009794	Contratos com prestadores de atendimento
+3a39af3	Normas da agência reguladora do setor
+dfae942	Registros de reclamações no Procon e nas plataformas oficiais
 eb2d3db	STJ, em recurso repetitivo, exclui da base do PIS e da Cofins do varejista os descontos e as bonificações de acordos comerciais com fornecedores | Fernando Pinto Advogados
 cc0d319	No Tema 1.412, a Primeira Seção decidiu em 11/11/2026, por unanimidade (REsp 2.221.794/PR, 2.221.800/RS e 2.223.143/RS, relator ministro Afrânio Vilela), que os descontos e as bonificações recebidos pelo adquirente varejista, em acordos comerciais vinculados à compra e venda, não integram a base de
-e92c16d	<1>Monitor tributário</1> · Informe de 11 de novembro de 2026
+ac0fc86	<1>Monitor jurídico</1> · Informe de 11 de novembro de 2026
 9f04695	11 de novembro de 2026
 0f41f22	Leis nº 10.637/2002 e nº 10.833/2003, art. 1º, § 3º, V, a: exclusão dos descontos incondicionais da base de cálculo, dispositivo indicado na questão submetida a julgamento.
 b20a166	CTN, arts. 165 e 168: restituição do pagamento indevido e prazo de cinco anos.
@@ -903,7 +1013,7 @@ bb2ea00	Razão contábil das contas de verbas de fornecedor
 4f74ef8	Autos de infração e decisões, se houver
 e7b9c63	STF afasta a repercussão geral e deixa com o STJ a compensação, por mandado de segurança, de tributos pagos antes da impetração | Fernando Pinto Advogados
 e699a08	No Tema 1.500 (RE 1.617.746/PR, relator ministro Dias Toffoli), o Plenário Virtual concluiu em 13/11/2026, por seis votos a quatro, que a discussão é infraconstitucional e não tem repercussão geral. Prevalece a orientação do STJ: o mandado de segurança é via adequada para declarar o direito à compen
-9030cfe	<1>Monitor tributário</1> · Informe de 13 de novembro de 2026
+9a86b46	<1>Monitor jurídico</1> · Informe de 13 de novembro de 2026
 69a47f2	13 de novembro de 2026
 8ef6c68	STF, Tema 1.500 (RE 1.617.746/PR); STJ, Súmula 213; STJ, EREsp 1.770.495; STF, Tema 1.262
 4c640e3	STJ, Súmula 213: o mandado de segurança é ação adequada para a declaração do direito à compensação tributária.
@@ -940,3 +1050,40 @@ c9e084a	Comprovantes de recolhimento (DARF, GPS e guias)
 4e4871e	Declarações do período (DCTF ou DCTFWeb, EFD)
 ae2e650	Planilha de apuração do indébito, com atualização
 14f5f1c	Atos constitutivos e procuração
+599a0dc	STJ admite deduzir a taxa de fruição na devolução ao comprador que desiste de lote, mesmo sem construção | Fernando Pinto Advogados
+61656c4	A Quarta Turma decidiu em 17/11/2026, por maioria (AREsp 2.653.658/MS, relator ministro João Otávio de Noronha), que, nos contratos de promessa de compra e venda de lote urbano firmados sob a Lei nº 13.786/2018, é possível deduzir a taxa de fruição dos valores a restituir ao adquirente, inclusive qu
+c2d2fa5	<1>Monitor jurídico</1> · Informe de 17 de novembro de 2026
+7885279	17 de novembro de 2026
+35fc0b5	STJ, AREsp 2.653.658/MS; Lei nº 6.766/1979, art. 32-A; Lei nº 13.786/2018
+7d89c30	Lei nº 6.766/1979, art. 32-A, caput e I (incluído pela Lei nº 13.786/2018): na resolução por fato imputado ao adquirente, restituem-se os valores pagos, descontada a eventual fruição do imóvel, até 0,75% do valor atualizado do contrato.
+259cacc	Lei nº 6.766/1979, art. 26-A, V e § 2º: quadro-resumo com as consequências do desfazimento em destaque e anuência prévia e específica do adquirente.
+770c2c2	CDC, art. 53: nulidade da cláusula que estabeleça a perda total das prestações pagas.
+ddd0a77	A decisão trata a Lei nº 13.786/2018 como norma especial e posterior ao Código de Defesa do Consumidor: preenchidos os requisitos formais e respeitado o teto, a dedução da fruição deixa de depender da prova de que o adquirente tirou proveito econômico do lote. O fundamento é a posse: quem a recebeu teve o lote à disposição, e o loteador ficou privado dele.
+691f756	O alcance pede cautela. A tese foi fixada por uma turma, por maioria, para contratos firmados sob a lei de 2018; a nota do informativo não trata dos contratos anteriores. A falta do quadro-resumo ou da anuência específica pode afastar a dedução, e o cálculo acima do teto legal tende a ser reduzido. É possível sustentar a tese em distratos e em ações em curso, mas o resultado depende do contrato e da prova da transmissão da posse.
+6017260	Entendimento diverso de outros órgãos do STJ ou dos tribunais locais, por não se tratar de precedente vinculante.
+51fa111	Contrato sem quadro-resumo adequado ou sem anuência específica do adquirente.
+b9fdad6	Falta de prova da data de transmissão da posse.
+6fd3ceb	Contratos anteriores à Lei nº 13.786/2018, não alcançados pela tese.
+1f47ab7	Incluir a fruição no cálculo de distratos de lotes não edificados.
+c5f14dd	Rever provisões e propostas de acordo em ações de resolução em curso.
+789a5b5	Padronizar o quadro-resumo dos novos contratos.
+9605417	<1>Principal.</1> Revisão dos contratos e dos cálculos de restituição dos loteamentos, com a fruição calculada dentro do teto legal e documentada desde a transmissão da posse.
+94bf9e0	Invocar a decisão em contestações, recursos e negociações de distrato.
+04624d9	Ajustar o quadro-resumo e os termos de entrega da posse dos contratos futuros.
+0ca0270	Nos contratos anteriores a 2018, avaliar caso a caso o fundamento aplicável.
+14d7cac	Guardar o termo de transmissão da posse de cada lote.
+cf10a39	Conferir o acórdão quando publicado, antes de citá-lo em peças.
+44de401	Manter a memória de cálculo de cada restituição.
+89b3ab0	STJ, Informativo de Jurisprudência (a nota está na edição nº 911, de 24/11/2026)
+e1d2a6b	Lei nº 6.766/1979 (texto compilado)
+e20ba15	Processo, órgão, relator, data, resultado por maioria e teor do destaque lidos no Informativo de Jurisprudência nº 911 do STJ, em 30/11/2026. A nota não informa a data de publicação do acórdão, que não foi lido. Arts. 26-A e 32-A da Lei nº 6.766/1979 e art. 53 do CDC lidos no Planalto na mesma data. O link do informativo abre sempre a edição mais recente; a nota está na edição nº 911, de 24/11/2026.
+0aec245	Listar os contratos de lote firmados desde a Lei nº 13.786/2018
+1fc1eaa	Conferir quadro-resumo e anuência do adquirente
+6c1f4a5	Reunir os termos de transmissão da posse
+2385a0f	Refazer os cálculos de restituição com a fruição
+b6e2ad0	Conferir o acórdão quando publicado
+14d9c41	Contratos e quadros-resumo
+e032387	Termos de entrega ou de transmissão da posse
+1e91293	Extratos de pagamento de cada adquirente
+cabb099	Memória de cálculo das deduções
+ad36e44	Peças das ações de resolução em curso

@@ -2,9 +2,164 @@
   "atualizado": "2026-11-30",
   "registros": [
     {
+      "id": "2026-11-17-stj-taxa-fruicao-lote",
+      "data": "2026-11-17",
+      "registro": "2026-11-30",
+      "area": "Societário, contratos e imobiliário",
+      "orgao": "STJ",
+      "tipo": "Precedente",
+      "temas": ["Loteamento", "Distrato", "Contratos imobiliários"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "STJ admite deduzir a taxa de fruição na devolução ao comprador que desiste de lote, mesmo sem construção",
+      "resumo": "A Quarta Turma decidiu em 17/11/2026, por maioria (AREsp 2.653.658/MS, relator ministro João Otávio de Noronha), que, nos contratos de promessa de compra e venda de lote urbano firmados sob a Lei nº 13.786/2018, é possível deduzir a taxa de fruição dos valores a restituir ao adquirente, inclusive quando o lote não foi edificado e sem exigir prova de exploração econômica, respeitado o teto de 0,75% do valor atualizado do contrato. O julgamento consta do Informativo de Jurisprudência nº 911, de 24/11/2026.",
+      "precedentes": ["STJ, AREsp 2.653.658/MS", "Lei nº 6.766/1979, art. 32-A", "Lei nº 13.786/2018"],
+      "alerta": null,
+      "antes": "O acórdão recorrido havia afastado a taxa de fruição por se tratar de lote não edificado e por falta de prova de proveito econômico do adquirente. Segundo a própria decisão do STJ, antes da Lei nº 13.786/2018 havia um vazio normativo sobre o tema.",
+      "agora": "Para a Quarta Turma, o art. 32-A, I, da Lei nº 6.766/1979 admite a dedução sem distinguir lote edificado de não edificado: o critério é a disponibilidade do lote ao adquirente, da transmissão da posse até a restituição ao loteador, e a palavra \"eventual\" não exige prova de exploração econômica. Com quadro-resumo que destaque as penalidades, anuência prévia e específica do adquirente e respeito ao teto legal, a dedução não configura perda total das prestações (CDC, art. 53). A decisão é de turma, por maioria, e não tem efeito vinculante.",
+      "aplicar": [
+        "Conferir se o contrato foi firmado sob a Lei nº 13.786/2018: a tese foi fixada para esses contratos.",
+        "Verificar o quadro-resumo: as consequências do desfazimento devem estar em destaque, com anuência prévia e específica do adquirente (Lei nº 6.766/1979, art. 26-A, V e § 2º).",
+        "Calcular a fruição da transmissão da posse até a restituição do lote, limitada a 0,75% do valor atualizado do contrato (art. 32-A, I).",
+        "Somar as demais deduções admitidas, como cláusula penal e despesas administrativas até 10% do valor atualizado do contrato, encargos, tributos e corretagem integrada ao preço (art. 32-A, II a V).",
+        "Programar a restituição do saldo em até doze parcelas mensais, depois da carência legal (art. 32-A, § 1º)."
+      ],
+      "fundamentacao": [
+        "Lei nº 6.766/1979, art. 32-A, caput e I (incluído pela Lei nº 13.786/2018): na resolução por fato imputado ao adquirente, restituem-se os valores pagos, descontada a eventual fruição do imóvel, até 0,75% do valor atualizado do contrato.",
+        "Lei nº 6.766/1979, art. 26-A, V e § 2º: quadro-resumo com as consequências do desfazimento em destaque e anuência prévia e específica do adquirente.",
+        "CDC, art. 53: nulidade da cláusula que estabeleça a perda total das prestações pagas."
+      ],
+      "analise": [
+        "A decisão trata a Lei nº 13.786/2018 como norma especial e posterior ao Código de Defesa do Consumidor: preenchidos os requisitos formais e respeitado o teto, a dedução da fruição deixa de depender da prova de que o adquirente tirou proveito econômico do lote. O fundamento é a posse: quem a recebeu teve o lote à disposição, e o loteador ficou privado dele.",
+        "O alcance pede cautela. A tese foi fixada por uma turma, por maioria, para contratos firmados sob a lei de 2018; a nota do informativo não trata dos contratos anteriores. A falta do quadro-resumo ou da anuência específica pode afastar a dedução, e o cálculo acima do teto legal tende a ser reduzido. É possível sustentar a tese em distratos e em ações em curso, mas o resultado depende do contrato e da prova da transmissão da posse."
+      ],
+      "riscos": [
+        "Entendimento diverso de outros órgãos do STJ ou dos tribunais locais, por não se tratar de precedente vinculante.",
+        "Contrato sem quadro-resumo adequado ou sem anuência específica do adquirente.",
+        "Falta de prova da data de transmissão da posse.",
+        "Contratos anteriores à Lei nº 13.786/2018, não alcançados pela tese."
+      ],
+      "oportunidades": [
+        "Incluir a fruição no cálculo de distratos de lotes não edificados.",
+        "Rever provisões e propostas de acordo em ações de resolução em curso.",
+        "Padronizar o quadro-resumo dos novos contratos."
+      ],
+      "estrategia_principal": "Revisão dos contratos e dos cálculos de restituição dos loteamentos, com a fruição calculada dentro do teto legal e documentada desde a transmissão da posse.",
+      "estrategias_subsidiarias": [
+        "Invocar a decisão em contestações, recursos e negociações de distrato.",
+        "Ajustar o quadro-resumo e os termos de entrega da posse dos contratos futuros.",
+        "Nos contratos anteriores a 2018, avaliar caso a caso o fundamento aplicável."
+      ],
+      "recomendacoes": [
+        "Guardar o termo de transmissão da posse de cada lote.",
+        "Conferir o acórdão quando publicado, antes de citá-lo em peças.",
+        "Manter a memória de cálculo de cada restituição."
+      ],
+      "links": [
+        {"rotulo": "STJ, Informativo de Jurisprudência (a nota está na edição nº 911, de 24/11/2026)", "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar"},
+        {"rotulo": "Lei nº 6.766/1979 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/l6766compilado.htm"},
+        {"rotulo": "Código de Defesa do Consumidor", "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"}
+      ],
+      "providencias": [
+        "Listar os contratos de lote firmados desde a Lei nº 13.786/2018",
+        "Conferir quadro-resumo e anuência do adquirente",
+        "Reunir os termos de transmissão da posse",
+        "Refazer os cálculos de restituição com a fruição",
+        "Conferir o acórdão quando publicado"
+      ],
+      "documentos": [
+        "Contratos e quadros-resumo",
+        "Termos de entrega ou de transmissão da posse",
+        "Extratos de pagamento de cada adquirente",
+        "Memória de cálculo das deduções",
+        "Peças das ações de resolução em curso"
+      ],
+      "conferencia": "Processo, órgão, relator, data, resultado por maioria e teor do destaque lidos no Informativo de Jurisprudência nº 911 do STJ, em 30/11/2026. A nota não informa a data de publicação do acórdão, que não foi lido. Arts. 26-A e 32-A da Lei nº 6.766/1979 e art. 53 do CDC lidos no Planalto na mesma data. O link do informativo abre sempre a edição mais recente; a nota está na edição nº 911, de 24/11/2026."
+    },
+    {
+      "id": "2026-10-09-presidencia-decreto-sac",
+      "data": "2026-10-09",
+      "registro": "2026-11-30",
+      "area": "Relações de consumo",
+      "orgao": "Presidência",
+      "tipo": "Ato normativo",
+      "temas": ["Atendimento ao consumidor (SAC)", "Serviços regulados", "Plataformas digitais"],
+      "impacto": "Alto",
+      "favoravel": false,
+      "titulo": "Novo decreto do SAC revoga o de 2022: atendimento humano das 8h às 20h, inteligência artificial admitida e parâmetros objetivos de atendimento",
+      "resumo": "O Decreto nº 13.135, de 09/10/2026 (DOU de 13/10/2026), regulamenta o Código de Defesa do Consumidor quanto ao Serviço de Atendimento ao Consumidor (SAC) e revoga o Decreto nº 11.034/2022. Alcança fornecedores de produtos e serviços regulados pelo Poder Executivo federal, conforme os critérios do órgão regulador, e serviços financeiros, de pagamento ou de crédito ofertados por plataformas digitais e sujeitos ao Banco Central. Entrou em vigor vinte dias após a publicação (art. 25).",
+      "precedentes": ["Decreto nº 13.135/2026", "Decreto nº 11.034/2022"],
+      "alerta": {"texto": "Novo decreto do SAC em vigor: conferir canais, horário de atendimento humano, prazos de resposta e fluxo de cancelamento.", "prazo": null},
+      "antes": "Valia o Decreto nº 11.034/2022: acesso ao SAC 24 horas por dia, sete dias por semana (art. 4º), resposta às demandas em sete dias corridos (art. 13) e cancelamento com efeitos imediatos (art. 14), para os fornecedores de serviços regulados pelo Poder Executivo federal.",
+      "agora": "O Decreto nº 13.135/2026 mantém o canal eletrônico 24 horas e o prazo de sete dias corridos para resposta (arts. 12 e 21) e acrescenta: atendimento humano em tempo real das 8h às 20h (art. 12, § 1º); espera telefônica de até vinte segundos para ao menos 80% das demandas e de até trezentos segundos para as demais (art. 15); conclusão em até 48 horas nos casos de cobrança indevida ou de serviço não solicitado (art. 21, § 3º); cancelamento por todos os canais de contratação (art. 20, § 1º). Admite automação e inteligência artificial na triagem, na distribuição e na resolução das demandas, desde que haja opção de atendimento humano em tempo real (art. 3º, § 3º). Plataformas digitais de intermediação, transporte e entrega devem apresentar à Senacon seus modelos de atendimento (art. 2º).",
+      "aplicar": [
+        "Confirmar se a empresa está no alcance do decreto: serviço regulado pelo Poder Executivo federal, conforme os critérios do órgão regulador, ou serviço financeiro, de pagamento ou de crédito em plataforma digital sujeito ao Banco Central (art. 1º, parágrafo único).",
+        "Comparar a operação atual do SAC com os novos parâmetros: horário de atendimento humano, tempos de espera, níveis de menu, prazos de resposta e fluxo de cancelamento.",
+        "Rever os roteiros automatizados e os sistemas de inteligência artificial para garantir a opção de atendimento humano em tempo real (art. 3º, § 3º).",
+        "Verificar se a agência do setor editou regra complementar ou específica, que pode alterar prazos e parâmetros (arts. 12, § 3º, e 20, § 2º).",
+        "Guardar gravações, protocolos e históricos pelos prazos do decreto (arts. 18 e 19) e organizar a prova de cumprimento, útil na defesa perante Procon, Senacon e Judiciário."
+      ],
+      "fundamentacao": [
+        "Decreto nº 13.135/2026, art. 1º, parágrafo único: alcance (serviços regulados pelo Poder Executivo federal e serviços financeiros, de pagamento ou de crédito em plataformas digitais sujeitos ao Banco Central).",
+        "Decreto nº 13.135/2026, art. 3º, § 3º: automação e inteligência artificial admitidas, com opção de atendimento humano em tempo real.",
+        "Decreto nº 13.135/2026, arts. 12, 15, 20 e 21: horários, tempos de espera, cancelamento e prazos de resposta.",
+        "Decreto nº 13.135/2026, art. 23: fiscalização e sanção pela Senacon, sem prejuízo dos demais órgãos do Sistema Nacional de Defesa do Consumidor e das agências.",
+        "CDC, arts. 56 e 57: sanções administrativas e graduação da multa pela gravidade da infração, pela vantagem auferida e pela condição econômica do fornecedor.",
+        "Decreto nº 2.181/1997, arts. 24 a 28: atenuantes, agravantes e critérios de fixação da multa."
+      ],
+      "analise": [
+        "O decreto aumenta o custo de operação do atendimento, sobretudo pelo atendimento humano das 8h às 20h e pelos tempos máximos de espera. Ao mesmo tempo, dá à empresa parâmetros objetivos: quem os cumpre e consegue demonstrá-lo tem uma defesa mais sólida em reclamações e em processos sancionadores. A admissão expressa de automação e de inteligência artificial também reduz a incerteza sobre modelos de atendimento que já estavam em uso.",
+        "Há pontos que, em tese, comportam discussão. O alcance depende dos critérios do órgão regulador de cada setor, e é possível sustentar que a empresa fora desses critérios não está sujeita às obrigações do decreto. As regras das agências podem prevalecer em pontos como o prazo de processamento do cancelamento. E a sanção por descumprimento continua submetida aos critérios legais de gradação da multa e ao direito de defesa. O cabimento de cada argumento depende do setor e dos fatos."
+      ],
+      "riscos": [
+        "Autuação pela Senacon, pelos Procons ou pela agência do setor por descumprimento dos novos parâmetros.",
+        "Uso do descumprimento do decreto como fundamento de pedidos de indenização, individuais ou coletivos.",
+        "Roteiros automatizados sem saída para o atendimento humano.",
+        "Divergência entre a regra da agência e a do decreto, com dúvida sobre qual aplicar."
+      ],
+      "oportunidades": [
+        "Parâmetros objetivos para demonstrar a regularidade do atendimento.",
+        "Segurança para manter ou ampliar a automação e a inteligência artificial, com a opção de atendimento humano.",
+        "Redução de litígios pela solução de cobranças indevidas em até 48 horas."
+      ],
+      "estrategia_principal": "Diagnóstico do SAC frente ao novo decreto, ajuste dos fluxos e dos contratos com prestadores de atendimento e organização da prova de cumprimento.",
+      "estrategias_subsidiarias": [
+        "Consulta ou manifestação perante a agência reguladora, quando o enquadramento da empresa for duvidoso.",
+        "Defesa administrativa, com base nos critérios de gradação da multa, se houver autuação.",
+        "Discussão judicial de exigência que vá além do decreto ou da lei, conforme o caso."
+      ],
+      "recomendacoes": [
+        "Documentar o diagnóstico e as correções, com datas.",
+        "Treinar as equipes e os prestadores sobre cancelamento e cobrança indevida.",
+        "Acompanhar os atos da agência do setor e da Senacon sobre o tema."
+      ],
+      "links": [
+        {"rotulo": "Decreto nº 13.135/2026", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13135.htm"},
+        {"rotulo": "Decreto nº 11.034/2022 (revogado)", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11034.htm"},
+        {"rotulo": "Código de Defesa do Consumidor", "url": "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm"},
+        {"rotulo": "Decreto nº 2.181/1997", "url": "https://www.planalto.gov.br/ccivil_03/decreto/d2181.htm"}
+      ],
+      "providencias": [
+        "Confirmar o enquadramento da empresa no decreto",
+        "Comparar o SAC atual com os novos parâmetros",
+        "Ajustar roteiros automatizados e fluxo de cancelamento",
+        "Verificar regras complementares da agência do setor",
+        "Organizar gravações, protocolos e históricos"
+      ],
+      "documentos": [
+        "Mapa dos canais e roteiros de atendimento",
+        "Relatórios de tempo de espera e de resposta",
+        "Contratos com prestadores de atendimento",
+        "Normas da agência reguladora do setor",
+        "Registros de reclamações no Procon e nas plataformas oficiais"
+      ],
+      "conferencia": "Texto integral do Decreto nº 13.135/2026 e do Decreto nº 11.034/2022, este com a anotação de revogação, lido no Planalto em 30/11/2026. A data de publicação (DOU de 13/10/2026) é a indicada na página do Planalto; a edição do Diário Oficial não foi aberta. Os critérios de enquadramento dependem de ato do órgão regulador de cada setor, não conferido. Arts. 56 e 57 do CDC e arts. 24 a 28 do Decreto nº 2.181/1997 lidos no Planalto na mesma data."
+    },
+    {
       "id": "2026-11-13-stf-tema-1500",
       "data": "2026-11-13",
       "registro": "2026-11-29",
+      "area": "Fiscal",
       "orgao": "STF",
       "tipo": "Precedente qualificado",
       "temas": ["Compensação", "Mandado de segurança", "Créditos tributários", "Habilitação de crédito"],
@@ -83,6 +238,7 @@
       "id": "2026-11-11-stj-tema-1412",
       "data": "2026-11-11",
       "registro": "2026-11-29",
+      "area": "Fiscal",
       "orgao": "STJ",
       "tipo": "Precedente qualificado",
       "temas": ["PIS/Cofins", "Créditos tributários", "Restituição", "Compensação", "PER/DCOMP"],
@@ -159,6 +315,7 @@
       "id": "2026-10-05-rfb-per-dcomp-processo",
       "data": "2026-10-05",
       "registro": "2026-11-29",
+      "area": "Fiscal",
       "orgao": "RFB",
       "tipo": "Orientação operacional",
       "temas": ["PER/DCOMP", "Compensação", "Restituição", "Créditos tributários"],
@@ -234,6 +391,7 @@
       "id": "2026-10-01-pgfn-edital-10",
       "data": "2026-10-01",
       "registro": "2026-11-29",
+      "area": "Fiscal",
       "orgao": "PGFN",
       "tipo": "Edital de transação",
       "temas": ["Transação tributária", "CAPAG", "Recuperação judicial"],
@@ -314,6 +472,7 @@
       "id": "2026-09-14-carf-sumulas-246-248",
       "data": "2026-09-14",
       "registro": "2026-11-29",
+      "area": "Fiscal",
       "orgao": "CARF",
       "tipo": "Súmula",
       "temas": ["Restituição", "Compensação", "PER/DCOMP", "Homologação", "IRPJ/CSLL"],
@@ -389,6 +548,7 @@
       "id": "2026-03-18-rfb-in-2314",
       "data": "2026-03-18",
       "registro": "2026-11-29",
+      "area": "Fiscal",
       "orgao": "RFB",
       "tipo": "Ato normativo",
       "temas": ["PER/DCOMP", "Compensação", "Habilitação de crédito", "Créditos tributários"],

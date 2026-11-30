@@ -21,7 +21,7 @@ Regras:
 - As marcas `<1>...</1>`, `<2/>` do texto em português têm de aparecer iguais na tradução.
 - Traduza o sentido completo, sem resumir e sem acrescentar. Números de leis, artigos, processos, datas e
   valores ficam exatamente como no português.
-- Datas por extenso, "N registros", "até DD/MM/AAAA" e a linha "Monitor tributário · Informe de ..." são
+- Datas por extenso, "N registros", "até DD/MM/AAAA", a linha "Monitor jurídico · Informe de ..." e os órgãos do Monitor (siglas e "Presidência", "Congresso") são
   traduzidas por regra pelo gerador; não precisam de linha nos arquivos.
 - Rótulos das fontes ("Lei nº 13.988/2020", "Decreto nº ...", "Lei Complementar nº ...", "Emenda Constitucional nº ...",
   "IN RFB nº ...") também são traduzidos por regra.
@@ -67,9 +67,18 @@ Regras:
 | registro (do Monitor) | entry | registro | entrée | запись |
 | informe | report | informe | note | обзор |
 | providências | actions | gestiones | démarches | меры |
-| Monitor tributário | Tax Monitor | Monitor tributario | Veille fiscale | Налоговый монитор |
+| Monitor jurídico | Legal Monitor | Monitor jurídico | Veille juridique | Правовой монитор |
+| Relações de consumo | Consumer relations | Relaciones de consumo | Relations de consommation | Потребительские отношения |
+| Favorável à empresa | Favourable to the company | Favorable a la empresa | Favorable à l’entreprise | В пользу компании |
+| fornecedor | supplier | proveedor | fournisseur | поставщик |
+| ônus da prova | burden of proof | carga de la prueba | charge de la preuve | бремя доказывания |
+| dano moral | non-material damage (dano moral) | daño moral | préjudice moral | моральный вред |
+| taxa de fruição | occupation charge (taxa de fruição) | tasa de disfrute (taxa de fruição) | indemnité d’occupation (taxa de fruição) | плата за пользование участком (taxa de fruição) |
+| loteador | land developer | loteador | lotisseur | застройщик-продавец участков (loteador) |
+| quadro-resumo | summary table (quadro-resumo) | cuadro resumen | tableau récapitulatif (quadro-resumo) | сводная таблица договора (quadro-resumo) |
+| Decreto nº | Decree No. | Decreto n.º | décret n° | Декрет № |
 | Atuação | Practice areas | Áreas de práctica | Domaines d’activité | Области практики |
 
 Estilo: inglês britânico; espanhol com "usted"; francês com apóstrofo ’ e espaço antes de `: ; ? !`;
 russo com intervalos "5–8" e datas "13.11.2026". Nome do escritório, nomes de pessoas, endereços e siglas
-(STF, STJ, CARF, RFB, PGFN, PER/DCOMP, PIS/Cofins) não se traduzem.
+(STF, STJ, CARF, RFB, PGFN, PER/DCOMP, PIS/Cofins, CDC, SAC), Procon e Senacon não se traduzem.

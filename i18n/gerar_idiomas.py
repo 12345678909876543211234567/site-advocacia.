@@ -241,6 +241,10 @@ ATOS = [('Lei Complementar', {'en': 'Complementary Law No.', 'es': 'Ley Compleme
         ('IN RFB', {'en': 'IN RFB No.', 'es': 'IN RFB n.º', 'fr': 'IN RFB n°', 'ru': 'IN RFB №'})]
 DATA = r'(\d{1,2})º? de (%s) de (\d{4})' % '|'.join(MESES_PT)
 MAX_PENDENTES_MONITOR = 60   # acima disso o idioma volta ao link de tradução automática
+# órgãos do Monitor: siglas ficam iguais; os que são palavras têm tradução fixa
+SIGLA = re.compile(r'^(STF|STJ|TST|TSE|TCU|CARF|RFB|PGFN|Senacon|CNDC|ANS|Anatel|Anvisa|ANTT|Antaq|ANAC|ANPD|BCB|CVM|CADE|DREI|CNJ|AGU|CGU)$')
+ORGAOS_T = {'Presidência': {'en': 'Presidency', 'es': 'Presidencia', 'fr': 'Présidence', 'ru': 'Президент'},
+            'Congresso': {'en': 'Congress', 'es': 'Congreso', 'fr': 'Congrès', 'ru': 'Конгресс'}}
 
 
 def data_em(c, dia, mes, ano):
@@ -277,15 +281,23 @@ def regra(fonte, c):
     m = re.match(r'^(\d+) registros?$', fonte)
     if m:
         return contagem(c, m.group(1))
-    m = re.match(r'^<1>Monitor tributário</1> · Informe de %s$' % DATA, fonte)
+    m = re.match(r'^<1>Monitor jurídico</1> · Informe de %s$' % DATA, fonte)
     if m:
         d = data_em(c, *m.groups())
-        return {'en': '<1>Tax Monitor</1> · Report of %s', 'es': '<1>Monitor tributario</1> · Informe del %s', 'fr': '<1>Veille fiscale</1> · Note du %s', 'ru': '<1>Налоговый монитор</1> · Обзор от %s'}[c] % d
+        return {'en': '<1>Legal Monitor</1> · Report of %s', 'es': '<1>Monitor jurídico</1> · Informe del %s', 'fr': '<1>Veille juridique</1> · Note du %s', 'ru': '<1>Правовой монитор</1> · Обзор от %s'}[c] % d
     m = re.match(r'^até (\d\d)/(\d\d)/(\d{4})$', fonte)
     if m:
         return {'en': 'until %s/%s/%s', 'es': 'hasta el %s/%s/%s', 'fr': 'jusqu’au %s/%s/%s', 'ru': 'до %s.%s.%s'}[c] % m.groups()
-    if re.match(r'^\d\d/\d\d/\d{4} · [A-Z]{2,6}$', fonte):
+    if SIGLA.match(fonte):          # órgão que é sigla: igual em todos os idiomas
         return fonte
+    m = re.match(r'^(\d\d/\d\d/\d{4}) · (.+)$', fonte)   # "13/11/2026 · STF", na página inicial
+    if m:
+        if SIGLA.match(m.group(2)):
+            return fonte
+        if m.group(2) in ORGAOS_T:
+            return '%s · %s' % (m.group(1), ORGAOS_T[m.group(2)][c])
+    if fonte in ORGAOS_T:
+        return ORGAOS_T[fonte][c]
     for pt, tr in ATOS:   # rótulos das fontes: "Lei nº 13.988/2020" etc.
         m = re.match('^%s nº ([\\d.]+/\\d{4})$' % pt, fonte)
         if m:

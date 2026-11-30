@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Gera o Monitor tributário a partir de monitor/dados.json.
+"""Gera o Monitor jurídico (todas as áreas de atuação) a partir de monitor/dados.json.
 
 Uso (na raiz do site):  python3 monitor/gerar.py
 
@@ -20,11 +20,19 @@ RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://fernandopintoadv.com.br'
 MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho',
          'agosto', 'setembro', 'outubro', 'novembro', 'dezembro']
-CAMPOS = ['id', 'data', 'registro', 'orgao', 'tipo', 'temas', 'impacto', 'favoravel', 'titulo',
+CAMPOS = ['id', 'data', 'registro', 'area', 'orgao', 'tipo', 'temas', 'impacto', 'favoravel', 'titulo',
           'resumo', 'precedentes', 'antes', 'agora', 'aplicar', 'fundamentacao', 'analise',
           'riscos', 'oportunidades', 'estrategia_principal', 'estrategias_subsidiarias',
-          'recomendacoes', 'rj', 'links', 'providencias', 'documentos', 'conferencia']
-ORGAOS = ['STF', 'STJ', 'CARF', 'RFB', 'PGFN']
+          'recomendacoes', 'links', 'providencias', 'documentos', 'conferencia']
+# 'rj' (efeitos para empresas em recuperação judicial) é opcional: sem ele, o bloco não aparece no informe.
+# Órgãos conhecidos, na ordem em que aparecem no filtro; outro órgão é aceito e entra ao final, em ordem alfabética.
+ORGAOS = ['STF', 'STJ', 'TST', 'TSE', 'TCU', 'CARF', 'RFB', 'PGFN', 'Senacon', 'CNDC', 'ANS', 'Anatel', 'Anvisa',
+          'ANTT', 'Antaq', 'ANAC', 'ANPD', 'BCB', 'CVM', 'CADE', 'DREI', 'CNJ', 'AGU', 'CGU', 'Presidência', 'Congresso']
+# Áreas de atuação cobertas pelo Monitor (campo "area" de cada registro), na ordem do filtro.
+AREAS = ['Fiscal', 'Relações de consumo', 'Regulatório e saúde suplementar', 'Societário, contratos e imobiliário',
+         'Estratégia empresarial', 'Licitações e contratos públicos', 'Eleitoral']
+# Etiqueta do registro favorável, conforme a área; nas demais áreas, "Favorável à empresa".
+FAVORAVEL = {'Fiscal': 'Favorável ao contribuinte', 'Eleitoral': 'Favorável ao candidato ou partido'}
 
 
 def ler(nome):
@@ -60,9 +68,9 @@ def lista(itens, tag='ul'):
 
 
 def rotulos(r):
-    fav = ('<span class="marca fav">Favorável ao contribuinte</span>' if r['favoravel']
+    fav = ('<span class="marca fav">%s</span>' % e(FAVORAVEL.get(r['area'], 'Favorável à empresa')) if r['favoravel']
            else '<span class="marca">Exige atenção</span>')
-    return '%s<span>%s, impacto %s</span>' % (fav, e(r['tipo']), e(r['impacto'].lower()))
+    return '%s<span class="da-area">%s</span><span>%s, impacto %s</span>' % (fav, e(r['area']), e(r['tipo']), e(r['impacto'].lower()))
 
 
 def antes_agora(r):
@@ -80,7 +88,8 @@ for r in regs:
     assert re.fullmatch(r'\d{4}-\d{2}-\d{2}-[a-z0-9-]+', r['id']), r['id']
     assert r['id'] not in ids, 'id repetido: ' + r['id']
     ids.add(r['id'])
-    assert r['orgao'] in ORGAOS, r['id']
+    assert isinstance(r['orgao'], str) and 1 < len(r['orgao']) <= 12, r['id']
+    assert r['area'] in AREAS, '%s: área desconhecida (%s)' % (r['id'], r['area'])
     assert r['impacto'] in ('Alto', 'Médio'), r['id']
     assert r['links'] and all(l['url'].startswith('https://') for l in r['links']), r['id']
     assert r['providencias'] and r['documentos'], r['id']
@@ -183,8 +192,8 @@ def unicos(chave):
 
 
 def cartao(r):
-    return '''<article class="registro" id="r-{id}" data-id="{id}" data-orgao="{orgao}" data-tipo="{tipo}" data-impacto="{impacto}" data-favoravel="{fav}" data-temas="{temas}" data-precedentes="{prec}" data-prov="{nprov}" data-docs="{ndocs}">
-  <p class="quando"><time datetime="{data}">{quando}</time><b>{orgao}</b></p>
+    return '''<article class="registro" id="r-{id}" data-id="{id}" data-area="{area}" data-orgao="{orgao}" data-tipo="{tipo}" data-impacto="{impacto}" data-favoravel="{fav}" data-temas="{temas}" data-precedentes="{prec}" data-prov="{nprov}" data-docs="{ndocs}">
+  <p class="quando"><time datetime="{data}">{quando}</time><b{longo}>{orgao}</b></p>
   <div class="conteudo">
     <p class="rotulos">{rot}</p>
     <h3><a href="monitor/{id}.html">{titulo}</a></h3>
@@ -199,7 +208,7 @@ def cartao(r):
     <p class="mais"><a class="elo" href="monitor/{id}.html">Ler o informe completo</a><span class="progresso" hidden></span></p>
   </div>
 </article>'''.format(
-        id=r['id'], orgao=e(r['orgao']), tipo=e(r['tipo']), impacto=e(r['impacto']), fav='1' if r['favoravel'] else '0',
+        id=r['id'], area=e(r['area']), orgao=e(r['orgao']), longo=' class="longo"' if len(r['orgao']) > 7 else '', tipo=e(r['tipo']), impacto=e(r['impacto']), fav='1' if r['favoravel'] else '0',
         temas=e('|'.join(r['temas'])), prec=e('|'.join(r['precedentes'])), nprov=len(r['providencias']),
         ndocs=len(r['documentos']), data=r['data'], quando=curta(r['data']), rot=rotulos(r), titulo=e(r['titulo']),
         resumo=e(r['resumo']), aa=antes_agora(r), aplicar=lista(r['aplicar'], 'ol'),
@@ -231,9 +240,10 @@ n = len(regs)
 corpo_monitor = '''
   <section class="interna">
     <div class="contido">
-      <h1>Monitor tributário</h1>
-      <p class="resumo">Registro de precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, do STJ, do CARF, da Receita Federal e da PGFN, com efeito prático sobre PER/DCOMP, compensação, habilitação e homologação de créditos, restituição, capacidade de pagamento e transação tributária.</p>
-      <p class="criterio">Critério: entram apenas entendimentos favoráveis ao contribuinte, atos interpretativos e mudanças operacionais com impacto concreto. O Monitor não é um panorama completo da jurisprudência. Cada registro indica a fonte oficial, o que foi conferido e o que ainda depende de confirmação. As estratégias são apresentadas como hipóteses: a análise de cada caso define o caminho.</p>
+      <h1>Monitor jurídico</h1>
+      <p class="resumo">Registro de precedentes, atos normativos e mudanças operacionais favoráveis à posição da empresa e do contribuinte, nas áreas em que o escritório atua: fiscal, relações de consumo, regulatório e saúde suplementar, societário, contratos e imobiliário, estratégia empresarial, licitações e contratos públicos e eleitoral.</p>
+      <p class="criterio">Critério editorial: a seleção dos registros e os filtros desta página refletem a posição que o escritório entende favorável aos interesses que considera adequados à sua visão e à sua missão na advocacia. São interpretações breves e próprias do escritório: não reproduzem, necessariamente, a posição de terceiros nem a orientação dominante, e o Monitor não é um panorama completo da jurisprudência.</p>
+      <p class="criterio">O escritório as publica no exercício da liberdade e da independência profissionais (Constituição Federal, art. 133; Lei nº 8.906/1994, arts. 2º, § 3º, 7º, I, e 31, §§ 1º e 2º). Cada registro indica os dispositivos legais aplicáveis, a fonte oficial, o que foi conferido e o que ainda depende de confirmação. As estratégias são apresentadas como hipóteses: a análise de cada caso define o caminho.</p>
       <p class="meta">Atualizado em {atual} · {n} registro{s}</p>
     </div>
   </section>
@@ -246,6 +256,7 @@ corpo_monitor = '''
         <div class="filtros-caixa" id="filtros-caixa">
           <div class="filtros-dentro">
         <form class="filtros" id="filtros" aria-label="Filtrar os registros">
+          <label>Área <select name="area"><option value="">Todas</option>{o_area}</select></label>
           <label>Órgão <select name="orgao"><option value="">Todos</option>{o_orgao}</select></label>
           <label>Tema <select name="tema"><option value="">Todos</option>{o_tema}</select></label>
           <label>Tipo de medida <select name="tipo"><option value="">Todos</option>{o_tipo}</select></label>
@@ -276,13 +287,15 @@ corpo_monitor = '''
     </div>
   </section>
 '''.format(atual=extenso(dados['atualizado']), n=n, s='' if n == 1 else 's', alertas=bloco_alertas,
-           o_orgao=opcoes([o for o in ORGAOS if o in unicos('orgao')]), o_tema=opcoes(sorted(unicos('temas'))),
+           o_area=opcoes([a for a in AREAS if a in unicos('area')]),
+           o_orgao=opcoes([o for o in ORGAOS if o in unicos('orgao')] + sorted(o for o in unicos('orgao') if o not in ORGAOS)),
+           o_tema=opcoes(sorted(unicos('temas'))),
            o_tipo=opcoes(sorted(unicos('tipo'))), o_prec=opcoes(unicos('precedentes')),
            cartoes='\n'.join(cartao(r) for r in regs))
 
 gravar('monitor.html', pagina(
-    'Monitor tributário',
-    'Precedentes favoráveis ao contribuinte, atos interpretativos e mudanças operacionais do STF, STJ, CARF, Receita Federal e PGFN, com fonte oficial e aplicação prática.',
+    'Monitor jurídico',
+    'Precedentes, atos normativos e mudanças operacionais favoráveis à empresa e ao contribuinte, nas áreas de atuação do escritório, com os dispositivos legais aplicáveis, a fonte oficial e a aplicação prática.',
     'monitor.html', corpo_monitor, cab_monitor,
     # sem JavaScript, o quadro de filtros fica aberto e o botão some
     extra_head='<noscript><style>.filtros-caixa{grid-template-rows:1fr}.filtros-dentro{visibility:visible}.filtros-botao{display:none}</style></noscript>\n'))
@@ -296,7 +309,7 @@ def bloco(titulo, conteudo, classe=''):
 
 def informe(r):
     assunto = quote('Monitor: ' + r['titulo'], safe='')
-    ficha = [('Órgão', e(r['orgao'])), ('Data do ato', e(extenso(r['data']))), ('Tipo de medida', e(r['tipo'])),
+    ficha = [('Área', e(r['area'])), ('Órgão', e(r['orgao'])), ('Data do ato', e(extenso(r['data']))), ('Tipo de medida', e(r['tipo'])),
              ('Impacto', e(r['impacto'])), ('Temas', ' · '.join(e(t) for t in r['temas'])),
              ('Precedentes e atos', '; '.join(e(p) for p in r['precedentes'])),
              ('Registrado em', e(extenso(r['registro'])))]
@@ -336,7 +349,7 @@ def informe(r):
         bloco('Oportunidades', lista(r['oportunidades'])),
         bloco('Estratégias', estrategias),
         bloco('Recomendações práticas', lista(r['recomendacoes'])),
-        bloco('Empresas em recuperação judicial', '<p>%s</p>' % e(r['rj'])),
+        bloco('Empresas em recuperação judicial', '<p>%s</p>' % e(r['rj'])) if r.get('rj') else '',
         bloco('Links oficiais', links),
         bloco('Conferência', '<p class="pequena">%s</p>' % e(r['conferencia'])),
         '<section class="bloco acompanhar" id="acompanhamento" data-id="%s">\n<h2>Acompanhamento</h2>\n<div>\n%s\n</div>\n</section>' % (r['id'], acomp),
@@ -345,7 +358,7 @@ def informe(r):
 <article class="informe">
   <header class="interna">
     <div class="contido">
-      <p class="trilha"><a href="../monitor.html">Monitor tributário</a> · Informe de {data}</p>
+      <p class="trilha"><a href="../monitor.html">Monitor jurídico</a> · Informe de {data}</p>
       <h1>{titulo}</h1>
       <p class="resumo">{resumo}</p>
       <p class="rotulos">{rot}</p>
@@ -358,16 +371,17 @@ def informe(r):
     {alerta}
 {blocos}
     <div class="acoes fim-informe">
-      <a class="botao js-contato" href="mailto:fiscal@fernandopintoadv.com.br?subject={assunto}">Fale conosco</a>
+      <a class="botao js-contato" href="mailto:{correio}@fernandopintoadv.com.br?subject={assunto}">Fale conosco</a>
       <button type="button" class="elo" data-imprimir>Imprimir ou salvar em PDF</button>
       <a class="elo" href="../monitor.html">Voltar ao monitor</a>
     </div>
-    <p class="nota-informe">Fernando Pinto Advogados. Informe de caráter informativo, que não substitui a análise de cada caso. As estratégias são hipóteses a avaliar conforme o contexto. Fontes e limites da conferência estão indicados acima.</p>
+    <p class="nota-informe">Fernando Pinto Advogados. Informe de caráter informativo, com a interpretação do escritório, que não é necessariamente a dominante e não substitui a análise de cada caso. As estratégias são hipóteses a avaliar conforme o contexto. Fontes e limites da conferência estão indicados acima.</p>
   </div>
 </article>
 '''.format(data=extenso(r['data']), titulo=e(r['titulo']), resumo=e(r['resumo']), rot=rotulos(r),
            ficha='\n'.join('      <div><dt>%s</dt><dd>%s</dd></div>' % f for f in ficha), alerta=alerta,
-           blocos='\n'.join(blocos), assunto=assunto)
+           blocos='\n'.join(b for b in blocos if b), assunto=assunto,
+           correio='fiscal' if r['area'] == 'Fiscal' else 'fernandopinto')
     ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': r['titulo'][:110],
           'datePublished': r['registro'], 'dateModified': r['registro'], 'inLanguage': 'pt-BR',
           'author': {'@type': 'Organization', 'name': 'Fernando Pinto Advogados', 'url': SITE + '/'},
