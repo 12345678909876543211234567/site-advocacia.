@@ -491,3 +491,83 @@ button.elo{font:inherit;font-weight:500;color:inherit;background:none;border:0;p
 .anima .eco:not(.visto){opacity:0;transform:translateX(34px)}
 @media (prefers-reduced-motion:reduce){.anima *{opacity:1!important;transform:none!important;transition:none!important}}
 @media print{.anima *{opacity:1!important;transform:none!important}}
+
+/* ===== Papel fosco e vidro (29/11/2026): a página é uma folha de papel branco fosco, com grão;
+   a faixa da marca, no alto, é uma placa de vidro pousada sobre o papel: lisa, translúcida,
+   e desfoca o que passa por baixo. O grão é desenhado em SVG, sem arquivos de imagem. ===== */
+:root{
+  --papel:#f7f7f4;   /* branco fosco: sem o brilho do branco puro de tela */
+  --folha:#fbfbf9;   /* folhas em relevo sobre o papel (painéis e cartões) */
+  --nevoa:#eeede9;
+  --pedra:#e4e2de;
+  --fio:#d3d2ce;
+  --grao:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27240%27 height=%27240%27%3E%3Cfilter id=%27a%27 x=%270%27 y=%270%27 width=%27100%25%27 height=%27100%25%27%3E%3CfeTurbulence type=%27fractalNoise%27 baseFrequency=%27.8%27 numOctaves=%273%27 seed=%2711%27 stitchTiles=%27stitch%27/%3E%3CfeColorMatrix values=%270 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .17 -.07%27/%3E%3C/filter%3E%3Crect width=%27100%25%27 height=%27100%25%27 filter=%27url(%23a)%27/%3E%3C/svg%3E");
+}
+
+/* grão do papel: cobre a página inteira e rola com ela; fica abaixo do vidro do cabeçalho */
+body{position:relative}
+body::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background-image:var(--grao);background-size:240px 240px}
+
+/* onde havia branco de tela, entra o papel */
+.abertura{background:
+  radial-gradient(52% 78% at 90% 12%,rgba(198,221,228,.62),transparent 64%),
+  radial-gradient(46% 70% at 70% 96%,rgba(212,207,240,.52),transparent 62%),
+  radial-gradient(38% 60% at 104% 66%,rgba(227,216,192,.5),transparent 62%),
+  linear-gradient(180deg,var(--papel) 0%,#e4e2de 100%)}
+.interna{background:
+  radial-gradient(46% 90% at 92% 10%,rgba(198,221,228,.55),transparent 64%),
+  radial-gradient(40% 80% at 74% 100%,rgba(212,207,240,.42),transparent 62%),
+  linear-gradient(180deg,var(--papel) 0%,#e7e5e1 100%)}
+#monitor{background:linear-gradient(180deg,var(--agua) 0%,var(--papel) 88%)}
+#alertas{background:linear-gradient(180deg,var(--areia) 0%,var(--papel) 90%)}
+.frente,.fontes a{background:var(--folha)}
+
+/* cabeçalho: placa de vidro. O vidro fica num pseudo-elemento para que os menus possam ter o seu próprio desfoque */
+.topo{background:none;box-shadow:0 1px 0 rgba(0,0,0,.09),0 14px 28px -14px rgba(0,0,0,.42)}
+.topo::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:
+    linear-gradient(102deg,rgba(255,255,255,0) 14%,rgba(255,255,255,.5) 26%,rgba(255,255,255,0) 40%),
+    linear-gradient(180deg,rgba(255,255,255,.8) 0%,rgba(248,251,252,.54) 100%);
+  -webkit-backdrop-filter:blur(18px) saturate(1.7);backdrop-filter:blur(18px) saturate(1.7);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -1px 0 rgba(255,255,255,.6)}
+.idiomas-faixa{background:rgba(0,0,0,.035);border-bottom-color:rgba(0,0,0,.08)}
+.sub-painel{background:rgba(250,250,248,.84);-webkit-backdrop-filter:blur(22px) saturate(1.6);backdrop-filter:blur(22px) saturate(1.6);border-color:rgba(0,0,0,.18);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 18px 34px -18px rgba(0,0,0,.5)}
+@media (max-width:1139px){
+  .nav{background:rgba(250,250,248,.9);-webkit-backdrop-filter:blur(22px) saturate(1.6);backdrop-filter:blur(22px) saturate(1.6);border-bottom-color:rgba(0,0,0,.14);box-shadow:0 18px 30px -18px rgba(0,0,0,.45)}
+  .sub-painel{background:none;-webkit-backdrop-filter:none;backdrop-filter:none;box-shadow:none;border-color:var(--tinta)}
+}
+
+/* sem desfoque disponível, ou com "reduzir transparência" ligado: folha opaca no lugar do vidro */
+@supports not ((-webkit-backdrop-filter:blur(1px)) or (backdrop-filter:blur(1px))){
+  .topo::before{background:rgba(251,251,249,.97)}
+  .sub-painel{background:var(--folha)}
+  @media (max-width:1139px){.nav{background:var(--folha)}.sub-painel{background:none}}
+}
+@media (prefers-reduced-transparency:reduce){
+  .topo::before{background:var(--folha);-webkit-backdrop-filter:none;backdrop-filter:none}
+  .sub-painel{background:var(--folha);-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+@media (prefers-reduced-transparency:reduce) and (max-width:1139px){
+  .nav{background:var(--folha);-webkit-backdrop-filter:none;backdrop-filter:none}
+  .sub-painel{background:none}
+}
+@media (forced-colors:active){body::after,.topo::before{display:none}}
+@media print{body::after,.topo::before{display:none!important}}
+
+/* ===== Marca-d'água (30/11/2026): o monograma FP em segundo plano, tom sobre tom, como marca-d'água no papel.
+   Só na abertura e no cabeçalho das páginas internas; o texto passa por cima. O grão do papel cobre a marca. ===== */
+.abertura>.contido,.interna>.contido{position:relative;z-index:1}
+.interna{overflow:hidden}
+.abertura::after,.interna::after{content:"";position:absolute;z-index:0;pointer-events:none;aspect-ratio:88/85;
+  background:url(fp-marca-dagua.svg) center/contain no-repeat;animation:marca-dagua 2.6s cubic-bezier(.22,.61,.36,1) .25s both}
+.abertura::after{top:46%;right:-17vw;width:72vw;transform:translateY(-50%)}
+.interna::after{top:clamp(20px,5vw,44px);right:-10vw;width:48vw}
+@media (min-width:900px){
+  .abertura::after,.interna::after{right:max(var(--margem),calc((100% - var(--largura))/2 + var(--margem)));width:auto}
+  .abertura::after{top:50%;height:min(82%,480px);transform:translateY(-50%)}
+  .interna::after{top:clamp(30px,4vw,54px);height:min(78%,330px)}
+}
+@keyframes marca-dagua{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.abertura::after,.interna::after{animation:none}}
+@media (forced-colors:active){.abertura::after,.interna::after{display:none}}
+@media print{.abertura::after,.interna::after{display:none!important}}
