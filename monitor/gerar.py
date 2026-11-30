@@ -99,9 +99,13 @@ base = ler('temas.html')
 cab = re.search(r'<header class="topo">.*?</header>', base, re.S).group(0)
 rod = re.search(r'<footer class="rodape">.*?</footer>', base, re.S).group(0)
 dlg = re.search(r'<dialog class="aviso".*?</dialog>', base, re.S).group(0)
-# faixa de novidades (logo abaixo do cabeçalho): o JavaScript do site a preenche com os registros do Monitor
+# faixa de novidades: o JavaScript do site a preenche com os registros do Monitor. Desde 30/11/2026 ela fica dentro do
+# cabeçalho (última linha dele), para acompanhar a rolagem, e por isso já vem com ele; se voltar a ficar fora, logo
+# abaixo do cabeçalho, é copiada à parte.
 _fita = re.search(r'<!-- fita:inicio -->.*?<!-- fita:fim -->', base, re.S)
 fita = _fita.group(0) if _fita else ''
+if fita and fita in cab:
+    fita = ''
 css = re.search(r'<link rel="stylesheet" href="([^"]+)">', base).group(1)
 js = re.search(r'<script src="([^"]+)" defer></script>', base).group(1)
 assert 'href="monitor.html"' in cab, 'o menu de temas.html precisa do link para monitor.html'
@@ -109,7 +113,8 @@ cab = cab.replace('<a href="temas.html" aria-current="page">', '<a href="temas.h
 cab = cab.replace('<div class="sub" data-atual>', '<div class="sub">')
 # a faixa de idiomas marca o idioma atual (aria-current) e é reescrita depois por i18n/gerar_idiomas.py; não conta aqui
 assert re.sub(r'<!-- idiomas:inicio -->.*?<!-- idiomas:fim -->', '', cab, flags=re.S).count('aria-current') == 0, 'cabeçalho copiado ainda marca uma página como atual'
-cab_monitor = cab.replace('<a href="monitor.html">', '<a href="monitor.html" aria-current="page">')
+cab_monitor = cab.replace('<a href="monitor.html">Monitor</a>', '<a href="monitor.html" aria-current="page">Monitor</a>')
+assert cab_monitor.count('aria-current="page"') == 1, 'o item Monitor do menu não foi encontrado em temas.html'
 
 
 def sub(trecho):
