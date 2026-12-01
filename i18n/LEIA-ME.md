@@ -69,7 +69,6 @@ Regras:
 | providências | actions | gestiones | démarches | меры |
 | Monitor jurídico | Legal Monitor | Monitor jurídico | Veille juridique | Правовой монитор |
 | Relações de consumo | Consumer relations | Relaciones de consumo | Relations de consommation | Потребительские отношения |
-| Favorável à empresa | Favourable to the company | Favorable a la empresa | Favorable à l’entreprise | В пользу компании |
 | fornecedor | supplier | proveedor | fournisseur | поставщик |
 | ônus da prova | burden of proof | carga de la prueba | charge de la preuve | бремя доказывания |
 | dano moral | non-material damage (dano moral) | daño moral | préjudice moral | моральный вред |

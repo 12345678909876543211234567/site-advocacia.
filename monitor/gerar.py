@@ -27,7 +27,7 @@ CAMPOS = ['id', 'data', 'registro', 'area', 'orgao', 'tipo', 'temas', 'impacto',
 # 'rj' (efeitos para empresas em recuperação judicial) é opcional: sem ele, o bloco não aparece no informe.
 # 'secoes' também é opcional: seções próprias do informe, cada uma com "titulo" e, nesta ordem, "paragrafos", "itens"
 # e "fecho"; aparecem logo depois da fundamentação. Item de lista pode ser texto ou [termo, texto] (termo em destaque).
-# 'favoravel' aceita true, false ("Exige atenção") ou null: registro informativo, sem etiqueta.
+# 'favoravel' é classificação interna (true, false ou null) e não aparece nas páginas: só false gera etiqueta ("Exige atenção").
 # Análise, riscos, oportunidades, estratégias e recomendações vazios não geram bloco no informe.
 # Órgãos conhecidos, na ordem em que aparecem no filtro; outro órgão é aceito e entra ao final, em ordem alfabética.
 ORGAOS = ['STF', 'STJ', 'TST', 'TSE', 'TCU', 'CARF', 'RFB', 'PGFN', 'Senacon', 'CNDC', 'ANS', 'Anatel', 'Anvisa',
@@ -35,8 +35,6 @@ ORGAOS = ['STF', 'STJ', 'TST', 'TSE', 'TCU', 'CARF', 'RFB', 'PGFN', 'Senacon', '
 # Áreas de atuação cobertas pelo Monitor (campo "area" de cada registro), na ordem do filtro.
 AREAS = ['Fiscal', 'Relações de consumo', 'Regulatório e saúde suplementar', 'Societário, contratos e imobiliário',
          'Estratégia empresarial', 'Licitações e contratos públicos', 'Eleitoral']
-# Etiqueta do registro favorável, conforme a área; nas demais áreas, "Favorável à empresa".
-FAVORAVEL = {'Fiscal': 'Favorável ao contribuinte', 'Eleitoral': 'Favorável ao candidato ou partido'}
 
 
 def ler(nome):
@@ -77,11 +75,8 @@ def lista(itens, tag='ul'):
 
 
 def rotulos(r):
-    if r['favoravel'] is None:   # registro informativo: sem etiqueta
-        fav = ''
-    else:
-        fav = ('<span class="marca fav">%s</span>' % e(FAVORAVEL.get(r['area'], 'Favorável à empresa')) if r['favoravel']
-               else '<span class="marca">Exige atenção</span>')
+    # só o registro que pede cautela leva etiqueta; os demais ficam sem marca
+    fav = '<span class="marca">Exige atenção</span>' if r['favoravel'] is False else ''
     return '%s<span class="da-area">%s</span><span>%s, impacto %s</span>' % (fav, e(r['area']), e(r['tipo']), e(r['impacto'].lower()))
 
 
@@ -213,7 +208,7 @@ def unicos(chave):
 
 
 def cartao(r):
-    return '''<article class="registro" id="r-{id}" data-id="{id}" data-area="{area}" data-orgao="{orgao}" data-tipo="{tipo}" data-impacto="{impacto}" data-favoravel="{fav}" data-temas="{temas}" data-precedentes="{prec}" data-prov="{nprov}" data-docs="{ndocs}">
+    return '''<article class="registro" id="r-{id}" data-id="{id}" data-area="{area}" data-orgao="{orgao}" data-tipo="{tipo}" data-impacto="{impacto}" data-temas="{temas}" data-precedentes="{prec}" data-prov="{nprov}" data-docs="{ndocs}">
   <p class="quando"><time datetime="{data}">{quando}</time><b{longo}>{orgao}</b></p>
   <div class="conteudo">
     <p class="rotulos">{rot}</p>
@@ -229,7 +224,7 @@ def cartao(r):
     <p class="mais"><a class="elo" href="monitor/{id}.html">Ler o informe completo</a><span class="progresso" hidden></span></p>
   </div>
 </article>'''.format(
-        id=r['id'], area=e(r['area']), orgao=e(r['orgao']), longo=' class="longo"' if len(r['orgao']) > 7 else '', tipo=e(r['tipo']), impacto=e(r['impacto']), fav='1' if r['favoravel'] else '0',
+        id=r['id'], area=e(r['area']), orgao=e(r['orgao']), longo=' class="longo"' if len(r['orgao']) > 7 else '', tipo=e(r['tipo']), impacto=e(r['impacto']),
         temas=e('|'.join(r['temas'])), prec=e('|'.join(r['precedentes'])), nprov=len(r['providencias']),
         ndocs=len(r['documentos']), data=r['data'], quando=curta(r['data']), rot=rotulos(r), titulo=e(r['titulo']),
         resumo=e(r['resumo']), aa=antes_agora(r), aplicar=lista(r['aplicar'], 'ol'),
@@ -263,7 +258,7 @@ corpo_monitor = '''
     <div class="contido">
       <h1>Monitor jurídico</h1>
       <p class="resumo">Breviário de informações selecionadas, especialmente as que impactam o setor empresarial e o contribuinte, nas áreas de atuação do nosso escritório.</p>
-      <p class="criterio">Critério editorial: a seleção dos registros e os filtros desta página refletem a posição que o escritório entende favorável aos interesses que considera adequados à sua visão e à sua missão na advocacia. São interpretações breves e próprias do escritório: não reproduzem, necessariamente, a posição de terceiros nem a orientação dominante, e o Monitor não é um panorama completo da jurisprudência.</p>
+      <p class="criterio">Critério editorial: a seleção dos registros e os filtros desta página refletem escolhas do escritório, orientadas por sua visão e por sua missão na advocacia. São interpretações breves e próprias do escritório: não reproduzem, necessariamente, a posição de terceiros nem a orientação dominante, e o Monitor não é um panorama completo da jurisprudência.</p>
       <p class="criterio">O escritório as publica no exercício da liberdade e da independência profissionais (Constituição Federal, art. 133; Lei nº 8.906/1994, arts. 2º, § 3º, 7º, I, e 31, §§ 1º e 2º). Cada registro indica os dispositivos legais aplicáveis, a fonte oficial, o que foi conferido e o que ainda depende de confirmação. As estratégias são apresentadas como hipóteses: a análise de cada caso define o caminho.</p>
       <p class="meta">Atualizado em {atual} · {n} registro{s}</p>
     </div>
