@@ -1,6 +1,170 @@
 {
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "registros": [
+    {
+      "id": "2026-11-24-presidencia-lc-239",
+      "data": "2026-11-24",
+      "registro": "2026-12-01",
+      "area": "Fiscal",
+      "orgao": "Presidência",
+      "tipo": "Ato normativo",
+      "temas": ["Compensação", "PER/DCOMP", "Créditos tributários", "Habilitação de crédito"],
+      "impacto": "Médio",
+      "favoravel": null,
+      "titulo": "LC nº 239/2026 autoriza o Executivo a reduzir a compensação com créditos de outros tributos; aplicação depende de ato ainda não publicado",
+      "resumo": "A Lei Complementar nº 239/2026, publicada em edição extra do Diário Oficial da União de 24/11/2026, autoriza o Poder Executivo federal a reduzir a compensação de débitos com créditos de outros tributos administrados pela Receita Federal (LC nº 200/2023, art. 6º-F). A autorização não opera por si: depende da adoção de medidas de contenção de despesas (art. 6º-C) e de ato do Executivo que fixe os percentuais (art. 6º-F, § 1º). Até o fechamento deste informativo, em 1º/12/2026, não localizamos a publicação desse ato; as declarações de compensação seguem o regime do art. 74 da Lei nº 9.430/1996.",
+      "precedentes": ["Lei Complementar nº 239/2026", "Lei Complementar nº 200/2023, arts. 6º-C a 6º-F", "Lei nº 9.430/1996, arts. 74 e 74-A", "STF, ADIs nº 7.587 e 7.609", "STJ, Tema 345"],
+      "alerta": null,
+      "antes": "A compensação do art. 74 da Lei nº 9.430/1996 não tinha redutor geral. Existia apenas a regra de utilização mensal do crédito de decisão judicial de valor igual ou superior a R$ 10 milhões (Lei nº 9.430/1996, art. 74-A; Portaria Normativa MF nº 14/2024; IN RFB nº 2.055/2021, art. 101-A).",
+      "agora": "A LC nº 200/2023 passou a conter autorização para o Executivo reduzir a compensação com créditos de outros tributos, até montante equivalente ao das medidas de contenção de despesas, mediante ato próprio (art. 6º-F, caput e § 1º). A compensação de créditos de PIS/Pasep e Cofins com débitos da CBS ficou fora da autorização (art. 6º-F, § 2º).",
+      "aplicar": [
+        "Manter a transmissão das DCOMPs pelo regime vigente, com a regra de utilização mensal quando o crédito judicial for igual ou superior a R$ 10 milhões.",
+        "Classificar cada crédito por natureza (judicial habilitado, apurado na via administrativa, saldo escritural) e por valor total, critérios que o ato poderá adotar (art. 6º-F, § 1º).",
+        "Identificar, por crédito, os débitos compensados: mesmo tributo, outros tributos ou CBS.",
+        "Controlar o prazo de utilização de cada crédito judicial (Lei nº 9.430/1996, art. 74-A, § 2º; IN RFB nº 2.055/2021, art. 106).",
+        "Manter em ordem a documentação de suporte e as escriturações dos períodos de origem (EFD-Contribuições e DCTF).",
+        "Acompanhar os relatórios bimestrais de avaliação de receitas e despesas primárias e a publicação do ato do Executivo."
+      ],
+      "fundamentacao": [
+        "Compensação por DCOMP: débitos próprios de tributos administrados pela Receita Federal (CTN, arts. 156, II, e 170; Lei nº 9.430/1996, art. 74). Em vigor, sem alteração.",
+        "Crédito de decisão judicial: trânsito em julgado, habilitação prévia e primeira DCOMP em até cinco anos (CTN, art. 170-A; Lei nº 9.430/1996, art. 74-A, § 2º; IN RFB nº 2.055/2021, arts. 100 a 106). Em vigor, sem alteração.",
+        "Regra de utilização mensal: crédito a partir de R$ 10 milhões, piso mensal de 1/60 e prazos mínimos de 12 a 60 meses (Lei nº 9.430/1996, art. 74-A, § 1º; Portaria Normativa MF nº 14/2024; IN RFB nº 2.055/2021, art. 101-A). Em vigor; validada pelo STF (ADIs nº 7.587 e 7.609).",
+        "Redução da compensação com créditos de outros tributos: autorização ao Executivo, condicionada ao art. 6º-C e limitada ao teto do caput (LC nº 200/2023, art. 6º-F, incluído pela LC nº 239/2026). Lei em vigor; depende de ato do Executivo.",
+        "PIS/Pasep e Cofins com débitos da CBS: fora da autorização de redução (LC nº 200/2023, art. 6º-F, § 2º). Ressalva legal vigente.",
+        "Saldo credor escritural de PIS/Cofins: procedimento próprio na transição (LC nº 214/2025, art. 378). Regulamentação em curso."
+      ],
+      "secoes": [
+        {
+          "titulo": "Tramitação e vigência",
+          "paragrafos": [
+            "A lei resulta do PLP nº 299/2026, do Senador Jaques Wagner (PT/BA), relatado pelo Senador Eduardo Braga (MDB/AM) e pelo Deputado Mauro Benevides Filho (União/CE). O Senado concluiu a votação em 18/11/2026, mantendo o art. 6º-F em votação destacada. A Câmara aprovou o texto-base na sessão de 23/11, por 353 votos a 128, e concluiu a votação em 24/11/2026, sem alterações.",
+            "A sanção, sem vetos, e a publicação ocorreram em 24/11/2026. A lei entrou em vigor na data da publicação; os prazos diferidos referem-se apenas ao art. 4º, que altera a LC nº 224/2025, sobre benefícios fiscais (LC nº 239/2026, art. 15)."
+          ]
+        },
+        {
+          "titulo": "Regime vigente do crédito reconhecido por decisão judicial",
+          "paragrafos": [
+            "O crédito reconhecido por decisão judicial transitada em julgado continua sendo utilizado por declaração de compensação (DCOMP), contra débitos próprios de tributos administrados pela Receita Federal (Lei nº 9.430/1996, art. 74). Nenhuma norma vigente alterou esse rito."
+          ],
+          "itens": [
+            ["Fundamento.", "A compensação extingue o crédito tributário e depende de lei que a autorize, nas condições que estipular (CTN, arts. 156, II, e 170)."],
+            ["Trânsito em julgado.", "O crédito discutido em juízo só pode ser compensado depois do trânsito em julgado da decisão (CTN, art. 170-A)."],
+            ["Habilitação prévia.", "A primeira DCOMP depende de habilitação deferida pela Receita Federal (IN RFB nº 2.055/2021, arts. 100 a 106; Parecer Normativo Cosit nº 11/2014)."],
+            ["Prazo.", "A primeira DCOMP deve ser apresentada em até cinco anos do trânsito em julgado ou da homologação da desistência da execução. O prazo fica suspenso entre o pedido de habilitação e a ciência do deferimento (Lei nº 9.430/1996, art. 74-A, § 2º; IN RFB nº 2.055/2021, art. 106; CTN, art. 168)."],
+            ["Regra de utilização mensal.", "Aplica-se ao crédito de valor igual ou superior a R$ 10 milhões, com limite graduado pelo valor total e piso mensal de 1/60 (Lei nº 9.430/1996, art. 74-A, § 1º). A regulamentação fixa prazos mínimos de 12 a 60 meses, conforme a faixa de valor (Portaria Normativa MF nº 14/2024; IN RFB nº 2.055/2021, art. 101-A, incluído pela IN RFB nº 2.314/2026)."]
+          ],
+          "fecho": [
+            "Esse direito creditório não se confunde com duas outras figuras. A primeira são os créditos apurados na via administrativa pelo próprio contribuinte (pagamento indevido ou a maior, saldo negativo de IRPJ/CSLL, ressarcimento), declarados diretamente no PER/DCOMP. A segunda é o saldo credor escritural de PIS/Cofins, que tem procedimento próprio na transição para a CBS (LC nº 214/2025, art. 378)."
+          ]
+        },
+        {
+          "titulo": "O que o art. 6º-F autoriza",
+          "paragrafos": [
+            "O art. 6º-F é norma de autorização dirigida ao Poder Executivo, com fundamento declarado no art. 163, VIII, \"d\", da Constituição Federal. Não altera, por si, o art. 74 da Lei nº 9.430/1996."
+          ],
+          "itens": [
+            ["Objeto.", "A compensação de débitos de tributos administrados pela Receita Federal com créditos relativos a outros tributos administrados pelo órgão, de que trata o art. 74 da Lei nº 9.430/1996 (caput)."],
+            ["Condição.", "A redução pressupõe a adoção das medidas do art. 6º-C (caput, parte final)."],
+            ["Teto.", "A redução é limitada ao montante equivalente à redução de limite de despesas do art. 6º-E, § 1º, somado à limitação de empenho e movimentação financeira do art. 9º da LC nº 101/2000 (caput)."],
+            ["Percentuais.", "Serão definidos por ato do Poder Executivo e poderão ser diferenciados em função do valor total ou do tipo de crédito utilizado (§ 1º)."],
+            ["Ressalva.", "A autorização não se aplica à compensação de créditos de PIS/Pasep e Cofins com débitos da CBS (§ 2º)."]
+          ],
+          "fecho": [
+            "A Consultoria de Orçamentos do Senado registrou, durante a tramitação, que o texto trata da redução da compensação, não da extinção dos créditos."
+          ]
+        },
+        {
+          "titulo": "Condições para a produção de efeitos",
+          "paragrafos": [
+            "O art. 6º-F só produz efeitos depois de três etapas."
+          ],
+          "itens": [
+            ["Gatilho fiscal.", "O Relatório de Avaliação de Receitas e Despesas Primárias apura resultado primário dentro do intervalo inferior de tolerância da meta (LC nº 101/2000, art. 4º, § 5º, IV), ou são adotadas as medidas de contingenciamento do art. 9º da mesma lei (LC nº 200/2023, art. 6º-C, caput e parágrafo único)."],
+            ["Medidas de contenção.", "O Executivo estabelece a limitação de empenho e movimentação financeira (art. 6º-C)."],
+            ["Ato específico.", "O Executivo edita ato com os percentuais de redução, dentro do teto do caput (art. 6º-F, § 1º)."]
+          ],
+          "fecho": [
+            "Sem essas etapas, a compensação segue o regime vigente. O marco relevante é o ato do Executivo, não a data da lei. O § 5º do art. 5º da LC nº 200/2023, a que o art. 6º-E remete, aplica-se a partir de 2027."
+          ]
+        },
+        {
+          "titulo": "Crédito reconhecido por decisão judicial: leitura finalística",
+          "paragrafos": [
+            "O objeto da lei é a compensação, não o direito creditório. O direito reconhecido por decisão transitada em julgado permanece íntegro (CF, art. 5º, XXXVI).",
+            "O art. 6º-F é instrumento de gestão fiscal do exercício: a redução está atrelada à contenção de despesas do ano e limitada ao seu montante (caput). Pela finalidade da norma, o que se ordena é o fluxo das compensações futuras, não a revisão de direitos creditórios já reconhecidos e habilitados (Lei de Introdução às normas do Direito Brasileiro, Decreto-Lei nº 4.657/1942, art. 5º).",
+            "A sistemática da compensação conduz à mesma leitura. A declaração extingue o crédito tributário desde a transmissão, sob condição resolutória de homologação, e rege-se pela lei então vigente (Lei nº 9.430/1996, art. 74, § 2º; CTN, arts. 105 e 170; STJ, Tema 345). Foi o critério observado em 2024, quando a regra de utilização mensal alcançou apenas as declarações transmitidas a partir da publicação da norma.",
+            "Espera-se, nesse ponto, que a lógica interpretativa seja mantida no ato do Executivo, com efeitos voltados às declarações futuras (Decreto-Lei nº 4.657/1942, art. 6º). A aplicação a cada tipo de crédito dependerá desse ato, ainda não editado."
+          ]
+        },
+        {
+          "titulo": "Balizas jurisprudenciais",
+          "paragrafos": [
+            "Os precedentes abaixo orientam a leitura do art. 6º-F e de seu futuro regulamento."
+          ],
+          "itens": [
+            ["STF, ADIs nº 7.587 e 7.609", "(Plenário, rel. Min. Cristiano Zanin, sessão virtual encerrada em 14/09/2026). O Tribunal declarou constitucional a regra de utilização mensal do art. 74-A da Lei nº 9.430/1996. Entendeu que a compensação se sujeita às condições da lei que a autoriza (CTN, arts. 156, II, e 170). Admitiu a remessa do limite a ato do Ministro da Fazenda porque a própria lei fixou parâmetros objetivos: valor mínimo de R$ 10 milhões, graduação pelo valor total e piso de 1/60."],
+            ["STJ, Tema 345", "(1ª Seção, REsp nº 1.164.452/MG). A compensação rege-se pela lei vigente na data do encontro de contas. Foi o critério adotado em 2024, quando a regra de utilização mensal passou a valer para as declarações transmitidas a partir da publicação da norma."],
+            ["Precedente histórico.", "A partir de 1995, a compensação de contribuições previdenciárias ficou limitada a 30% do valor devido em cada competência (Lei nº 8.212/1991, art. 89, § 3º, na redação da Lei nº 9.129/1995). O saldo permanecia em favor do contribuinte, com atualização, e o teto foi revogado pela MP nº 449/2008, convertida na Lei nº 11.941/2009 (STJ, 1ª Seção, REsp nº 796.064/RJ). Discutiu-se o ritmo de utilização, não a existência do direito creditório."]
+          ],
+          "fecho": [
+            "No art. 6º-F, a lei fixa a condição (art. 6º-C) e o teto global da redução (caput), e remete os percentuais ao ato do Executivo (§ 1º)."
+          ]
+        },
+        {
+          "titulo": "Transição do PIS/Cofins para a CBS",
+          "paragrafos": [
+            "A compensação de créditos de PIS/Pasep e Cofins com débitos da CBS está fora da autorização do art. 6º-F (§ 2º)."
+          ],
+          "itens": [
+            ["Crédito de decisão judicial.", "É utilizado por DCOMP contra débitos de tributos administrados pela Receita Federal (Lei nº 9.430/1996, art. 74), entre os quais a CBS, contribuição federal instituída pela LC nº 214/2025 (CF, art. 195, V)."],
+            ["Saldo credor escritural.", "O crédito da não cumulatividade apurado na escrituração segue procedimento próprio, o Pedido de Utilização de Crédito (LC nº 214/2025, art. 378; Decreto nº 12.955/2026, art. 602, parágrafo único). Não se confunde com o crédito judicial habilitado."],
+            ["Posição noticiada da Administração.", "Em reunião da Câmara de Promoção de Segurança Jurídica no Ambiente de Negócios (Sejan/AGU), noticiada em novembro de 2026, o Ministério da Fazenda informou que a Receita Federal prepara instrução normativa para admitir a compensação, com a CBS, de créditos de PIS/Cofins de decisões que transitarem em julgado a partir de 2027. Reportou também a posição da Receita Federal de que o então PLP nº 299/2026 não interfere na transição. Acompanhamos a publicação dessa instrução normativa."]
+          ]
+        },
+        {
+          "titulo": "Situação em 1º/12/2026",
+          "paragrafos": [
+            "No presente momento, não existem mudanças: as declarações de compensação seguem o regime vigente.",
+            "Seguimos acompanhando o ato do Executivo e a instrução normativa da Receita Federal, e registraremos neste Monitor qualquer medida com efeito prático."
+          ]
+        }
+      ],
+      "analise": [],
+      "riscos": [],
+      "oportunidades": [],
+      "estrategia_principal": "",
+      "estrategias_subsidiarias": [],
+      "recomendacoes": [],
+      "links": [
+        {"rotulo": "Lei Complementar nº 239/2026", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"},
+        {"rotulo": "Lei Complementar nº 200/2023", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"},
+        {"rotulo": "Lei nº 9.430/1996", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"},
+        {"rotulo": "Código Tributário Nacional", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"},
+        {"rotulo": "Lei Complementar nº 214/2025", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"},
+        {"rotulo": "Lei nº 8.212/1991", "url": "https://www.planalto.gov.br/ccivil_03/leis/L8212cons.htm"},
+        {"rotulo": "IN RFB nº 2.055/2021 (texto compilado, com as alterações da IN nº 2.314/2026)", "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=122002"},
+        {"rotulo": "Parecer Normativo Cosit nº 11/2014", "url": "https://normas.receita.fazenda.gov.br/sijut2consulta/link.action?idAto=59600&visao=relacional"},
+        {"rotulo": "STF, Informativo nº 1.229 (ADIs nº 7.587 e 7.609)", "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1229.htm"},
+        {"rotulo": "Receita Federal, perguntas e respostas sobre créditos de decisão judicial", "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/utilizacao-de-creditos/utilizacao-de-creditos-decorrentes-de-decisao-judicial.pdf"},
+        {"rotulo": "Senado Federal, Consultoria de Orçamentos: nota informativa sobre o PLP nº 299/2026", "url": "https://www12.senado.leg.br/orcamento/documentos/estudos/tipos-de-estudos/notas-tecnicas-e-informativos/nota_informativa_texto_aprovado_plp_299_2026.pdf"},
+        {"rotulo": "Câmara dos Deputados: aprovação do texto-base do PLP nº 299/2026", "url": "https://www.camara.leg.br/noticias/1322146-camara-aprova-texto-base-do-projeto-de-ajuste-fiscal-acompanhe"}
+      ],
+      "providencias": [
+        "Manter a transmissão das DCOMPs pelo regime vigente",
+        "Classificar os créditos por natureza e por valor total",
+        "Identificar os débitos compensados por crédito",
+        "Controlar o prazo de utilização de cada crédito judicial",
+        "Acompanhar os relatórios bimestrais e a publicação do ato do Executivo"
+      ],
+      "documentos": [
+        "Decisão judicial e certidão de trânsito em julgado",
+        "Despacho de habilitação do crédito",
+        "Memória de cálculo atualizada",
+        "Declarações de compensação já transmitidas",
+        "EFD-Contribuições e DCTF dos períodos de origem"
+      ],
+      "conferencia": "A redação dos arts. 6º-C a 6º-F da LC nº 200/2023 e do art. 15 da LC nº 239/2026 foi conferida em 1º/12/2026 no texto publicado no portal da Presidência da República. O julgamento das ADIs foi conferido no Informativo STF nº 1.229. A posição da Administração sobre a CBS foi extraída de reportagem do Valor Econômico, reproduzida pela APET."
+    },
     {
       "id": "2026-11-17-stj-taxa-fruicao-lote",
       "data": "2026-11-17",

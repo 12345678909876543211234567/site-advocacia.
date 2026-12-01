@@ -1051,3 +1051,85 @@ ef4dd6b Les services du cabinet, par front et par domaine. Chaque domaine réuni
 854ddeb Actualités de la veille : précédents et actes récents, dans tous les domaines d’activité
 8ac1bfc Mettre le bandeau d’actualités en pause
 00de935 Relancer le bandeau d’actualités
+# ---- monitor (6): LC nº 239/2026
+50d7654 La loi complémentaire n° 239/2026 autorise l’exécutif à réduire la compensation avec des crédits d’autres impôts ; l’application dépend d’un acte non encore publié
+df9a694 Loi complémentaire n° 200/2023, art. 6-C à 6-F
+83ee77d Loi n° 9.430/1996, art. 74 et 74-A
+8ee0123 STF, ADI n° 7.587 et 7.609
+b518d73 STJ, Thème 345
+08ef54a Acte normatif, impact moyen
+608106a La loi complémentaire n° 239/2026, publiée dans une édition spéciale du Journal officiel (Diário Oficial da União) du 24/11/2026, autorise le pouvoir exécutif fédéral à réduire la compensation de dettes avec des crédits d’autres impôts administrés par la Receita Federal (loi complémentaire n° 200/2023, art. 6-F). L’autorisation n’opère pas d’elle-même : elle dépend de l’adoption de mesures de maîtrise des dépenses (art. 6-C) et d’un acte de l’exécutif fixant les pourcentages (art. 6-F, § 1). À la clôture de cette note, le 1er/12/2026, nous n’avons pas trouvé la publication de cet acte ; les déclarations de compensation suivent le régime de l’art. 74 de la loi n° 9.430/1996.
+b9fe25f La compensation de l’art. 74 de la loi n° 9.430/1996 ne comportait pas de réducteur général. Il n’existait que la règle d’utilisation mensuelle du crédit issu d’une décision de justice d’un montant égal ou supérieur à 10 millions de R$ (loi n° 9.430/1996, art. 74-A ; Portaria Normativa MF n° 14/2024 ; IN RFB n° 2.055/2021, art. 101-A).
+04b87a1 La loi complémentaire n° 200/2023 contient désormais une autorisation permettant à l’exécutif de réduire la compensation avec des crédits d’autres impôts, à hauteur d’un montant équivalent à celui des mesures de maîtrise des dépenses, par un acte propre (art. 6-F, caput et § 1). La compensation de crédits de PIS/Pasep et de Cofins avec des dettes de CBS est restée en dehors de l’autorisation (art. 6-F, § 2).
+cc388a6 Continuer de transmettre les DCOMP selon le régime en vigueur, avec la règle d’utilisation mensuelle lorsque le crédit judiciaire est égal ou supérieur à 10 millions de R$.
+5b7ee53 Classer chaque crédit par nature (judiciaire habilité, déterminé par la voie administrative, solde comptable) et par montant total, critères que l’acte pourra retenir (art. 6-F, § 1).
+06c3773 Identifier, pour chaque crédit, les dettes compensées : même impôt, autres impôts ou CBS.
+7351ace Suivre le délai d’utilisation de chaque crédit judiciaire (loi n° 9.430/1996, art. 74-A, § 2 ; IN RFB n° 2.055/2021, art. 106).
+7d11032 Tenir en ordre la documentation justificative et les écritures des périodes d’origine (EFD-Contribuições et DCTF).
+3055530 Suivre les rapports bimestriels d’évaluation des recettes et des dépenses primaires et la publication de l’acte de l’exécutif.
+d8a943d Compensation · PER/DCOMP · Crédits fiscaux · Habilitation du crédit
+4cfe9a9 La loi complémentaire n° 239/2026 autorise l’exécutif à réduire la compensation avec des crédits d’autres impôts ; l’application dépend d’un acte non encore publié | Fernando Pinto Advogados
+05d1e43 La loi complémentaire n° 239/2026, publiée dans une édition spéciale du Journal officiel (Diário Oficial da União) du 24/11/2026, autorise le pouvoir exécutif fédéral à réduire la compensation de dettes avec des crédits d’autres impôts administrés par la Receita Federal (loi complémentaire n° 200/2023, art. 6-F). L’autorisation n’opère pas d’elle-même.
+823d1a2 Loi complémentaire n° 239/2026 ; loi complémentaire n° 200/2023, art. 6-C à 6-F ; loi n° 9.430/1996, art. 74 et 74-A ; STF, ADI n° 7.587 et 7.609 ; STJ, Thème 345
+83d7181 Compensation par DCOMP : dettes propres relatives aux impôts administrés par la Receita Federal (CTN, art. 156, II, et 170 ; loi n° 9.430/1996, art. 74). En vigueur, sans modification.
+1a8e991 Crédit issu d’une décision de justice : décision définitive, habilitation préalable et première DCOMP dans les cinq ans (CTN, art. 170-A ; loi n° 9.430/1996, art. 74-A, § 2 ; IN RFB n° 2.055/2021, art. 100 à 106). En vigueur, sans modification.
+f882cdd Règle d’utilisation mensuelle : crédit à partir de 10 millions de R$, plancher mensuel de 1/60 et délais minimaux de 12 à 60 mois (loi n° 9.430/1996, art. 74-A, § 1 ; Portaria Normativa MF n° 14/2024 ; IN RFB n° 2.055/2021, art. 101-A). En vigueur ; validée par le STF (ADI n° 7.587 et 7.609).
+fc0ed4a Réduction de la compensation avec des crédits d’autres impôts : autorisation donnée à l’exécutif, subordonnée à l’art. 6-C et limitée au plafond du caput (loi complémentaire n° 200/2023, art. 6-F, inséré par la loi complémentaire n° 239/2026). Loi en vigueur ; dépend d’un acte de l’exécutif.
+07a9345 PIS/Pasep et Cofins avec des dettes de CBS : hors de l’autorisation de réduction (loi complémentaire n° 200/2023, art. 6-F, § 2). Réserve légale en vigueur.
+268e676 Solde créditeur comptable de PIS/Cofins : procédure propre pendant la transition (loi complémentaire n° 214/2025, art. 378). Réglementation en cours.
+10ea664 Adoption et entrée en vigueur
+01f56da La loi est issue du PLP n° 299/2026, du sénateur Jaques Wagner (PT/BA), rapporté par le sénateur Eduardo Braga (MDB/AM) et par le député Mauro Benevides Filho (União/CE). Le Sénat a conclu le vote le 18/11/2026, en maintenant l’art. 6-F lors d’un vote séparé. La Chambre des députés a approuvé le texte de base à la séance du 23/11, par 353 voix contre 128, et a conclu le vote le 24/11/2026, sans modification.
+652cb87 La promulgation, sans veto, et la publication ont eu lieu le 24/11/2026. La loi est entrée en vigueur à la date de la publication ; les délais différés ne concernent que l’art. 4, qui modifie la loi complémentaire n° 224/2025, relative aux avantages fiscaux (loi complémentaire n° 239/2026, art. 15).
+79f6b8f Régime en vigueur du crédit reconnu par décision de justice
+fa00fa0 Le crédit reconnu par une décision de justice définitive continue d’être utilisé au moyen d’une déclaration de compensation (DCOMP), contre des dettes propres relatives aux impôts administrés par la Receita Federal (loi n° 9.430/1996, art. 74). Aucune norme en vigueur n’a modifié cette procédure.
+d59d095 <1>Fondement.</1> La compensation éteint la créance fiscale et dépend d’une loi qui l’autorise, aux conditions que celle-ci fixe (CTN, art. 156, II, et 170).
+3af7c2c <1>Décision définitive.</1> Le crédit discuté en justice ne peut être compensé qu’après que la décision est devenue définitive (CTN, art. 170-A).
+a1580d6 <1>Habilitation préalable.</1> La première DCOMP dépend de l’habilitation accordée par la Receita Federal (IN RFB n° 2.055/2021, art. 100 à 106 ; Parecer Normativo Cosit n° 11/2014).
+25bd043 <1>Délai.</1> La première DCOMP doit être présentée dans les cinq ans suivant la décision définitive ou l’homologation du désistement de l’exécution. Le délai est suspendu entre la demande d’habilitation et la notification de son acceptation (loi n° 9.430/1996, art. 74-A, § 2 ; IN RFB n° 2.055/2021, art. 106 ; CTN, art. 168).
+b3b8f25 <1>Règle d’utilisation mensuelle.</1> Elle s’applique au crédit d’un montant égal ou supérieur à 10 millions de R$, avec une limite graduée selon le montant total et un plancher mensuel de 1/60 (loi n° 9.430/1996, art. 74-A, § 1). La réglementation fixe des délais minimaux de 12 à 60 mois, selon la tranche de montant (Portaria Normativa MF n° 14/2024 ; IN RFB n° 2.055/2021, art. 101-A, inséré par l’IN RFB n° 2.314/2026).
+1db3f1f Ce droit de créance ne se confond pas avec deux autres figures. La première est celle des crédits déterminés par la voie administrative par le contribuable lui-même (paiement indu ou excédentaire, solde négatif d’IRPJ/CSLL, remboursement), déclarés directement dans le PER/DCOMP. La seconde est le solde créditeur comptable de PIS/Cofins, qui suit une procédure propre pendant la transition vers la CBS (loi complémentaire n° 214/2025, art. 378).
+5d021c9 Ce qu’autorise l’art. 6-F
+8bd52a6 L’art. 6-F est une norme d’autorisation adressée au pouvoir exécutif, dont le fondement déclaré est l’art. 163, VIII, "d", de la Constitution fédérale. Il ne modifie pas, à lui seul, l’art. 74 de la loi n° 9.430/1996.
+d9c22fe <1>Objet.</1> La compensation de dettes relatives aux impôts administrés par la Receita Federal avec des crédits relatifs à d’autres impôts administrés par cet organisme, visée à l’art. 74 de la loi n° 9.430/1996 (caput).
+3db4446 <1>Condition.</1> La réduction suppose l’adoption des mesures de l’art. 6-C (caput, partie finale).
+d5a8625 <1>Plafond.</1> La réduction est limitée au montant équivalent à la réduction de la limite de dépenses de l’art. 6-E, § 1, additionné de la limitation des engagements et des mouvements financiers de l’art. 9 de la loi complémentaire n° 101/2000 (caput).
+29aec08 <1>Pourcentages.</1> Ils seront définis par acte du pouvoir exécutif et pourront être différenciés en fonction du montant total ou du type de crédit utilisé (§ 1).
+c79dd66 <1>Réserve.</1> L’autorisation ne s’applique pas à la compensation de crédits de PIS/Pasep et de Cofins avec des dettes de CBS (§ 2).
+9af2d8f Le service de conseil budgétaire du Sénat a relevé, au cours de l’examen du texte, que celui-ci traite de la réduction de la compensation, et non de l’extinction des crédits.
+4518729 Conditions de production des effets
+c93e877 L’art. 6-F ne produit d’effets qu’après trois étapes.
+42990c6 <1>Déclencheur budgétaire.</1> Le rapport d’évaluation des recettes et des dépenses primaires constate un résultat primaire situé dans l’intervalle inférieur de tolérance de l’objectif (loi complémentaire n° 101/2000, art. 4, § 5, IV), ou les mesures de gel des crédits de l’art. 9 de la même loi sont adoptées (loi complémentaire n° 200/2023, art. 6-C, caput et paragraphe unique).
+cc45485 <1>Mesures de maîtrise.</1> L’exécutif établit la limitation des engagements et des mouvements financiers (art. 6-C).
+5331f7e <1>Acte spécifique.</1> L’exécutif édicte un acte fixant les pourcentages de réduction, dans la limite du plafond du caput (art. 6-F, § 1).
+f31fcbc Sans ces étapes, la compensation suit le régime en vigueur. Le repère pertinent est l’acte de l’exécutif, et non la date de la loi. Le § 5 de l’art. 5 de la loi complémentaire n° 200/2023, auquel renvoie l’art. 6-E, s’applique à partir de 2027.
+a3ce28d Crédit reconnu par décision de justice : lecture téléologique
+2b0db9a L’objet de la loi est la compensation, et non le droit de créance. Le droit reconnu par une décision définitive demeure intact (Constitution fédérale, art. 5, XXXVI).
+6a5d2d2 L’art. 6-F est un instrument de gestion budgétaire de l’exercice : la réduction est liée à la maîtrise des dépenses de l’année et limitée à son montant (caput). Au regard de la finalité de la norme, ce qui est organisé, c’est le flux des compensations futures, et non la révision de droits de créance déjà reconnus et habilités (loi d’introduction aux normes du droit brésilien, décret-loi n° 4.657/1942, art. 5).
+dfbe010 La mécanique de la compensation conduit à la même lecture. La déclaration éteint la créance fiscale dès sa transmission, sous condition résolutoire d’homologation, et elle est régie par la loi alors en vigueur (loi n° 9.430/1996, art. 74, § 2 ; CTN, art. 105 et 170 ; STJ, Thème 345). C’est le critère qui a été suivi en 2024, lorsque la règle d’utilisation mensuelle n’a visé que les déclarations transmises à compter de la publication de la norme.
+cd75658 Il est attendu, sur ce point, que la logique interprétative soit maintenue dans l’acte de l’exécutif, avec des effets tournés vers les déclarations futures (décret-loi n° 4.657/1942, art. 6). L’application à chaque type de crédit dépendra de cet acte, non encore édicté.
+9496722 Repères jurisprudentiels
+f3e978b Les précédents ci-dessous orientent la lecture de l’art. 6-F et de sa future réglementation.
+80914f9 <1>STF, ADI n° 7.587 et 7.609</1> (Assemblée plénière, rapporteur le ministre Cristiano Zanin, session virtuelle close le 14/09/2026). Le Tribunal a déclaré constitutionnelle la règle d’utilisation mensuelle de l’art. 74-A de la loi n° 9.430/1996. Il a jugé que la compensation est soumise aux conditions de la loi qui l’autorise (CTN, art. 156, II, et 170). Il a admis le renvoi de la limite à un acte du ministre des Finances parce que la loi elle-même a fixé des paramètres objectifs : montant minimal de 10 millions de R$, graduation selon le montant total et plancher de 1/60.
+215adf9 <1>STJ, Thème 345</1> (Première Section, REsp n° 1.164.452/MG). La compensation est régie par la loi en vigueur à la date de l’apurement des comptes. C’est le critère qui a été adopté en 2024, lorsque la règle d’utilisation mensuelle a commencé à s’appliquer aux déclarations transmises à compter de la publication de la norme.
+a4872b4 <1>Précédent historique.</1> À partir de 1995, la compensation des cotisations de sécurité sociale a été limitée à 30 % du montant dû pour chaque période (loi n° 8.212/1991, art. 89, § 3, dans la rédaction issue de la loi n° 9.129/1995). Le solde restait acquis au contribuable, avec actualisation, et le plafond a été abrogé par la mesure provisoire (MP) n° 449/2008, convertie en loi n° 11.941/2009 (STJ, Première Section, REsp n° 796.064/RJ). Le débat a porté sur le rythme d’utilisation, et non sur l’existence du droit de créance.
+1e8dfe3 Dans l’art. 6-F, la loi fixe la condition (art. 6-C) et le plafond global de la réduction (caput), et renvoie les pourcentages à l’acte de l’exécutif (§ 1).
+6406fcc Transition du PIS/Cofins vers la CBS
+792a26a La compensation de crédits de PIS/Pasep et de Cofins avec des dettes de CBS est en dehors de l’autorisation de l’art. 6-F (§ 2).
+f0cf1e5 <1>Crédit issu d’une décision de justice.</1> Il est utilisé par DCOMP contre des dettes relatives aux impôts administrés par la Receita Federal (loi n° 9.430/1996, art. 74), parmi lesquels la CBS, contribution fédérale instituée par la loi complémentaire n° 214/2025 (Constitution fédérale, art. 195, V).
+9e2f2f9 <1>Solde créditeur comptable.</1> Le crédit de non-cumulativité déterminé dans les écritures suit une procédure propre, la demande d’utilisation de crédit (Pedido de Utilização de Crédito) (loi complémentaire n° 214/2025, art. 378 ; décret n° 12.955/2026, art. 602, paragraphe unique). Il ne se confond pas avec le crédit judiciaire habilité.
+5522dce <1>Position de l’Administration rapportée par la presse.</1> Lors d’une réunion de la Chambre de promotion de la sécurité juridique dans l’environnement des affaires (Sejan/AGU), rapportée en novembre 2026, le ministère des Finances a indiqué que la Receita Federal prépare une instruction normative pour admettre la compensation, avec la CBS, de crédits de PIS/Cofins issus de décisions devenant définitives à partir de 2027. Il a également fait état de la position de la Receita Federal selon laquelle le PLP n° 299/2026 d’alors n’interfère pas avec la transition. Nous suivons la publication de cette instruction normative.
+6f25bb1 Situation au 1er/12/2026
+848145a À l’heure actuelle, il n’y a pas de changement : les déclarations de compensation suivent le régime en vigueur.
+c6e7c6d Nous continuons de suivre l’acte de l’exécutif et l’instruction normative de la Receita Federal, et nous consignerons dans cette Veille toute mesure ayant un effet pratique.
+78bc172 Parecer Normativo Cosit n° 11/2014
+5e3d91f STF, Informativo n° 1.229 (ADI n° 7.587 et 7.609)
+0c1f5c8 Receita Federal, questions et réponses sur les crédits issus d’une décision de justice
+d3a24ed Sénat fédéral, service de conseil budgétaire : note d’information sur le PLP n° 299/2026
+01191c6 Chambre des députés : approbation du texte de base du PLP n° 299/2026
+79a6398 La rédaction des art. 6-C à 6-F de la loi complémentaire n° 200/2023 et de l’art. 15 de la loi complémentaire n° 239/2026 a été vérifiée le 1er/12/2026 dans le texte publié sur le portail de la Présidence de la République. Le jugement des ADI a été vérifié dans l’Informativo STF n° 1.229. La position de l’Administration sur la CBS est tirée d’un article de Valor Econômico, repris par l’APET.
+52df492 Continuer de transmettre les DCOMP selon le régime en vigueur
+55af205 Classer les crédits par nature et par montant total
+af07580 Identifier les dettes compensées pour chaque crédit
+ae2fb95 Suivre le délai d’utilisation de chaque crédit judiciaire
+d8e2379 Suivre les rapports bimestriels et la publication de l’acte de l’exécutif
+cc7fae1 EFD-Contribuições et DCTF des périodes d’origine

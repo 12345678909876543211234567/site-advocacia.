@@ -1052,3 +1052,85 @@ ef4dd6b The firm’s services, by front and by area. Each area contains its topi
 854ddeb Monitor updates: recent precedents and acts, across all practice areas
 8ac1bfc Pause the updates ticker
 00de935 Resume the updates ticker
+# ---- monitor (6): LC nº 239/2026
+50d7654 Complementary Law No. 239/2026 authorises the Executive to reduce offsetting with credits from other taxes; application depends on an act not yet published
+df9a694 Complementary Law No. 200/2023, arts. 6-C to 6-F
+83ee77d Law No. 9.430/1996, arts. 74 and 74-A
+8ee0123 STF, ADIs No. 7.587 and 7.609
+b518d73 STJ, Theme 345
+08ef54a Normative act, medium impact
+608106a Complementary Law No. 239/2026, published in an extra edition of the Official Gazette (Diário Oficial da União) of 24/11/2026, authorises the federal Executive Branch to reduce the offsetting of debts with credits from other taxes administered by the Federal Revenue Service (Complementary Law No. 200/2023, art. 6-F). The authorisation does not operate by itself: it depends on the adoption of expenditure-containment measures (art. 6-C) and on an act of the Executive setting the percentages (art. 6-F, § 1). At the close of this report, on 01/12/2026, we had not found that act published; offset returns continue to follow the regime of art. 74 of Law No. 9.430/1996.
+b9fe25f Offsetting under art. 74 of Law No. 9.430/1996 had no general reduction. There was only the monthly use rule for credits arising from a court decision worth R$ 10 million or more (Law No. 9.430/1996, art. 74-A; MF Normative Ordinance No. 14/2024; IN RFB No. 2.055/2021, art. 101-A).
+04b87a1 Complementary Law No. 200/2023 now contains an authorisation for the Executive to reduce offsetting with credits from other taxes, up to an amount equivalent to that of the expenditure-containment measures, by its own act (art. 6-F, caput and § 1). The offsetting of PIS/Pasep and Cofins credits against CBS debts was left outside the authorisation (art. 6-F, § 2).
+cc388a6 Keep filing DCOMPs under the regime in force, with the monthly use rule where the court-recognised credit is R$ 10 million or more.
+5b7ee53 Classify each credit by nature (qualified court-recognised credit, credit determined at administrative level, bookkeeping balance) and by total value, criteria which the act may adopt (art. 6-F, § 1).
+06c3773 Identify, for each credit, the debts offset: same tax, other taxes or CBS.
+7351ace Track the time limit for using each court-recognised credit (Law No. 9.430/1996, art. 74-A, § 2; IN RFB No. 2.055/2021, art. 106).
+7d11032 Keep the supporting documentation and the tax bookkeeping for the periods of origin (EFD-Contribuições and DCTF) in order.
+3055530 Follow the bimonthly primary revenue and expenditure assessment reports and the publication of the Executive’s act.
+d8a943d Offsetting · PER/DCOMP · Tax credits · Credit qualification
+4cfe9a9 Complementary Law No. 239/2026 authorises the Executive to reduce offsetting with credits from other taxes; application depends on an act not yet published | Fernando Pinto Advogados
+05d1e43 Complementary Law No. 239/2026, published in an extra edition of the Official Gazette (Diário Oficial da União) of 24/11/2026, authorises the federal Executive Branch to reduce the offsetting of debts with credits from other taxes administered by the Federal Revenue Service (Complementary Law No. 200/2023, art. 6-F). The authorisation does not operate by itself.
+823d1a2 Complementary Law No. 239/2026; Complementary Law No. 200/2023, arts. 6-C to 6-F; Law No. 9.430/1996, arts. 74 and 74-A; STF, ADIs No. 7.587 and 7.609; STJ, Theme 345
+83d7181 Offsetting by DCOMP: the taxpayer’s own debts for taxes administered by the Federal Revenue Service (CTN, arts. 156, II, and 170; Law No. 9.430/1996, art. 74). In force, unchanged.
+1a8e991 Credit arising from a court decision: final judgment, prior qualification and first DCOMP within five years (CTN, art. 170-A; Law No. 9.430/1996, art. 74-A, § 2; IN RFB No. 2.055/2021, arts. 100 to 106). In force, unchanged.
+f882cdd Monthly use rule: credits from R$ 10 million, monthly floor of 1/60 and minimum periods of 12 to 60 months (Law No. 9.430/1996, art. 74-A, § 1; MF Normative Ordinance No. 14/2024; IN RFB No. 2.055/2021, art. 101-A). In force; upheld by the STF (ADIs No. 7.587 and 7.609).
+fc0ed4a Reduction of offsetting with credits from other taxes: authorisation to the Executive, conditional on art. 6-C and limited to the ceiling in the caput (Complementary Law No. 200/2023, art. 6-F, added by Complementary Law No. 239/2026). Law in force; depends on an act of the Executive.
+07a9345 PIS/Pasep and Cofins against CBS debts: outside the authorisation to reduce (Complementary Law No. 200/2023, art. 6-F, § 2). Statutory exception in force.
+268e676 Bookkeeping credit balance of PIS/Cofins: its own procedure in the transition (Complementary Law No. 214/2025, art. 378). Regulation in progress.
+10ea664 Passage and entry into force
+01f56da The law results from PLP No. 299/2026, by Senator Jaques Wagner (PT/BA), reported by Senator Eduardo Braga (MDB/AM) and by Deputy Mauro Benevides Filho (União/CE). The Senate concluded the vote on 18/11/2026, keeping art. 6-F in a separate vote. The Chamber of Deputies approved the base text at the sitting of 23/11, by 353 votes to 128, and concluded the vote on 24/11/2026, without amendments.
+652cb87 Presidential approval, without vetoes, and publication took place on 24/11/2026. The law entered into force on the date of publication; the deferred time limits refer only to art. 4, which amends Complementary Law No. 224/2025, on tax benefits (Complementary Law No. 239/2026, art. 15).
+79f6b8f Regime in force for credits recognised by a court decision
+fa00fa0 A credit recognised by a final court decision continues to be used by means of an offset return (DCOMP), against the taxpayer’s own debts for taxes administered by the Federal Revenue Service (Law No. 9.430/1996, art. 74). No rule in force has changed that procedure.
+d59d095 <1>Basis.</1> Offsetting extinguishes the tax liability and depends on a law authorising it, on the conditions that law lays down (CTN, arts. 156, II, and 170).
+3af7c2c <1>Final judgment.</1> A credit disputed in court may be offset only after the decision has become final (CTN, art. 170-A).
+a1580d6 <1>Prior qualification.</1> The first DCOMP depends on qualification granted by the Federal Revenue Service (IN RFB No. 2.055/2021, arts. 100 to 106; Cosit Normative Opinion No. 11/2014).
+25bd043 <1>Time limit.</1> The first DCOMP must be filed within five years of the final judgment or of the court’s approval of the withdrawal of enforcement. The time limit is suspended between the request for qualification and notification of its approval (Law No. 9.430/1996, art. 74-A, § 2; IN RFB No. 2.055/2021, art. 106; CTN, art. 168).
+b3b8f25 <1>Monthly use rule.</1> It applies to credits worth R$ 10 million or more, with a limit graduated by total value and a monthly floor of 1/60 (Law No. 9.430/1996, art. 74-A, § 1). The regulations set minimum periods of 12 to 60 months, according to the value band (MF Normative Ordinance No. 14/2024; IN RFB No. 2.055/2021, art. 101-A, added by IN RFB No. 2.314/2026).
+1db3f1f This credit right is not to be confused with two other figures. The first is credits determined at administrative level by the taxpayer itself (undue or excess payment, negative balance of IRPJ/CSLL, reimbursement), declared directly in PER/DCOMP. The second is the bookkeeping credit balance of PIS/Cofins, which has its own procedure in the transition to the CBS (Complementary Law No. 214/2025, art. 378).
+5d021c9 What art. 6-F authorises
+8bd52a6 Art. 6-F is an authorising provision addressed to the Executive Branch, with its stated basis in art. 163, VIII, "d", of the Federal Constitution. It does not, by itself, amend art. 74 of Law No. 9.430/1996.
+d9c22fe <1>Object.</1> The offsetting of debts for taxes administered by the Federal Revenue Service with credits relating to other taxes administered by that body, referred to in art. 74 of Law No. 9.430/1996 (caput).
+3db4446 <1>Condition.</1> The reduction presupposes the adoption of the measures in art. 6-C (caput, final part).
+d5a8625 <1>Ceiling.</1> The reduction is limited to the amount equivalent to the reduction of the expenditure limit under art. 6-E, § 1, plus the limitation on commitments and financial movement under art. 9 of Complementary Law No. 101/2000 (caput).
+29aec08 <1>Percentages.</1> They will be set by act of the Executive Branch and may differ according to the total value or the type of credit used (§ 1).
+c79dd66 <1>Exception.</1> The authorisation does not apply to the offsetting of PIS/Pasep and Cofins credits against CBS debts (§ 2).
+9af2d8f The Senate’s Budget Consultancy recorded, during the passage of the bill, that the text deals with the reduction of offsetting, not with the extinction of credits.
+4518729 Conditions for producing effects
+c93e877 Art. 6-F produces effects only after three steps.
+42990c6 <1>Fiscal trigger.</1> The Primary Revenue and Expenditure Assessment Report finds a primary result within the lower tolerance band of the target (Complementary Law No. 101/2000, art. 4, § 5, IV), or the spending-freeze measures of art. 9 of the same law are adopted (Complementary Law No. 200/2023, art. 6-C, caput and sole paragraph).
+cc45485 <1>Containment measures.</1> The Executive establishes the limitation on commitments and financial movement (art. 6-C).
+5331f7e <1>Specific act.</1> The Executive issues an act with the reduction percentages, within the ceiling in the caput (art. 6-F, § 1).
+f31fcbc Without those steps, offsetting follows the regime in force. The relevant milestone is the Executive’s act, not the date of the law. § 5 of art. 5 of Complementary Law No. 200/2023, to which art. 6-E refers, applies from 2027.
+a3ce28d Credit recognised by a court decision: a purposive reading
+2b0db9a The object of the law is offsetting, not the credit right. The right recognised by a final decision remains intact (Federal Constitution, art. 5, XXXVI).
+6a5d2d2 Art. 6-F is an instrument of fiscal management for the financial year: the reduction is tied to that year’s expenditure containment and limited to its amount (caput). In the light of the provision’s purpose, what is being ordered is the flow of future offsets, not the revision of credit rights already recognised and qualified (Introductory Law to the Rules of Brazilian Law, Decree-Law No. 4.657/1942, art. 5).
+dfbe010 The mechanics of offsetting lead to the same reading. The return extinguishes the tax liability from the moment it is filed, subject to the resolutory condition of ratification, and is governed by the law then in force (Law No. 9.430/1996, art. 74, § 2; CTN, arts. 105 and 170; STJ, Theme 345). That was the criterion followed in 2024, when the monthly use rule reached only returns filed from the publication of the rule.
+cd75658 It is expected, on this point, that the same interpretive logic will be maintained in the Executive’s act, with effects directed at future returns (Decree-Law No. 4.657/1942, art. 6). The application to each type of credit will depend on that act, which has not yet been issued.
+9496722 Case-law benchmarks
+f3e978b The precedents below guide the reading of art. 6-F and of its future regulations.
+80914f9 <1>STF, ADIs No. 7.587 and 7.609</1> (Plenary, reporting Justice Cristiano Zanin, virtual session closed on 14/09/2026). The Court declared constitutional the monthly use rule of art. 74-A of Law No. 9.430/1996. It held that offsetting is subject to the conditions of the law authorising it (CTN, arts. 156, II, and 170). It accepted that the limit be left to an act of the Minister of Finance because the law itself set objective parameters: a minimum value of R$ 10 million, graduation by total value and a floor of 1/60.
+215adf9 <1>STJ, Theme 345</1> (First Section, REsp No. 1.164.452/MG). Offsetting is governed by the law in force on the date the accounts are set off. That was the criterion adopted in 2024, when the monthly use rule began to apply to returns filed from the publication of the rule.
+a4872b4 <1>Historical precedent.</1> From 1995, the offsetting of social security contributions was limited to 30% of the amount due in each period (Law No. 8.212/1991, art. 89, § 3, as worded by Law No. 9.129/1995). The balance remained in the taxpayer’s favour, with adjustment, and the ceiling was repealed by Provisional Measure (MP) No. 449/2008, converted into Law No. 11.941/2009 (STJ, First Section, REsp No. 796.064/RJ). What was discussed was the pace of use, not the existence of the credit right.
+1e8dfe3 In art. 6-F, the law sets the condition (art. 6-C) and the overall ceiling of the reduction (caput), and leaves the percentages to the Executive’s act (§ 1).
+6406fcc Transition from PIS/Cofins to the CBS
+792a26a The offsetting of PIS/Pasep and Cofins credits against CBS debts is outside the authorisation of art. 6-F (§ 2).
+f0cf1e5 <1>Credit arising from a court decision.</1> It is used by DCOMP against debts for taxes administered by the Federal Revenue Service (Law No. 9.430/1996, art. 74), among them the CBS, a federal contribution established by Complementary Law No. 214/2025 (Federal Constitution, art. 195, V).
+9e2f2f9 <1>Bookkeeping credit balance.</1> The non-cumulative credit determined in the tax bookkeeping follows its own procedure, the Credit Use Request (Pedido de Utilização de Crédito) (Complementary Law No. 214/2025, art. 378; Decree No. 12.955/2026, art. 602, sole paragraph). It is not to be confused with the qualified court-recognised credit.
+5522dce <1>Position reported for the Administration.</1> At a meeting of the Chamber for the Promotion of Legal Certainty in the Business Environment (Sejan/AGU), reported in November 2026, the Ministry of Finance stated that the Federal Revenue Service is preparing a normative instruction to allow the offsetting, against the CBS, of PIS/Cofins credits from decisions that become final from 2027. It also conveyed the Federal Revenue Service’s position that the then PLP No. 299/2026 does not interfere with the transition. We are following the publication of that normative instruction.
+6f25bb1 Position on 01/12/2026
+848145a At present, there are no changes: offset returns follow the regime in force.
+c6e7c6d We continue to follow the Executive’s act and the Federal Revenue Service’s normative instruction, and will record in this Monitor any measure with practical effect.
+78bc172 Cosit Normative Opinion No. 11/2014
+5e3d91f STF, Bulletin (Informativo) No. 1.229 (ADIs No. 7.587 and 7.609)
+0c1f5c8 Federal Revenue Service, questions and answers on credits arising from a court decision
+d3a24ed Federal Senate, Budget Consultancy: information note on PLP No. 299/2026
+01191c6 Chamber of Deputies: approval of the base text of PLP No. 299/2026
+79a6398 The wording of arts. 6-C to 6-F of Complementary Law No. 200/2023 and of art. 15 of Complementary Law No. 239/2026 was checked on 01/12/2026 against the text published on the website of the Presidency of the Republic. The judgment of the ADIs was checked in STF Bulletin (Informativo) No. 1.229. The Administration’s position on the CBS was taken from a report by Valor Econômico, reproduced by APET.
+52df492 Keep filing DCOMPs under the regime in force
+55af205 Classify the credits by nature and by total value
+af07580 Identify the debts offset for each credit
+ae2fb95 Track the time limit for using each court-recognised credit
+d8e2379 Follow the bimonthly reports and the publication of the Executive’s act
+cc7fae1 EFD-Contribuições and DCTF for the periods of origin

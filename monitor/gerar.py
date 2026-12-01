@@ -25,6 +25,10 @@ CAMPOS = ['id', 'data', 'registro', 'area', 'orgao', 'tipo', 'temas', 'impacto',
           'riscos', 'oportunidades', 'estrategia_principal', 'estrategias_subsidiarias',
           'recomendacoes', 'links', 'providencias', 'documentos', 'conferencia']
 # 'rj' (efeitos para empresas em recuperação judicial) é opcional: sem ele, o bloco não aparece no informe.
+# 'secoes' também é opcional: seções próprias do informe, cada uma com "titulo" e, nesta ordem, "paragrafos", "itens"
+# e "fecho"; aparecem logo depois da fundamentação. Item de lista pode ser texto ou [termo, texto] (termo em destaque).
+# 'favoravel' aceita true, false ("Exige atenção") ou null: registro informativo, sem etiqueta.
+# Análise, riscos, oportunidades, estratégias e recomendações vazios não geram bloco no informe.
 # Órgãos conhecidos, na ordem em que aparecem no filtro; outro órgão é aceito e entra ao final, em ordem alfabética.
 ORGAOS = ['STF', 'STJ', 'TST', 'TSE', 'TCU', 'CARF', 'RFB', 'PGFN', 'Senacon', 'CNDC', 'ANS', 'Anatel', 'Anvisa',
           'ANTT', 'Antaq', 'ANAC', 'ANPD', 'BCB', 'CVM', 'CADE', 'DREI', 'CNJ', 'AGU', 'CGU', 'Presidência', 'Congresso']
@@ -63,13 +67,21 @@ def curta(iso):
     return '%s/%s/%s' % (d, m, a)
 
 
+def item(i):
+    """Item de lista: texto simples ou [termo, texto], com o termo em destaque."""
+    return e(i) if isinstance(i, str) else '<b>%s</b> %s' % (e(i[0]), e(i[1]))
+
+
 def lista(itens, tag='ul'):
-    return '<%s>\n%s\n</%s>' % (tag, '\n'.join('  <li>%s</li>' % e(i) for i in itens), tag)
+    return '<%s>\n%s\n</%s>' % (tag, '\n'.join('  <li>%s</li>' % item(i) for i in itens), tag)
 
 
 def rotulos(r):
-    fav = ('<span class="marca fav">%s</span>' % e(FAVORAVEL.get(r['area'], 'Favorável à empresa')) if r['favoravel']
-           else '<span class="marca">Exige atenção</span>')
+    if r['favoravel'] is None:   # registro informativo: sem etiqueta
+        fav = ''
+    else:
+        fav = ('<span class="marca fav">%s</span>' % e(FAVORAVEL.get(r['area'], 'Favorável à empresa')) if r['favoravel']
+               else '<span class="marca">Exige atenção</span>')
     return '%s<span class="da-area">%s</span><span>%s, impacto %s</span>' % (fav, e(r['area']), e(r['tipo']), e(r['impacto'].lower()))
 
 
@@ -349,15 +361,23 @@ def informe(r):
 <button type="button" class="elo" id="limpar-acomp">Limpar as marcações</button>''' % (prov, docs)
     estrategias = '<p><b>Principal.</b> %s</p>\n<p><b>Subsidiárias.</b></p>\n%s' % (
         e(r['estrategia_principal']), lista(r['estrategias_subsidiarias']))
+    def secao(s):
+        partes = ['<p>%s</p>' % e(p) for p in s.get('paragrafos', [])]
+        if s.get('itens'):
+            partes.append(lista(s['itens']))
+        partes += ['<p>%s</p>' % e(p) for p in s.get('fecho', [])]
+        return bloco(e(s['titulo']), '\n'.join(partes))
+
     blocos = [
         bloco('O que mudou', antes_agora(r)),
         bloco('Como aplicar', lista(r['aplicar'], 'ol')),
         bloco('Fundamentação jurídica', lista(r['fundamentacao'])),
-        bloco('Análise técnica', '\n'.join('<p>%s</p>' % e(p) for p in r['analise'])),
-        bloco('Riscos', lista(r['riscos'])),
-        bloco('Oportunidades', lista(r['oportunidades'])),
-        bloco('Estratégias', estrategias),
-        bloco('Recomendações práticas', lista(r['recomendacoes'])),
+    ] + [secao(s) for s in r.get('secoes', [])] + [
+        bloco('Análise técnica', '\n'.join('<p>%s</p>' % e(p) for p in r['analise'])) if r['analise'] else '',
+        bloco('Riscos', lista(r['riscos'])) if r['riscos'] else '',
+        bloco('Oportunidades', lista(r['oportunidades'])) if r['oportunidades'] else '',
+        bloco('Estratégias', estrategias) if r['estrategia_principal'] else '',
+        bloco('Recomendações práticas', lista(r['recomendacoes'])) if r['recomendacoes'] else '',
         bloco('Empresas em recuperação judicial', '<p>%s</p>' % e(r['rj'])) if r.get('rj') else '',
         bloco('Links oficiais', links),
         bloco('Conferência', '<p class="pequena">%s</p>' % e(r['conferencia'])),
