@@ -316,7 +316,7 @@ corpo_monitor = '''
 
 gravar('monitor.html', pagina(
     'Monitor jurídico',
-    'Precedentes, atos normativos e mudanças operacionais favoráveis à empresa e ao contribuinte, nas áreas de atuação do escritório, com os dispositivos legais aplicáveis, a fonte oficial e a aplicação prática.',
+    'Precedentes, atos normativos e mudanças operacionais que impactam o setor empresarial e o contribuinte, nas áreas de atuação do escritório, com os dispositivos legais aplicáveis, a fonte oficial e a aplicação prática.',
     'monitor.html', corpo_monitor, cab_monitor,
     # sem JavaScript, o quadro de filtros fica aberto e o botão some
     extra_head='<noscript><style>.filtros-caixa{grid-template-rows:1fr}.filtros-dentro{visibility:visible}.filtros-botao{display:none}</style></noscript>\n'))
