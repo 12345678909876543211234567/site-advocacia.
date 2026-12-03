@@ -1,6 +1,258 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-03",
   "registros": [
+    {
+      "id": "2026-12-02-stf-adi-6528-liberdade-economica",
+      "data": "2026-12-02",
+      "registro": "2026-12-03",
+      "area": "Regulatório e saúde suplementar",
+      "orgao": "STF",
+      "tipo": "Precedente qualificado",
+      "temas": ["Liberdade econômica", "Licenças e alvarás", "Aprovação tácita"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "STF mantém a dispensa de licença para atividades de baixo risco e a aprovação tácita da Lei de Liberdade Econômica",
+      "resumo": "O Plenário do STF julgou improcedente, por maioria, a ADI 6528 (relator ministro Cristiano Zanin), ajuizada em 2020 contra a Lei nº 13.874/2019. Ficam mantidas a dispensa de atos públicos de liberação para atividades de baixo risco (art. 3º, I), a aprovação tácita do pedido não decidido no prazo (art. 3º, IX) e a vedação de medida compensatória ou mitigatória abusiva no direito urbanístico (art. 3º, XI). Segundo a notícia do STF, de 02/12/2026, prevaleceu o entendimento de que essas medidas de simplificação não se aplicam ao licenciamento ambiental nem afastam a proteção constitucional de povos indígenas, quilombolas e demais comunidades tradicionais. Ficaram vencidos a ministra Cármen Lúcia e os ministros Flávio Dino e Edson Fachin.",
+      "precedentes": ["STF, ADI 6528", "Lei nº 13.874/2019, art. 3º, I, IX e XI", "Lei Complementar nº 140/2011, art. 14, § 3º", "Decreto nº 10.178/2019"],
+      "alerta": null,
+      "antes": "A ação tramitava desde agosto de 2020. Segundo a notícia do STF sobre o ajuizamento, o partido autor sustentava que a aprovação tácita do art. 3º, IX, permitiria liberar atividades com impacto socioambiental sem a avaliação prévia do órgão competente e alcançaria atos da Funai, do Incra e da Fundação Cultural Palmares, em prejuízo de povos indígenas e de comunidades tradicionais. Enquanto a ação esteve pendente, a validade da dispensa de licença para o baixo risco e do deferimento pelo silêncio da administração permaneceu em discussão no tribunal.",
+      "agora": "O pedido foi julgado improcedente. Segundo a notícia do STF, o relator afirmou que a dispensa de autorização prévia alcança apenas atividades de baixo risco, que continuam sujeitas à fiscalização posterior; que a liberação por decurso de prazo é exceção e não vale quando houver proibição em lei; que a legislação já veda a licença ambiental automática; e que a regra não se aplica a procedimentos que dependam da manifestação dos órgãos de proteção a povos indígenas, quilombolas e comunidades tradicionais. Quanto às compensações, a norma não interfere no Estudo de Impacto Ambiental nem acaba com as compensações: apenas impede exigências abusivas. Acompanharam o relator os ministros André Mendonça, Nunes Marques, Alexandre de Moraes, Luiz Fux e Dias Toffoli. A notícia não registra tese, interpretação conforme nem modulação de efeitos; o acórdão não foi lido.",
+      "aplicar": [
+        "Verificar a classificação de risco da atividade: o ato do Executivo federal vale na ausência de legislação estadual, distrital ou municipal específica e, na falta dele, aplica-se resolução do CGSIM (Lei nº 13.874/2019, art. 3º, § 1º).",
+        "A atividade de baixo risco exercida exclusivamente em propriedade privada, própria ou de terceiros consensuais, dispensa ato público de liberação (art. 3º, I), mas fica sujeita à fiscalização posterior, de ofício ou por denúncia (art. 3º, § 2º).",
+        "Nos pedidos de licença, autorização, alvará, registro e demais atos de liberação, instruir o processo com todos os elementos exigidos e guardar o protocolo e a comunicação do prazo máximo de análise: a aprovação tácita depende do decurso desse prazo sem decisão (art. 3º, IX).",
+        "Conferir se a aprovação tácita alcança o ente: nos Estados, no Distrito Federal e nos Municípios, ela só se aplica se o ato for derivado ou delegado por legislação ordinária federal ou se o ente tiver se vinculado à regra (art. 1º, § 5º).",
+        "Não contar com a aprovação tácita em questões tributárias, em registro de marcas, quando a decisão importar compromisso financeiro da administração (art. 3º, § 6º) nem no licenciamento ambiental (Lei Complementar nº 140/2011, art. 14, § 3º).",
+        "Diante de exigência de contrapartida em estudo de impacto ou em liberação urbanística, examinar se ela se enquadra nas hipóteses de abuso do art. 3º, XI, como a prestação para áreas além das diretamente impactadas pela atividade (alínea \"d\")."
+      ],
+      "fundamentacao": [
+        "Lei nº 13.874/2019, art. 3º, I e §§ 1º e 2º: é direito de toda pessoa, natural ou jurídica, desenvolver atividade econômica de baixo risco, para a qual se valha exclusivamente de propriedade privada própria ou de terceiros consensuais, sem necessidade de atos públicos de liberação; a fiscalização é feita posteriormente, de ofício ou em consequência de denúncia.",
+        "Lei nº 13.874/2019, art. 3º, IX: apresentados todos os elementos necessários à instrução do processo, o particular é cientificado do prazo máximo para a análise do pedido, e, transcorrido esse prazo, o silêncio da autoridade importa aprovação tácita, ressalvadas as hipóteses expressamente vedadas em lei.",
+        "Lei nº 13.874/2019, art. 3º, §§ 6º e 7º, e art. 1º, § 5º: a aprovação tácita não se aplica a questões tributárias, à concessão de registro de marcas, à decisão que importe compromisso financeiro da administração, quando houver objeção expressa em tratado, nem ao pedido de agente público ou de seus parentes dirigido ao próprio órgão em que atua; nos Estados, no Distrito Federal e nos Municípios, só se aplica ao ato derivado ou delegado por legislação ordinária federal ou por vinculação do ente.",
+        "Lei nº 13.874/2019, art. 3º, XI e § 10: não pode ser exigida medida ou prestação compensatória ou mitigatória abusiva em estudos de impacto ou em outras liberações de atividade econômica no direito urbanístico, como a que requeira execução ou prestação para áreas além das diretamente impactadas pela atividade (alínea \"d\") ou se mostre sem razoabilidade ou desproporcional (alínea \"e\"); a regra não se aplica às situações de acordo resultantes de ilicitude.",
+        "Lei nº 13.874/2019, art. 1º, § 6º: consideram-se atos públicos de liberação a licença, a autorização, a concessão, a inscrição, a permissão, o alvará, o cadastro, o credenciamento, o estudo, o plano, o registro e os demais atos exigidos como condição para o exercício de atividade econômica.",
+        "Lei Complementar nº 140/2011, art. 14, § 3º: o decurso dos prazos de licenciamento, sem a emissão da licença ambiental, não implica emissão tácita nem autoriza a prática de ato que dela dependa ou decorra, e instaura a competência supletiva do art. 15.",
+        "Decreto nº 10.178/2019, arts. 3º, 8º, 10 e 11: na administração federal, as atividades são classificadas em três níveis de risco; o nível de risco I dispensa a solicitação de qualquer ato público de liberação; a ausência de manifestação conclusiva no prazo implica aprovação tácita, que não exime o requerente de cumprir as normas aplicáveis nem afasta as adequações identificadas em fiscalizações posteriores; o prazo para a decisão não pode, em regra, ser superior a sessenta dias."
+      ],
+      "analise": [
+        "O julgamento encerra, no STF, uma discussão aberta em 2020 sobre o núcleo da Lei de Liberdade Econômica: a regra de que a atividade de baixo risco não depende de licença prévia e a de que o pedido não decidido no prazo se considera aprovado. Segundo a notícia do tribunal, a maioria entendeu que a dispensa de autorização prévia não implica ausência de fiscalização e que os limites pedidos pelo partido autor já decorrem da legislação: a aprovação tácita cede diante de proibição legal, e a licença ambiental automática é vedada. A divergência considerava necessário fixar expressamente que as demais normas devem ser aplicadas de maneira compatível com a Constituição e entendia que a compensação deve ocorrer em todas as áreas direta ou indiretamente impactadas pela atividade urbanística.",
+        "Para a empresa, é possível sustentar, com base na decisão, a aplicação do art. 3º, I e IX, perante órgãos que ainda condicionam a atividade de baixo risco a alvará ou que deixam pedidos sem resposta. Os limites são relevantes: a classificação de risco pode ser dada por norma estadual ou municipal; a aprovação tácita só alcança Estados e Municípios nas hipóteses do art. 1º, § 5º; e ela não vale no licenciamento ambiental nem nas matérias do art. 3º, § 6º. O alcance exato do julgado depende do acórdão, que não foi lido. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Acórdão não lido: os votos podem conter ressalvas ou condições que a notícia não registra.",
+        "Classificação de risco diferente na legislação estadual, distrital ou municipal, que prevalece sobre o ato federal quando existe (art. 3º, § 1º).",
+        "Aprovação tácita invocada perante Estado ou Município fora das hipóteses do art. 1º, § 5º.",
+        "Atividade sujeita a licenciamento ambiental ou a manifestação de órgãos de proteção a povos indígenas, quilombolas e comunidades tradicionais: as medidas de simplificação não se aplicam.",
+        "A dispensa de licença e a aprovação tácita não afastam a fiscalização posterior nem o dever de cumprir as normas aplicáveis à atividade (Decreto nº 10.178/2019, art. 10, § 2º)."
+      ],
+      "oportunidades": [
+        "Rever exigências de alvará e de licença prévia impostas a atividades classificadas como de baixo risco.",
+        "Organizar o controle de prazos dos pedidos de liberação pendentes, para identificar os que admitem aprovação tácita.",
+        "Examinar contrapartidas urbanísticas sem relação com o impacto direto do empreendimento (art. 3º, XI)."
+      ],
+      "estrategia_principal": "Mapeamento das atividades e dos estabelecimentos por nível de risco e dos pedidos de liberação pendentes, com requerimento administrativo fundamentado no art. 3º, I e IX, da Lei nº 13.874/2019 onde a dispensa de licença ou a aprovação tácita forem cabíveis.",
+      "estrategias_subsidiarias": [
+        "Pedir ao órgão a indicação expressa do prazo máximo de análise, quando ele não tiver sido informado no protocolo (art. 3º, IX).",
+        "Na exigência de contrapartida urbanística, demonstrar ao órgão que a medida se enquadra em uma das alíneas do art. 3º, XI.",
+        "Onde a legislação local classificar o risco de modo diverso, avaliar o pedido de reenquadramento da atividade perante o órgão competente."
+      ],
+      "recomendacoes": [
+        "Ler o acórdão, quando publicado, antes de citá-lo em requerimentos e peças.",
+        "Guardar protocolos, comprovantes de instrução completa e comunicações de prazo de cada pedido.",
+        "Conferir a norma estadual ou municipal de classificação de risco aplicável a cada estabelecimento."
+      ],
+      "links": [
+        {"rotulo": "STF, notícia de 02/12/2026 sobre o julgamento da ADI 6528", "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-regras-da-lei-de-liberdade-economica-para-atividades-de-baixo-risco/"},
+        {"rotulo": "STF, notícia de 10/08/2020 sobre o ajuizamento da ADI 6528", "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=449284&ori=1"},
+        {"rotulo": "Lei nº 13.874/2019", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13874.htm"},
+        {"rotulo": "Lei Complementar nº 140/2011", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp140.htm"},
+        {"rotulo": "Decreto nº 10.178/2019", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d10178.htm"}
+      ],
+      "providencias": [
+        "Classificar as atividades e os estabelecimentos por nível de risco",
+        "Levantar os pedidos de liberação pendentes e o prazo de cada um",
+        "Identificar exigências de alvará para atividades de baixo risco",
+        "Revisar contrapartidas urbanísticas exigidas em estudos de impacto",
+        "Acompanhar a publicação do acórdão da ADI 6528"
+      ],
+      "documentos": [
+        "Atos constitutivos e atividades econômicas de cada estabelecimento",
+        "Alvarás, licenças e autorizações em vigor",
+        "Protocolos de pedidos pendentes e comunicações de prazo",
+        "Norma estadual ou municipal de classificação de risco",
+        "Estudos de impacto e termos de compromisso com contrapartidas"
+      ],
+      "conferencia": "Ação, autor, relator, resultado por maioria, ministros que acompanharam o relator, votos vencidos e fundamentos lidos na notícia publicada pelo STF em 02/12/2026, às 20h26, aberta em 03/12/2026. A notícia não informa a data da sessão nem os artigos questionados: a ADI 6528 era o primeiro item da pauta do Plenário de 02/12/2026, conforme a notícia do STF sobre a pauta desse dia, e a notícia de 10/08/2020 sobre o ajuizamento indica o art. 3º, IX, da Lei nº 13.874/2019; a correspondência com o art. 3º, I e XI, resulta da comparação entre o conteúdo descrito na notícia e o texto da lei. A notícia nomeia nove ministros e não explica a composição do julgamento. O acórdão não foi lido. Arts. 1º, §§ 5º e 6º, e 3º, I, IX, XI e §§ 1º, 2º, 6º, 7º e 10, da Lei nº 13.874/2019, art. 14, § 3º, da Lei Complementar nº 140/2011 e arts. 3º, 8º, 10 e 11 do Decreto nº 10.178/2019 lidos no Planalto na mesma data. O § 12 do art. 3º da Lei nº 13.874/2019, sobre atividades com impacto significativo no meio ambiente, aparece no Planalto com a anotação de inclusão pela Medida Provisória nº 915/2019 e não foi usado neste registro."
+    },
+    {
+      "id": "2026-12-02-presidencia-decreto-13194-cbs",
+      "data": "2026-12-02",
+      "registro": "2026-12-03",
+      "area": "Fiscal",
+      "orgao": "Presidência",
+      "tipo": "Ato normativo",
+      "temas": ["IBS/CBS", "Créditos tributários", "Documentos fiscais", "Ressarcimento"],
+      "impacto": "Médio",
+      "favoravel": false,
+      "titulo": "Decreto altera o regulamento da CBS: substituição de documento fiscal com erro mantém o crédito do adquirente, e o estoque de abertura exige memória de cálculo",
+      "resumo": "O Decreto nº 13.194, de 02/12/2026 (DOU de 02/12/2026, edição extra), altera o Decreto nº 12.955/2026, que regulamenta a CBS. Segundo a Receita Federal, as mudanças constam também da Resolução CGIBS nº 23, da mesma data, quanto ao IBS. Entre os pontos com efeito sobre créditos estão a manutenção dos créditos das operações anteriores nas operações sujeitas à alíquota zero (art. 47, § 7º); a substituição de documento fiscal emitido com erro, com preservação do crédito do adquirente quando este não muda (art. 61-A); o uso em compensação do saldo de pedido de ressarcimento cancelado (art. 39, § 2º); e a exigência de memória de cálculo, por item, do crédito presumido do estoque de abertura, mantida por no mínimo cinco anos (art. 606, §§ 3º e 4º). As alterações valem desde a publicação, salvo as dos arts. 528 a 536, que valem a partir de 1º/01/2027.",
+      "precedentes": ["Decreto nº 13.194/2026", "Decreto nº 12.955/2026", "Resolução CGIBS nº 23/2026"],
+      "alerta": {"texto": "Cooperativas: segundo a Receita Federal, o prazo para a opção pelo regime específico termina em 15/12/2026.", "prazo": "2026-12-15"},
+      "antes": "O Decreto nº 12.955, de 29/04/2026, regulamentou a CBS. Segundo a Receita Federal, as alterações decorrem da experiência acumulada durante a regulamentação da reforma e alcançam, entre outros pontos, o conceito de brinde, a doação com CBS destacada, a correção de documentos fiscais emitidos com erro e os créditos em operações com alíquota zero. A Seção XIV-A do regulamento, sobre a correção de erros por substituição de documento fiscal, é nova. Para as sociedades cooperativas, a opção pelo regime específico devia ser formalizada de 1º de setembro ao último dia de outubro do ano anterior (art. 393, § 1º, na redação original). Nos demais dispositivos, a redação anterior não foi comparada nesta leitura.",
+      "agora": "Nas operações sujeitas à alíquota zero, são mantidos os créditos relativos às operações anteriores, salvo previsão expressa em contrário no regulamento (art. 47, § 7º). Ato conjunto da Receita Federal e do CGIBS poderá prever a substituição de documento fiscal por erro no preenchimento ou na emissão; quando o documento substituto não altera o adquirente, a parcela já extinta da contribuição é aproveitada no novo documento, e o crédito apropriado pelo adquirente é mantido, com a data original (art. 61-A, § 1º, II). O pedido de ressarcimento pode ser cancelado, e o saldo remanescente pode, quando cabível, ser usado em compensação (art. 39, § 2º). O contribuinte deve manter memória de cálculo do crédito presumido do estoque de abertura, individualizada por item, com a documentação comprobatória, por no mínimo cinco anos (art. 606, §§ 3º e 4º). Para as cooperativas, o período de opção passa a terminar no último dia de novembro (art. 393, § 1º), e a anulação de crédito não se aplica quando a operação for beneficiada com alíquota zero por outro dispositivo (art. 391, § 4º).",
+      "aplicar": [
+        "Levantar as operações com alíquota zero e conferir o tratamento dado aos créditos das aquisições correspondentes: a manutenção é a regra, salvo previsão expressa em contrário no regulamento (art. 47, § 7º).",
+        "Montar a memória de cálculo do crédito presumido do estoque de abertura, item a item, com a documentação comprobatória, e guardá-la por no mínimo cinco anos, contados do primeiro período de utilização do crédito (art. 606, §§ 3º e 4º).",
+        "Mapear os erros recorrentes de emissão de documento fiscal e acompanhar o ato conjunto da Receita Federal e do CGIBS que definirá as hipóteses de substituição: o decreto, por si, apenas autoriza esse ato (art. 61-A, caput).",
+        "Quando a substituição reduzir o débito do fornecedor em operação que gerou crédito, obter o aceite do adquirente (art. 61-A, § 2º, I).",
+        "Rever os pedidos de ressarcimento em curso: o cancelamento permite, quando cabível, usar o saldo em compensação, nos termos do art. 53 do regulamento (art. 39, § 2º).",
+        "Empresas do Simples Nacional no regime regular da CBS e do IBS: considerar, antes de pedir ressarcimento, que o recebimento impede a retirada do regime regular no ano-calendário corrente e no seguinte (art. 41, § 5º).",
+        "Cooperativas: conferir o prazo da opção pelo regime específico. O decreto fixa o período de 1º de setembro ao último dia de novembro do ano anterior (art. 393, § 1º); segundo a Receita Federal, em função de decisão judicial, o prazo se encerra em 15/12/2026."
+      ],
+      "fundamentacao": [
+        "Decreto nº 12.955/2026, art. 47, § 7º (redação do Decreto nº 13.194/2026): no caso de operações sujeitas à alíquota zero, são mantidos os créditos relativos às operações anteriores, salvo previsão expressa em contrário no regulamento. O art. 22, § 3º, traz regra semelhante para as etapas precedentes aos fornecimentos de que trata o seu § 1º, I e II.",
+        "Decreto nº 12.955/2026, art. 61-A, caput e § 1º (incluído pelo Decreto nº 13.194/2026): ato conjunto da Receita Federal e do CGIBS poderá prever hipóteses de substituição do documento fiscal, após o fornecimento, em virtude de erro no preenchimento ou na emissão. Se o documento substituto altera o adquirente, aplicam-se as regras de cancelamento do art. 57; se não altera, a parcela extinta da contribuição é aproveitada até o limite do novo documento, e o crédito apropriado pelo adquirente é mantido e vinculado ao documento substituto, preservadas a data da apropriação e as demais características originais.",
+        "Decreto nº 12.955/2026, art. 61-A, §§ 2º e 3º: se a substituição resultar em redução do débito do fornecedor, o desfazimento dos efeitos do documento substituído depende do aceite do adquirente, nas operações que geraram crédito, ou do cumprimento do requisito do art. 38, caput, II, nas que não geraram; as exigências consideram-se atendidas quando o documento substituído serve de instrumento de pagamento da fatura.",
+        "Decreto nº 12.955/2026, arts. 39, § 2º, e 41, § 5º: o pedido de ressarcimento pode ser cancelado, e o valor nominal remanescente do saldo a recuperar pode, quando cabível, ser utilizado para compensação nos termos do art. 53; é vedado ao contribuinte do Simples Nacional, ou ao que venha a optar por esse regime, retirar-se do regime regular da CBS e do IBS se recebeu ressarcimento de créditos no ano-calendário corrente ou no anterior.",
+        "Decreto nº 12.955/2026, art. 26, §§ 2º, V, e 4º: no mesmo período de apuração, os débitos com vencimento anterior são extintos antes dos de vencimento posterior; na extinção parcial de débito vencido, os valores são imputados de forma proporcional entre o principal e os acréscimos legais, e, nas hipóteses dos incisos III e IV do caput, o crédito apropriado pelo adquirente corresponde ao valor integral do recolhimento efetuado.",
+        "Decreto nº 12.955/2026, art. 606, §§ 3º e 4º: o contribuinte deve manter memória de cálculo que demonstre, de forma individualizada por item do estoque de abertura, a apuração do crédito presumido, com a documentação comprobatória, pelo prazo mínimo de cinco anos, a contar do primeiro período de utilização do crédito.",
+        "Decreto nº 12.955/2026, arts. 5º, § 1º, I, e 6º, § 6º: brinde é o bem ou serviço que, não constituindo objeto das atividades do fornecedor, é fornecido gratuitamente a consumidor final, com finalidade promocional ou publicitária ou de outra estratégia comercial; o destaque da CBS no documento fiscal de doação não descaracteriza a condição de consumidor final do doador e não gera crédito na apuração do donatário.",
+        "Decreto nº 12.955/2026, arts. 391, caput e § 4º, e 393: as sociedades cooperativas podem optar por regime específico da CBS, com alíquota zero nas operações entre a cooperativa e o associado ali descritas; a opção é formalizada nos termos de ato conjunto da Receita Federal e do CGIBS, é irretratável para todo o ano-calendário e produz efeitos a partir do primeiro dia do ano seguinte.",
+        "Decreto nº 13.194/2026, arts. 2º e 3º: revoga dispositivos do Decreto nº 12.955/2026 e entra em vigor na data da publicação, salvo quanto às alterações dos arts. 528 a 536, que vigoram a partir de 1º/01/2027."
+      ],
+      "analise": [
+        "Segundo a Receita Federal, a medida não implica renúncia de receitas tributárias e busca dar segurança jurídica e clareza operacional ao regulamento. Para quem apura créditos, três pontos reduzem incerteza: a manutenção do crédito nas operações com alíquota zero aparece como regra do regulamento; a substituição de documento fiscal com erro não compromete o crédito do adquirente quando este permanece o mesmo; e o saldo de um pedido de ressarcimento cancelado pode, quando cabível, voltar à compensação.",
+        "Em sentido contrário, o decreto aumenta o ônus documental do crédito presumido do estoque de abertura: sem a memória de cálculo por item e sem os documentos de suporte, o crédito fica, em tese, exposto a glosa. A substituição de documentos ainda depende de ato conjunto, e a redução do débito do fornecedor por essa via exige o aceite do adquirente quando houve crédito. O regulamento do IBS foi alterado por resolução do CGIBS que não foi lida, e a correspondência entre os dois textos deve ser conferida. Este registro alcança parte dos dispositivos alterados: os setores com regras próprias, como serviços financeiros, imóveis, produtor rural, Zona Franca de Manaus e regime automotivo, devem examinar o texto integral. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Crédito presumido do estoque de abertura sem memória de cálculo por item ou sem documentação comprobatória.",
+        "Substituição de documento fiscal feita antes do ato conjunto que definirá as hipóteses admitidas.",
+        "Falta de aceite do adquirente quando a substituição reduz o débito do fornecedor.",
+        "Previsão expressa em contrário no regulamento, que afasta a manutenção do crédito em operação com alíquota zero.",
+        "Ressarcimento recebido por optante do Simples Nacional, que impede a retirada do regime regular no período do art. 41, § 5º.",
+        "Diferenças entre o regulamento da CBS e o do IBS, alterado por resolução que não foi lida."
+      ],
+      "oportunidades": [
+        "Rever anulações de crédito feitas em operações com alíquota zero.",
+        "Preparar a correção de documentos fiscais com erro sem perda do crédito do adquirente, quando o ato conjunto for editado.",
+        "Reavaliar pedidos de ressarcimento em curso, comparando-os com a compensação do saldo."
+      ],
+      "estrategia_principal": "Revisão da apuração da CBS e do IBS à luz do novo texto: créditos mantidos nas operações com alíquota zero, dossiê do crédito presumido do estoque de abertura e procedimento interno para a correção de documentos fiscais.",
+      "estrategias_subsidiarias": [
+        "Para dúvidas que o decreto não resolve, registrar a interpretação adotada e os seus fundamentos, nos termos do programa de conformidade de 2027 (Ato Conjunto RFB/CGIBS nº 9/2026).",
+        "Nos contratos com fornecedores e clientes, prever o dever de aceite e de cooperação na substituição de documentos fiscais.",
+        "Cooperativas: decidir sobre a opção pelo regime específico dentro do prazo informado pela Receita Federal."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral do decreto e da Resolução CGIBS nº 23/2026 nos pontos do setor de atuação.",
+        "Atualizar a parametrização fiscal dos sistemas antes de janeiro de 2027.",
+        "Guardar a memória de cálculo do estoque de abertura junto com os inventários e os documentos de aquisição."
+      ],
+      "links": [
+        {"rotulo": "Decreto nº 13.194/2026", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm"},
+        {"rotulo": "Decreto nº 12.955/2026", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm"},
+        {"rotulo": "Receita Federal, notícia de 02/12/2026 sobre as alterações nos regulamentos da CBS e do IBS", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/mf-e-cgibs-aperfeicoam-regulamento-da-cbs-e-do-ibs-para-ampliar-seguranca-juridica-e-facilitar-implementacao-da-reforma-tributaria"}
+      ],
+      "providencias": [
+        "Levantar as operações com alíquota zero e os créditos vinculados",
+        "Montar a memória de cálculo do estoque de abertura, item a item",
+        "Mapear erros de emissão de documentos fiscais e os adquirentes envolvidos",
+        "Rever os pedidos de ressarcimento em curso",
+        "Cooperativas: verificar a opção pelo regime específico até 15/12/2026"
+      ],
+      "documentos": [
+        "Inventário do estoque de abertura e documentos de aquisição",
+        "Apuração da CBS e do IBS e demonstrativo de créditos",
+        "Documentos fiscais emitidos com erro e comprovantes de pagamento",
+        "Pedidos de ressarcimento e respectivos despachos",
+        "Atos conjuntos da Receita Federal e do CGIBS sobre substituição de documentos"
+      ],
+      "conferencia": "Número, data, ementa, publicação (DOU de 02/12/2026, edição extra, conforme a página do Planalto), revogações e vigência lidos no texto do Decreto nº 13.194/2026 no Planalto, em 03/12/2026. Foram lidos, por perguntas dirigidas a cada dispositivo, os arts. 5º, § 1º, I; 6º, § 6º; 22, § 3º; 26; 39, § 2º; 41, § 5º; 47, § 7º; 61-A; 391, § 4º; 393, § 1º; e 606, §§ 3º e 4º, do Decreto nº 12.955/2026, na redação nova; os arts. 391 e 393 foram lidos também no texto do Decreto nº 12.955/2026 no Planalto, que traz a redação original do § 1º do art. 393. Os demais dispositivos alterados (documentos fiscais, DeRE, serviços financeiros, imóveis, produtor rural, Zona Franca de Manaus e regime automotivo) não foram lidos, e os arts. 38, 53 e 57, a que o texto remete, também não. O prazo de 15/12/2026 para a opção das cooperativas, atribuído a decisão judicial, vem da notícia da Receita Federal de 02/12/2026 e não consta do decreto; a decisão não foi identificada. A Resolução CGIBS nº 23/2026 e a edição do Diário Oficial não foram abertas."
+    },
+    {
+      "id": "2026-12-01-rfb-ato-conjunto-pnct-2027",
+      "data": "2026-12-01",
+      "registro": "2026-12-03",
+      "area": "Fiscal",
+      "orgao": "RFB",
+      "tipo": "Ato normativo",
+      "temas": ["IBS/CBS", "Obrigações acessórias", "Conformidade tributária"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "IBS e CBS em 2027: Receita e Comitê Gestor afastam penalidade de obrigação acessória em caso de dúvida relevante e boa-fé",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 9, de 1º/12/2026, regulamenta o Programa Nacional de Conformidade Tributária (PNCT) para o período de transição do IBS e da CBS em 2027. O enquadramento é automático para todos os contribuintes e responsáveis, salvo manifestação em contrário (art. 3º). A adoção de interpretação razoável e tecnicamente fundamentada, em matéria de dúvida interpretativa relevante, não caracteriza descumprimento das obrigações acessórias do IBS e da CBS nem gera penalidade, se atendidos cinco requisitos cumulativos (art. 6º). As comunicações de monitoramento e de cruzamento de dados não iniciam procedimento fiscal nem afastam a espontaneidade (art. 7º). O ato produz efeitos até 31/12/2027 (art. 12).",
+      "precedentes": ["Ato Conjunto RFB/CGIBS nº 9/2026", "Lei Complementar nº 214/2025, arts. 471-A a 471-C", "CTN, arts. 138 e 194, §§ 2º e 3º"],
+      "alerta": null,
+      "antes": "Para 2026, o programa havia sido regulamentado pelo Ato Conjunto RFB/CGIBS nº 5, de 12/08/2026. Segundo a notícia do Ministério da Fazenda, esse ato tratava da adaptação às obrigações de emissão de documentos fiscais: priorizava a orientação e a correção de inconsistências, previa que as comunicações de monitoramento não caracterizavam, por si só, início de procedimento fiscal e condicionava a permanência no programa à correção das inconsistências apontadas até 31/12/2026. O tratamento das divergências de interpretação em 2027, ano em que, segundo a Receita Federal, começa a cobrança efetiva dos novos tributos, é objeto do novo ato.",
+      "agora": "Em 2027, o contribuinte ou responsável enquadrado no PNCT não é penalizado, quanto às obrigações acessórias do IBS e da CBS, por adotar interpretação razoável e tecnicamente fundamentada, desde que, cumulativamente: a matéria envolva dúvida interpretativa relevante, sem regulamentação nem orientação administrativa na data do fato gerador; a interpretação tenha fundamento técnico; não haja intenção de reduzir ou suprimir indevidamente informação ou recolhimento de tributo; não haja omissão de fatos, operações ou elementos relevantes; e a conduta não tenha impedido ou dificultado o conhecimento, pela administração, do fato gerador ou da natureza da operação (art. 6º, I a V). A uniformização posterior da interpretação não descaracteriza a conformidade dos procedimentos adotados antes (art. 6º, § 2º). O art. 6º trata de obrigações acessórias e de penalidade; não menciona o tributo devido.",
+      "aplicar": [
+        "Permanecer no programa: cumprir os critérios da boa-fé objetiva (informação e transparência, lealdade e cooperação, coerência), atender no prazo às comunicações da administração e corrigir, no prazo assinalado, as inconsistências identificadas (arts. 2º, IV, e 4º).",
+        "Diante de dúvida sobre a aplicação da legislação do IBS e da CBS, registrar por escrito, na época da operação, a interpretação adotada e os seus fundamentos técnicos, com a indicação dos dispositivos que geram a dúvida.",
+        "Preparar a manifestação técnica de conformidade com o conteúdo exigido: identificação precisa da operação, dispositivos cuja interpretação gera dúvida, interpretação adotada e seus fundamentos, e demonstração de lacuna, divergência ou ausência de orientação. É vedada a discussão em tese (art. 8º, § 1º).",
+        "O contribuinte apresenta a manifestação em resposta a notificação, intimação, termo de esclarecimento ou outro questionamento da administração; as entidades representativas e o Conselho Federal de Contabilidade a encaminham à Receita Federal ou ao CGIBS por processo digital (art. 8º, §§ 2º e 3º).",
+        "Ao receber comunicação de monitoramento ou de cruzamento de dados, avaliar a autorregularização: a comunicação não caracteriza início de procedimento fiscal nem afasta a espontaneidade (art. 7º; CTN, art. 138).",
+        "Avaliar a indicação de profissional habilitado no Conselho Regional de Contabilidade para receber comunicações e auxiliar na autorregularização; a indicação exige anuência expressa e não transfere responsabilidade tributária (arts. 10 e 11)."
+      ],
+      "fundamentacao": [
+        "Ato Conjunto RFB/CGIBS nº 9/2026, arts. 3º a 5º: enquadramento automático de todos os contribuintes e responsáveis sujeitos ao IBS e à CBS, salvo manifestação em contrário; permanência condicionada à boa-fé objetiva, ao atendimento tempestivo das comunicações e à correção das inconsistências no prazo assinalado; os enquadrados fazem jus às garantias do ato.",
+        "Ato Conjunto RFB/CGIBS nº 9/2026, art. 6º, caput, I a V, e §§ 1º e 2º: a interpretação razoável e tecnicamente fundamentada não caracteriza descumprimento das obrigações acessórias do IBS e da CBS, observados os requisitos cumulativos; a relevância da dúvida pode ser comprovada por manifestação técnica ou pela instauração, admissão ou acolhimento de requerimento de harmonização, ou por resolução do Comitê de Harmonização; a uniformização posterior não descaracteriza a conformidade dos procedimentos anteriores.",
+        "Ato Conjunto RFB/CGIBS nº 9/2026, art. 7º: as comunicações decorrentes do monitoramento, do cruzamento de dados ou do acompanhamento da conformidade não caracterizam início de procedimento fiscal, não afastam a espontaneidade do contribuinte e destinam-se prioritariamente à promoção da conformidade e da autorregularização.",
+        "Ato Conjunto RFB/CGIBS nº 9/2026, arts. 8º e 9º: conteúdo e legitimados da manifestação técnica de conformidade; hipóteses de não aceitação (dados inexatos ou inverídicos, descrição incompleta ou inexata do fato, caráter protelatório, arguição de inconstitucionalidade ou negativa de aplicação da legislação); encaminhamento da dúvida relevante como requerimento de harmonização, proposta de edição de norma ou orientação administrativa, com prazo de adaptação quando concedido.",
+        "Lei Complementar nº 214/2025, arts. 471-A a 471-C (incluídos pela Lei Complementar nº 227/2026): instituem o PNCT, de adesão voluntária, a ser regulamentado por ato conjunto do CGIBS e da Receita Federal, e admitem, para os participantes, entre outras medidas, a redução de penalidades por descumprimento de obrigação principal ou acessória e a priorização da análise de pedidos de ressarcimento do IBS e da CBS.",
+        "CTN, art. 194, §§ 2º e 3º (incluídos pela Lei Complementar nº 236/2026): a administração tributária deve priorizar métodos preventivos que permitam ao sujeito passivo autorregularizar o pagamento dos tributos e as obrigações acessórias antes da lavratura do auto de infração, e estabelecer programas de conformidade com base, entre outros princípios, na boa-fé e na prevenção de litígios e de imposição de penalidades.",
+        "CTN, art. 138, caput e parágrafo único (caput com a redação da Lei Complementar nº 236/2026): a denúncia espontânea da infração, acompanhada, se for o caso, do pagamento do tributo devido e dos juros de mora, exclui a responsabilidade, inclusive em relação à multa de mora; não se considera espontânea a denúncia apresentada após o início de procedimento administrativo ou medida de fiscalização relacionados com a infração."
+      ],
+      "analise": [
+        "O ato dá forma, para 2027, a uma garantia de conduta: quem aplicar a nova legislação com fundamento técnico, em ponto ainda não regulamentado nem orientado, não responde por penalidade de obrigação acessória se a interpretação oficial vier depois em outro sentido. A proteção é condicionada. Depende de a dúvida ser relevante, o que se comprova por manifestação técnica ou pela instauração de requerimento de harmonização, e depende de transparência: a omissão de fatos e a conduta que dificulte o conhecimento da operação pelo Fisco afastam a garantia.",
+        "Dois limites merecem atenção. O art. 6º refere-se às obrigações acessórias e à penalidade ligada a divergências interpretativas; o texto não trata do tributo que venha a ser considerado devido, de modo que, em tese, a diferença de IBS ou de CBS continua exigível. Além disso, o contribuinte só apresenta a sua manifestação técnica quando questionado pela administração, o que torna decisiva a documentação produzida na época da operação. Quanto à espontaneidade, é possível sustentar, com apoio no art. 7º, que o aviso de inconsistência não impede a denúncia espontânea do art. 138 do CTN. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Dúvida que a administração não reconheça como relevante, por já existir regulamentação ou orientação na data do fato gerador.",
+        "Interpretação sem registro contemporâneo dos fundamentos técnicos, difícil de comprovar quando houver questionamento.",
+        "Manifestação técnica não aceita: dados inexatos, descrição incompleta do fato, caráter protelatório ou arguição de inconstitucionalidade (art. 8º, § 4º).",
+        "A garantia do art. 6º refere-se a penalidade de obrigação acessória; o texto não afasta a exigência do tributo.",
+        "Perda das condições de permanência por falta de resposta às comunicações ou de correção das inconsistências no prazo (art. 4º).",
+        "Efeitos limitados a 31/12/2027 (art. 12)."
+      ],
+      "oportunidades": [
+        "Documentar desde já as posições interpretativas adotadas na parametrização dos sistemas e na emissão de documentos fiscais para 2027.",
+        "Levar as dúvidas comuns ao setor às entidades representativas, que podem apresentar manifestação técnica diretamente à Receita Federal ou ao CGIBS.",
+        "Tratar as comunicações de monitoramento como oportunidade de autorregularização, com a espontaneidade preservada."
+      ],
+      "estrategia_principal": "Inventário das dúvidas interpretativas relevantes na aplicação do IBS e da CBS às operações da empresa, com memorando técnico para cada posição adotada, pronto para instruir a manifestação técnica de conformidade.",
+      "estrategias_subsidiarias": [
+        "Articular com a entidade setorial a apresentação de manifestação técnica sobre as dúvidas comuns ao setor.",
+        "Diante de comunicação de inconsistência, avaliar a correção espontânea antes do início de procedimento fiscal.",
+        "Acompanhar as normas, as orientações e as resoluções de harmonização editadas sobre os pontos mapeados e ajustar os procedimentos no prazo de adaptação concedido."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral do ato antes de estruturar os procedimentos internos.",
+        "Definir quem responde às comunicações da Receita Federal e do CGIBS e em que prazo.",
+        "Formalizar a anuência do profissional contábil indicado, se a empresa optar pela indicação."
+      ],
+      "links": [
+        {"rotulo": "Ato Conjunto RFB/CGIBS nº 9/2026 (texto publicado pela Receita Federal)", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria/ato-conjunto-rfb-cgibs-9-01-12-docx.pdf"},
+        {"rotulo": "Receita Federal, notícia de 02/12/2026 sobre o programa de conformidade para 2027", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/programa-de-conformidade-reconhece-boa-fe-do-contribuinte-na-transicao-da-reforma-tributaria"},
+        {"rotulo": "Lei Complementar nº 214/2025 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"},
+        {"rotulo": "Código Tributário Nacional", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"},
+        {"rotulo": "Ministério da Fazenda, notícia de 13/08/2026 sobre o programa de 2026", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/agosto/receita-federal-e-cgibs-regulamentam-programa-nacional-de-conformidade-tributaria-para-apoiar-adaptacao-a-reforma-tributaria-no-ano-de-2026"}
+      ],
+      "providencias": [
+        "Listar as dúvidas interpretativas relevantes por operação",
+        "Redigir memorando técnico para cada posição adotada",
+        "Definir o responsável pelas respostas às comunicações do Fisco",
+        "Avaliar a indicação de profissional contábil ao programa",
+        "Acompanhar orientações e resoluções de harmonização sobre os pontos mapeados"
+      ],
+      "documentos": [
+        "Memorandos e pareceres técnicos sobre a interpretação adotada",
+        "Documentos fiscais e parametrizações de sistema das operações envolvidas",
+        "Comunicações recebidas da Receita Federal e do CGIBS e respostas enviadas",
+        "Comprovantes de autorregularização",
+        "Termo de anuência do profissional contábil indicado"
+      ],
+      "conferencia": "Número, data, signatários e arts. 2º a 13 conferidos no texto do Ato Conjunto RFB/CGIBS nº 9/2026 publicado em PDF no portal da Receita Federal, em 03/12/2026, por perguntas dirigidas a cada artigo; a leitura não foi contínua, e o texto integral deve ser consultado antes de ser citado. A notícia da Receita Federal de 02/12/2026 informa que o ato foi publicado nessa data; a edição do Diário Oficial da União não foi aberta. O ato não fixa em dias o prazo de adaptação (art. 9º) nem indica o meio para a manifestação contrária ao enquadramento (art. 3º). Arts. 471-A a 471-C da Lei Complementar nº 214/2025 e arts. 108, 138 e 194 do CTN lidos no Planalto na mesma data. A descrição do programa de 2026 vem da notícia do Ministério da Fazenda de 13/08/2026; o Ato Conjunto RFB/CGIBS nº 5/2026 não foi lido."
+    },
     {
       "id": "2026-12-01-stf-adi-7591-portuarios",
       "data": "2026-12-01",
