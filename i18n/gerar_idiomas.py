@@ -52,7 +52,7 @@ JS_TEXTOS = ['Menu', 'Fechar', 'Nome', 'Empresa', 'Telefone', 'Mensagem (sem doc
              'Olá. Escrevo a respeito do {tema}.', 'Tema', 'Atuação',
              '{a} de {b} providências concluídas', '{n} em andamento', '{a} de {b} documentos', 'próximo prazo interno: {d}',
              'faltam {n} dias', 'falta 1 dia', 'vence hoje', 'prazo encerrado', '1 registro', '{n} registros', '{a} de {b} registros',
-             'Pausar a faixa de novidades', 'Continuar a faixa de novidades']
+             'Pausar a faixa de novidades', 'Continuar a faixa de novidades', 'Temas']
 
 VAZIOS = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 EM_LINHA = {'a', 'b', 'i', 'em', 'strong', 'small', 'span', 'br', 'abbr', 'sup', 'sub', 'u', 'mark', 'time', 'wbr'}
