@@ -135,12 +135,12 @@ e849a66	9 temas
 981955a	Monitor jurídico
 e8930e5	Precedentes, atos normativos e mudanças operacionais que impactam o setor empresarial e o contribuinte, em todas as áreas de atuação do escritório, registrados com os dispositivos legais aplicáveis, a fonte oficial e o que fazer na prática.
 6bf2378	Últimos registros do monitor
+a7f3e6d	TSE: eleito por partido que não atingiu a cláusula de desempenho em 2026 pode mudar de legenda sem perder o mandato
+988dda1	03/12/2026 · TSE
 9693217	STF mantém a dispensa de licença para atividades de baixo risco e a aprovação tácita da Lei de Liberdade Econômica
 00f2b5b	02/12/2026 · STF
-4848166	Decreto altera o regulamento da CBS: substituição de documento fiscal com erro mantém o crédito do adquirente, e o estoque de abertura exige memória de cálculo
+83f8363	Decreto regulamenta o PRESIQ: créditos financeiros da indústria química, a partir de 2027, serão reservados por ordem de protocolo do pedido
 e009b34	02/12/2026 · Presidência
-dbd0682	STF: liminar permite a terminais e operadores portuários contratar não registrados no Ogmo para adequar as equipes à escala 5×2
-3af2462	01/12/2026 · STF
 65c5213	Abrir o monitor
 5ce2178	Infraestrutura, energia, saúde, tecnologia, segurança, cidades inteligentes, urbanismo, mobilidade, portos e logística, agronegócio, desporto, imobiliário e serviços.
 c739b91	São os setores em que o escritório concentra sua atuação, tanto em operações privadas quanto em projetos com o poder público.
@@ -582,7 +582,7 @@ bf971e2	Precedentes, atos normativos e mudanças operacionais que impactam o set
 64b3fc6	Breviário de informações selecionadas, especialmente as que impactam o setor empresarial e o contribuinte, nas áreas de atuação do nosso escritório.
 6ea418d	Critério editorial: a seleção dos registros e os filtros desta página refletem escolhas do escritório, orientadas por sua visão e por sua missão na advocacia. São interpretações breves e próprias do escritório: não reproduzem, necessariamente, a posição de terceiros nem a orientação dominante, e o Monitor não é um panorama completo da jurisprudência.
 a511bd7	O escritório as publica no exercício da liberdade e da independência profissionais (Constituição Federal, art. 133; Lei nº 8.906/1994, arts. 2º, § 3º, 7º, I, e 31, §§ 1º e 2º). Cada registro indica os dispositivos legais aplicáveis, a fonte oficial, o que foi conferido e o que ainda depende de confirmação. As estratégias são apresentadas como hipóteses: a análise de cada caso define o caminho.
-ac42022	Atualizado em 3 de dezembro de 2026 · 15 registros
+27ceac2	Atualizado em 4 de dezembro de 2026 · 17 registros
 14dce47	Alertas
 6579fdd	Cooperativas: segundo a Receita Federal, o prazo para a opção pelo regime específico termina em 15/12/2026.
 8fe792e	até 15/12/2026
@@ -601,6 +601,7 @@ add4c63	Órgão
 a4114a8	Todos
 dbdffcb	STF
 6db0fb3	STJ
+037bb9f	TSE
 bfe6ce3	CARF
 49a0fb6	RFB
 795fa9d	PGFN
@@ -611,6 +612,7 @@ f714a38	Aprovação tácita
 065ef5a	Atendimento ao consumidor (SAC)
 fd5abbc	Bem de família
 f3927cb	CAPAG
+2da444c	Cláusula de desempenho
 29eb1f7	Compensação
 b64b033	Conformidade tributária
 334a777	Contratos imobiliários
@@ -619,11 +621,15 @@ b64b033	Conformidade tributária
 a3c731a	Documentos fiscais
 43fab06	Escala 5×2
 2502034	Execução fiscal
+515817a	Federações partidárias
+aed91f2	Fidelidade partidária
 3bfd774	Garantias
 47b36e1	Habilitação de crédito
 e434e1e	Homologação
 d786cb1	IBS/CBS
 404a823	IRPJ/CSLL
+c2143f2	Incentivos fiscais
+0f5adca	Indústria química
 befdd0f	Jornada de trabalho
 0df2b92	Liberdade econômica
 d813f60	Licenças e alvarás
@@ -649,10 +655,16 @@ e5d0bd0	Orientação operacional
 6dd2d5c	Precedente qualificado
 3394dbd	Súmula
 2dc9485	Precedente ou ato
+e9f9f6b	TSE, Ação de Justificação de Desfiliação Partidária nº 0603208-26.2026.6.0000
+053b17e	Constituição Federal, art. 17, §§ 3º, 5º e 6º
+2eee39b	Emenda Constitucional nº 97/2017, art. 3º
+929e9d1	Lei nº 9.096/1995, arts. 11-A e 22-A
 f64b9d2	STF, ADI 6528
 3ce344a	Lei nº 13.874/2019, art. 3º, I, IX e XI
 5f97ea7	Lei Complementar nº 140/2011, art. 14, § 3º
 41cf511	Decreto nº 10.178/2019
+9ec9985	Decreto nº 13.196/2026
+5b7004a	Lei nº 15.294/2025, arts. 1º a 5º e Anexo Único
 ff92d20	Decreto nº 13.194/2026
 27fa7c7	Decreto nº 12.955/2026
 d640ef7	Resolução CGIBS nº 23/2026
@@ -699,15 +711,26 @@ f46edd0	Alto
 a62405e	Buscar
 9450a28	palavra, tema ou número do ato
 d22f683	Limpar filtros
-bbfc5aa	15 registros
-d67cd8b	Precedente qualificado, impacto médio
-c7a62ac	O Plenário do STF julgou improcedente, por maioria, a ADI 6528 (relator ministro Cristiano Zanin), ajuizada em 2020 contra a Lei nº 13.874/2019. Ficam mantidas a dispensa de atos públicos de liberação para atividades de baixo risco (art. 3º, I), a aprovação tácita do pedido não decidido no prazo (art. 3º, IX) e a vedação de medida compensatória ou mitigatória abusiva no direito urbanístico (art. 3º, XI). Segundo a notícia do STF, de 02/12/2026, prevaleceu o entendimento de que essas medidas de simplificação não se aplicam ao licenciamento ambiental nem afastam a proteção constitucional de povos indígenas, quilombolas e demais comunidades tradicionais. Ficaram vencidos a ministra Cármen Lúcia e os ministros Flávio Dino e Edson Fachin.
+c98b181	17 registros
+87836f8	Precedente, impacto médio
+d84f892	O Plenário do TSE decidiu em 03/12/2026, por unanimidade (Ação de Justificação de Desfiliação Partidária nº 0603208-26.2026.6.0000, relator ministro Sebastião Reis Júnior), que dois deputados federais eleitos em 2026 pelo Avante, partido que não atingiu a cláusula de desempenho, podem deixar a legenda sem perder o mandato. O pedido foi julgado parcialmente procedente: a autorização fica condicionada à filiação a partido que tenha atingido a cláusula. O fundamento indicado é o art. 17, § 5º, da Constituição Federal. A decisão foi tomada em caso concreto, sem efeito vinculante, e é conhecida pela notícia do tribunal; o acórdão não foi lido.
 66db936	Comparar a posição anterior e a atual
 1177e4e	Antes
-71fce65	A ação tramitava desde agosto de 2020. Segundo a notícia do STF sobre o ajuizamento, o partido autor sustentava que a aprovação tácita do art. 3º, IX, permitiria liberar atividades com impacto socioambiental sem a avaliação prévia do órgão competente e alcançaria atos da Funai, do Incra e da Fundação Cultural Palmares, em prejuízo de povos indígenas e de comunidades tradicionais. Enquanto a ação esteve pendente, a validade da dispensa de licença para o baixo risco e do deferimento pelo silêncio da administração permaneceu em discussão no tribunal.
+35d6c42	A regra é a perda do mandato de quem se desfilia, sem justa causa, do partido pelo qual foi eleito (Lei nº 9.096/1995, art. 22-A; Constituição Federal, art. 17, § 6º). A lei lista três hipóteses de justa causa, e a Constituição acrescenta a anuência do partido. Ao lado delas, o art. 17, § 5º, da Constituição, incluído pela Emenda Constitucional nº 97/2017, assegura o mandato ao eleito por partido que não preencha os requisitos da cláusula de desempenho e lhe faculta a filiação a outro que os tenha atingido. Para a legislatura seguinte às eleições de 2026 vale o terceiro patamar da regra de transição: 2,5% dos votos válidos para a Câmara dos Deputados, distribuídos em pelo menos um terço das unidades da Federação, com mínimo de 1,5% em cada uma, ou treze deputados federais eleitos em pelo menos um terço das unidades (Emenda Constitucional nº 97/2017, art. 3º, parágrafo único, III).
 809cae5	Agora
-33700b3	O pedido foi julgado improcedente. Segundo a notícia do STF, o relator afirmou que a dispensa de autorização prévia alcança apenas atividades de baixo risco, que continuam sujeitas à fiscalização posterior; que a liberação por decurso de prazo é exceção e não vale quando houver proibição em lei; que a legislação já veda a licença ambiental automática; e que a regra não se aplica a procedimentos que dependam da manifestação dos órgãos de proteção a povos indígenas, quilombolas e comunidades tradicionais. Quanto às compensações, a norma não interfere no Estudo de Impacto Ambiental nem acaba com as compensações: apenas impede exigências abusivas. Acompanharam o relator os ministros André Mendonça, Nunes Marques, Alexandre de Moraes, Luiz Fux e Dias Toffoli. A notícia não registra tese, interpretação conforme nem modulação de efeitos; o acórdão não foi lido.
+7c423f1	Segundo a notícia do TSE, o Plenário reconheceu a dois deputados federais eleitos pela Bahia em 2026 o direito de deixar o Avante sem perda do mandato, porque o partido não atingiu a cláusula de desempenho naquelas eleições; os autores informaram que a legenda obteve cerca de 1,59% dos votos válidos nacionais para a Câmara e elegeu cinco deputados federais em três estados. A autorização foi condicionada à nova filiação a partido que tenha atingido a cláusula. O relator afirmou que a regra deve equilibrar o pleno exercício do mandato e a preservação dos partidos minoritários, e que o exame da justa causa deve considerar os esforços concretos e juridicamente idôneos do partido para superar a cláusula por meio de federação partidária; entendimento diverso poderia desnaturar as federações. A notícia não esclarece como esse ponto influiu no resultado, qual parte do pedido não foi acolhida nem se há prazo para a nova filiação.
 81a23d3	Como aplicar
+9b01a8f	Conferir, nos resultados oficiais das eleições de 2026 para a Câmara dos Deputados, se o partido atingiu um dos dois critérios da cláusula de desempenho (Emenda Constitucional nº 97/2017, art. 3º, parágrafo único, III).
+e21a1b9	Verificar se o partido integra federação registrada no TSE: a federação atua como se fosse uma única agremiação, e as normas de fidelidade partidária se aplicam a ela (Lei nº 9.096/1995, art. 11-A, caput e §§ 1º e 9º).
+55cfa58	Escolher legenda de destino que tenha atingido a cláusula: a filiação a partido que também não a atingiu não está coberta pelo art. 17, § 5º, da Constituição Federal.
+6243ea1	Considerar que a decisão divulgada foi tomada em ação proposta pelos próprios eleitos para justificar a desfiliação; a necessidade de medida semelhante antes da mudança deve ser avaliada em cada caso.
+76287a8	No partido de destino, ter em conta que a nova filiação não é considerada na distribuição dos recursos do fundo partidário nem do tempo de rádio e de televisão (Constituição Federal, art. 17, § 5º).
+ded8e72	Fidelidade partidária · Cláusula de desempenho · Federações partidárias
+7034f3d	Ler o informe completo
+d67cd8b	Precedente qualificado, impacto médio
+c7a62ac	O Plenário do STF julgou improcedente, por maioria, a ADI 6528 (relator ministro Cristiano Zanin), ajuizada em 2020 contra a Lei nº 13.874/2019. Ficam mantidas a dispensa de atos públicos de liberação para atividades de baixo risco (art. 3º, I), a aprovação tácita do pedido não decidido no prazo (art. 3º, IX) e a vedação de medida compensatória ou mitigatória abusiva no direito urbanístico (art. 3º, XI). Segundo a notícia do STF, de 02/12/2026, prevaleceu o entendimento de que essas medidas de simplificação não se aplicam ao licenciamento ambiental nem afastam a proteção constitucional de povos indígenas, quilombolas e demais comunidades tradicionais. Ficaram vencidos a ministra Cármen Lúcia e os ministros Flávio Dino e Edson Fachin.
+71fce65	A ação tramitava desde agosto de 2020. Segundo a notícia do STF sobre o ajuizamento, o partido autor sustentava que a aprovação tácita do art. 3º, IX, permitiria liberar atividades com impacto socioambiental sem a avaliação prévia do órgão competente e alcançaria atos da Funai, do Incra e da Fundação Cultural Palmares, em prejuízo de povos indígenas e de comunidades tradicionais. Enquanto a ação esteve pendente, a validade da dispensa de licença para o baixo risco e do deferimento pelo silêncio da administração permaneceu em discussão no tribunal.
+33700b3	O pedido foi julgado improcedente. Segundo a notícia do STF, o relator afirmou que a dispensa de autorização prévia alcança apenas atividades de baixo risco, que continuam sujeitas à fiscalização posterior; que a liberação por decurso de prazo é exceção e não vale quando houver proibição em lei; que a legislação já veda a licença ambiental automática; e que a regra não se aplica a procedimentos que dependam da manifestação dos órgãos de proteção a povos indígenas, quilombolas e comunidades tradicionais. Quanto às compensações, a norma não interfere no Estudo de Impacto Ambiental nem acaba com as compensações: apenas impede exigências abusivas. Acompanharam o relator os ministros André Mendonça, Nunes Marques, Alexandre de Moraes, Luiz Fux e Dias Toffoli. A notícia não registra tese, interpretação conforme nem modulação de efeitos; o acórdão não foi lido.
 5fd5105	Verificar a classificação de risco da atividade: o ato do Executivo federal vale na ausência de legislação estadual, distrital ou municipal específica e, na falta dele, aplica-se resolução do CGSIM (Lei nº 13.874/2019, art. 3º, § 1º).
 f7b27e8	A atividade de baixo risco exercida exclusivamente em propriedade privada, própria ou de terceiros consensuais, dispensa ato público de liberação (art. 3º, I), mas fica sujeita à fiscalização posterior, de ofício ou por denúncia (art. 3º, § 2º).
 083c5f1	Nos pedidos de licença, autorização, alvará, registro e demais atos de liberação, instruir o processo com todos os elementos exigidos e guardar o protocolo e a comunicação do prazo máximo de análise: a aprovação tácita depende do decurso desse prazo sem decisão (art. 3º, IX).
@@ -715,9 +738,19 @@ f7b27e8	A atividade de baixo risco exercida exclusivamente em propriedade privad
 52cba36	Não contar com a aprovação tácita em questões tributárias, em registro de marcas, quando a decisão importar compromisso financeiro da administração (art. 3º, § 6º) nem no licenciamento ambiental (Lei Complementar nº 140/2011, art. 14, § 3º).
 e6aacba	Diante de exigência de contrapartida em estudo de impacto ou em liberação urbanística, examinar se ela se enquadra nas hipóteses de abuso do art. 3º, XI, como a prestação para áreas além das diretamente impactadas pela atividade (alínea "d").
 522dc3d	Liberdade econômica · Licenças e alvarás · Aprovação tácita
-7034f3d	Ler o informe completo
-14467e9	Exige atenção
 08ef54a	Ato normativo, impacto médio
+2b4a7bc	O Decreto nº 13.196, de 02/12/2026 (DOU de 03/12/2026), regulamenta o Programa Especial de Sustentabilidade da Indústria Química (PRESIQ), instituído pela Lei nº 15.294/2025 para o período de 1º/01/2027 a 31/12/2031. A habilitação passa a ter duas etapas: pré-habilitação no Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) e habilitação na Receita Federal. Na modalidade industrial, o crédito de cada exercício é reservado pela ordem de protocolo da estimativa apresentada pela empresa, até o limite anual de cada grupo de produtos; na modalidade investimento, os projetos são selecionados por edital, com limite de R$ 50 milhões de crédito por ano. Os créditos correspondem a IRPJ e CSLL e podem ser compensados com débitos de tributos federais ou ressarcidos em dinheiro. A habilitação, a compensação e o ressarcimento ainda dependem de atos do MDIC e da Receita Federal.
+e53df3c	A Lei nº 15.294/2025 instituiu o PRESIQ e fixou as modalidades, os requisitos, os percentuais e os limites globais dos créditos financeiros, com efeitos a partir de 1º/01/2027 (art. 12, I), mas deixou para o regulamento os critérios econômicos, sociais e ambientais e a comprovação dos requisitos perante o MDIC (art. 2º, § 2º, IV, e § 7º). Não havia procedimento para pedir a habilitação nem regra para repartir os limites anuais entre as empresas.
+ba4adc8	O decreto organiza o acesso ao programa. A empresa pede a pré-habilitação à Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços do MDIC, por processo digital, com documentos que abrangem a matriz e todas as filiais, e depois requer a habilitação à Receita Federal, que verifica a tributação pelo lucro real, a regularidade quanto aos tributos federais e as condições para a fruição de benefícios fiscais. Na modalidade industrial, a empresa informa uma estimativa de crédito, calculada pela média das operações dos três anos anteriores, e o MDIC provisiona o valor pela ordem de protocolo, até esgotar o limite anual de cada grupo de produtos; o que exceder vai para lista de espera, e nem o provisionamento nem a posição na lista passam para o exercício seguinte. Na modalidade investimento, a habilitação não basta: o projeto precisa ser aprovado em edital. A compensação e o ressarcimento dependem da habilitação e de comunicação prévia do MDIC à Receita Federal, a quem cabe disciplinar os procedimentos (arts. 22 e 23). O decreto está em vigor desde 03/12/2026; os créditos só podem ser apurados a partir de 1º/01/2027.
+037fe05	Verificar o enquadramento: central petroquímica, indústria química ou biorrefinaria que adquira ou importe os insumos listados no art. 2º, I, da Lei nº 15.294/2025, ou que tenha projeto de ampliação ou modernização de capacidade instalada (art. 2º, II e § 1º).
+71ec5b3	Conferir os requisitos: lucro real, regularidade quanto aos tributos federais, número de empregados igual ou superior ao de 1º/01/2025 e investimento em pesquisa, desenvolvimento e inovação (Lei nº 15.294/2025, art. 2º, § 2º; Decreto nº 13.196/2026, arts. 3º e 4º, § 1º).
+6cd77cb	Reunir os documentos da pré-habilitação, de matriz e filiais: atos societários, certificado de regularidade do FGTS, licenças e certidões, comprovação de investimento em pesquisa e desenvolvimento e extrato do FGTS com o número de empregados (Decreto nº 13.196/2026, art. 2º, §§ 1º e 2º).
+04f8109	Na modalidade industrial, calcular a estimativa de crédito pela média das operações dos três anos anteriores e protocolar o pedido tão logo o formulário esteja disponível: o provisionamento segue a data e a hora do registro (arts. 5º e 6º).
+d09bb95	Depois da pré-habilitação, requerer a habilitação à Receita Federal; irregularidade notificada pela Secretaria do MDIC deve ser sanada em vinte dias (art. 4º, caput e § 4º).
+1b3ebf1	Organizar a rotina de acompanhamento: informação mensal até o dia 20, atualização da estimativa até 31 de março e destinação mínima a pesquisa e desenvolvimento (arts. 5º, § 2º, 7º e 13).
+5c65dd2	Incentivos fiscais · Indústria química · Compensação · Ressarcimento
+14467e9	Exige atenção
+4848166	Decreto altera o regulamento da CBS: substituição de documento fiscal com erro mantém o crédito do adquirente, e o estoque de abertura exige memória de cálculo
 fb7d612	O Decreto nº 13.194, de 02/12/2026 (DOU de 02/12/2026, edição extra), altera o Decreto nº 12.955/2026, que regulamenta a CBS. Segundo a Receita Federal, as mudanças constam também da Resolução CGIBS nº 23, da mesma data, quanto ao IBS. Entre os pontos com efeito sobre créditos estão a manutenção dos créditos das operações anteriores nas operações sujeitas à alíquota zero (art. 47, § 7º); a substituição de documento fiscal emitido com erro, com preservação do crédito do adquirente quando este não muda (art. 61-A); o uso em compensação do saldo de pedido de ressarcimento cancelado (art. 39, § 2º); e a exigência de memória de cálculo, por item, do crédito presumido do estoque de abertura, mantida por no mínimo cinco anos (art. 606, §§ 3º e 4º). As alterações valem desde a publicação, salvo as dos arts. 528 a 536, que valem a partir de 1º/01/2027.
 480fb01	O Decreto nº 12.955, de 29/04/2026, regulamentou a CBS. Segundo a Receita Federal, as alterações decorrem da experiência acumulada durante a regulamentação da reforma e alcançam, entre outros pontos, o conceito de brinde, a doação com CBS destacada, a correção de documentos fiscais emitidos com erro e os créditos em operações com alíquota zero. A Seção XIV-A do regulamento, sobre a correção de erros por substituição de documento fiscal, é nova. Para as sociedades cooperativas, a opção pelo regime específico devia ser formalizada de 1º de setembro ao último dia de outubro do ano anterior (art. 393, § 1º, na redação original). Nos demais dispositivos, a redação anterior não foi comparada nesta leitura.
 157cdb2	Nas operações sujeitas à alíquota zero, são mantidos os créditos relativos às operações anteriores, salvo previsão expressa em contrário no regulamento (art. 47, § 7º). Ato conjunto da Receita Federal e do CGIBS poderá prever a substituição de documento fiscal por erro no preenchimento ou na emissão; quando o documento substituto não altera o adquirente, a parcela já extinta da contribuição é aproveitada no novo documento, e o crédito apropriado pelo adquirente é mantido, com a data original (art. 61-A, § 1º, II). O pedido de ressarcimento pode ser cancelado, e o saldo remanescente pode, quando cabível, ser usado em compensação (art. 39, § 2º). O contribuinte deve manter memória de cálculo do crédito presumido do estoque de abertura, individualizada por item, com a documentação comprobatória, por no mínimo cinco anos (art. 606, §§ 3º e 4º). Para as cooperativas, o período de opção passa a terminar no último dia de novembro (art. 393, § 1º), e a anulação de crédito não se aplica quando a operação for beneficiada com alíquota zero por outro dispositivo (art. 391, § 4º).
@@ -729,7 +762,7 @@ e869a99	Quando a substituição reduzir o débito do fornecedor em operação qu
 a4f8e93	Empresas do Simples Nacional no regime regular da CBS e do IBS: considerar, antes de pedir ressarcimento, que o recebimento impede a retirada do regime regular no ano-calendário corrente e no seguinte (art. 41, § 5º).
 f6a18b8	Cooperativas: conferir o prazo da opção pelo regime específico. O decreto fixa o período de 1º de setembro ao último dia de novembro do ano anterior (art. 393, § 1º); segundo a Receita Federal, em função de decisão judicial, o prazo se encerra em 15/12/2026.
 2cf88ca	IBS/CBS · Créditos tributários · Documentos fiscais · Ressarcimento
-87836f8	Precedente, impacto médio
+dbd0682	STF: liminar permite a terminais e operadores portuários contratar não registrados no Ogmo para adequar as equipes à escala 5×2
 3954392	Em decisão liminar divulgada em 1º/12/2026 (ADI 7591, relator ministro Alexandre de Moraes), o STF autorizou os terminais portuários de uso privado a contratar, por prazo indeterminado, trabalhadores não registrados nos órgãos gestores de mão de obra (Ogmos) e, em caráter excepcional, os operadores dos portos organizados a fazer o mesmo para recompor equipes diante da escala 5×2 da Emenda Constitucional nº 141/2026. Os avulsos registrados passam a ter prioridade, e não exclusividade, nessas contratações. A decisão é monocrática, já produz efeitos e será submetida a referendo do Plenário.
 ae6d54a	O art. 40 da Lei nº 12.815/2013 trata do trabalho portuário nos portos organizados, e o seu § 2º determina que a contratação com vínculo empregatício por prazo indeterminado seja feita exclusivamente dentre trabalhadores portuários avulsos registrados. Segundo a notícia do STF, o Tribunal Superior do Trabalho havia estendido aos terminais privados, em entendimento de 2021, a exigência de contratação exclusiva de registrados.
 75d68ab	Pela liminar, os avulsos registrados têm prioridade, e não exclusividade, nas contratações por prazo indeterminado. Os terminais de uso privado podem contratar trabalhadores não registrados, e fica suspenso o entendimento do TST que lhes estendia a exclusividade. Nos portos organizados, a contratação de não registrados é excepcional e condicionada: é preciso demonstrar a necessidade de recompor equipes para a nova jornada, ofertar antes as vagas aos registrados, limitar-se às vagas remanescentes estritamente necessárias e não substituir registrados já contratados. Ficam suspensos os efeitos de decisões provisórias, judiciais, administrativas e arbitrais, que determinem a rescisão de contratos por prazo indeterminado, a desconstituição de acordos judiciais definitivos ou a suspensão de processos seletivos, e ficam impedidas sanções, medidas coercitivas e exigência de termo de ajustamento de conduta fundadas exclusivamente na falta de registro. A decisão é provisória e depende de referendo do Plenário.
@@ -839,7 +872,7 @@ b4a61fa	Edital de transação, impacto alto
 32c8daa	PGFN prorroga até 29 de janeiro de 2027 a transação por adesão, incluída a modalidade por capacidade de pagamento
 5fd9a17	O Edital PGDAU nº 10/2026 prorrogou o Edital nº 6/2026. A adesão vai até as 19h de 29/01/2027 (horário de Brasília), nas modalidades por capacidade de pagamento, de débitos de difícil recuperação ou irrecuperáveis, de pequeno valor e de inscrições garantidas por seguro garantia ou carta fiança.
 f84bb98	A adesão ao Edital nº 6/2026 terminaria em 30/09/2026.
-e6a6c9a	A adesão foi reaberta de 1º/10/2026 a 29/01/2027. Pelas páginas da PGFN sobre cada modalidade, entram as inscrições feitas até 03/07/2026 na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas por seguro garantia ou carta fiança, com limite de R$ 45 milhões em valor total da dívida; na de pequeno valor, entram as inscritas até 1º/10/2025. A data de corte da modalidade por capacidade de pagamento e os percentuais de desconto devem ser conferidos no texto do edital antes da adesão.
+df40794	A adesão foi reaberta de 1º/10/2026 a 29/01/2027. Pelo texto do Edital PGDAU nº 10/2026, entram na transação de pequeno valor as inscrições feitas até 1º/10/2025 e, em todas as demais modalidades do Edital nº 6/2026, as feitas até 03/07/2026. Pelas páginas da PGFN, o limite é de R$ 45 milhões em valor total da dívida na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas por seguro garantia ou carta fiança. Os percentuais de desconto devem ser conferidos no texto do Edital nº 6/2026 antes da adesão.
 b902fc4	Consultar, no portal Regularize, a capacidade de pagamento atribuída à empresa e as inscrições elegíveis.
 39625eb	Se a classificação não corresponder à situação real, avaliar o pedido de revisão antes de aderir (Portaria PGFN nº 6.757/2022, arts. 29 a 34-A).
 cc4133f	Conferir a composição de cada inscrição: origem, período, encargos e pagamentos já feitos.
@@ -1006,9 +1039,10 @@ d1bcf7c	<1>Principal.</1> Auditar a capacidade de pagamento e a composição das
 d90638a	Os créditos de devedores em recuperação judicial estão entre os que a Portaria PGFN nº 6.757/2022 trata como irrecuperáveis (art. 25), o que amplia o desconto possível; guias sobre o edital indicam teto de 70% nessa hipótese. A Lei nº 10.522/2002, art. 10-C, prevê transação própria para a empresa em recuperação, com reduções de até 70% e prazo de até 120 meses. A comparação entre as duas vias deve considerar o plano aprovado e a exigência de regularidade fiscal (Lei nº 11.101/2005, art. 57).
 d6b0c2d	PGFN, transação tributária na dívida ativa (editais vigentes)
 691ece9	PGFN, Edital nº 6/2026 (prorrogado pelo Edital nº 10/2026): modalidades e condições
+f6a6eb6	PGFN, Edital PGDAU nº 10/2026 (texto da prorrogação)
 94d444b	PGFN, transação por adesão
 5cd7eba	Portal Regularize
-0394c50	Prorrogação, prazo final e modalidades conferidos na página da PGFN. Em 30/11/2026 foram lidas as páginas da PGFN de três modalidades: data de corte de 03/07/2026 e limite de R$ 45 milhões na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas; data de corte de 1º/10/2025 na de pequeno valor. O Edital PGDAU nº 10 é datado de 30/09/2026; a data deste registro é a do início do novo período de adesão. A página da modalidade por capacidade de pagamento e o texto integral dos editais não puderam ser abertos: os descontos por faixa e o teto para empresas em recuperação continuam a vir de guias publicados sobre o edital.
+a438ff7	Prorrogação, prazo final e modalidades conferidos na página da PGFN. Em 30/11/2026 foram lidas as páginas da PGFN de três modalidades: data de corte de 03/07/2026 e limite de R$ 45 milhões na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas; data de corte de 1º/10/2025 na de pequeno valor. O Edital PGDAU nº 10 é datado de 30/09/2026; a data deste registro é a do início do novo período de adesão. Em 04/12/2026 foi lido o texto do Edital PGDAU nº 10/2026 no arquivo divulgado pela PGFN, que indica a publicação no DOU de 1º/10/2026, seção 3: ele prorroga os Editais nº 6, 8 e 9/2026, fixa a adesão ao Edital nº 6/2026 das 8h de 1º/10/2026 às 19h de 29/01/2027 e dá nova redação ao parágrafo único do art. 2º, com data de corte de 1º/10/2025 para a transação de pequeno valor e de 03/07/2026 para todas as demais modalidades. O texto do Edital nº 6/2026 e a página da modalidade por capacidade de pagamento não puderam ser abertos: os descontos por faixa e o teto para empresas em recuperação continuam a vir de guias publicados sobre o edital.
 86a2cf4	Consultar a capacidade de pagamento e as inscrições no Regularize
 b3c77ef	Decidir sobre o pedido de revisão da capacidade de pagamento
 93dc155	Conferir a composição de cada inscrição
@@ -1483,6 +1517,55 @@ ca2436e	Apuração da CBS e do IBS e demonstrativo de créditos
 19a6318	Documentos fiscais emitidos com erro e comprovantes de pagamento
 7340844	Pedidos de ressarcimento e respectivos despachos
 ae00abf	Atos conjuntos da Receita Federal e do CGIBS sobre substituição de documentos
+aff6879	Decreto regulamenta o PRESIQ: créditos financeiros da indústria química, a partir de 2027, serão reservados por ordem de protocolo do pedido | Fernando Pinto Advogados
+e39764c	O Decreto nº 13.196, de 02/12/2026 (DOU de 03/12/2026), regulamenta o Programa Especial de Sustentabilidade da Indústria Química (PRESIQ), instituído pela Lei nº 15.294/2025 para o período de 1º/01/2027 a 31/12/2031. A habilitação passa a ter duas etapas: pré-habilitação no Ministério do Desenvolvim
+7978eb3	Decreto nº 13.196/2026; Lei nº 15.294/2025, arts. 1º a 5º e Anexo Único
+07f4b50	4 de dezembro de 2026
+9a3b92f	Lei nº 15.294/2025, art. 1º: institui o PRESIQ, com vigência de 1º/01/2027 a 31/12/2031.
+6adf291	Lei nº 15.294/2025, art. 2º, I e II e §§ 1º, 2º, 4º e 5º: modalidades industrial e investimento; aplicação às biorrefinarias; requisitos da pessoa jurídica (lucro real, regularidade quanto aos tributos federais, condições do art. 43 da Lei nº 14.973/2024, critérios econômicos, sociais e ambientais, investimento em pesquisa, desenvolvimento e inovação e número de empregados igual ou superior ao de 1º/01/2025); habilitação possível nas duas modalidades, sem que a de investimento dependa da industrial.
+ca908ce	Lei nº 15.294/2025, art. 3º, caput e §§ 1º a 3º, e Anexo Único: na modalidade industrial, crédito de até 6% do valor de aquisição dos produtos, considerado o valor da nota fiscal sem dedução, inclusive dos tributos; limite global de R$ 2,5 bilhões por ano, repartido em até R$ 1,25 bilhão para as alíneas a e b do art. 2º, I, até R$ 93,75 milhões para a alínea c e até R$ 1.156,25 milhões para a alínea d; destinação de ao menos 8% dos créditos usufruídos a pesquisa e desenvolvimento.
+842d1af	Lei nº 15.294/2025, art. 4º, caput e §§ 1º a 4º: na modalidade investimento, crédito de até 3% da receita bruta, limitado ao valor do investimento em ampliação ou modernização de capacidade instalada, conforme projeto aprovado pelo MDIC; limite global de R$ 500 milhões por ano; destinação de ao menos 10% dos créditos usufruídos a pesquisa e desenvolvimento.
+5e28e41	Lei nº 15.294/2025, art. 5º: os créditos financeiros correspondem a crédito de IRPJ e de CSLL, não entram na base de cálculo desses tributos e podem ser compensados com débitos próprios, vincendos ou vencidos, de tributos administrados pela Receita Federal, ou ressarcidos em dinheiro, observada a legislação específica; a regra alcança as pessoas jurídicas com prejuízo fiscal ou base de cálculo negativa da CSLL, nos termos de ato do Poder Executivo.
+b70f4a0	Decreto nº 13.196/2026, arts. 2º a 4º: pré-habilitação no MDIC e habilitação na Receita Federal; documentos do pedido; presunção de veracidade e de boa-fé das declarações; prazo de vinte dias para sanar irregularidade notificada.
+ed7babb	Decreto nº 13.196/2026, arts. 5º a 9º: estimativa do crédito, provisionamento por ordem de protocolo, lista de espera, informação mensal até o dia 20, revisão do valor quando a apuração ficar abaixo de 40% do provisionado ao fim do primeiro semestre ou de 60% ao fim do terceiro trimestre, e suspensão ou cancelamento por omissão de informações.
+2d69b6b	Decreto nº 13.196/2026, arts. 10 a 12: projetos de investimento selecionados por edital, com limite de R$ 50 milhões de crédito por ano, por projeto e por pessoa jurídica, por até dois anos; cancelamento do projeto por atraso superior a seis meses sem justificativa aceita; revisão do saldo quando a execução financeira ficar abaixo de 50% do cronograma do exercício.
+c26474f	Decreto nº 13.196/2026, arts. 13 e 14: aplicação mínima em pesquisa e desenvolvimento até o fim do ano-calendário seguinte ao do usufruto, com comprovação ao MDIC até 31 de março do segundo ano-calendário subsequente; mantido o descumprimento, os créditos proporcionais à parcela não aplicada são considerados indevidos.
+770e4da	Decreto nº 13.196/2026, arts. 15 a 18, 22 e 23: cancelamento da habilitação pela Receita Federal, precedido de notificação, com contraditório e ampla defesa; devolução dos créditos indevidos com os acréscimos legais; competência da Receita Federal para disciplinar a habilitação, o ressarcimento, a compensação e a recuperação de créditos.
+bb302fe	O decreto transforma o benefício previsto em lei em procedimento, e o procedimento tem efeito sobre o valor do crédito. Como os limites anuais são fixos e o provisionamento da modalidade industrial segue a ordem de protocolo, sem rateio entre as habilitadas, a data do pedido e a qualidade da estimativa passam a influir no valor disponível para cada empresa. O crédito levado à compensação ou ao ressarcimento é o apurado até o limite do valor provisionado (art. 7º, § 5º): uma estimativa baixa reduz esse limite, e uma estimativa alta, não confirmada pela apuração, pode ser revista no curso do exercício (art. 8º). Para a empresa que apura prejuízo fiscal, o ponto central é o art. 5º da lei, que admite a compensação com outros tributos federais e o ressarcimento em dinheiro.
+008c1fc	Há pontos em aberto. A forma do pedido, a validade das declarações, o procedimento de habilitação e as regras de compensação e de ressarcimento dependem de atos do MDIC e da Receita Federal, que não foram localizados nesta data. O decreto não fixa prazo para a decisão de pré-habilitação nem para a de habilitação e não menciona recurso administrativo contra o cancelamento; é possível sustentar que as garantias gerais do processo administrativo se aplicam, mas a questão deve ser examinada em cada caso. Em parte das hipóteses, o cancelamento produz efeitos desde a data do descumprimento, com devolução dos créditos, o que recomenda controle contínuo dos requisitos, sobretudo do número de empregados e da destinação a pesquisa e desenvolvimento. A análise de cada caso define a estratégia.
+94799ce	Limites anuais fixos e provisionamento por ordem de protocolo: o pedido tardio pode ficar em lista de espera, que não passa para o exercício seguinte (art. 6º).
+2a26bf6	Revisão do valor provisionado se a apuração ficar abaixo de 40% ao fim do primeiro semestre ou de 60% ao fim do terceiro trimestre, sem justificativa aceita (art. 8º).
+0ef0ff8	Omissão da informação mensal: suspensão da apuração de novos créditos e, em duas competências consecutivas não sanadas, cancelamento da habilitação na modalidade industrial (art. 9º).
+753daec	Cancelamento com efeitos desde a data do descumprimento em parte das hipóteses, com devolução dos créditos e acréscimos legais (arts. 16 e 17).
+26ec724	Queda do número de empregados abaixo do verificado em 1º/01/2025 ou perda da regularidade quanto aos tributos federais.
+4c418b6	Declaração falsa ou omissão relevante no pedido: responsabilidade do representante legal (art. 2º, § 4º).
+71942fb	Regras de compensação e de ressarcimento ainda dependentes de ato da Receita Federal; os valores anuais devem constar do projeto de lei orçamentária (Lei nº 15.294/2025, arts. 3º, § 5º, e 4º, § 6º).
+1412665	Crédito de até 6% sobre o valor de aquisição dos insumos, calculado sobre o valor da nota fiscal, inclusive tributos.
+5dc5ed6	Uso do crédito por empresas com prejuízo fiscal ou base negativa de CSLL, por compensação com outros tributos federais ou por ressarcimento em dinheiro.
+eb151be	Habilitação nas duas modalidades ao mesmo tempo; a de investimento não depende da industrial.
+5394f02	Projetos de ampliação ou modernização com crédito de até R$ 50 milhões por ano, por até dois anos, admitido mais de um projeto por empresa (art. 11, §§ 1º, 3º e 4º).
+6973c85	Aplicação do programa às biorrefinarias que integram a cadeia de valor da indústria química.
+622c4b1	<1>Principal.</1> Diagnóstico de enquadramento e de requisitos, com preparação antecipada do pedido de pré-habilitação e da estimativa de crédito, para protocolo assim que os atos do MDIC e da Receita Federal o permitirem.
+adc87f3	Na modalidade investimento, preparar o projeto, com obras, custos e cronograma, para o primeiro edital de seleção.
+e453ca9	Se o pedido ficar em lista de espera, acompanhar os saldos liberados no exercício e apresentar novo pedido no exercício seguinte.
+298cbeb	Diante de notificação de irregularidade ou de revisão do valor provisionado, apresentar justificativa documentada no prazo de vinte dias.
+1b00a1e	Ler o texto integral do decreto e da lei antes de decidir: este registro resume os pontos principais.
+796187a	Acompanhar os atos do MDIC e da Receita Federal sobre formulário, habilitação, compensação e ressarcimento.
+2b16409	Manter controle mensal do número de empregados, da regularidade fiscal e dos gastos com pesquisa e desenvolvimento.
+e9a6d8c	A habilitação exige situação regular quanto aos tributos federais (Lei nº 15.294/2025, art. 2º, § 2º, II; Decreto nº 13.196/2026, art. 4º, § 1º, II). Para a empresa em recuperação judicial, a regularização do passivo fiscal, por transação ou parcelamento, é condição prática de acesso ao programa. O crédito pode ser usado mesmo por quem apura prejuízo fiscal (Lei nº 15.294/2025, art. 5º, § 3º), o que interessa a empresas em reestruturação.
+b2ba29c	Lei nº 15.294/2025
+953926a	Número, data, ementa, publicação (DOU de 03/12/2026, conforme a página do Planalto), assinaturas e vigência lidos no texto do Decreto nº 13.196/2026 no Planalto, em 04/12/2026. O conteúdo dos arts. 2º a 19 e 21 a 24 foi lido por perguntas dirigidas a cada dispositivo, com trechos literais curtos; a leitura não foi contínua, e o texto integral deve ser consultado antes de ser citado. Arts. 1º a 5º e 12 e Anexo Único da Lei nº 15.294/2025 lidos no Planalto na mesma data. O art. 43 da Lei nº 14.973/2024, a que a lei e o decreto remetem, não foi lido. Não foram localizados atos do MDIC ou da Receita Federal sobre o formulário, a habilitação, a compensação e o ressarcimento. A edição do Diário Oficial não foi aberta.
+e7327b1	Verificar o enquadramento dos insumos e dos produtos no art. 2º, I, da Lei nº 15.294/2025
+a5b8fc5	Levantar as aquisições e as importações dos três últimos anos para a estimativa
+ce168a6	Conferir lucro real, regularidade fiscal e número de empregados em 1º/01/2025
+f09adf6	Reunir licenças, certidões e comprovantes de pesquisa e desenvolvimento
+4bb51c1	Acompanhar os atos do MDIC e da Receita Federal e o primeiro edital de projetos
+63c9916	Notas fiscais de aquisição e documentos de importação dos insumos
+315ee0a	Atos societários consolidados e documentos do representante legal
+ff43354	Certificado de regularidade do FGTS e extrato com o número de empregados
+b9b8b02	Licenças, certidões e termos de compromisso ou de ajustamento de conduta
+5307176	Contratos e demonstrativos de pesquisa, desenvolvimento e inovação
+d2a80f2	Projeto de investimento, com obras, custos e cronograma
 6b78dc7	STF mantém a dispensa de licença para atividades de baixo risco e a aprovação tácita da Lei de Liberdade Econômica | Fernando Pinto Advogados
 9ee319c	O Plenário do STF julgou improcedente, por maioria, a ADI 6528 (relator ministro Cristiano Zanin), ajuizada em 2020 contra a Lei nº 13.874/2019. Ficam mantidas a dispensa de atos públicos de liberação para atividades de baixo risco (art. 3º, I), a aprovação tácita do pedido não decidido no prazo (ar
 eed4492	STF, ADI 6528; Lei nº 13.874/2019, art. 3º, I, IX e XI; Lei Complementar nº 140/2011, art. 14, § 3º; Decreto nº 10.178/2019
@@ -1524,3 +1607,45 @@ ba3b152	Alvarás, licenças e autorizações em vigor
 e3b02f5	Protocolos de pedidos pendentes e comunicações de prazo
 3ff0ef3	Norma estadual ou municipal de classificação de risco
 d899503	Estudos de impacto e termos de compromisso com contrapartidas
+6245e4b	TSE: eleito por partido que não atingiu a cláusula de desempenho em 2026 pode mudar de legenda sem perder o mandato | Fernando Pinto Advogados
+b0d8a0c	O Plenário do TSE decidiu em 03/12/2026, por unanimidade (Ação de Justificação de Desfiliação Partidária nº 0603208-26.2026.6.0000, relator ministro Sebastião Reis Júnior), que dois deputados federais eleitos em 2026 pelo Avante, partido que não atingiu a cláusula de desempenho, podem deixar a legen
+67c7a00	<1>Monitor jurídico</1> · Informe de 3 de dezembro de 2026
+17d21ab	TSE, Ação de Justificação de Desfiliação Partidária nº 0603208-26.2026.6.0000; Constituição Federal, art. 17, §§ 3º, 5º e 6º; Emenda Constitucional nº 97/2017, art. 3º; Lei nº 9.096/1995, arts. 11-A e 22-A
+29bd3c2	Constituição Federal, art. 17, § 5º, incluído pela Emenda Constitucional nº 97/2017: ao eleito por partido que não preencher os requisitos do § 3º é assegurado o mandato e facultada a filiação, sem perda do mandato, a outro partido que os tenha atingido; essa filiação não é considerada para a distribuição dos recursos do fundo partidário nem do acesso gratuito ao tempo de rádio e de televisão.
+4d0c482	Constituição Federal, art. 17, § 3º: só têm direito a recursos do fundo partidário e a acesso gratuito ao rádio e à televisão os partidos que atinjam um dos dois critérios de desempenho nas eleições para a Câmara dos Deputados. A regra permanente, de 3% dos votos válidos ou quinze deputados federais, aplica-se a partir das eleições de 2030 (Emenda Constitucional nº 97/2017, art. 3º, caput).
+911e79c	Emenda Constitucional nº 97/2017, art. 3º, parágrafo único, III: na legislatura seguinte às eleições de 2026, têm acesso ao fundo partidário e à propaganda gratuita os partidos que obtiverem 2,5% dos votos válidos para a Câmara dos Deputados, distribuídos em pelo menos um terço das unidades da Federação, com mínimo de 1,5% em cada uma, ou que elegerem pelo menos treze deputados federais distribuídos em pelo menos um terço das unidades.
+54617b7	Constituição Federal, art. 17, § 6º, incluído pela Emenda Constitucional nº 111/2021: deputados e vereadores que se desligarem do partido pelo qual foram eleitos perdem o mandato, salvo anuência do partido ou outras hipóteses de justa causa estabelecidas em lei; a migração não é computada para a distribuição de recursos do fundo partidário ou de outros fundos públicos nem para o acesso gratuito ao rádio e à televisão.
+be6adc5	Lei nº 9.096/1995, art. 22-A: perde o mandato o detentor de cargo eletivo que se desfiliar, sem justa causa, do partido pelo qual foi eleito. São justa causa a mudança substancial ou o desvio reiterado do programa partidário, a grave discriminação política pessoal e a mudança de partido nos trinta dias que antecedem o prazo de filiação para concorrer à eleição, ao término do mandato.
+f39ef06	Lei nº 9.096/1995, art. 11-A, caput e §§ 1º e 9º: a federação de partidos, depois de registrada no TSE, atua como se fosse uma única agremiação; aplicam-se a ela as normas de funcionamento parlamentar e de fidelidade partidária, e perde o mandato quem se desfilia, sem justa causa, de partido que a integra.
+75ec8a5	A decisão aplica, logo depois das eleições de 2026, uma faculdade que está no texto constitucional desde 2017 e que não se confunde com as hipóteses de justa causa da Lei dos Partidos Políticos: a saída decorre do desempenho eleitoral do partido, e não de conflito com a direção ou de mudança de programa. Para o eleito, o interesse é imediato, porque o partido que não atinge a cláusula fica sem recursos do fundo partidário e sem acesso gratuito ao rádio e à televisão (Constituição Federal, art. 17, § 3º). Para o partido de destino, o ganho é de bancada, e não de recursos: a filiação não entra no cálculo do fundo partidário nem do tempo de propaganda.
+a1e9e6e	O ponto sensível é a federação. A notícia registra que, para o relator, o exame da justa causa deve considerar os esforços concretos e juridicamente idôneos do partido para superar a cláusula por meio de federação, e que entendimento diverso poderia desnaturar esse instituto. É possível sustentar, a partir daí, que a faculdade do § 5º pode ser discutida quando o partido alcança o desempenho exigido em conjunto com outros; o alcance dessa ressalva só poderá ser medido com a leitura do acórdão. A notícia trata de deputados federais e não aborda os demais cargos. A análise de cada caso define a estratégia.
+3724975	Decisão em caso concreto, sem efeito vinculante, conhecida apenas pela notícia do TSE: o acórdão pode trazer condições que a notícia não menciona.
+e7c1ea7	Filiação a partido que não tenha atingido a cláusula: fica fora da hipótese do art. 17, § 5º, da Constituição Federal, com risco de perda do mandato por desfiliação sem justa causa.
+5d883ec	Partido de origem que integre ou venha a integrar federação: a notícia indica que esse fato deve ser considerado no exame da justa causa.
+e30273d	Mudança de legenda sem pronunciamento prévio da Justiça Eleitoral, sujeita a questionamento pelo partido de origem.
+859da52	Para o partido de destino, a nova filiação não acrescenta recursos do fundo partidário nem tempo de propaganda.
+aa45c06	Eleitos por partidos que não atingiram a cláusula em 2026 podem buscar legenda que tenha acesso ao fundo partidário e à propaganda gratuita.
+fa2290a	Partidos que atingiram a cláusula podem receber parlamentares eleitos por outras legendas nessa hipótese constitucional.
+341234d	Partidos que não atingiram a cláusula têm, na federação, um caminho para preservar bancadas; o efeito sobre a faculdade de saída depende do acórdão.
+e6c8291	<1>Principal.</1> Antes de qualquer mudança de legenda, conferir o desempenho oficial do partido de origem e do partido de destino nas eleições de 2026 e a existência de federação, e avaliar o pedido de reconhecimento da justa causa na Justiça Eleitoral, como no caso julgado.
+b950980	Obter a anuência do partido de origem, hipótese prevista no art. 17, § 6º, da Constituição Federal.
+6fa5dcb	Aguardar o período de trinta dias que antecede o prazo de filiação para a eleição seguinte, ao término do mandato (Lei nº 9.096/1995, art. 22-A, parágrafo único, III).
+d020dbc	No partido que não atingiu a cláusula, avaliar a constituição de federação, observadas as regras do art. 11-A da Lei nº 9.096/1995.
+3ed6e85	Ler o acórdão, quando publicado, antes de citá-lo em peças.
+59af153	Documentar os resultados oficiais que demonstram o desempenho de cada partido.
+bb033ca	Formalizar a nova filiação só depois de definida a situação do mandato.
+91fa8a3	TSE, notícia de 03/12/2026 sobre a desfiliação de deputados eleitos por partido que não atingiu a cláusula de desempenho
+749ebfd	TSE, pauta de julgamentos de 03/12/2026
+26ad643	Emenda Constitucional nº 97/2017 (texto publicado pela Câmara dos Deputados)
+e1aae5b	Lei nº 9.096/1995
+81e8edc	Processo, relator, data da sessão, resultado por unanimidade, procedência parcial, condição imposta e fundamentos lidos na notícia publicada pelo TSE em 03/12/2026, às 12h58, e na notícia da pauta de julgamentos do mesmo dia, abertas em 04/12/2026. O percentual de votos e o número de deputados eleitos pelo partido são os informados pelos autores da ação, conforme a notícia. A notícia não informa a parte do pedido que não foi acolhida, não menciona prazo para a nova filiação nem esclarece a situação do partido em relação a federações; o acórdão não foi lido. Art. 17, §§ 1º, 3º, 5º e 6º, da Constituição Federal e arts. 11-A e 22-A da Lei nº 9.096/1995 lidos no Planalto na mesma data; art. 3º da Emenda Constitucional nº 97/2017 lido no texto publicado pela Câmara dos Deputados.
+37ba1f4	Conferir o resultado oficial do partido nas eleições de 2026 para a Câmara dos Deputados
+c8b8b30	Verificar se o partido de origem integra federação registrada no TSE
+b7b1258	Confirmar que o partido de destino atingiu a cláusula de desempenho
+a13632d	Avaliar o pedido de reconhecimento da justa causa na Justiça Eleitoral
+b2fd07d	Acompanhar a publicação do acórdão
+5dc7862	Diploma e certidão de filiação partidária
+6e93b86	Resultados oficiais das eleições de 2026 para a Câmara dos Deputados, por partido e por unidade da Federação
+fa06901	Estatuto do partido e, se houver, estatuto e registro da federação
+47e77bf	Comunicações com o partido de origem e com o partido de destino
+3793a3e	Acórdão do TSE, quando publicado

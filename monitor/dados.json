@@ -1,6 +1,176 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "registros": [
+    {
+      "id": "2026-12-03-tse-desfiliacao-clausula-desempenho",
+      "data": "2026-12-03",
+      "registro": "2026-12-04",
+      "area": "Eleitoral",
+      "orgao": "TSE",
+      "tipo": "Precedente",
+      "temas": ["Fidelidade partidária", "Cláusula de desempenho", "Federações partidárias"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "TSE: eleito por partido que não atingiu a cláusula de desempenho em 2026 pode mudar de legenda sem perder o mandato",
+      "resumo": "O Plenário do TSE decidiu em 03/12/2026, por unanimidade (Ação de Justificação de Desfiliação Partidária nº 0603208-26.2026.6.0000, relator ministro Sebastião Reis Júnior), que dois deputados federais eleitos em 2026 pelo Avante, partido que não atingiu a cláusula de desempenho, podem deixar a legenda sem perder o mandato. O pedido foi julgado parcialmente procedente: a autorização fica condicionada à filiação a partido que tenha atingido a cláusula. O fundamento indicado é o art. 17, § 5º, da Constituição Federal. A decisão foi tomada em caso concreto, sem efeito vinculante, e é conhecida pela notícia do tribunal; o acórdão não foi lido.",
+      "precedentes": ["TSE, Ação de Justificação de Desfiliação Partidária nº 0603208-26.2026.6.0000", "Constituição Federal, art. 17, §§ 3º, 5º e 6º", "Emenda Constitucional nº 97/2017, art. 3º", "Lei nº 9.096/1995, arts. 11-A e 22-A"],
+      "alerta": null,
+      "antes": "A regra é a perda do mandato de quem se desfilia, sem justa causa, do partido pelo qual foi eleito (Lei nº 9.096/1995, art. 22-A; Constituição Federal, art. 17, § 6º). A lei lista três hipóteses de justa causa, e a Constituição acrescenta a anuência do partido. Ao lado delas, o art. 17, § 5º, da Constituição, incluído pela Emenda Constitucional nº 97/2017, assegura o mandato ao eleito por partido que não preencha os requisitos da cláusula de desempenho e lhe faculta a filiação a outro que os tenha atingido. Para a legislatura seguinte às eleições de 2026 vale o terceiro patamar da regra de transição: 2,5% dos votos válidos para a Câmara dos Deputados, distribuídos em pelo menos um terço das unidades da Federação, com mínimo de 1,5% em cada uma, ou treze deputados federais eleitos em pelo menos um terço das unidades (Emenda Constitucional nº 97/2017, art. 3º, parágrafo único, III).",
+      "agora": "Segundo a notícia do TSE, o Plenário reconheceu a dois deputados federais eleitos pela Bahia em 2026 o direito de deixar o Avante sem perda do mandato, porque o partido não atingiu a cláusula de desempenho naquelas eleições; os autores informaram que a legenda obteve cerca de 1,59% dos votos válidos nacionais para a Câmara e elegeu cinco deputados federais em três estados. A autorização foi condicionada à nova filiação a partido que tenha atingido a cláusula. O relator afirmou que a regra deve equilibrar o pleno exercício do mandato e a preservação dos partidos minoritários, e que o exame da justa causa deve considerar os esforços concretos e juridicamente idôneos do partido para superar a cláusula por meio de federação partidária; entendimento diverso poderia desnaturar as federações. A notícia não esclarece como esse ponto influiu no resultado, qual parte do pedido não foi acolhida nem se há prazo para a nova filiação.",
+      "aplicar": [
+        "Conferir, nos resultados oficiais das eleições de 2026 para a Câmara dos Deputados, se o partido atingiu um dos dois critérios da cláusula de desempenho (Emenda Constitucional nº 97/2017, art. 3º, parágrafo único, III).",
+        "Verificar se o partido integra federação registrada no TSE: a federação atua como se fosse uma única agremiação, e as normas de fidelidade partidária se aplicam a ela (Lei nº 9.096/1995, art. 11-A, caput e §§ 1º e 9º).",
+        "Escolher legenda de destino que tenha atingido a cláusula: a filiação a partido que também não a atingiu não está coberta pelo art. 17, § 5º, da Constituição Federal.",
+        "Considerar que a decisão divulgada foi tomada em ação proposta pelos próprios eleitos para justificar a desfiliação; a necessidade de medida semelhante antes da mudança deve ser avaliada em cada caso.",
+        "No partido de destino, ter em conta que a nova filiação não é considerada na distribuição dos recursos do fundo partidário nem do tempo de rádio e de televisão (Constituição Federal, art. 17, § 5º)."
+      ],
+      "fundamentacao": [
+        "Constituição Federal, art. 17, § 5º, incluído pela Emenda Constitucional nº 97/2017: ao eleito por partido que não preencher os requisitos do § 3º é assegurado o mandato e facultada a filiação, sem perda do mandato, a outro partido que os tenha atingido; essa filiação não é considerada para a distribuição dos recursos do fundo partidário nem do acesso gratuito ao tempo de rádio e de televisão.",
+        "Constituição Federal, art. 17, § 3º: só têm direito a recursos do fundo partidário e a acesso gratuito ao rádio e à televisão os partidos que atinjam um dos dois critérios de desempenho nas eleições para a Câmara dos Deputados. A regra permanente, de 3% dos votos válidos ou quinze deputados federais, aplica-se a partir das eleições de 2030 (Emenda Constitucional nº 97/2017, art. 3º, caput).",
+        "Emenda Constitucional nº 97/2017, art. 3º, parágrafo único, III: na legislatura seguinte às eleições de 2026, têm acesso ao fundo partidário e à propaganda gratuita os partidos que obtiverem 2,5% dos votos válidos para a Câmara dos Deputados, distribuídos em pelo menos um terço das unidades da Federação, com mínimo de 1,5% em cada uma, ou que elegerem pelo menos treze deputados federais distribuídos em pelo menos um terço das unidades.",
+        "Constituição Federal, art. 17, § 6º, incluído pela Emenda Constitucional nº 111/2021: deputados e vereadores que se desligarem do partido pelo qual foram eleitos perdem o mandato, salvo anuência do partido ou outras hipóteses de justa causa estabelecidas em lei; a migração não é computada para a distribuição de recursos do fundo partidário ou de outros fundos públicos nem para o acesso gratuito ao rádio e à televisão.",
+        "Lei nº 9.096/1995, art. 22-A: perde o mandato o detentor de cargo eletivo que se desfiliar, sem justa causa, do partido pelo qual foi eleito. São justa causa a mudança substancial ou o desvio reiterado do programa partidário, a grave discriminação política pessoal e a mudança de partido nos trinta dias que antecedem o prazo de filiação para concorrer à eleição, ao término do mandato.",
+        "Lei nº 9.096/1995, art. 11-A, caput e §§ 1º e 9º: a federação de partidos, depois de registrada no TSE, atua como se fosse uma única agremiação; aplicam-se a ela as normas de funcionamento parlamentar e de fidelidade partidária, e perde o mandato quem se desfilia, sem justa causa, de partido que a integra."
+      ],
+      "analise": [
+        "A decisão aplica, logo depois das eleições de 2026, uma faculdade que está no texto constitucional desde 2017 e que não se confunde com as hipóteses de justa causa da Lei dos Partidos Políticos: a saída decorre do desempenho eleitoral do partido, e não de conflito com a direção ou de mudança de programa. Para o eleito, o interesse é imediato, porque o partido que não atinge a cláusula fica sem recursos do fundo partidário e sem acesso gratuito ao rádio e à televisão (Constituição Federal, art. 17, § 3º). Para o partido de destino, o ganho é de bancada, e não de recursos: a filiação não entra no cálculo do fundo partidário nem do tempo de propaganda.",
+        "O ponto sensível é a federação. A notícia registra que, para o relator, o exame da justa causa deve considerar os esforços concretos e juridicamente idôneos do partido para superar a cláusula por meio de federação, e que entendimento diverso poderia desnaturar esse instituto. É possível sustentar, a partir daí, que a faculdade do § 5º pode ser discutida quando o partido alcança o desempenho exigido em conjunto com outros; o alcance dessa ressalva só poderá ser medido com a leitura do acórdão. A notícia trata de deputados federais e não aborda os demais cargos. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Decisão em caso concreto, sem efeito vinculante, conhecida apenas pela notícia do TSE: o acórdão pode trazer condições que a notícia não menciona.",
+        "Filiação a partido que não tenha atingido a cláusula: fica fora da hipótese do art. 17, § 5º, da Constituição Federal, com risco de perda do mandato por desfiliação sem justa causa.",
+        "Partido de origem que integre ou venha a integrar federação: a notícia indica que esse fato deve ser considerado no exame da justa causa.",
+        "Mudança de legenda sem pronunciamento prévio da Justiça Eleitoral, sujeita a questionamento pelo partido de origem.",
+        "Para o partido de destino, a nova filiação não acrescenta recursos do fundo partidário nem tempo de propaganda."
+      ],
+      "oportunidades": [
+        "Eleitos por partidos que não atingiram a cláusula em 2026 podem buscar legenda que tenha acesso ao fundo partidário e à propaganda gratuita.",
+        "Partidos que atingiram a cláusula podem receber parlamentares eleitos por outras legendas nessa hipótese constitucional.",
+        "Partidos que não atingiram a cláusula têm, na federação, um caminho para preservar bancadas; o efeito sobre a faculdade de saída depende do acórdão."
+      ],
+      "estrategia_principal": "Antes de qualquer mudança de legenda, conferir o desempenho oficial do partido de origem e do partido de destino nas eleições de 2026 e a existência de federação, e avaliar o pedido de reconhecimento da justa causa na Justiça Eleitoral, como no caso julgado.",
+      "estrategias_subsidiarias": [
+        "Obter a anuência do partido de origem, hipótese prevista no art. 17, § 6º, da Constituição Federal.",
+        "Aguardar o período de trinta dias que antecede o prazo de filiação para a eleição seguinte, ao término do mandato (Lei nº 9.096/1995, art. 22-A, parágrafo único, III).",
+        "No partido que não atingiu a cláusula, avaliar a constituição de federação, observadas as regras do art. 11-A da Lei nº 9.096/1995."
+      ],
+      "recomendacoes": [
+        "Ler o acórdão, quando publicado, antes de citá-lo em peças.",
+        "Documentar os resultados oficiais que demonstram o desempenho de cada partido.",
+        "Formalizar a nova filiação só depois de definida a situação do mandato."
+      ],
+      "links": [
+        {"rotulo": "TSE, notícia de 03/12/2026 sobre a desfiliação de deputados eleitos por partido que não atingiu a cláusula de desempenho", "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Dezembro/tse-autoriza-que-dois-deputados-federais-deixem-o-avante-sem-perder-o-mandato"},
+        {"rotulo": "TSE, pauta de julgamentos de 03/12/2026", "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Dezembro/confira-a-pauta-de-julgamentos-do-tse-desta-quinta-feira-3"},
+        {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"rotulo": "Emenda Constitucional nº 97/2017 (texto publicado pela Câmara dos Deputados)", "url": "https://www2.camara.leg.br/legin/fed/emecon/2017/emendaconstitucional-97-4-outubro-2017-785543-publicacaooriginal-153897-pl.html"},
+        {"rotulo": "Lei nº 9.096/1995", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9096.htm"}
+      ],
+      "providencias": [
+        "Conferir o resultado oficial do partido nas eleições de 2026 para a Câmara dos Deputados",
+        "Verificar se o partido de origem integra federação registrada no TSE",
+        "Confirmar que o partido de destino atingiu a cláusula de desempenho",
+        "Avaliar o pedido de reconhecimento da justa causa na Justiça Eleitoral",
+        "Acompanhar a publicação do acórdão"
+      ],
+      "documentos": [
+        "Diploma e certidão de filiação partidária",
+        "Resultados oficiais das eleições de 2026 para a Câmara dos Deputados, por partido e por unidade da Federação",
+        "Estatuto do partido e, se houver, estatuto e registro da federação",
+        "Comunicações com o partido de origem e com o partido de destino",
+        "Acórdão do TSE, quando publicado"
+      ],
+      "conferencia": "Processo, relator, data da sessão, resultado por unanimidade, procedência parcial, condição imposta e fundamentos lidos na notícia publicada pelo TSE em 03/12/2026, às 12h58, e na notícia da pauta de julgamentos do mesmo dia, abertas em 04/12/2026. O percentual de votos e o número de deputados eleitos pelo partido são os informados pelos autores da ação, conforme a notícia. A notícia não informa a parte do pedido que não foi acolhida, não menciona prazo para a nova filiação nem esclarece a situação do partido em relação a federações; o acórdão não foi lido. Art. 17, §§ 1º, 3º, 5º e 6º, da Constituição Federal e arts. 11-A e 22-A da Lei nº 9.096/1995 lidos no Planalto na mesma data; art. 3º da Emenda Constitucional nº 97/2017 lido no texto publicado pela Câmara dos Deputados."
+    },
+    {
+      "id": "2026-12-02-presidencia-decreto-13196-presiq",
+      "data": "2026-12-02",
+      "registro": "2026-12-04",
+      "area": "Fiscal",
+      "orgao": "Presidência",
+      "tipo": "Ato normativo",
+      "temas": ["Incentivos fiscais", "Indústria química", "Compensação", "Ressarcimento"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "Decreto regulamenta o PRESIQ: créditos financeiros da indústria química, a partir de 2027, serão reservados por ordem de protocolo do pedido",
+      "resumo": "O Decreto nº 13.196, de 02/12/2026 (DOU de 03/12/2026), regulamenta o Programa Especial de Sustentabilidade da Indústria Química (PRESIQ), instituído pela Lei nº 15.294/2025 para o período de 1º/01/2027 a 31/12/2031. A habilitação passa a ter duas etapas: pré-habilitação no Ministério do Desenvolvimento, Indústria, Comércio e Serviços (MDIC) e habilitação na Receita Federal. Na modalidade industrial, o crédito de cada exercício é reservado pela ordem de protocolo da estimativa apresentada pela empresa, até o limite anual de cada grupo de produtos; na modalidade investimento, os projetos são selecionados por edital, com limite de R$ 50 milhões de crédito por ano. Os créditos correspondem a IRPJ e CSLL e podem ser compensados com débitos de tributos federais ou ressarcidos em dinheiro. A habilitação, a compensação e o ressarcimento ainda dependem de atos do MDIC e da Receita Federal.",
+      "precedentes": ["Decreto nº 13.196/2026", "Lei nº 15.294/2025, arts. 1º a 5º e Anexo Único"],
+      "alerta": null,
+      "antes": "A Lei nº 15.294/2025 instituiu o PRESIQ e fixou as modalidades, os requisitos, os percentuais e os limites globais dos créditos financeiros, com efeitos a partir de 1º/01/2027 (art. 12, I), mas deixou para o regulamento os critérios econômicos, sociais e ambientais e a comprovação dos requisitos perante o MDIC (art. 2º, § 2º, IV, e § 7º). Não havia procedimento para pedir a habilitação nem regra para repartir os limites anuais entre as empresas.",
+      "agora": "O decreto organiza o acesso ao programa. A empresa pede a pré-habilitação à Secretaria de Desenvolvimento Industrial, Inovação, Comércio e Serviços do MDIC, por processo digital, com documentos que abrangem a matriz e todas as filiais, e depois requer a habilitação à Receita Federal, que verifica a tributação pelo lucro real, a regularidade quanto aos tributos federais e as condições para a fruição de benefícios fiscais. Na modalidade industrial, a empresa informa uma estimativa de crédito, calculada pela média das operações dos três anos anteriores, e o MDIC provisiona o valor pela ordem de protocolo, até esgotar o limite anual de cada grupo de produtos; o que exceder vai para lista de espera, e nem o provisionamento nem a posição na lista passam para o exercício seguinte. Na modalidade investimento, a habilitação não basta: o projeto precisa ser aprovado em edital. A compensação e o ressarcimento dependem da habilitação e de comunicação prévia do MDIC à Receita Federal, a quem cabe disciplinar os procedimentos (arts. 22 e 23). O decreto está em vigor desde 03/12/2026; os créditos só podem ser apurados a partir de 1º/01/2027.",
+      "aplicar": [
+        "Verificar o enquadramento: central petroquímica, indústria química ou biorrefinaria que adquira ou importe os insumos listados no art. 2º, I, da Lei nº 15.294/2025, ou que tenha projeto de ampliação ou modernização de capacidade instalada (art. 2º, II e § 1º).",
+        "Conferir os requisitos: lucro real, regularidade quanto aos tributos federais, número de empregados igual ou superior ao de 1º/01/2025 e investimento em pesquisa, desenvolvimento e inovação (Lei nº 15.294/2025, art. 2º, § 2º; Decreto nº 13.196/2026, arts. 3º e 4º, § 1º).",
+        "Reunir os documentos da pré-habilitação, de matriz e filiais: atos societários, certificado de regularidade do FGTS, licenças e certidões, comprovação de investimento em pesquisa e desenvolvimento e extrato do FGTS com o número de empregados (Decreto nº 13.196/2026, art. 2º, §§ 1º e 2º).",
+        "Na modalidade industrial, calcular a estimativa de crédito pela média das operações dos três anos anteriores e protocolar o pedido tão logo o formulário esteja disponível: o provisionamento segue a data e a hora do registro (arts. 5º e 6º).",
+        "Depois da pré-habilitação, requerer a habilitação à Receita Federal; irregularidade notificada pela Secretaria do MDIC deve ser sanada em vinte dias (art. 4º, caput e § 4º).",
+        "Organizar a rotina de acompanhamento: informação mensal até o dia 20, atualização da estimativa até 31 de março e destinação mínima a pesquisa e desenvolvimento (arts. 5º, § 2º, 7º e 13)."
+      ],
+      "fundamentacao": [
+        "Lei nº 15.294/2025, art. 1º: institui o PRESIQ, com vigência de 1º/01/2027 a 31/12/2031.",
+        "Lei nº 15.294/2025, art. 2º, I e II e §§ 1º, 2º, 4º e 5º: modalidades industrial e investimento; aplicação às biorrefinarias; requisitos da pessoa jurídica (lucro real, regularidade quanto aos tributos federais, condições do art. 43 da Lei nº 14.973/2024, critérios econômicos, sociais e ambientais, investimento em pesquisa, desenvolvimento e inovação e número de empregados igual ou superior ao de 1º/01/2025); habilitação possível nas duas modalidades, sem que a de investimento dependa da industrial.",
+        "Lei nº 15.294/2025, art. 3º, caput e §§ 1º a 3º, e Anexo Único: na modalidade industrial, crédito de até 6% do valor de aquisição dos produtos, considerado o valor da nota fiscal sem dedução, inclusive dos tributos; limite global de R$ 2,5 bilhões por ano, repartido em até R$ 1,25 bilhão para as alíneas a e b do art. 2º, I, até R$ 93,75 milhões para a alínea c e até R$ 1.156,25 milhões para a alínea d; destinação de ao menos 8% dos créditos usufruídos a pesquisa e desenvolvimento.",
+        "Lei nº 15.294/2025, art. 4º, caput e §§ 1º a 4º: na modalidade investimento, crédito de até 3% da receita bruta, limitado ao valor do investimento em ampliação ou modernização de capacidade instalada, conforme projeto aprovado pelo MDIC; limite global de R$ 500 milhões por ano; destinação de ao menos 10% dos créditos usufruídos a pesquisa e desenvolvimento.",
+        "Lei nº 15.294/2025, art. 5º: os créditos financeiros correspondem a crédito de IRPJ e de CSLL, não entram na base de cálculo desses tributos e podem ser compensados com débitos próprios, vincendos ou vencidos, de tributos administrados pela Receita Federal, ou ressarcidos em dinheiro, observada a legislação específica; a regra alcança as pessoas jurídicas com prejuízo fiscal ou base de cálculo negativa da CSLL, nos termos de ato do Poder Executivo.",
+        "Decreto nº 13.196/2026, arts. 2º a 4º: pré-habilitação no MDIC e habilitação na Receita Federal; documentos do pedido; presunção de veracidade e de boa-fé das declarações; prazo de vinte dias para sanar irregularidade notificada.",
+        "Decreto nº 13.196/2026, arts. 5º a 9º: estimativa do crédito, provisionamento por ordem de protocolo, lista de espera, informação mensal até o dia 20, revisão do valor quando a apuração ficar abaixo de 40% do provisionado ao fim do primeiro semestre ou de 60% ao fim do terceiro trimestre, e suspensão ou cancelamento por omissão de informações.",
+        "Decreto nº 13.196/2026, arts. 10 a 12: projetos de investimento selecionados por edital, com limite de R$ 50 milhões de crédito por ano, por projeto e por pessoa jurídica, por até dois anos; cancelamento do projeto por atraso superior a seis meses sem justificativa aceita; revisão do saldo quando a execução financeira ficar abaixo de 50% do cronograma do exercício.",
+        "Decreto nº 13.196/2026, arts. 13 e 14: aplicação mínima em pesquisa e desenvolvimento até o fim do ano-calendário seguinte ao do usufruto, com comprovação ao MDIC até 31 de março do segundo ano-calendário subsequente; mantido o descumprimento, os créditos proporcionais à parcela não aplicada são considerados indevidos.",
+        "Decreto nº 13.196/2026, arts. 15 a 18, 22 e 23: cancelamento da habilitação pela Receita Federal, precedido de notificação, com contraditório e ampla defesa; devolução dos créditos indevidos com os acréscimos legais; competência da Receita Federal para disciplinar a habilitação, o ressarcimento, a compensação e a recuperação de créditos."
+      ],
+      "analise": [
+        "O decreto transforma o benefício previsto em lei em procedimento, e o procedimento tem efeito sobre o valor do crédito. Como os limites anuais são fixos e o provisionamento da modalidade industrial segue a ordem de protocolo, sem rateio entre as habilitadas, a data do pedido e a qualidade da estimativa passam a influir no valor disponível para cada empresa. O crédito levado à compensação ou ao ressarcimento é o apurado até o limite do valor provisionado (art. 7º, § 5º): uma estimativa baixa reduz esse limite, e uma estimativa alta, não confirmada pela apuração, pode ser revista no curso do exercício (art. 8º). Para a empresa que apura prejuízo fiscal, o ponto central é o art. 5º da lei, que admite a compensação com outros tributos federais e o ressarcimento em dinheiro.",
+        "Há pontos em aberto. A forma do pedido, a validade das declarações, o procedimento de habilitação e as regras de compensação e de ressarcimento dependem de atos do MDIC e da Receita Federal, que não foram localizados nesta data. O decreto não fixa prazo para a decisão de pré-habilitação nem para a de habilitação e não menciona recurso administrativo contra o cancelamento; é possível sustentar que as garantias gerais do processo administrativo se aplicam, mas a questão deve ser examinada em cada caso. Em parte das hipóteses, o cancelamento produz efeitos desde a data do descumprimento, com devolução dos créditos, o que recomenda controle contínuo dos requisitos, sobretudo do número de empregados e da destinação a pesquisa e desenvolvimento. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Limites anuais fixos e provisionamento por ordem de protocolo: o pedido tardio pode ficar em lista de espera, que não passa para o exercício seguinte (art. 6º).",
+        "Revisão do valor provisionado se a apuração ficar abaixo de 40% ao fim do primeiro semestre ou de 60% ao fim do terceiro trimestre, sem justificativa aceita (art. 8º).",
+        "Omissão da informação mensal: suspensão da apuração de novos créditos e, em duas competências consecutivas não sanadas, cancelamento da habilitação na modalidade industrial (art. 9º).",
+        "Cancelamento com efeitos desde a data do descumprimento em parte das hipóteses, com devolução dos créditos e acréscimos legais (arts. 16 e 17).",
+        "Queda do número de empregados abaixo do verificado em 1º/01/2025 ou perda da regularidade quanto aos tributos federais.",
+        "Declaração falsa ou omissão relevante no pedido: responsabilidade do representante legal (art. 2º, § 4º).",
+        "Regras de compensação e de ressarcimento ainda dependentes de ato da Receita Federal; os valores anuais devem constar do projeto de lei orçamentária (Lei nº 15.294/2025, arts. 3º, § 5º, e 4º, § 6º)."
+      ],
+      "oportunidades": [
+        "Crédito de até 6% sobre o valor de aquisição dos insumos, calculado sobre o valor da nota fiscal, inclusive tributos.",
+        "Uso do crédito por empresas com prejuízo fiscal ou base negativa de CSLL, por compensação com outros tributos federais ou por ressarcimento em dinheiro.",
+        "Habilitação nas duas modalidades ao mesmo tempo; a de investimento não depende da industrial.",
+        "Projetos de ampliação ou modernização com crédito de até R$ 50 milhões por ano, por até dois anos, admitido mais de um projeto por empresa (art. 11, §§ 1º, 3º e 4º).",
+        "Aplicação do programa às biorrefinarias que integram a cadeia de valor da indústria química."
+      ],
+      "estrategia_principal": "Diagnóstico de enquadramento e de requisitos, com preparação antecipada do pedido de pré-habilitação e da estimativa de crédito, para protocolo assim que os atos do MDIC e da Receita Federal o permitirem.",
+      "estrategias_subsidiarias": [
+        "Na modalidade investimento, preparar o projeto, com obras, custos e cronograma, para o primeiro edital de seleção.",
+        "Se o pedido ficar em lista de espera, acompanhar os saldos liberados no exercício e apresentar novo pedido no exercício seguinte.",
+        "Diante de notificação de irregularidade ou de revisão do valor provisionado, apresentar justificativa documentada no prazo de vinte dias."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral do decreto e da lei antes de decidir: este registro resume os pontos principais.",
+        "Acompanhar os atos do MDIC e da Receita Federal sobre formulário, habilitação, compensação e ressarcimento.",
+        "Manter controle mensal do número de empregados, da regularidade fiscal e dos gastos com pesquisa e desenvolvimento."
+      ],
+      "rj": "A habilitação exige situação regular quanto aos tributos federais (Lei nº 15.294/2025, art. 2º, § 2º, II; Decreto nº 13.196/2026, art. 4º, § 1º, II). Para a empresa em recuperação judicial, a regularização do passivo fiscal, por transação ou parcelamento, é condição prática de acesso ao programa. O crédito pode ser usado mesmo por quem apura prejuízo fiscal (Lei nº 15.294/2025, art. 5º, § 3º), o que interessa a empresas em reestruturação.",
+      "links": [
+        {"rotulo": "Decreto nº 13.196/2026", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13196.htm"},
+        {"rotulo": "Lei nº 15.294/2025", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15294.htm"}
+      ],
+      "providencias": [
+        "Verificar o enquadramento dos insumos e dos produtos no art. 2º, I, da Lei nº 15.294/2025",
+        "Levantar as aquisições e as importações dos três últimos anos para a estimativa",
+        "Conferir lucro real, regularidade fiscal e número de empregados em 1º/01/2025",
+        "Reunir licenças, certidões e comprovantes de pesquisa e desenvolvimento",
+        "Acompanhar os atos do MDIC e da Receita Federal e o primeiro edital de projetos"
+      ],
+      "documentos": [
+        "Notas fiscais de aquisição e documentos de importação dos insumos",
+        "Atos societários consolidados e documentos do representante legal",
+        "Certificado de regularidade do FGTS e extrato com o número de empregados",
+        "Licenças, certidões e termos de compromisso ou de ajustamento de conduta",
+        "Contratos e demonstrativos de pesquisa, desenvolvimento e inovação",
+        "Projeto de investimento, com obras, custos e cronograma"
+      ],
+      "conferencia": "Número, data, ementa, publicação (DOU de 03/12/2026, conforme a página do Planalto), assinaturas e vigência lidos no texto do Decreto nº 13.196/2026 no Planalto, em 04/12/2026. O conteúdo dos arts. 2º a 19 e 21 a 24 foi lido por perguntas dirigidas a cada dispositivo, com trechos literais curtos; a leitura não foi contínua, e o texto integral deve ser consultado antes de ser citado. Arts. 1º a 5º e 12 e Anexo Único da Lei nº 15.294/2025 lidos no Planalto na mesma data. O art. 43 da Lei nº 14.973/2024, a que a lei e o decreto remetem, não foi lido. Não foram localizados atos do MDIC ou da Receita Federal sobre o formulário, a habilitação, a compensação e o ressarcimento. A edição do Diário Oficial não foi aberta."
+    },
     {
       "id": "2026-12-02-stf-adi-6528-liberdade-economica",
       "data": "2026-12-02",
@@ -1048,7 +1218,7 @@
       "precedentes": ["Edital PGDAU nº 10/2026", "Edital PGDAU nº 6/2026", "Lei nº 13.988/2020", "Portaria PGFN nº 6.757/2022"],
       "alerta": {"texto": "Adesão à transação da PGFN (Edital nº 6/2026, prorrogado pelo nº 10/2026)", "prazo": "2027-01-29"},
       "antes": "A adesão ao Edital nº 6/2026 terminaria em 30/09/2026.",
-      "agora": "A adesão foi reaberta de 1º/10/2026 a 29/01/2027. Pelas páginas da PGFN sobre cada modalidade, entram as inscrições feitas até 03/07/2026 na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas por seguro garantia ou carta fiança, com limite de R$ 45 milhões em valor total da dívida; na de pequeno valor, entram as inscritas até 1º/10/2025. A data de corte da modalidade por capacidade de pagamento e os percentuais de desconto devem ser conferidos no texto do edital antes da adesão.",
+      "agora": "A adesão foi reaberta de 1º/10/2026 a 29/01/2027. Pelo texto do Edital PGDAU nº 10/2026, entram na transação de pequeno valor as inscrições feitas até 1º/10/2025 e, em todas as demais modalidades do Edital nº 6/2026, as feitas até 03/07/2026. Pelas páginas da PGFN, o limite é de R$ 45 milhões em valor total da dívida na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas por seguro garantia ou carta fiança. Os percentuais de desconto devem ser conferidos no texto do Edital nº 6/2026 antes da adesão.",
       "aplicar": [
         "Consultar, no portal Regularize, a capacidade de pagamento atribuída à empresa e as inscrições elegíveis.",
         "Se a classificação não corresponder à situação real, avaliar o pedido de revisão antes de aderir (Portaria PGFN nº 6.757/2022, arts. 29 a 34-A).",
@@ -1093,6 +1263,7 @@
       "links": [
         {"rotulo": "PGFN, transação tributária na dívida ativa (editais vigentes)", "url": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao"},
         {"rotulo": "PGFN, Edital nº 6/2026 (prorrogado pelo Edital nº 10/2026): modalidades e condições", "url": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026"},
+        {"rotulo": "PGFN, Edital PGDAU nº 10/2026 (texto da prorrogação)", "url": "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026/edital-de-transacao-por-adesao-pgdau-no-10-de-30-de-setembro-de-2026.pdf"},
         {"rotulo": "PGFN, transação por adesão", "url": "https://www.gov.br/pgfn/pt-br/servicos/editais-de-notificacao/acordo-de-transacao-por-adesao-1"},
         {"rotulo": "Portal Regularize", "url": "https://www.regularize.pgfn.gov.br/"},
         {"rotulo": "Lei nº 13.988/2020", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13988.htm"},
@@ -1112,7 +1283,7 @@
         "Laudo técnico, se houver pedido de revisão",
         "Relação dos processos sobre os débitos a incluir"
       ],
-      "conferencia": "Prorrogação, prazo final e modalidades conferidos na página da PGFN. Em 30/11/2026 foram lidas as páginas da PGFN de três modalidades: data de corte de 03/07/2026 e limite de R$ 45 milhões na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas; data de corte de 1º/10/2025 na de pequeno valor. O Edital PGDAU nº 10 é datado de 30/09/2026; a data deste registro é a do início do novo período de adesão. A página da modalidade por capacidade de pagamento e o texto integral dos editais não puderam ser abertos: os descontos por faixa e o teto para empresas em recuperação continuam a vir de guias publicados sobre o edital."
+      "conferencia": "Prorrogação, prazo final e modalidades conferidos na página da PGFN. Em 30/11/2026 foram lidas as páginas da PGFN de três modalidades: data de corte de 03/07/2026 e limite de R$ 45 milhões na transação de débitos de difícil recuperação ou irrecuperáveis e na de inscrições garantidas; data de corte de 1º/10/2025 na de pequeno valor. O Edital PGDAU nº 10 é datado de 30/09/2026; a data deste registro é a do início do novo período de adesão. Em 04/12/2026 foi lido o texto do Edital PGDAU nº 10/2026 no arquivo divulgado pela PGFN, que indica a publicação no DOU de 1º/10/2026, seção 3: ele prorroga os Editais nº 6, 8 e 9/2026, fixa a adesão ao Edital nº 6/2026 das 8h de 1º/10/2026 às 19h de 29/01/2027 e dá nova redação ao parágrafo único do art. 2º, com data de corte de 1º/10/2025 para a transação de pequeno valor e de 03/07/2026 para todas as demais modalidades. O texto do Edital nº 6/2026 e a página da modalidade por capacidade de pagamento não puderam ser abertos: os descontos por faixa e o teto para empresas em recuperação continuam a vir de guias publicados sobre o edital."
     },
     {
       "id": "2026-09-14-carf-sumulas-246-248",
