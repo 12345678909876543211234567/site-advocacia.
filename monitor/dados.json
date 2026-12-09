@@ -1,6 +1,263 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-09",
   "registros": [
+    {
+      "id": "2026-12-04-presidencia-decreto-13197-turismo",
+      "data": "2026-12-04",
+      "registro": "2026-12-09",
+      "area": "Relações de consumo",
+      "orgao": "Presidência",
+      "tipo": "Ato normativo",
+      "temas": ["Turismo e hospedagem", "Sanções administrativas", "Informação de preços"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "Novo decreto do turismo: multa a hotéis, agências e demais prestadores exige decisão fundamentada em três etapas; preços devem ficar acessíveis ao hóspede",
+      "resumo": "O Decreto nº 13.197, de 04/12/2026 (DOU de 07/12/2026), regulamenta a Lei nº 11.771/2008, que dispõe sobre a Política Nacional de Turismo, e revoga os Decretos nº 7.381/2010 e nº 7.500/2011. Para os prestadores de serviços turísticos, o ponto central é o regime de sanções: a multa passa a ser fixada em três etapas (valor-base, agravantes e atenuantes, adequação do valor final), cada uma fundamentada na decisão, com vedação de fundamento genérico, de apoio exclusivo na gravidade abstrata da infração e de dupla valoração da mesma circunstância. O decreto classifica as infrações em leves e graves, define a reincidência, com limite de cinco anos, e remete a atos do Ministro do Turismo os valores das multas, dentro dos limites legais de R$ 350,00 a R$ 1 milhão. Para os meios de hospedagem, lista as informações de preços e de serviços que devem estar disponíveis na recepção e nas unidades. Está em vigor desde a publicação, sem prazo de adaptação.",
+      "precedentes": ["Decreto nº 13.197/2026", "Lei nº 11.771/2008, arts. 22, 34, 36 a 39-A e 41 a 43-D", "Decreto nº 7.381/2010 (revogado)"],
+      "alerta": null,
+      "antes": "O regulamento anterior (Decreto nº 7.381/2010, alterado pelo Decreto nº 7.500/2011) graduava a multa pela gravidade da infração, pela vantagem auferida e pela condição econômica do prestador, com valores tabelados por porte em anexo (art. 55), e mandava considerar a natureza e a gravidade da infração e as circunstâncias atenuantes ou agravantes (art. 58). Previa defesa e impugnação em dez dias (arts. 80 e 83) e recurso hierárquico em dez dias, com efeito suspensivo (art. 87). Para os meios de hospedagem, exigia a divulgação prévia de todo preço cobrado e a afixação, na portaria, do nome do estabelecimento, da relação de preços e do horário da diária (art. 27).",
+      "agora": "O decreto novo mantém as infrações e as penalidades da lei (Lei nº 11.771/2008, arts. 36 e 41 a 43-D) e disciplina a medida da multa. A decisão deve percorrer três etapas: fixação do valor-base, segundo sete critérios (natureza e gravidade da infração, extensão dos efeitos ou dos prejuízos, vantagem auferida, capacidade econômica, grau de reprovabilidade, dano à imagem do turismo nacional e dano ao usuário); consideração das atenuantes e das agravantes previstas na lei; e adequação do valor final (arts. 18 a 22). Cada etapa tem de ser fundamentada com elementos concretos; é vedado considerar duas vezes a mesma circunstância e fundamentar a multa exclusivamente na gravidade abstrata da infração (arts. 19, §§ 1º e 2º, 24 e 25). As infrações são classificadas em leves, entre elas a falta de cadastro, e graves (art. 19, §§ 3º a 5º); a capacidade econômica é aferida pelo porte (art. 19, §§ 6º a 8º); e a reincidência não prevalece depois de cinco anos (art. 21). Os valores das multas, os parâmetros de gradação e os procedimentos do processo administrativo dependem de atos do Ministro do Turismo, que não podem criar infrações nem penalidades (art. 31). Nos meios de hospedagem, os preços devem ser divulgados de forma clara, transparente e acessível, inclusive em meio digital, com informações mínimas na recepção e nas unidades (art. 6º). O certificado do Cadastur vale por dois anos, e a pendência sanável do pedido de cadastro pode ser corrigida antes do indeferimento (arts. 10, § 3º, e 12). O decreto não fixa prazo de defesa nem traz regra de transição.",
+      "aplicar": [
+        "Meios de hospedagem: conferir se estão disponíveis, em meio físico ou digital de fácil acesso, na recepção ou em área de acesso público, os tipos de unidades e os preços vigentes, os horários de entrada e de saída, as condições de acessibilidade, os encargos obrigatórios e os preços dos serviços opcionais e as formas de pagamento aceitas (Decreto nº 13.197/2026, art. 6º, § 1º).",
+        "Nas unidades habitacionais, disponibilizar as informações sobre os serviços incluídos no preço, os serviços adicionais e os canais de atendimento para reclamações, dúvidas ou solicitações (art. 6º, § 2º).",
+        "Guardar reservas, contratos, confirmações de contratação e demais registros, físicos ou eletrônicos, que comprovem a relação com o hóspede, inclusive quando a contratação é intermediada por agência de turismo ou plataforma digital (art. 5º).",
+        "Conferir o Cadastur: cadastro específico para cada atividade turística exercida, ainda que secundária, dados atualizados e certificado dentro da validade de dois anos (arts. 9º, 12 e 13; Lei nº 11.771/2008, art. 22).",
+        "Em processo sancionador, verificar se a decisão descreve a infração, indica o dispositivo infringido, o valor-base, as agravantes e as atenuantes, os critérios do valor final e a observância dos limites legais (art. 23): a falta de fundamentação concreta em qualquer etapa é ponto de defesa (arts. 18, § 1º, 19, § 1º, e 24).",
+        "Recorrer em dez dias, contados da efetiva ciência da decisão; o recurso hierárquico tem efeito suspensivo (Lei nº 11.771/2008, art. 39-A; Decreto nº 13.197/2026, art. 30)."
+      ],
+      "fundamentacao": [
+        "Lei nº 11.771/2008, art. 36, caput e §§ 3º, 4º e 7º: penalidades de advertência por escrito, multa, interdição e cancelamento do cadastro; multa não inferior a R$ 350,00 nem superior a R$ 1.000.000,00, com critérios de gradação definidos em regulamento; o cancelamento do cadastro só ocorre por ordem judicial ou, quando os serviços forem estranhos à atividade turística, por decisão administrativa, com prazo de até trinta dias para regularizar compromissos com os usuários.",
+        "Lei nº 11.771/2008, art. 37, §§ 1º e 2º: são atenuantes a colaboração com a fiscalização e a presteza no ressarcimento dos prejuízos; são agravantes a reiterada prática de infrações, a sonegação de informações e documentos e os obstáculos impostos à fiscalização.",
+        "Lei nº 11.771/2008, art. 38, caput: a multa é graduada de acordo com a gravidade da infração, a vantagem auferida, a condição econômica do fornecedor e a imagem do turismo nacional, mediante o devido procedimento administrativo.",
+        "Lei nº 11.771/2008, art. 39-A: recurso hierárquico, com efeito suspensivo, perante a junta de recursos, no prazo de dez dias contados da efetiva ciência da decisão.",
+        "Lei nº 11.771/2008, arts. 41 a 43: são infrações, punidas com advertência por escrito e multa, prestar serviços de turismo sem o devido cadastro ou com cadastro vencido, deixar de fornecer os dados do art. 26 e descumprir os deveres do art. 34; os arts. 43-B a 43-D tratam de infrações ligadas à exploração sexual no turismo, com penalidades mais severas.",
+        "Lei nº 11.771/2008, art. 22, caput e § 4º: os prestadores de serviços turísticos estão obrigados ao cadastro no Ministério do Turismo, com validade de dois anos.",
+        "Decreto nº 13.197/2026, art. 6º: os preços dos meios de hospedagem devem ser divulgados de forma clara, transparente e acessível ao consumidor, inclusive em meio digital, observado o Código de Defesa do Consumidor (Lei nº 8.078/1990), facultada a disponibilização física dessas informações nas unidades habitacionais; os §§ 1º e 2º listam as informações devidas na recepção ou em área de acesso público e nas unidades.",
+        "Decreto nº 13.197/2026, art. 15, §§ 2º e 3º: responde pela infração o prestador que, por ação ou omissão, lhe der causa, concorrer para a sua prática ou dela se beneficiar; a sanção observa legalidade, razoabilidade, proporcionalidade, individualização, motivação e adequação à gravidade da infração.",
+        "Decreto nº 13.197/2026, arts. 18 a 22: gradação da multa em três etapas sucessivas, cada uma expressamente fundamentada; critérios do valor-base; infrações leves e graves; capacidade econômica por porte; atenuantes e agravantes da lei; reincidência específica como agravante, afastada depois de cinco anos; adequação final sem reexame de circunstância já considerada.",
+        "Decreto nº 13.197/2026, arts. 23 a 25: conteúdo obrigatório da decisão que aplica a multa; vedação de fundamentação baseada exclusivamente na gravidade abstrata da infração; vedação de valorar mais de uma vez a mesma circunstância.",
+        "Decreto nº 13.197/2026, arts. 26 a 30: devido processo administrativo, com contraditório e ampla defesa; diligências de ofício ou a requerimento do interessado; recurso nos termos da Lei nº 9.784/1999 e do art. 39-A da Lei nº 11.771/2008.",
+        "Decreto nº 13.197/2026, art. 31: atos do Ministro do Turismo sobre os parâmetros de gradação, os valores das multas dentro dos limites legais, o Cadastur, as inspeções e os procedimentos do processo administrativo, vedada a criação de novas infrações ou penalidades."
+      ],
+      "analise": [
+        "O decreto aproxima a multa do turismo do que se espera de qualquer sanção administrativa: motivação individualizada, proporcionalidade e proibição de considerar duas vezes o mesmo fato. Para a defesa da empresa, esses requisitos passam a constar de norma expressa. É possível sustentar a nulidade, ou ao menos a redução, da multa cuja decisão não indique o valor-base e os elementos concretos de cada etapa, que se apoie só na gravidade abstrata da infração ou que use a mesma circunstância para compor a infração e para agravá-la (arts. 19, § 1º, 23, 24 e 25). A classificação da falta de cadastro e do descumprimento de parte dos deveres do art. 34 da lei como infrações leves, e o limite de cinco anos para a reincidência, também interessam à medida da sanção.",
+        "Há lacunas. Os valores das multas e os parâmetros de gradação dependem de atos do Ministro do Turismo; o decreto revogou o regulamento que trazia a tabela de valores e os prazos de defesa e não fixa regra de transição para os processos em curso. Enquanto os atos complementares não forem editados, a multa continua limitada pela lei, de R$ 350,00 a R$ 1 milhão, e o recurso, sujeito ao prazo de dez dias do art. 39-A. O descumprimento do dever do art. 34, IV, da lei (obediência aos direitos do consumidor e à legislação ambiental) não aparece na lista de infrações leves nem na de graves. As obrigações de informação dos meios de hospedagem valem desde a publicação e remetem ao Código de Defesa do Consumidor, de modo que a mesma conduta pode ser examinada também pelos órgãos de defesa do consumidor. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Obrigações de informação de preços e de serviços exigíveis desde 07/12/2026, sem prazo de adaptação.",
+        "Valores das multas e procedimento ainda dependentes de atos do Ministro do Turismo: sem a tabela do decreto revogado, cresce a margem de apreciação da autoridade dentro dos limites legais.",
+        "Ausência de regra de transição: dúvida sobre os processos sancionadores em curso e sobre os prazos de defesa antes previstos no decreto revogado.",
+        "Responsabilização do prestador que concorre para a infração ou dela se beneficia (art. 15, § 2º).",
+        "Cancelamento do cadastro: apreensão do certificado e prazo de até trinta dias para regularizar compromissos com os usuários, vedada a assunção de novas obrigações (art. 16).",
+        "Interdição e cancelamento do cadastro implicam perda, total ou parcial, de benefícios, recursos ou incentivos (art. 17; Lei nº 11.771/2008, art. 36, IV e V).",
+        "Exame da mesma conduta de informação de preços pelos órgãos de defesa do consumidor."
+      ],
+      "oportunidades": [
+        "Defesa em processos sancionadores com base na falta de fundamentação concreta de cada etapa da multa.",
+        "Pedido de enquadramento da infração como leve e de afastamento de reincidência fundada em decisão com mais de cinco anos.",
+        "Correção de pendência do pedido de cadastro antes do indeferimento (art. 10, § 3º).",
+        "Divulgação de preços em meio digital; a disponibilização física dessas informações nas unidades é facultativa (art. 6º, caput)."
+      ],
+      "estrategia_principal": "Revisão de conformidade dos meios de hospedagem e dos demais prestadores (informações ao consumidor, registros de contratação e Cadastur) e, nos processos sancionadores, defesa centrada na fundamentação e na medida da multa exigidas pelo decreto.",
+      "estrategias_subsidiarias": [
+        "Nos processos em curso, avaliar o pedido de aplicação dos critérios do decreto novo à gradação da multa.",
+        "Requerer diligências para demonstrar a ausência de dano ao usuário e de vantagem auferida e a capacidade econômica real da empresa (art. 29).",
+        "Acompanhar os atos do Ministro do Turismo sobre valores, gradação e procedimento."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral do decreto antes de decidir: este registro resume os pontos principais.",
+        "Documentar, com data, a disponibilização das informações na recepção, nas unidades e nos canais digitais.",
+        "Atualizar o Cadastur a cada mudança de dados ou de atividade."
+      ],
+      "links": [
+        {"rotulo": "Decreto nº 13.197/2026", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13197.htm"},
+        {"rotulo": "Lei nº 11.771/2008 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/lei/l11771compilado.htm"},
+        {"rotulo": "Decreto nº 7.381/2010 (revogado)", "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2010/decreto/d7381.htm"}
+      ],
+      "providencias": [
+        "Conferir as informações disponíveis na recepção, nas unidades e nos canais digitais",
+        "Revisar o Cadastur de cada atividade e de cada estabelecimento",
+        "Organizar o arquivo de reservas, contratos e confirmações de contratação",
+        "Levantar os processos sancionadores em curso com base na Lei nº 11.771/2008",
+        "Acompanhar os atos do Ministro do Turismo sobre multas e procedimento"
+      ],
+      "documentos": [
+        "Certificados do Cadastur e comprovantes de atualização",
+        "Tabela de preços, regulamento interno e material informativo das unidades",
+        "Reservas, contratos e confirmações de contratação, inclusive por agências e plataformas",
+        "Notificações, autos de infração e decisões de processos sancionadores",
+        "Documentos de enquadramento de porte e de receita bruta",
+        "Licenças e autorizações de funcionamento"
+      ],
+      "conferencia": "Número, data, ementa, publicação (DOU de 07/12/2026, conforme a nota da página do Planalto), revogações e vigência lidos no texto do Decreto nº 13.197/2026 no Planalto, em 09/12/2026. O conteúdo dos arts. 3º a 6º e 9º a 31 foi lido por perguntas dirigidas a cada dispositivo, com trechos literais curtos; a leitura não foi contínua, e o texto integral deve ser consultado antes de ser citado. Arts. 22, 23, 34, 36 a 39-A e 41 a 43-D da Lei nº 11.771/2008 lidos no texto compilado do Planalto, e arts. 27, 55, 58, 80, 83 e 87 do Decreto nº 7.381/2010, na página do Planalto, que traz a anotação de revogação, na mesma data e pelo mesmo método. A Lei nº 9.784/1999 e o Código de Defesa do Consumidor, a que o decreto remete, não foram relidos. Não foram localizados atos do Ministro do Turismo editados com base no art. 31. A edição do Diário Oficial não foi aberta."
+    },
+    {
+      "id": "2026-12-03-rfb-portaria-767-transacao",
+      "data": "2026-12-03",
+      "registro": "2026-12-09",
+      "area": "Fiscal",
+      "orgao": "RFB",
+      "tipo": "Ato normativo",
+      "temas": ["Transação tributária", "Créditos tributários", "Contencioso administrativo"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "Receita Federal admite crédito de decisão judicial definitiva para quitar débitos em transação e leva a negociação simplificada a casos de até R$ 10 milhões",
+      "resumo": "A Portaria RFB nº 767, de 03/12/2026, altera a Portaria RFB nº 555/2025, que regulamenta a transação tributária no contencioso administrativo fiscal. Segundo a notícia publicada pela Receita Federal em 08/12/2026, passa a ser possível usar direitos creditórios reconhecidos por decisão judicial definitiva para quitar débitos incluídos em transação, com redução de principal, multas e juros, e a transação individual simplificada passa a alcançar contribuintes com débitos em discussão administrativa entre R$ 1 milhão e R$ 10 milhões. A portaria também trata da análise e do controle dos créditos utilizados, inclusive quando forem insuficientes ou apresentarem inconsistências, e incorpora deliberações do Tribunal de Contas da União. O texto da portaria não pôde ser aberto nesta data: o registro se apoia na notícia oficial e na Lei nº 13.988/2020.",
+      "precedentes": ["Portaria RFB nº 767/2026", "Portaria RFB nº 555/2025", "Lei nº 13.988/2020, arts. 2º, I, 10-A, 11 e 13"],
+      "alerta": {"texto": "Receita Federal: adesão aos Editais de Transação nº 9 e nº 10/2026 (débitos em contencioso administrativo), prorrogada até 30/12/2026", "prazo": "2026-12-30"},
+      "antes": "A transação de créditos tributários em contencioso administrativo fiscal, prevista no art. 10-A da Lei nº 13.988/2020, é regulamentada na Receita Federal pela Portaria RFB nº 555/2025. A página oficial do serviço de proposta de transação individual informa que a modalidade simplificada cabe a quem tem créditos em contencioso de valor igual ou superior a R$ 1 milhão e inferior a R$ 5 milhões, e a transação individual, a processos de valor superior a R$ 5 milhões e a devedores em situações especiais, como falência e recuperação judicial. A lei admite, desde 2022, o uso de precatórios ou de direito creditório com sentença de valor transitada em julgado para amortizar dívida tributária principal, multa e juros (art. 11, V); segundo a Receita Federal, é com a nova portaria que esse uso passa a ser possível nas transações do contencioso administrativo.",
+      "agora": "Segundo a notícia da Receita Federal, a Portaria RFB nº 767/2026: permite usar direitos creditórios reconhecidos por decisão judicial definitiva para quitar débitos incluídos em transação, com redução de valores de principal, multas e juros; estende a transação individual simplificada aos contribuintes com débitos em discussão administrativa entre R$ 1 milhão e R$ 10 milhões, com procedimento mais ágil; aperfeiçoa a análise e o controle dos créditos utilizados, com tratamento para os casos de crédito insuficiente ou inconsistente; e incorpora deliberações do Tribunal de Contas da União sobre governança e controle. A notícia não informa a data de publicação no Diário Oficial nem a de vigência. Segundo o noticiário especializado, a nova faixa da modalidade simplificada vai de R$ 1 milhão a menos de R$ 10 milhões; a proposta suspende o andamento do processo administrativo durante a análise, mas não os prazos processuais; e, se os créditos de prejuízo fiscal e de base de cálculo negativa da CSLL indicados forem insuficientes, o contribuinte tem trinta dias para pagar a diferença ou recorrer. Esses pontos devem ser conferidos no texto da portaria.",
+      "aplicar": [
+        "Levantar os processos em contencioso administrativo fiscal, com impugnação ou recurso pendente de julgamento, e somar os valores em discussão: a transação nessa fase é regulada pelo art. 10-A da Lei nº 13.988/2020 e pela Portaria RFB nº 555/2025.",
+        "Verificar o enquadramento: para débitos entre R$ 1 milhão e R$ 10 milhões, a notícia da Receita Federal indica a transação individual simplificada; os limites exatos devem ser lidos na portaria.",
+        "Inventariar precatórios e direitos creditórios com sentença de valor transitada em julgado: a lei admite o seu uso para amortizar dívida tributária principal, multa e juros (Lei nº 13.988/2020, art. 11, V).",
+        "Comparar o uso do crédito judicial na transação com a compensação por declaração, considerados os limites e os prazos de cada via.",
+        "Simular descontos e prazos dentro dos limites legais: redução de até 65% do valor total dos créditos e quitação em até 120 meses, vedada a redução do principal (Lei nº 13.988/2020, art. 11, § 2º, I a III).",
+        "Avaliar o uso de prejuízo fiscal e de base de cálculo negativa da CSLL, até 70% do saldo remanescente depois dos descontos (Lei nº 13.988/2020, art. 11, IV).",
+        "Medir o que se abandona: a transação exige desistir de impugnações e de recursos e renunciar a alegações de direito sobre os débitos incluídos (Lei nº 13.988/2020, art. 3º, IV e V)."
+      ],
+      "fundamentacao": [
+        "Lei nº 13.988/2020, art. 2º, I: a transação pode ser feita por proposta individual ou por adesão na cobrança de créditos inscritos em dívida ativa, de créditos de competência da Procuradoria-Geral da União ou em contencioso administrativo fiscal.",
+        "Lei nº 13.988/2020, art. 10-A, incluído pela Lei nº 14.375/2022: a transação na cobrança de créditos tributários em contencioso administrativo fiscal pode ser proposta pela Receita Federal, de forma individual ou por adesão, ou por iniciativa do devedor.",
+        "Lei nº 13.988/2020, art. 11, V, incluído pela Lei nº 14.375/2022: a transação pode contemplar o uso de precatórios ou de direito creditório com sentença de valor transitada em julgado para amortização de dívida tributária principal, multa e juros.",
+        "Lei nº 13.988/2020, art. 11, IV, incluído pela Lei nº 14.375/2022: utilização de créditos de prejuízo fiscal e de base de cálculo negativa da CSLL até o limite de 70% do saldo remanescente após a incidência dos descontos.",
+        "Lei nº 13.988/2020, art. 11, § 2º, I a IV: é vedada a transação que reduza o montante principal do crédito, implique redução superior a 65% do valor total dos créditos, conceda prazo de quitação superior a 120 meses ou envolva créditos não inscritos em dívida ativa, exceto os de responsabilidade da Procuradoria-Geral da União e os em contencioso administrativo fiscal de que trata o art. 10-A.",
+        "Lei nº 13.988/2020, art. 13, caput e § 1º: compete ao Secretário Especial da Receita Federal, quanto aos créditos em contencioso administrativo fiscal, assinar o termo de transação individual; a delegação pode ser subdelegada, prever valores de alçada e exigir a aprovação de múltiplas autoridades.",
+        "Portaria RFB nº 555/2025, alterada pela Portaria RFB nº 767/2026: regulamenta a transação no contencioso administrativo fiscal. Os dispositivos alterados não são indicados neste registro porque o texto da portaria não foi lido."
+      ],
+      "analise": [
+        "A mudança de maior alcance é a admissão do crédito judicial como meio de quitação na transação da Receita Federal. Para a empresa que tem, ao mesmo tempo, débitos em discussão administrativa e crédito reconhecido por decisão definitiva, a transação passa a ser uma via de aproveitamento desse crédito, ao lado da compensação. O art. 11, V, da Lei nº 13.988/2020 fala em amortização de principal, multa e juros, o que não se confunde com a redução do principal, vedada pelo § 2º, I. Em tese, a combinação de descontos sobre multas e juros com a amortização do saldo por crédito judicial pode encerrar litígios com desembolso menor; o resultado depende dos critérios que a portaria fixa para aceitar, valorar e controlar o crédito.",
+        "A ampliação da modalidade simplificada interessa às empresas com autuações de valor intermediário, que, pela página do serviço, seguiam o procedimento da transação individual comum a partir de R$ 5 milhões. Há pontos a conferir no texto: a forma de imputação dos créditos, as consequências do crédito insuficiente ou inconsistente, os efeitos da proposta sobre o processo e os prazos em curso e a data de vigência. É possível sustentar que a transação é opção a comparar, em cada processo, com a continuidade da defesa administrativa e com a compensação; a análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Texto da portaria não lido: limites, condições e vigência são conhecidos apenas pela notícia da Receita Federal.",
+        "Crédito judicial insuficiente, inconsistente ou não confirmado na análise: a notícia indica que a portaria trata desses casos, com consequências a conferir.",
+        "Desistência de impugnações e de recursos e renúncia às alegações de direito sobre os débitos incluídos (Lei nº 13.988/2020, art. 3º, IV e V).",
+        "Rescisão por descumprimento, com perda dos benefícios (Lei nº 13.988/2020, art. 4º).",
+        "Segundo o noticiário, a apresentação da proposta não suspende os prazos processuais: defesas e recursos devem ser protocolados no prazo.",
+        "Indicação do mesmo crédito judicial em compensação e em transação: o controle anunciado pela Receita Federal recomenda conciliar os saldos antes da proposta."
+      ],
+      "oportunidades": [
+        "Quitar débitos em discussão administrativa com crédito reconhecido por decisão judicial definitiva.",
+        "Negociar pela modalidade simplificada débitos entre R$ 1 milhão e R$ 10 milhões.",
+        "Combinar descontos sobre multas e juros, prejuízo fiscal e crédito judicial, dentro dos limites da Lei nº 13.988/2020.",
+        "Encerrar processos administrativos antigos antes do julgamento e rever as provisões correspondentes."
+      ],
+      "estrategia_principal": "Mapear os débitos em contencioso administrativo e os créditos judiciais definitivos e simular, com o texto da portaria em mãos, a proposta de transação que combine descontos, prejuízo fiscal e amortização por crédito judicial, em comparação com a manutenção da defesa.",
+      "estrategias_subsidiarias": [
+        "Comparar a proposta individual com a adesão aos editais de transação da Receita Federal abertos até 30/12/2026.",
+        "Manter a discussão administrativa nos casos com boa perspectiva e reservar o crédito judicial para a compensação.",
+        "Depois da inscrição em dívida ativa, avaliar a transação na PGFN."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral da Portaria RFB nº 767/2026 e da Portaria RFB nº 555/2025 antes de decidir.",
+        "Conferir a situação do crédito judicial: trânsito em julgado, valor, habilitação e saldo já compensado.",
+        "Cumprir os prazos de impugnação e de recurso enquanto a proposta é analisada."
+      ],
+      "rj": "A página oficial do serviço informa que devedores falidos, em recuperação judicial ou extrajudicial, em liquidação ou em intervenção extrajudicial podem propor transação individual à Receita Federal. Segundo o noticiário, a nova portaria traz critérios próprios para as propostas de empresas falidas, com relatório do administrador judicial; o ponto não consta da notícia oficial e deve ser conferido no texto. Para a empresa em recuperação, o uso de crédito judicial e de prejuízo fiscal na transação pode reduzir o desembolso necessário à regularidade fiscal (Lei nº 11.101/2005, art. 57).",
+      "links": [
+        {"rotulo": "Receita Federal, notícia de 08/12/2026 sobre a Portaria RFB nº 767/2026", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/transacao-tributaria-receita-federal-amplia-opcoes-de-negociacao-de-debitos-e-simplifica-procedimentos"},
+        {"rotulo": "Lei nº 13.988/2020", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l13988.htm"},
+        {"rotulo": "Portal gov.br, serviço de proposta de transação individual à Receita Federal", "url": "https://www.gov.br/pt-br/servicos/propor-acordo-de-transacao-tributaria-individual-a-receita-federal"},
+        {"rotulo": "Receita Federal, legislação da transação tributária", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/transacao-tributaria/legislacao"},
+        {"rotulo": "Ministério da Fazenda, notícia de 03/11/2026 sobre a prorrogação dos editais de transação da Receita Federal", "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/novembro/receita-prorroga-ate-30-de-dezembro-o-prazo-para-adesao-a-editais-de-transacao-tributaria"}
+      ],
+      "providencias": [
+        "Listar os processos em contencioso administrativo fiscal e os valores em discussão",
+        "Levantar precatórios e créditos com decisão judicial definitiva, com saldo atualizado",
+        "Ler a Portaria RFB nº 767/2026 e conferir limites, condições e vigência",
+        "Simular a proposta e comparar com a manutenção da defesa e com a compensação",
+        "Conferir o prazo de 30/12/2026 dos editais de adesão da Receita Federal"
+      ],
+      "documentos": [
+        "Autos de infração, despachos decisórios e extratos dos processos administrativos",
+        "Decisões judiciais com certidão de trânsito em julgado e cálculos do crédito",
+        "Ofícios requisitórios e extratos de precatórios",
+        "Demonstrativos de prejuízo fiscal e de base de cálculo negativa da CSLL",
+        "Demonstrações financeiras e fluxo de caixa para a proposta",
+        "Relação de bens e direitos para eventual garantia"
+      ],
+      "conferencia": "Número e data da Portaria RFB nº 767/2026, ato alterado (Portaria RFB nº 555/2025) e as quatro mudanças atribuídas à Receita Federal neste registro lidos na notícia publicada pela Receita Federal em 08/12/2026, às 13h04, aberta em 09/12/2026. O texto da portaria está no sistema de normas da Receita Federal, que não pôde ser lido nesta data, e a edição do Diário Oficial não foi aberta: a notícia não informa a data de publicação nem a de vigência, e os dispositivos alterados não foram conferidos. A faixa anterior da modalidade simplificada (de R$ 1 milhão a menos de R$ 5 milhões) e as hipóteses de transação individual foram lidas na página do serviço no portal gov.br, modificada em 30/10/2026. Arts. 2º, 10-A, 11, IV e V e § 2º, e 13 da Lei nº 13.988/2020 lidos no Planalto na mesma data. O limite de menos de R$ 10 milhões, o efeito da proposta sobre o processo e os prazos, o prazo de trinta dias em caso de crédito insuficiente e os critérios para empresas falidas vêm de noticiário especializado de 08 e 09/12/2026 e devem ser confirmados no texto. O prazo de 30/12/2026 para a adesão aos Editais de Transação nº 9 e nº 10/2026 vem de notícia do Ministério da Fazenda de 03/11/2026, lida na mesma data, que não identifica a portaria de prorrogação; a página de legislação da transação, da Receita Federal, lista os dois editais."
+    },
+    {
+      "id": "2026-11-05-stj-previdencia-complementar-patrocinador",
+      "data": "2026-11-05",
+      "registro": "2026-12-09",
+      "area": "Estratégia empresarial",
+      "orgao": "STJ",
+      "tipo": "Precedente",
+      "temas": ["Previdência complementar", "Passivo trabalhista", "Competência"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "STJ limita à cota do patrocinador a recomposição da reserva de previdência complementar por verbas trabalhistas reconhecidas em juízo",
+      "resumo": "A Segunda Seção do STJ, em juízo de retratação concluído na sessão de 05/11/2026 (REsp 1.896.787, relator ministro Antonio Carlos Ferreira), decidiu que o empregador patrocinador de plano de previdência complementar não responde pela recomposição integral da reserva matemática quando verbas reconhecidas pela Justiça do Trabalho repercutem no benefício: a sua responsabilidade se restringe à recomposição da própria cota de contribuição. O colegiado adequou a sua jurisprudência à do STF (Temas 1.166 e 190 da repercussão geral) e reconheceu a competência da Justiça comum para as demandas de natureza previdenciária que buscam o reflexo, no benefício complementar, de verbas já reconhecidas pela Justiça do Trabalho. A decisão foi tomada em caso concreto, sem indicação de efeito vinculante, e é conhecida pela notícia do tribunal, publicada em 01/12/2026; o acórdão não foi lido.",
+      "precedentes": ["STJ, REsp 1.896.787", "STF, Temas 1.166 e 190 da repercussão geral", "Lei Complementar nº 109/2001, arts. 18, 19, 21 e 68", "Lei Complementar nº 108/2001, arts. 1º e 6º"],
+      "alerta": null,
+      "antes": "No caso noticiado, o tribunal de origem havia condenado o empregador patrocinador a recompor a reserva matemática, com base em estudo técnico atuarial, para que horas extras reconhecidas em reclamação trabalhista repercutissem no benefício complementar de um aposentado. No STJ, decisões sucessivas aplicaram a jurisprudência da Segunda Seção que afastava a competência da Justiça comum. O beneficiário interpôs recurso extraordinário, e a presidência do STJ, ao ver divergência entre esse entendimento e a posição do STF, determinou a reanálise do caso para eventual juízo de retratação.",
+      "agora": "Segundo a notícia do STJ, a Segunda Seção retratou o entendimento anterior e adequou a sua jurisprudência à do STF. Quanto à competência, registrou que, pelo Tema 1.166, cabe à Justiça do Trabalho julgar as ações contra o empregador que busquem o reconhecimento de verbas trabalhistas e os seus reflexos nas contribuições para a entidade de previdência privada, e que essa orientação não afasta a competência da Justiça comum para as demandas de natureza previdenciária em que se pedem apenas os reflexos, no benefício, de verbas já reconhecidas pela Justiça do Trabalho, hipótese que a notícia vincula ao Tema 190. Quanto ao mérito, limitou a responsabilidade do patrocinador à recomposição da própria cota de contribuição, sem a cobertura de todo o déficit atuarial. O recurso especial do patrocinador foi parcialmente provido, e o do beneficiário, acolhido apenas quanto aos honorários advocatícios. A notícia não menciona rito de recurso repetitivo nem tese vinculante, não informa se a decisão foi unânime, não cita dispositivos legais nem esclarece a quem cabe a parcela restante da recomposição.",
+      "aplicar": [
+        "Identificar as ações em que ex-empregados pedem, contra o empregador patrocinador, a recomposição da reserva matemática por verbas reconhecidas na Justiça do Trabalho.",
+        "Separar os pedidos: o reconhecimento de verbas trabalhistas e dos seus reflexos nas contribuições é matéria da Justiça do Trabalho; a ação que busca apenas o reflexo, no benefício complementar, de verbas já reconhecidas segue na Justiça comum, segundo a notícia do STJ.",
+        "Nos cálculos e nas liquidações, limitar a parcela do patrocinador à sua cota de contribuição sobre as verbas reconhecidas, conforme o regulamento e o plano de custeio (Lei Complementar nº 109/2001, arts. 18 e 19).",
+        "Nos planos patrocinados por entes públicos, sociedades de economia mista e empresas controladas, considerar que a contribuição normal do patrocinador não pode exceder a do participante e que é vedado ao patrocinador assumir encargos além dos previstos no plano de custeio (Lei Complementar nº 108/2001, arts. 1º e 6º, §§ 1º e 3º).",
+        "Rever as provisões constituídas com base em condenações à recomposição integral."
+      ],
+      "fundamentacao": [
+        "Lei Complementar nº 109/2001, art. 18, caput e § 3º: o plano de custeio, com periodicidade mínima anual, estabelece o nível de contribuição necessário à constituição das reservas, que devem atender permanentemente à cobertura integral dos compromissos assumidos pelo plano.",
+        "Lei Complementar nº 109/2001, art. 19, parágrafo único: as contribuições classificam-se em normais, destinadas ao custeio dos benefícios previstos no plano, e extraordinárias, destinadas ao custeio de déficits, serviço passado e outras finalidades.",
+        "Lei Complementar nº 109/2001, art. 21, caput: o resultado deficitário nos planos ou nas entidades fechadas é equacionado por patrocinadores, participantes e assistidos, na proporção existente entre as suas contribuições.",
+        "Lei Complementar nº 109/2001, art. 68, caput: as contribuições do empregador, os benefícios e as condições contratuais dos planos não integram o contrato de trabalho dos participantes.",
+        "Lei Complementar nº 108/2001, arts. 1º e 6º, caput e §§ 1º e 3º: nos planos patrocinados por entes públicos, autarquias, fundações, sociedades de economia mista e empresas controladas, o custeio é responsabilidade do patrocinador e dos participantes, inclusive assistidos; a contribuição normal do patrocinador em hipótese alguma excede a do participante; e é vedado ao patrocinador assumir encargos adicionais para o financiamento dos planos, além dos previstos nos planos de custeio.",
+        "STF, Temas 1.166 e 190 da repercussão geral, indicados na notícia do STJ como fundamento da retratação; as teses não foram relidas na página do STF nesta data."
+      ],
+      "analise": [
+        "A decisão interessa a empresas que patrocinam planos de previdência complementar e respondem por condenações trabalhistas com reflexo em benefícios já concedidos. A recomposição integral da reserva matemática transferia ao empregador todo o custo atuarial da revisão do benefício; a limitação à cota patronal aproxima o resultado da lógica de custeio do regime, em que patrocinador e participante contribuem cada um com a sua parte (Lei Complementar nº 109/2001, arts. 19 e 21; Lei Complementar nº 108/2001, art. 6º). Em tese, o entendimento pode ser invocado em ações em curso e em liquidações que ainda discutam o valor do aporte.",
+        "O alcance pede cautela. O julgamento foi feito em juízo de retratação, em caso concreto; a notícia não informa o placar, não transcreve a tese nem diz como se recompõe a parcela que não cabe ao patrocinador, ponto que pode levar o participante a discutir a revisão do benefício em outros termos. A fronteira de competência também exige atenção: a notícia distingue as ações contra o empregador sobre verbas trabalhistas e reflexos nas contribuições, da Justiça do Trabalho, das demandas previdenciárias que buscam só o reflexo, no benefício, de verbas já reconhecidas, da Justiça comum. A notícia não diz se o entendimento depende da natureza do patrocinador; a Lei Complementar nº 108/2001 aplica-se apenas a patrocinadores do setor público e às suas controladas. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Decisão em caso concreto, conhecida apenas pela notícia do STJ: o acórdão pode trazer condições que a notícia não menciona.",
+        "Entendimento diverso da Justiça do Trabalho nas ações de sua competência, em que se discutem as verbas e os reflexos nas contribuições.",
+        "Coisa julgada em condenações à recomposição integral já definitivas.",
+        "Indefinição sobre a parcela da reserva que não cabe ao patrocinador, com possível discussão que envolva o participante e a entidade.",
+        "Regulamento do plano ou acordo que atribua ao patrocinador encargo maior do que a cota de contribuição."
+      ],
+      "oportunidades": [
+        "Limitar à cota patronal o valor de condenações e de liquidações ainda em discussão.",
+        "Rever provisões para ações de reflexo de verbas trabalhistas em benefícios complementares.",
+        "Uniformizar a defesa do patrocinador quanto à competência e à medida da recomposição."
+      ],
+      "estrategia_principal": "Levantamento das ações de recomposição de reserva matemática movidas contra o patrocinador e revisão das defesas, dos cálculos e das provisões, para limitar o aporte à cota patronal de contribuição, com apoio na decisão da Segunda Seção.",
+      "estrategias_subsidiarias": [
+        "Arguir a competência conforme o pedido: Justiça do Trabalho para verbas e reflexos nas contribuições; Justiça comum para o reflexo, no benefício, de verbas já reconhecidas.",
+        "Na liquidação, requerer estudo atuarial que separe a cota do patrocinador da cota do participante.",
+        "Em acordos, considerar o limite da cota patronal como parâmetro de negociação."
+      ],
+      "recomendacoes": [
+        "Ler o acórdão antes de citá-lo em peças.",
+        "Conferir o regulamento do plano e o plano de custeio vigentes à época das verbas.",
+        "Guardar as decisões trabalhistas e os cálculos das contribuições incidentes."
+      ],
+      "links": [
+        {"rotulo": "STJ, notícia de 01/12/2026 sobre a recomposição de reserva em previdência complementar", "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/01122026-Segunda-Secao-limita-responsabilidade-de-empregador-por-recomposicao-de-reserva-em-previdencia-complementar.aspx"},
+        {"rotulo": "Lei Complementar nº 109/2001", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp109.htm"},
+        {"rotulo": "Lei Complementar nº 108/2001", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp108.htm"}
+      ],
+      "providencias": [
+        "Listar as ações de ex-empregados com pedido de recomposição de reserva matemática",
+        "Classificar cada ação pelo pedido e pelo juízo competente",
+        "Recalcular a exposição com a recomposição limitada à cota patronal",
+        "Rever as provisões contábeis correspondentes",
+        "Ler o acórdão do REsp 1.896.787"
+      ],
+      "documentos": [
+        "Regulamento do plano de benefícios e plano de custeio",
+        "Decisões da Justiça do Trabalho e cálculos homologados",
+        "Petições e decisões das ações na Justiça comum",
+        "Estudos atuariais e demonstrativos de contribuições",
+        "Convênio de adesão entre o patrocinador e a entidade"
+      ],
+      "conferencia": "Órgão, processo, relator, data da sessão (05/11/2026), juízo de retratação, resultado dos recursos e entendimento lidos na notícia publicada pelo STJ em 01/12/2026, aberta em 09/12/2026; nas rondas anteriores a página não abria. A notícia não informa se a decisão foi unânime, não cita dispositivos legais, não transcreve as teses dos Temas 1.166 e 190 do STF nem diz a quem cabe a parcela restante da recomposição; o link que ela traz para o acórdão indica publicação em 10/11/2026, mas o acórdão não foi lido. As páginas do STF não abriram nesta data. Os dispositivos indicados na fundamentação são os que o escritório considera aplicáveis ao objeto e não constam da notícia: arts. 18, 19, 21 e 68 da Lei Complementar nº 109/2001 e arts. 1º e 6º da Lei Complementar nº 108/2001, lidos no Planalto na mesma data."
+    },
     {
       "id": "2026-12-03-tse-desfiliacao-clausula-desempenho",
       "data": "2026-12-03",
@@ -152,7 +409,8 @@
       "rj": "A habilitação exige situação regular quanto aos tributos federais (Lei nº 15.294/2025, art. 2º, § 2º, II; Decreto nº 13.196/2026, art. 4º, § 1º, II). Para a empresa em recuperação judicial, a regularização do passivo fiscal, por transação ou parcelamento, é condição prática de acesso ao programa. O crédito pode ser usado mesmo por quem apura prejuízo fiscal (Lei nº 15.294/2025, art. 5º, § 3º), o que interessa a empresas em reestruturação.",
       "links": [
         {"rotulo": "Decreto nº 13.196/2026", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13196.htm"},
-        {"rotulo": "Lei nº 15.294/2025", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15294.htm"}
+        {"rotulo": "Lei nº 15.294/2025", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15294.htm"},
+        {"rotulo": "Receita Federal, notícia de 07/12/2026 sobre a Instrução Normativa RFB nº 2352/2026", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-padroniza-procedimentos-para-habilitacao-a-regimes-especiais-e-beneficios-fiscais"}
       ],
       "providencias": [
         "Verificar o enquadramento dos insumos e dos produtos no art. 2º, I, da Lei nº 15.294/2025",
@@ -169,7 +427,7 @@
         "Contratos e demonstrativos de pesquisa, desenvolvimento e inovação",
         "Projeto de investimento, com obras, custos e cronograma"
       ],
-      "conferencia": "Número, data, ementa, publicação (DOU de 03/12/2026, conforme a página do Planalto), assinaturas e vigência lidos no texto do Decreto nº 13.196/2026 no Planalto, em 04/12/2026. O conteúdo dos arts. 2º a 19 e 21 a 24 foi lido por perguntas dirigidas a cada dispositivo, com trechos literais curtos; a leitura não foi contínua, e o texto integral deve ser consultado antes de ser citado. Arts. 1º a 5º e 12 e Anexo Único da Lei nº 15.294/2025 lidos no Planalto na mesma data. O art. 43 da Lei nº 14.973/2024, a que a lei e o decreto remetem, não foi lido. Não foram localizados atos do MDIC ou da Receita Federal sobre o formulário, a habilitação, a compensação e o ressarcimento. A edição do Diário Oficial não foi aberta."
+      "conferencia": "Número, data, ementa, publicação (DOU de 03/12/2026, conforme a página do Planalto), assinaturas e vigência lidos no texto do Decreto nº 13.196/2026 no Planalto, em 04/12/2026. O conteúdo dos arts. 2º a 19 e 21 a 24 foi lido por perguntas dirigidas a cada dispositivo, com trechos literais curtos; a leitura não foi contínua, e o texto integral deve ser consultado antes de ser citado. Arts. 1º a 5º e 12 e Anexo Único da Lei nº 15.294/2025 lidos no Planalto na mesma data. O art. 43 da Lei nº 14.973/2024, a que a lei e o decreto remetem, não foi lido. Não foram localizados atos do MDIC ou da Receita Federal específicos do programa sobre o formulário, a habilitação, a compensação e o ressarcimento. Em 09/12/2026 foi lida a notícia da Receita Federal de 07/12/2026 sobre a Instrução Normativa RFB nº 2352, de 23/11/2026, que estabelece regras gerais para os pedidos de habilitação a regimes especiais de tributação, benefícios fiscais e créditos financeiros, com apresentação digital; a notícia não menciona o PRESIQ, e o texto da instrução não foi lido. A edição do Diário Oficial não foi aberta."
     },
     {
       "id": "2026-12-02-stf-adi-6528-liberdade-economica",
