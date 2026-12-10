@@ -1,6 +1,178 @@
 {
-  "atualizado": "2026-12-09",
+  "atualizado": "2026-12-10",
   "registros": [
+    {
+      "id": "2026-12-07-congresso-lei-15574-itr-calamidade",
+      "data": "2026-12-07",
+      "registro": "2026-12-10",
+      "area": "Fiscal",
+      "orgao": "Congresso",
+      "tipo": "Ato normativo",
+      "temas": ["ITR", "Imóvel rural", "Calamidade pública"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "ITR: área atingida por calamidade pública decretada no ano anterior ao fato gerador conta como efetivamente utilizada, define a nova redação da Lei nº 9.393/1996",
+      "resumo": "A Lei nº 15.574, de 07/12/2026, dá nova redação ao inciso I do § 6º do art. 10 da Lei nº 9.393/1996, que trata do Imposto sobre a Propriedade Territorial Rural (ITR). O dispositivo considera efetivamente utilizada a área dos imóveis rurais comprovadamente situados em área de ocorrência de calamidade pública da qual resulte frustração de safras ou destruição de pastagens; a nova redação precisa que a calamidade é a decretada pelo Poder Público no ano anterior ao de ocorrência do fato gerador do imposto. A equiparação já constava da lei: a mudança não cria benefício novo, mas torna expresso o ano a que deve corresponder o decreto. O efeito prático está na alíquota, que diminui à medida que aumenta o grau de utilização do imóvel: a área atingida não conta como área ociosa. A lei teve origem no PLS 72/2010, que tramitou na Câmara dos Deputados como PL 3.083/2012.",
+      "precedentes": ["Lei nº 15.574/2026", "Lei nº 9.393/1996, arts. 1º, 10, §§ 1º e 6º, 11 e 14"],
+      "alerta": null,
+      "antes": "O § 6º do art. 10 da Lei nº 9.393/1996 já mandava considerar efetivamente utilizada a área dos imóveis rurais que, no ano anterior, estivessem comprovadamente situados em área de ocorrência de calamidade pública decretada pelo Poder Público, de que resultasse frustração de safras ou destruição de pastagens (inciso I), ou oficialmente destinados a atividades de pesquisa e experimentação voltadas ao avanço tecnológico da agricultura (inciso II). A redação do inciso I não dizia, de modo expresso, a que ano devia corresponder o decreto de calamidade em relação ao fato gerador do imposto.",
+      "agora": "Com a Lei nº 15.574/2026, o inciso I passa a alcançar os imóveis comprovadamente situados em área de ocorrência de calamidade pública, da qual resulte frustração de safras ou destruição de pastagens, decretada pelo Poder Público no ano anterior ao de ocorrência do fato gerador do ITR. Como o fato gerador ocorre em 1º de janeiro de cada ano (art. 1º), a calamidade decretada em 2026 repercute no ITR de 2027. O caput do § 6º e o inciso II não mudaram. A área alcançada entra como efetivamente utilizada no cálculo do grau de utilização (art. 10, § 1º, V e VI), que, com a área total do imóvel, define a alíquota (art. 11 e Anexo): em imóvel de mais de 1.000 até 5.000 hectares, por exemplo, a alíquota vai de 0,30%, com grau de utilização acima de 80%, a 8,60%, com grau de utilização de até 30%. A lista de leis de 2026 do Portal da Legislação indica publicação no Diário Oficial de 08/12/2026; as notícias do Senado e da Câmara dos Deputados falam em 7 de dezembro.",
+      "aplicar": [
+        "Verificar se a área em que está o imóvel teve calamidade pública decretada pelo Poder Público em 2026: é esse o decreto que repercute no ITR de 2027, cujo fato gerador ocorre em 1º/01/2027 (Lei nº 9.393/1996, arts. 1º e 10, § 6º, I).",
+        "Reunir a prova de que o imóvel está situado na área atingida e de que houve frustração de safras ou destruição de pastagens: o dispositivo exige comprovação (art. 10, § 6º, I).",
+        "Na declaração do ITR, tratar a área atingida como efetivamente utilizada e recalcular o grau de utilização, que é a relação percentual entre a área efetivamente utilizada e a área aproveitável (art. 10, § 1º, V e VI).",
+        "Conferir a alíquota na tabela do Anexo, segundo a área total do imóvel e o grau de utilização (art. 11).",
+        "Guardar os documentos que sustentam a declaração: o ITR é apurado e pago pelo contribuinte, com homologação posterior, e a informação inexata leva ao lançamento de ofício, com as multas aplicáveis aos demais tributos federais (arts. 10, caput, e 14)."
+      ],
+      "fundamentacao": [
+        "Lei nº 9.393/1996, art. 1º, caput: o ITR, de apuração anual, tem como fato gerador a propriedade, o domínio útil ou a posse de imóvel por natureza, localizado fora da zona urbana do município, em 1º de janeiro de cada ano.",
+        "Lei nº 9.393/1996, art. 10, caput: a apuração e o pagamento do ITR são feitos pelo contribuinte, sem procedimento prévio da administração tributária, nos prazos fixados pela Receita Federal, sujeitando-se a homologação posterior.",
+        "Lei nº 9.393/1996, art. 10, § 1º, IV a VI: área aproveitável é a passível de exploração agrícola, pecuária, granjeira, aquícola ou florestal, com as exclusões ali previstas; área efetivamente utilizada é a porção do imóvel que, no ano anterior, tenha sido plantada com produtos vegetais, servido de pastagem, sido objeto de exploração extrativa, servido a atividades granjeiras e aquícolas ou sido objeto de projeto técnico; grau de utilização é a relação percentual entre a área efetivamente utilizada e a área aproveitável.",
+        "Lei nº 9.393/1996, art. 10, § 6º, I, com a redação da Lei nº 15.574/2026: é considerada efetivamente utilizada a área dos imóveis rurais que, no ano anterior, estejam comprovadamente situados em área de ocorrência de calamidade pública, da qual resulte frustração de safras ou destruição de pastagens, decretada pelo Poder Público no ano anterior ao de ocorrência do fato gerador do ITR.",
+        "Lei nº 9.393/1996, art. 11 e Anexo: o imposto resulta da aplicação, sobre o Valor da Terra Nua tributável (VTNt), da alíquota do Anexo, considerados a área total do imóvel e o grau de utilização; as alíquotas vão de 0,03%, para imóveis de até 50 hectares com grau de utilização acima de 80%, a 20%, para imóveis acima de 5.000 hectares com grau de utilização de até 30%; o imposto devido não será inferior a R$ 10,00 (§ 2º).",
+        "Lei nº 9.393/1996, art. 14, caput e § 2º: na falta de entrega das declarações, na subavaliação ou na prestação de informações inexatas, incorretas ou fraudulentas, a Receita Federal procede ao lançamento de ofício do imposto, com as multas aplicáveis aos demais tributos federais."
+      ],
+      "analise": [
+        "A leitura do texto mostra alcance menor do que os títulos das notícias sugerem. A equiparação da área atingida por calamidade à área efetivamente utilizada já constava do § 6º do art. 10 da Lei nº 9.393/1996; a Lei nº 15.574/2026 reescreve o inciso I para dizer que o decreto de calamidade é o do ano anterior ao de ocorrência do fato gerador. Para o contribuinte, o ganho é de segurança: o marco temporal fica expresso e coincide com o critério geral da lei, que mede a utilização do imóvel pelo ano anterior (art. 10, § 1º, V). O efeito econômico da regra continua relevante, porque a alíquota do ITR cresce com a ociosidade do imóvel: a perda de safra ou de pasto que reduziria o grau de utilização deixa de elevar a alíquota.",
+        "Há pontos de atenção. O texto fala em calamidade pública decretada pelo Poder Público; é possível sustentar, em tese, que a situação de emergência reconhecida por decreto produz o mesmo efeito quando comprovada a perda, mas a expressão legal é mais restrita, e a leitura literal tende a prevalecer na fiscalização. A lei exige comprovação da localização do imóvel na área atingida e do resultado, a frustração de safras ou a destruição de pastagens, sem indicar o meio de prova. Como a regra de fundo é anterior à nova lei, é possível examinar as declarações de exercícios passados, ainda sujeitas a revisão, em que a área atingida tenha sido tratada como não utilizada. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Decreto de situação de emergência, e não de calamidade pública: enquadramento sujeito a questionamento.",
+        "Decreto de ano diferente do anterior ao fato gerador: a nova redação vincula a regra ao decreto do ano anterior.",
+        "Falta de prova da localização do imóvel na área atingida e da frustração de safras ou da destruição de pastagens.",
+        "Glosa da área declarada como utilizada, com lançamento de ofício da diferença de imposto e multa (Lei nº 9.393/1996, art. 14).",
+        "Cláusula de vigência da Lei nº 15.574/2026 não lida: a aplicação a cada exercício deve ser conferida no texto integral."
+      ],
+      "oportunidades": [
+        "Preservar, no exercício seguinte ao da calamidade, a alíquota correspondente ao imóvel produtivo.",
+        "Rever as declarações de exercícios anteriores em que a área atingida foi tratada como não utilizada.",
+        "Organizar, ainda no ano da calamidade, a prova das perdas de safra e de pastagem."
+      ],
+      "estrategia_principal": "Identificar os imóveis rurais situados em áreas com calamidade pública decretada em 2026, documentar as perdas de safra e de pastagem e declarar a área atingida como efetivamente utilizada no ITR de 2027, com a memória de cálculo do grau de utilização.",
+      "estrategias_subsidiarias": [
+        "Onde o decreto for de situação de emergência, avaliar o enquadramento com base na perda comprovada e nos atos de reconhecimento.",
+        "Examinar as declarações dos exercícios anteriores e a conveniência de retificá-las.",
+        "Em autuação por glosa da área, sustentar a regra do art. 10, § 6º, I, da Lei nº 9.393/1996 com a prova das perdas."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral da Lei nº 15.574/2026 antes de decidir.",
+        "Arquivar o decreto de calamidade e a prova das perdas junto com a declaração do ITR.",
+        "Conferir as instruções da Receita Federal para a declaração do ITR de 2027, quando forem publicadas."
+      ],
+      "links": [
+        {"rotulo": "Lei nº 9.393/1996", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9393.htm"},
+        {"rotulo": "Senado Federal, notícia de 08/12/2026 sobre a Lei nº 15.574/2026", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/08/lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica"},
+        {"rotulo": "Câmara dos Deputados, notícia de 09/12/2026 sobre a Lei nº 15.574/2026", "url": "https://www.camara.leg.br/noticias/1327078-lei-altera-calculo-do-itr-para-imoveis-rurais-atingidos-por-calamidade-publica"},
+        {"rotulo": "Portal da Legislação, leis ordinárias de 2026", "url": "https://portaldalegislacao.presidencia.gov.br/pages/anos/leis-ordinarias-2026.html"}
+      ],
+      "providencias": [
+        "Listar os imóveis rurais e os municípios em que se situam",
+        "Levantar os decretos de calamidade pública de 2026 que alcançam cada imóvel",
+        "Reunir a prova da frustração de safras ou da destruição de pastagens",
+        "Recalcular o grau de utilização e a alíquota para o ITR de 2027",
+        "Rever as declarações do ITR dos exercícios anteriores"
+      ],
+      "documentos": [
+        "Decretos de calamidade pública e atos de reconhecimento",
+        "Laudos técnicos, comunicações de sinistro e registros de produção e de rebanho",
+        "Declarações do ITR dos últimos exercícios, com os recibos de entrega",
+        "Matrículas e cadastros do imóvel rural",
+        "Notas fiscais de insumos e de venda da produção"
+      ],
+      "conferencia": "Número e data da Lei nº 15.574/2026 e publicação no Diário Oficial de 08/12/2026 lidos na lista de leis ordinárias de 2026 do Portal da Legislação da Presidência da República, em 10/12/2026. As notícias do Senado (08/12/2026) e da Câmara dos Deputados (09/12/2026), lidas na mesma data, dizem que a lei foi publicada em 7 de dezembro e informam a origem no PLS 72/2010 (PL 3.083/2012); não mencionam veto nem indicam o dispositivo alterado. A nova redação do inciso I do § 6º do art. 10 da Lei nº 9.393/1996 foi lida no texto da lei no Planalto, que traz a anotação de redação dada pela Lei nº 15.574, de 2026, e mantém, riscada, a redação anterior; a comparação entre as duas foi feita por perguntas dirigidas, e a redação anterior não foi transcrita palavra por palavra. Arts. 1º, 10, caput e § 1º, IV a VI, 11, com a tabela do Anexo, e 14 lidos na mesma página, pelo mesmo método; a tabela reproduzida na página não repete a unidade das alíquotas, que são percentuais aplicados sobre o VTNt. A página própria da Lei nº 15.574/2026 não pôde ser aberta: a cláusula de vigência e a existência de outros dispositivos não foram conferidas. Não foram lidas as instruções da Receita Federal sobre a declaração do ITR."
+    },
+    {
+      "id": "2026-12-01-pgfn-portaria-3546-execucoes-justica-estadual",
+      "data": "2026-12-01",
+      "registro": "2026-12-10",
+      "area": "Fiscal",
+      "orgao": "PGFN",
+      "tipo": "Ato normativo",
+      "temas": ["Execução fiscal", "Prescrição", "Garantias"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "PGFN desiste de cerca de 145 mil execuções fiscais da União na Justiça Estadual; a dívida continua inscrita, e a prescrição pode ser examinada caso a caso",
+      "resumo": "A Portaria PGFN/MF nº 3.546, de 1º/12/2026, regulamenta a desistência das execuções fiscais residuais da União que ainda tramitam na Justiça Estadual por força da antiga competência delegada, prevista na Lei nº 5.010/1966 e encerrada pela Lei nº 13.043/2014. Segundo a notícia publicada pela PGFN em 04/12/2026, a medida alcança cerca de 145 mil processos, que somam aproximadamente R$ 135 bilhões e têm tempo médio de tramitação de 18 anos, inclusive débitos garantidos, negociados ou suspensos por decisão judicial, desde que o encerramento da ação não gere custos para as partes. Continuam em curso os processos selecionados pela Procuradoria-Geral Adjunta da Dívida Ativa da União e do FGTS (PGDAU) que contam com garantias úteis, têm depósitos judiciais vinculados ou integram ações especiais de cobrança. A PGFN afirma que não há perdão do débito: a cobrança segue por protesto, negativação e negociação, enquanto o prazo legal não tiver vencido, e quem tiver processo alcançado pode pedir, pelo Regularize, o cancelamento da dívida prescrita.",
+      "precedentes": ["Portaria PGFN/MF nº 3.546/2026", "Lei nº 6.830/1980, arts. 26 e 40", "Lei nº 13.043/2014, arts. 75 e 114, IX", "CTN, arts. 156, V, e 174"],
+      "alerta": null,
+      "antes": "A execução fiscal da União podia ser processada na Justiça Estadual quando a comarca não era sede de vara federal, por competência delegada (Lei nº 5.010/1966, art. 15, I). A Lei nº 13.043/2014 revogou esse dispositivo (art. 114, IX), mas a revogação não alcançou as execuções fiscais da União e de suas autarquias e fundações públicas ajuizadas na Justiça Estadual antes da sua vigência (art. 75). Esses processos permaneceram no foro estadual; segundo a PGFN, o estoque residual tem tempo médio de tramitação de 18 anos. Em 2024, segundo a mesma notícia, a Procuradoria Regional da Fazenda Nacional na 4ª Região já havia promovido, por automação, a extinção de 51,6 mil execuções fiscais.",
+      "agora": "A Portaria PGFN/MF nº 3.546/2026 regulamenta a desistência dessas execuções residuais. Pela notícia da PGFN: a medida alcança cerca de 145 mil processos e aproximadamente R$ 135 bilhões; inclui débitos garantidos, negociados ou suspensos por decisão judicial, desde que o encerramento da ação não gere custos para as partes; abandona o corte por valor e prioriza a capacidade de recuperação e o patrimônio do devedor; mantém em curso os processos selecionados pela PGDAU que contam com garantias úteis, têm depósitos judiciais vinculados ou integram ações especiais de cobrança; e, a partir da entrada em vigor da norma, concentra as comunicações processuais da Justiça Estadual no Domicílio Judicial Eletrônico (Resolução CNJ nº 455/2022). A desistência encerra o processo, não a dívida: a PGFN afirma que não há perdão do débito e que a cobrança continua por protesto, negativação e negociação, desde que o prazo legal não tenha vencido; informa também que examinará a prescrição por conta própria e a pedido do interessado, pelo Regularize. Segundo o noticiário, a portaria foi publicada no Diário Oficial de 02/12/2026, em edição extra, entrou em vigor na publicação e apoia a desistência no art. 26 da Lei nº 6.830/1980.",
+      "aplicar": [
+        "Levantar as execuções fiscais da União em curso na Justiça Estadual contra a empresa, os sócios e os corresponsáveis: são processos ajuizados antes da vigência da Lei nº 13.043/2014 e mantidos nesse foro pelo art. 75 da mesma lei.",
+        "Em cada processo, conferir se houve pedido de desistência e sentença de extinção e se há penhora, bloqueio, averbação ou depósito: a notícia da PGFN indica que seguem em curso os processos com garantias úteis ou com depósitos judiciais vinculados.",
+        "Extinto o processo, requerer ao juízo o levantamento das constrições ali determinadas e o cancelamento dos registros correspondentes.",
+        "Examinar a prescrição de cada inscrição: a ação de cobrança prescreve em cinco anos (CTN, art. 174); na execução suspensa por falta de localização do devedor ou de bens, decorrido o prazo prescricional depois da decisão de arquivamento, cabe o reconhecimento da prescrição intercorrente (Lei nº 6.830/1980, art. 40, §§ 2º e 4º); a prescrição extingue o crédito tributário (CTN, art. 156, V).",
+        "Havendo prescrição, pedir à PGFN, pelo Regularize, o cancelamento da inscrição; a notícia informa que o órgão também fará essa análise por conta própria.",
+        "Considerar que a inscrição mantida pode ser comunicada aos cadastros de proteção ao crédito (Lei nº 10.522/2002, art. 20-B, § 3º, I) e protestada, e que o protesto extrajudicial da certidão de dívida ativa interrompe a prescrição (CTN, art. 174, § 1º, II, com a redação da Lei Complementar nº 236/2026).",
+        "Antes de aderir a parcelamento ou a transação, examinar a prescrição: o ato inequívoco de reconhecimento do débito também interrompe o prazo (CTN, art. 174, § 1º, IV)."
+      ],
+      "fundamentacao": [
+        "Lei nº 5.010/1966, art. 15, caput e inciso I: o artigo lista as causas que podem ser processadas e julgadas na Justiça Estadual quando a comarca não for sede de vara federal; o inciso I, base da competência delegada para as execuções fiscais, foi revogado pela Lei nº 13.043/2014.",
+        "Lei nº 13.043/2014, arts. 75 e 114, IX: a revogação do inciso I do art. 15 da Lei nº 5.010/1966 não alcança as execuções fiscais da União e de suas autarquias e fundações públicas ajuizadas na Justiça Estadual antes da vigência da lei.",
+        "Lei nº 6.830/1980, art. 26: se, antes da decisão de primeira instância, a inscrição de dívida ativa for, a qualquer título, cancelada, a execução fiscal será extinta, sem qualquer ônus para as partes.",
+        "Lei nº 6.830/1980, art. 40, caput e §§ 2º e 4º: o juiz suspende o curso da execução enquanto não for localizado o devedor ou encontrados bens penhoráveis; decorrido o prazo máximo de um ano, ordena o arquivamento dos autos; se da decisão de arquivamento tiver decorrido o prazo prescricional, pode, depois de ouvida a Fazenda Pública, reconhecer de ofício a prescrição intercorrente.",
+        "CTN, art. 174, caput e §§ 1º e 3º: a ação para a cobrança do crédito tributário prescreve em cinco anos, contados da data da sua constituição definitiva; a prescrição se interrompe, entre outras hipóteses, pelo despacho do juiz que ordenar a citação em execução fiscal (I), pelo protesto extrajudicial da certidão de dívida ativa ou pelo protesto judicial (II, com a redação da Lei Complementar nº 236/2026) e por ato inequívoco que importe em reconhecimento do débito pelo devedor (IV); interrompida, recomeça a correr da data do ato que a interrompeu ou do último ato do processo judicial ou extrajudicial para a interromper (§ 3º, incluído pela Lei Complementar nº 236/2026).",
+        "CTN, art. 156, V: a prescrição e a decadência extinguem o crédito tributário.",
+        "Lei nº 10.522/2002, art. 20-C: a PGFN pode condicionar o ajuizamento de execuções fiscais à verificação de indícios de bens, direitos ou atividade econômica dos devedores ou corresponsáveis, desde que úteis à satisfação integral ou parcial dos débitos, observados os critérios de racionalidade, economicidade e eficiência.",
+        "Lei nº 10.522/2002, art. 20-B, § 3º, I: não pago o débito inscrito no prazo da notificação, a Fazenda Pública pode comunicar a inscrição em dívida ativa aos órgãos que operam bancos de dados e cadastros relativos a consumidores e aos serviços de proteção ao crédito.",
+        "CPC, art. 90, caput: proferida sentença com fundamento em desistência, as despesas e os honorários são pagos pela parte que desistiu.",
+        "Resolução CNJ nº 455/2022, arts. 15, 16 e 18: o Domicílio Judicial Eletrônico, de cadastro obrigatório para a União e para as empresas públicas e privadas, é utilizado para a citação por meio eletrônico e para as comunicações processuais que exijam vista, ciência ou intimação pessoal."
+      ],
+      "analise": [
+        "A medida encerra processos, não dívidas. Para a empresa e para os corresponsáveis, o efeito imediato é processual: extinta a execução, as constrições determinadas naquele processo perdem o fundamento, e é possível requerer o levantamento de penhoras, bloqueios e averbações. O efeito sobre a dívida depende da prescrição. Em processos com tempo médio de 18 anos, é possível sustentar, em tese, que parte das inscrições já foi alcançada pela prescrição intercorrente, quando a execução ficou arquivada por prazo superior a cinco anos sem localização do devedor ou de bens (Lei nº 6.830/1980, art. 40; CTN, art. 174), hipótese em que o crédito está extinto (CTN, art. 156, V) e a inscrição deve ser cancelada. A própria PGFN admite o pedido de cancelamento da dívida prescrita.",
+        "Onde não houver prescrição, a cobrança continua por meios extrajudiciais, e o protesto da certidão de dívida ativa passou a interromper o prazo (CTN, art. 174, § 1º, II, com a redação da Lei Complementar nº 236/2026); a aplicação dessa regra a créditos antigos e a contagem do prazo depois da extinção do processo por desistência são pontos controvertidos. Também é discutível a responsabilidade pelas despesas e pelos honorários quando a desistência ocorre depois de apresentada a defesa: o art. 26 da Lei nº 6.830/1980 fala em extinção sem ônus para as partes, e o art. 90 do CPC atribui despesas e honorários a quem desiste; a notícia indica que a PGFN condiciona a desistência, nos casos garantidos, negociados ou suspensos, à ausência de custos para as partes. Nos processos com garantia útil ou com depósito, que seguem em curso, a defesa prossegue normalmente. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Texto da portaria não lido: critérios, exceções e procedimento são conhecidos pela notícia da PGFN e, em parte, pelo noticiário.",
+        "A dívida não se extingue com a desistência: a inscrição permanece e pode ser protestada, comunicada a cadastros de proteção ao crédito e cobrada por outros meios.",
+        "O protesto extrajudicial da certidão de dívida ativa interrompe a prescrição (CTN, art. 174, § 1º, II).",
+        "Processos com garantias úteis, com depósitos judiciais vinculados ou incluídos em ações especiais de cobrança continuam em curso; a notícia não divulga as listas da PGDAU.",
+        "A notícia não esclarece se, nos casos em que o prazo não tenha vencido, a PGFN poderá ajuizar nova execução na Justiça Federal.",
+        "Discussão sobre despesas e honorários quando a desistência ocorre depois de apresentada a defesa."
+      ],
+      "oportunidades": [
+        "Levantamento de penhoras, bloqueios e averbações antigas nos processos extintos.",
+        "Pedido de cancelamento das inscrições prescritas, pelo Regularize.",
+        "Revisão de provisões e de contingências ligadas a execuções fiscais antigas.",
+        "Negociação das inscrições remanescentes nos editais de transação da PGFN, com adesão aberta até 29/01/2027."
+      ],
+      "estrategia_principal": "Mapear as execuções fiscais da União em curso na Justiça Estadual, acompanhar a desistência e a extinção de cada uma, requerer o levantamento das constrições e examinar a prescrição de cada inscrição antes de qualquer pagamento ou negociação.",
+      "estrategias_subsidiarias": [
+        "Havendo prescrição, pedir o cancelamento da inscrição pelo Regularize; negado o pedido, avaliar as medidas cabíveis.",
+        "Onde não houver prescrição, comparar a transação com a manutenção da discussão.",
+        "Nos processos que seguem em curso, manter a defesa e avaliar a substituição ou a redução das garantias."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral da Portaria PGFN/MF nº 3.546/2026 antes de decidir.",
+        "Não tratar a extinção do processo como extinção da dívida: conferir a situação de cada inscrição no Regularize.",
+        "Reunir, em cada processo, as datas da citação, da suspensão, do arquivamento e dos atos posteriores, para a contagem da prescrição."
+      ],
+      "links": [
+        {"rotulo": "PGFN, notícia de 04/12/2026 sobre a Portaria PGFN/MF nº 3.546/2026", "url": "https://www.gov.br/pgfn/pt-br/assuntos/noticias/2026/pgfn-encerra-145-mil-acoes-de-cobranca-de-dividas-da-uniao-na-justica-estadual"},
+        {"rotulo": "Lei nº 6.830/1980", "url": "https://www.planalto.gov.br/ccivil_03/leis/l6830.htm"},
+        {"rotulo": "Lei nº 13.043/2014", "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13043.htm"},
+        {"rotulo": "Lei nº 5.010/1966", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5010.htm"},
+        {"rotulo": "Código Tributário Nacional", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"},
+        {"rotulo": "Lei nº 10.522/2002 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10522compilado.htm"},
+        {"rotulo": "Código de Processo Civil", "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"},
+        {"rotulo": "Resolução CNJ nº 455/2022 (texto compilado)", "url": "https://atos.cnj.jus.br/files/compilado18070620250603683f39ca8ca16.pdf"}
+      ],
+      "providencias": [
+        "Listar as execuções fiscais da União em curso na Justiça Estadual",
+        "Conferir, em cada processo, o pedido de desistência, a sentença de extinção e as constrições",
+        "Requerer o levantamento de penhoras, bloqueios e averbações nos processos extintos",
+        "Calcular a prescrição de cada inscrição, com as datas do processo",
+        "Consultar as inscrições no Regularize e pedir o cancelamento das prescritas"
+      ],
+      "documentos": [
+        "Certidões de distribuição da Justiça Estadual e da Justiça Federal",
+        "Cópia integral das execuções, com as decisões de suspensão e de arquivamento",
+        "Certidões de dívida ativa e relatório de situação fiscal",
+        "Autos de penhora, matrículas com averbações e extratos de bloqueios",
+        "Comprovantes de depósitos judiciais, de parcelamentos e de transações"
+      ],
+      "conferencia": "Número e data da Portaria PGFN/MF nº 3.546/2026, objeto (desistência das execuções fiscais residuais da União em curso na Justiça Estadual), números (cerca de 145 mil processos, aproximadamente R$ 135 bilhões, tempo médio de 18 anos), alcance, exceções, comunicações pelo Domicílio Judicial Eletrônico e manutenção da dívida lidos na notícia publicada pela PGFN em 04/12/2026, às 10h00, aberta em 10/12/2026. O texto da portaria não foi lido: a edição do Diário Oficial não pôde ser aberta. A data de publicação (02/12/2026, edição extra), a vigência na publicação e a referência ao art. 26 da Lei nº 6.830/1980 vêm de noticiário especializado e devem ser confirmadas no texto. A notícia não divulga as listas de processos mantidos e não trata de honorários, de despesas processuais nem de novo ajuizamento. Arts. 26 e 40 da Lei nº 6.830/1980, art. 15 da Lei nº 5.010/1966, arts. 75 e 114, IX, da Lei nº 13.043/2014, arts. 156, V, e 174 do CTN (texto compilado, com as alterações da Lei Complementar nº 236/2026), arts. 20-B e 20-C da Lei nº 10.522/2002 e art. 90 do CPC lidos no Planalto em 10/12/2026, por perguntas dirigidas a cada dispositivo; a redação original do inciso I do art. 15 da Lei nº 5.010/1966, revogado, não foi lida. Arts. 15, 16, 18 e 20 da Resolução CNJ nº 455/2022 lidos no texto compilado publicado pelo CNJ. O prazo de 29/01/2027 é o do Edital PGDAU nº 10/2026, objeto de outro registro deste Monitor. A portaria é de 1º/12/2026 e não havia sido localizada nas rondas anteriores."
+    },
     {
       "id": "2026-12-04-presidencia-decreto-13197-turismo",
       "data": "2026-12-04",
