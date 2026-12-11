@@ -1,6 +1,261 @@
 {
-  "atualizado": "2026-12-10",
+  "atualizado": "2026-12-11",
   "registros": [
+    {
+      "id": "2026-11-30-pgfn-parecer-3207-ibs-cbs-ipi",
+      "data": "2026-11-30",
+      "registro": "2026-12-11",
+      "area": "Fiscal",
+      "orgao": "PGFN",
+      "tipo": "Ato normativo",
+      "temas": ["IBS/CBS", "IPI", "Base de cálculo"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "PGFN: IBS e CBS não entram na base de cálculo do IPI, e os procuradores deixam de contestar e de recorrer nas ações sobre o tema",
+      "resumo": "O Parecer SEI nº 3207/2026/MF, da Procuradoria-Geral da Fazenda Nacional, conclui que o IBS e a CBS não devem ser incluídos na base de cálculo do IPI. Segundo o resumo publicado pela PGFN no Portal da Cidadania Tributária, os dois tributos são calculados por fora, e o silêncio dos arts. 156-A, § 1º, IX, e 195, § 17, da Constituição Federal não autoriza a inclusão em bases de cálculo que esses dispositivos não enumeram; a razão de decidir do Tema 1.304 do STJ não se aplica. Os procuradores da Fazenda Nacional ficam autorizados a não contestar e a não recorrer nas ações em que o contribuinte pede a exclusão, e, por ter sido aprovado pelo Ministro da Fazenda, o entendimento vincula os órgãos da administração pública federal. O texto integral do parecer não pôde ser aberto nesta data, e as páginas oficiais não informam a sua data: a deste registro é a da atualização da página do Portal em que ele consta. Segundo o noticiário, a aprovação ministerial é de 17/11/2026.",
+      "precedentes": ["Parecer SEI nº 3207/2026/MF", "STJ, Tema 1.304", "Constituição Federal, arts. 153, IV, 156-A, § 1º, IX, e 195, § 17", "CTN, art. 47"],
+      "alerta": null,
+      "antes": "A Emenda Constitucional nº 132/2023 indicou as bases de cálculo em que o IBS e a CBS não entram: a deles próprios, a do imposto do art. 153, VIII, a das contribuições do art. 195, I, \"b\", e IV, e a da contribuição para o PIS (Constituição Federal, arts. 156-A, § 1º, IX, e 195, § 17). O IPI não está nessa lista, e a Lei Complementar nº 214/2025 tratou apenas do caminho inverso, ao excluir o IPI da base do IBS e da CBS (art. 12, § 2º, II). Faltava posição oficial sobre o efeito dos novos tributos na base do IPI, que, na saída do produto, é o valor da operação (CTN, art. 47, II, \"a\").",
+      "agora": "Para a PGFN, o IBS e a CBS não integram a base de cálculo do IPI: são tributos calculados por fora, cujos montantes não integram a grandeza sobre a qual incidem, e falta fundamento normativo para incorporá-los ao valor da operação tributável pelo IPI. O silêncio da Constituição quanto ao IPI não equivale a autorização, e a razão de decidir do Tema 1.304 do STJ não se aplica; segundo o noticiário, esse precedente manteve o ICMS, o PIS e a Cofins na base do IPI, e o parecer o distingue por se tratar de tributos calculados por dentro. Os procuradores ficam autorizados a não contestar e a não recorrer (Lei nº 10.522/2002, art. 19, II), e o resumo oficial afirma que a conclusão vincula todos os órgãos da administração pública federal. O alcance prático depende do produto: a partir de 2027, as alíquotas do IPI são reduzidas a zero, exceto para os produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios de lei complementar (ADCT, art. 126, III, \"a\"). Segundo o noticiário, o parecer não se estende à inclusão do IBS e da CBS nas bases do ICMS e do ISS.",
+      "aplicar": [
+        "Verificar se os produtos da empresa continuam sujeitos ao IPI a partir de 2027: as alíquotas são reduzidas a zero, exceto para os produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios de lei complementar (ADCT, art. 126, III, \"a\").",
+        "Calcular o IPI sobre o valor da operação de que decorre a saída do produto, sem somar o IBS e a CBS (CTN, art. 47, II, \"a\"), e conferir a parametrização dos sistemas de faturamento e dos documentos fiscais.",
+        "Nas ações judiciais em que se discute a exclusão, requerer a aplicação do parecer: o procurador que atua no feito reconhece a procedência do pedido ou manifesta desinteresse em recorrer (Lei nº 10.522/2002, art. 19, II e § 1º).",
+        "Em fiscalização ou cobrança em sentido contrário, invocar o parecer e a regra de que os Auditores-Fiscais adotam, em suas decisões, o entendimento a que estão vinculados, inclusive na revisão de ofício do lançamento e na repetição de indébito administrativa (Lei nº 10.522/2002, art. 19-A, § 1º).",
+        "Não estender a conclusão, sem análise própria, ao ICMS e ao ISS, que são de competência de Estados e Municípios."
+      ],
+      "fundamentacao": [
+        "Constituição Federal, art. 153, IV e § 3º, II: compete à União instituir imposto sobre produtos industrializados, que é não cumulativo.",
+        "Constituição Federal, art. 156-A, § 1º, IX: o IBS não integra a sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, e 195, I, \"b\", IV e V, nem a da contribuição para o PIS de que trata o art. 239.",
+        "Constituição Federal, art. 195, § 17: a CBS não integra a sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, \"b\", e IV, nem a da contribuição para o PIS de que trata o art. 239.",
+        "ADCT, art. 126, III: a partir de 2027, o IPI tem as alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar, e não incide de forma cumulativa com o imposto do art. 153, VIII.",
+        "CTN, arts. 46, II, e 47, II, \"a\": na saída do produto do estabelecimento, a base de cálculo do IPI é o valor da operação de que decorrer a saída da mercadoria.",
+        "Lei Complementar nº 214/2025, art. 12, caput e § 2º, I e II: a base de cálculo do IBS e da CBS é o valor da operação; não a integram o montante do IBS e da CBS incidentes sobre a operação nem o montante do IPI.",
+        "Lei nº 10.522/2002, art. 19, II e § 1º: a PGFN fica dispensada de contestar, de oferecer contrarrazões e de interpor recursos em tema que seja objeto de parecer, vigente e aprovado, que conclua no mesmo sentido do pleito do particular; o procurador reconhece a procedência do pedido ou manifesta desinteresse em recorrer.",
+        "Lei nº 10.522/2002, art. 19-A, caput, I e § 1º: os Auditores-Fiscais da Receita Federal não constituirão créditos tributários relativos aos temas do art. 19, observado o parecer aprovado na forma do art. 42 da Lei Complementar nº 73/1993 ou com a concordância da Receita Federal, e adotarão em suas decisões o entendimento a que estiverem vinculados.",
+        "Lei Complementar nº 73/1993, arts. 13 e 42: a PGFN desempenha as atividades de consultoria e assessoramento jurídicos no âmbito do Ministério da Fazenda; os pareceres aprovados pelo Ministro de Estado obrigam os respectivos órgãos autônomos e entidades vinculadas."
+      ],
+      "analise": [
+        "O parecer resolve a favor do contribuinte uma dúvida que a reforma tributária deixou em aberto. A lógica é a do tributo calculado por fora: o IBS e a CBS incidem sobre o valor da operação e não compõem a própria base (Lei Complementar nº 214/2025, art. 12, § 2º, I); como a base do IPI é o valor da operação (CTN, art. 47, II, \"a\"), não há fundamento para somar a ela tributos que não o integram. A PGFN afasta, ainda, a leitura de que a lista constitucional de bases em que o IBS e a CBS não entram funcionaria, pelo silêncio, como autorização para incluí-los nas demais.",
+        "O efeito concreto é delimitado. A partir de 2027, o IPI subsiste apenas para os produtos com industrialização incentivada na Zona Franca de Manaus, segundo critérios de lei complementar, de modo que a questão interessa a quem fabrica ou importa esses produtos. Para os demais tributos, o parecer é argumento, e não solução: é possível sustentar, em tese, que a razão adotada pela PGFN vale para outras bases formadas pelo valor da operação, como as do ICMS e do ISS no período de transição, mas esses impostos são de competência estadual e municipal, e a controvérsia continua aberta. O texto integral do parecer não foi lido: as conclusões são as do resumo oficial. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Texto integral não lido: ressalvas e condições do parecer podem não constar do resumo oficial.",
+        "Parecer administrativo pode ser revisto ou superado por lei ou por decisão judicial.",
+        "O entendimento não vincula Estados, Distrito Federal e Municípios nem resolve a inclusão do IBS e da CBS nas bases do ICMS e do ISS.",
+        "Parametrização incorreta dos sistemas: o cálculo do IPI sobre valor com IBS e CBS gera pagamento a maior e necessidade de pedir restituição.",
+        "Regras de preenchimento dos documentos fiscais e orientações da Receita Federal sobre o tema não foram lidas."
+      ],
+      "oportunidades": [
+        "Formar os preços de 2027 com o IPI calculado sem o IBS e a CBS.",
+        "Encerrar, com o reconhecimento do pedido, as ações preventivas sobre o tema.",
+        "Usar a razão do parecer como reforço nas discussões sobre a base do ICMS e do ISS na transição."
+      ],
+      "estrategia_principal": "Para os produtos que continuam sujeitos ao IPI em 2027, parametrizar o cálculo do imposto sobre o valor da operação sem o IBS e a CBS, com registro do fundamento no Parecer SEI nº 3207/2026/MF, e pedir a aplicação da dispensa de contestar e de recorrer nas ações em curso.",
+      "estrategias_subsidiarias": [
+        "Se houver exigência em sentido contrário, apresentar defesa administrativa com base no parecer e no art. 19-A da Lei nº 10.522/2002.",
+        "Formular consulta à Receita Federal sobre situações que o resumo do parecer não esclareça.",
+        "Quanto ao ICMS e ao ISS, acompanhar a legislação de cada ente e avaliar a discussão caso a caso."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral do parecer antes de decidir.",
+        "Conferir a lista de produtos com industrialização incentivada na Zona Franca de Manaus e as alíquotas do IPI para 2027.",
+        "Documentar a memória de cálculo do IPI nas primeiras apurações de 2027."
+      ],
+      "links": [
+        {"rotulo": "PGFN, Portal da Cidadania Tributária, pareceres de 2026", "url": "https://www.gov.br/pgfn/pt-br/cidadania-tributaria/por-tipo-de-ato/pareceres-pgfn-cat-1/pareceres-pgfn-2026"},
+        {"rotulo": "PGFN, Portal da Cidadania Tributária, entendimentos sobre a CBS", "url": "https://www.gov.br/pgfn/pt-br/cidadania-tributaria/por-assunto/cbs/cbs-contribuicao-sobre-bens-e-servicos"},
+        {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"rotulo": "Código Tributário Nacional", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"},
+        {"rotulo": "Lei Complementar nº 214/2025 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"},
+        {"rotulo": "Lei nº 10.522/2002 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10522compilado.htm"},
+        {"rotulo": "Lei Complementar nº 73/1993", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp73.htm"}
+      ],
+      "providencias": [
+        "Identificar os produtos sujeitos ao IPI a partir de 2027",
+        "Revisar a parametrização do cálculo do IPI nos sistemas de faturamento",
+        "Listar as ações judiciais e os processos administrativos sobre o tema",
+        "Requerer a aplicação do parecer nos processos em curso",
+        "Acompanhar a divulgação de orientações da Receita Federal"
+      ],
+      "documentos": [
+        "Classificação fiscal (NCM) e alíquotas do IPI dos produtos",
+        "Leiaute e regras de cálculo dos documentos fiscais em uso",
+        "Petições e decisões das ações sobre a base de cálculo do IPI",
+        "Memória de cálculo dos preços para 2027",
+        "Texto do Parecer SEI nº 3207/2026/MF"
+      ],
+      "conferencia": "Número do parecer, conclusão (o IBS e a CBS não devem ser incluídos na base de cálculo do IPI), fundamento no silêncio dos arts. 156-A, § 1º, IX, e 195, § 17, da Constituição Federal, inaplicabilidade da razão de decidir do Tema 1.304 do STJ, autorização para não contestar e não recorrer e efeito vinculante decorrente da aprovação pelo Ministro da Fazenda lidos, em 11/12/2026, nos resumos publicados pela PGFN no Portal da Cidadania Tributária: página de pareceres de 2026 (atualizada em 01/12/2026) e página de entendimentos sobre a CBS (atualizada em 30/11/2026). Essas páginas não informam a data do parecer nem a da aprovação; a data deste registro é a da atualização da página sobre a CBS. O arquivo do parecer, indicado na página de pareceres, não pôde ser aberto: o texto integral não foi lido. Vêm só do noticiário de 09 e 10/12/2026, e devem ser confirmados no texto, a data da aprovação ministerial (17/11/2026), o conteúdo do Tema 1.304 do STJ, a distinção entre tributos calculados por dentro e por fora feita a propósito desse precedente e a ressalva quanto ao ICMS e ao ISS. Arts. 153, IV e § 3º, 156-A, § 1º, IX, e 195, § 17, da Constituição Federal e art. 126, III, do ADCT; arts. 46 e 47 do CTN; art. 12 da Lei Complementar nº 214/2025; arts. 19 e 19-A da Lei nº 10.522/2002; e arts. 11 a 13 e 40 a 42 da Lei Complementar nº 73/1993 lidos no Planalto na mesma data, por perguntas dirigidas a cada dispositivo. O parecer é anterior à data de corte desta ronda e passou a ser noticiado em 09/12/2026."
+    },
+    {
+      "id": "2026-11-04-pgfn-parecer-conjunto-46-reequilibrio-contratos",
+      "data": "2026-11-04",
+      "registro": "2026-12-11",
+      "area": "Licitações e contratos públicos",
+      "orgao": "PGFN",
+      "tipo": "Orientação operacional",
+      "temas": ["Reequilíbrio econômico-financeiro", "Contratos administrativos", "IBS/CBS"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "Reforma tributária nos contratos públicos: PGFN orienta o reequilíbrio pelo IBS e pela CBS, com prova do impacto e pedido antes da prorrogação",
+      "resumo": "O Parecer Conjunto SEI nº 46/2026/MF, de 04/11/2026, das Coordenações-Gerais de Contratação Pública e de Assuntos Tributários da PGFN, responde a treze questões da Secretaria de Serviços Compartilhados (SSC/MGI) sobre o reequilíbrio econômico-financeiro dos contratos administrativos em razão do IBS e da CBS (Lei Complementar nº 214/2025, arts. 373 a 377). Para a PGFN, o reequilíbrio não é automático nem presumido: depende da demonstração do impacto na carga tributária efetiva, com planilha analítica e memória de cálculo. O pedido deve ser decidido em 90 dias, prazo que admite uma única prorrogação; os ajustes são formalizados por termo aditivo; e o pedido apresentado depois de aditivo de prorrogação, sem ressalva, é em regra inadmissível. O parecer situa o início dos efeitos financeiros da CBS em 1º/01/2027 e os do IBS em 1º/01/2029. O texto não se declara vinculante e foi encaminhado à Consultoria Nacional da União de Uniformização (CONUNI), da Advocacia-Geral da União.",
+      "precedentes": ["Parecer Conjunto SEI nº 46/2026/MF", "Lei Complementar nº 214/2025, arts. 373 a 377", "Lei nº 14.133/2021, arts. 124, II, \"d\", 131, 132 e 136"],
+      "alerta": null,
+      "antes": "A Lei Complementar nº 214/2025 já previa, nos arts. 373 a 377, o ajuste dos contratos celebrados pela administração pública direta ou indireta para restabelecer o equilíbrio econômico-financeiro afetado pela substituição dos tributos, a pedido da contratada (art. 376) ou de ofício (art. 375). Faltava orientação sobre os pontos práticos: que prova apresentar, se o prazo de decisão admite nova dilação, qual o instrumento do ajuste, em que momento nasce o direito e o que ocorre com o pedido apresentado depois da prorrogação do contrato.",
+      "agora": "Segundo o parecer: os fatores do § 1º do art. 374 são exemplificativos, e não há número fechado de parâmetros; o desequilíbrio deve ser demonstrado e não pode ser presumido, com nova planilha analítica, memória de cálculo e relatórios idôneos, e não somente estimativas teóricas, e a autodeclaração do regime tributário vale como prova subsidiária; o prazo de 90 dias para a decisão definitiva só pode ser prorrogado uma vez, por igual período, e o seu descumprimento pode configurar omissão ilegal e ensejar mandado de segurança, embora a lei não preveja sanção; os ajustes devem ser formalizados por termo aditivo, e não por apostila; a data da apresentação da proposta define o regime aplicável, e o direito ao reequilíbrio surge quando a CBS ou o IBS alteram a carga tributária efetiva, comprovado o desequilíbrio, com efeitos financeiros a partir de 1º/01/2027 para a CBS e de 1º/01/2029 para o IBS; o pedido posterior a termo aditivo de prorrogação firmado sem ressalva é, em regra, inadmissível, salvo quando o impacto tributário só começa depois do aditivo; e, na revisão de ofício por redução da carga tributária, a administração não pode reduzir os preços de forma automática: deve instaurar processo específico, com manifestação da contratada.",
+      "aplicar": [
+        "Mapear os contratos com a administração pública direta ou indireta que estavam vigentes na entrada em vigor da Lei Complementar nº 214/2025 e os contratos posteriores cuja proposta foi apresentada antes dela, a que o capítulo se aplica no que couber (arts. 373, § 1º, e 374).",
+        "Calcular, contrato a contrato, a carga tributária efetiva antes e depois da CBS e do IBS, considerando os efeitos da não cumulatividade, a possibilidade de repasse do encargo a terceiros, os impactos do período de transição e os benefícios ou incentivos fiscais ligados aos tributos extintos (art. 374, § 1º).",
+        "Instruir o pedido com cálculo e demais elementos que comprovem o efetivo desequilíbrio (art. 376, IV): segundo o parecer, nova planilha analítica, memória de cálculo, declarações de apuração e documentos fiscais.",
+        "Formular o pedido durante a vigência do contrato e antes de eventual prorrogação (art. 376, II; Lei nº 14.133/2021, art. 131, parágrafo único).",
+        "Controlar o prazo de decisão: 90 dias, prorrogáveis uma única vez por igual período (art. 376, § 1º), com suspensão, segundo o parecer, enquanto a contratada não atender à requisição de instrução probatória suplementar.",
+        "Exigir que o ajuste seja formalizado por termo aditivo (Lei nº 14.133/2021, arts. 124, II, \"d\", e 132), e não por apostila (art. 136).",
+        "Na revisão de ofício por redução da carga tributária (art. 375), manifestar-se no processo específico e apresentar cálculo próprio."
+      ],
+      "fundamentacao": [
+        "Lei Complementar nº 214/2025, art. 373: o capítulo dispõe sobre os instrumentos de ajuste dos contratos firmados antes da entrada em vigor da lei; aplica-se, no que couber, a contratos administrativos firmados depois, nas condições do § 1º, e não se aplica aos contratos privados (§ 2º).",
+        "Lei Complementar nº 214/2025, art. 374, caput e §§ 1º e 2º: os contratos vigentes celebrados pela administração pública direta ou indireta serão ajustados para assegurar o restabelecimento do equilíbrio econômico-financeiro; a carga tributária efetiva suportada pela contratada deve considerar, inclusive, os efeitos da não cumulatividade, a possibilidade de repasse do encargo a terceiros, os impactos da transição prevista nos arts. 125 a 133 do ADCT e os benefícios ou incentivos fiscais ou financeiros relacionados aos tributos extintos; a regra alcança os contratos com previsão em matriz de risco.",
+        "Lei Complementar nº 214/2025, art. 375: a administração pública procederá à revisão de ofício para restabelecimento do equilíbrio econômico-financeiro quando houver redução da carga tributária efetiva, assegurada a manifestação da contratada.",
+        "Lei Complementar nº 214/2025, art. 376, caput e incisos II a IV: a contratada poderá pleitear o restabelecimento do equilíbrio; o pedido deverá ser formulado durante a vigência do contrato e antes de eventual prorrogação, tramitará de forma prioritária e será instruído com cálculo e demais elementos que comprovem o efetivo desequilíbrio.",
+        "Lei Complementar nº 214/2025, art. 376, §§ 1º, 2º e 4º: o pedido deverá ser decidido de forma definitiva no prazo de 90 dias, prorrogável uma única vez; o reequilíbrio será implementado, preferencialmente, por alteração na remuneração e poderá, a critério da administração, ser implementado de forma provisória.",
+        "Lei Complementar nº 214/2025, art. 377: nos casos de omissão, aplicam-se subsidiariamente as disposições da legislação de regência do contrato.",
+        "Lei nº 14.133/2021, art. 124, II, \"d\": os contratos poderão ser alterados para restabelecer o equilíbrio econômico-financeiro inicial em caso de força maior, caso fortuito ou fato do príncipe ou em decorrência de fatos imprevisíveis ou previsíveis de consequências incalculáveis.",
+        "Lei nº 14.133/2021, art. 131, caput e parágrafo único: a extinção do contrato não configura óbice ao reconhecimento do desequilíbrio, hipótese em que será concedida indenização por meio de termo indenizatório; o pedido de restabelecimento do equilíbrio deverá ser formulado durante a vigência do contrato.",
+        "Lei nº 14.133/2021, arts. 132 e 136: a formalização do termo aditivo é condição para a execução das prestações determinadas pela administração; a apostila serve aos registros que não caracterizam alteração do contrato, como o reajuste ou a repactuação de preços previstos no próprio contrato."
+      ],
+      "analise": [
+        "O parecer orienta a administração federal, mas é útil à empresa contratada em três pontos. Primeiro, reconhece que o reequilíbrio dos arts. 373 a 377 alcança os contratos abrangidos pelo capítulo, mesmo os que têm matriz de risco, e lê como exemplificativos os fatores do art. 374, § 1º, o que permite levar ao cálculo outros elementos de custo. Segundo, fecha o prazo de decisão: 90 dias, com uma única prorrogação, e a indicação de que a demora pode ser tratada como omissão ilegal. Terceiro, afasta a redução automática de preços quando a carga tributária diminui: a revisão de ofício exige processo específico e manifestação da contratada.",
+        "O parecer também eleva a exigência de prova e de forma. O desequilíbrio não se presume, a autodeclaração é prova subsidiária, o ajuste depende de termo aditivo e o pedido posterior à prorrogação tende a ser rejeitado por preclusão. Para quem contrata com o poder público, o ponto sensível está nos aditivos de prorrogação assinados antes do início dos efeitos da CBS. O parecer trata como inadmissível, em regra, o pedido posterior a aditivo firmado sem ressalva específica quanto ao tema e admite exceção quando o impacto tributário só começa depois; é possível sustentar, em tese, que a ressalva expressa no termo aditivo preserva o direito, mas o parecer não o afirma. O texto examina os contratos regidos pela Lei nº 14.133/2021 e não analisa em particular as concessões nem os contratos de empresas estatais, embora o art. 374, como transcrito no parecer, alcance a administração direta e indireta da União, dos Estados, do Distrito Federal e dos Municípios, inclusive as concessões públicas. Não se declara vinculante, e a regulamentação de cada órgão pode trazer exigências próprias. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Pedido indeferido por falta de prova: estimativas teóricas não bastam, e a autodeclaração do regime tributário é prova subsidiária, segundo o parecer.",
+        "Preclusão: o pedido apresentado depois de termo aditivo de prorrogação firmado sem ressalva é, em regra, inadmissível.",
+        "Revisão de ofício para reduzir preços, se a carga tributária efetiva do contrato diminuir com a CBS e o IBS (Lei Complementar nº 214/2025, art. 375).",
+        "O parecer não se declara vinculante e orienta a administração federal: outros órgãos, Estados, Municípios e tribunais de contas podem adotar leitura diversa.",
+        "Demora na decisão: a lei não prevê sanção para o descumprimento do prazo de 90 dias.",
+        "Proposta apresentada depois da entrada em vigor da Lei Complementar nº 214/2025: o capítulo alcança os contratos anteriores e, no que couber, os posteriores com proposta anterior (art. 373), e a data da proposta, segundo o parecer, define o regime aplicável."
+      ],
+      "oportunidades": [
+        "Preparar desde já os cálculos dos contratos em que a CBS altera a carga tributária efetiva a partir de 2027.",
+        "Tratar do reequilíbrio antes de assinar termos aditivos de prorrogação.",
+        "Negociar cláusulas de adaptação tributária e de alocação do risco nos próximos editais e contratos."
+      ],
+      "estrategia_principal": "Levantar os contratos com a administração pública abrangidos pelos arts. 373 e 374 da Lei Complementar nº 214/2025, apurar o impacto da CBS e do IBS em cada um e protocolar o pedido de reequilíbrio, instruído com planilha analítica e documentos fiscais, durante a vigência e antes de qualquer prorrogação.",
+      "estrategias_subsidiarias": [
+        "Se a prorrogação for inevitável antes do pedido, registrar no termo aditivo ressalva específica quanto ao reequilíbrio decorrente da reforma tributária.",
+        "Vencido o prazo de decisão, registrar a mora da administração e avaliar as medidas cabíveis.",
+        "Na revisão de ofício, apresentar manifestação com cálculo próprio da carga tributária efetiva."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral do parecer e a regulamentação do órgão contratante.",
+        "Guardar as planilhas de formação de preços da proposta original.",
+        "Acompanhar os atos da Receita Federal e do Comitê Gestor do IBS sobre a transição."
+      ],
+      "links": [
+        {"rotulo": "PGFN, Parecer Conjunto SEI nº 46/2026/MF (texto publicado no Portal da Cidadania Tributária)", "url": "https://dadosabertos.pgfn.gov.br/Portal_da_Cidadania_Tributaria/SEI_65590333_Parecer_Conjunto_46.pdf"},
+        {"rotulo": "PGFN, Portal da Cidadania Tributária, pareceres de 2026", "url": "https://www.gov.br/pgfn/pt-br/cidadania-tributaria/por-tipo-de-ato/pareceres-pgfn-cat-1/pareceres-pgfn-2026"},
+        {"rotulo": "Lei Complementar nº 214/2025 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"},
+        {"rotulo": "Lei nº 14.133/2021", "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"}
+      ],
+      "providencias": [
+        "Listar os contratos com a administração pública, com as datas da proposta e da prorrogação",
+        "Apurar a carga tributária efetiva de cada contrato antes e depois da CBS e do IBS",
+        "Montar a planilha analítica e a memória de cálculo",
+        "Protocolar o pedido de reequilíbrio antes da prorrogação",
+        "Controlar o prazo de 90 dias e as requisições de documentos"
+      ],
+      "documentos": [
+        "Contratos, termos aditivos e propostas originais, com as planilhas de custos",
+        "Declarações de apuração dos tributos extintos e documentos fiscais",
+        "Relatório das aquisições que geram crédito de CBS e de IBS",
+        "Memória de cálculo da carga tributária efetiva",
+        "Comprovantes de benefícios ou incentivos fiscais ligados aos tributos extintos"
+      ],
+      "conferencia": "Número, data (Brasília, 04/11/2026), órgãos, consulta, conclusões e assinaturas eletrônicas (de 04 e 05/11/2026) lidos no texto do Parecer Conjunto SEI nº 46/2026/MF publicado pela PGFN no Portal da Cidadania Tributária, em 11/12/2026, por perguntas dirigidas e por conferência de uma lista de afirmações, com trechos literais curtos; a leitura não foi contínua, e o texto integral deve ser consultado antes de ser citado. A consulta partiu da Secretaria de Serviços Compartilhados (SSC/MGI), por meio da CONJUR/MGI, e a manifestação da PGFN foi pedida pela CONUNI, da Advocacia-Geral da União, a quem o parecer manda encaminhar cópia; os despachos de aprovação não identificam nominalmente quem aprovou, e o texto não declara efeito vinculante. O parecer cita também a Lei nº 8.666/1993 e não menciona empresas estatais; as concessões aparecem apenas na transcrição do art. 374. A afirmação de que a ressalva no termo aditivo preserva o direito não consta do parecer: é hipótese deste registro. A página de pareceres de 2026 do Portal, atualizada em 01/12/2026, traz o resumo e não informa a data de divulgação. Arts. 373 a 377 da Lei Complementar nº 214/2025 (texto compilado) e arts. 124, 130 a 132, 134 e 136 da Lei nº 14.133/2021 lidos no Planalto na mesma data, pelo mesmo método; os parágrafos do art. 376 foram lidos em trechos, e não por inteiro. Não foram lidos atos regulamentares sobre o procedimento. O parecer é de 04/11/2026, anterior à data de corte desta ronda, e não havia sido localizado nas rondas anteriores."
+    },
+    {
+      "id": "2026-11-03-stj-arrolamento-certidao-positiva-efeito-negativa",
+      "data": "2026-11-03",
+      "registro": "2026-12-11",
+      "area": "Fiscal",
+      "orgao": "STJ",
+      "tipo": "Precedente",
+      "temas": ["Inventário e partilha", "Certidão fiscal", "Responsabilidade dos sucessores"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "STJ: certidão positiva com efeito de negativa basta para homologar a partilha no arrolamento sumário e expedir o formal de partilha",
+      "resumo": "A Segunda Turma do STJ decidiu em 03/11/2026, por unanimidade (REsp 2.265.605/DF, relator ministro Marco Aurélio Bellizze), que a prova da quitação dos tributos relativos aos bens e às rendas do espólio, feita por certidão positiva com efeito de negativa, é suficiente para a homologação da partilha em arrolamento sumário e para a expedição do formal de partilha. Os sucessores respondem por eventual inadimplemento do crédito tributário objeto da certidão. Segundo a nota do tribunal, os arts. 205 e 206 do CTN admitem a comprovação da regularidade fiscal por certidão negativa ou por certidão positiva com efeito de negativa, e o art. 151 do CTN, que trata da suspensão da exigibilidade do crédito tributário, foi ampliado pela Lei Complementar nº 236/2026. A discussão não alcança o ITCMD. O julgamento consta do Informativo de Jurisprudência nº 913, de 09/12/2026; a decisão é de turma, sem efeito vinculante.",
+      "precedentes": ["STJ, REsp 2.265.605/DF", "STJ, Tema 1.074", "CTN, arts. 131, 151, 192, 205 e 206", "CPC, arts. 659, § 2º, e 664, § 5º"],
+      "alerta": null,
+      "antes": "O art. 192 do CTN impede a sentença de partilha ou de adjudicação sem prova da quitação de todos os tributos relativos aos bens do espólio ou às suas rendas, e o art. 664, § 5º, do CPC condiciona o julgamento da partilha, no arrolamento, à prova dessa quitação. Discutia-se se a certidão positiva com efeito de negativa, que atesta débito não vencido, garantido por penhora ou com a exigibilidade suspensa, e não o pagamento, atende à exigência. No caso, segundo a nota do informativo, o tribunal de origem havia considerado a certidão suficiente; a nota não identifica as partes nem o recorrente.",
+      "agora": "Para a Segunda Turma, a certidão positiva com efeito de negativa comprova a quitação exigida para encerrar o inventário pelo rito do arrolamento sumário e para expedir o formal de partilha. A nota registra que os arts. 205 e 206 do CTN se destinam à comprovação da regularidade fiscal e admitem as duas certidões; que o art. 151 do CTN foi ampliado pela Lei Complementar nº 236/2026, com menção ao inciso VI, que, no texto do Código, é o parcelamento; e que a parte final da tese do Tema 1.074 do STJ, ao exigir a comprovação do pagamento dos tributos relativos aos bens e às rendas do espólio, não inova na ordem jurídica, pois reproduz o art. 192 do CTN e os arts. 659, § 2º, e 664, § 5º, do CPC. Eventual inadimplemento posterior se resolve pela responsabilidade dos sucessores, que respondem individual ou conjuntamente, nos moldes do art. 131, II e III, do CTN. A decisão é de turma e não tem efeito vinculante.",
+      "aplicar": [
+        "Levantar a situação fiscal do falecido e do espólio e separar os débitos não vencidos, os garantidos por penhora em execução fiscal e os que estão com a exigibilidade suspensa (CTN, arts. 151 e 206).",
+        "Conferir a causa de suspensão de cada débito: moratória, depósito do montante integral, impugnação ou recurso administrativo, liminar ou tutela provisória, parcelamento e, desde a Lei Complementar nº 236/2026, as hipóteses dos incisos VII a X do art. 151 do CTN, entre elas a proposta de transação aceita pela administração e o acordo decorrente de mediação.",
+        "Requerer a certidão positiva com efeito de negativa e juntá-la ao arrolamento dentro do prazo de validade (CTN, arts. 205 e 206).",
+        "Com a certidão, requerer o julgamento da partilha e, transitada em julgado a sentença, a expedição do formal de partilha ou da carta de adjudicação (CPC, arts. 659, § 2º, e 664, § 5º).",
+        "Tratar o ITCMD à parte: no arrolamento, o imposto de transmissão é objeto de lançamento administrativo, e as questões sobre o seu pagamento não são apreciadas no processo (CPC, arts. 659, § 2º, e 662).",
+        "Informar os sucessores de que respondem pelos tributos devidos pelo falecido até a data da partilha ou da adjudicação, no limite do quinhão, do legado ou da meação (CTN, art. 131, II)."
+      ],
+      "fundamentacao": [
+        "CTN, art. 192: nenhuma sentença de julgamento de partilha ou adjudicação será proferida sem prova da quitação de todos os tributos relativos aos bens do espólio, ou às suas rendas.",
+        "CTN, art. 205, caput: a lei poderá exigir que a prova da quitação de determinado tributo, quando exigível, seja feita por certidão negativa, expedida à vista de requerimento do interessado.",
+        "CTN, art. 206: tem os mesmos efeitos da certidão negativa a certidão de que conste a existência de créditos não vencidos, em curso de cobrança executiva em que tenha sido efetivada a penhora, ou cuja exigibilidade esteja suspensa.",
+        "CTN, art. 151, com as alterações da Lei Complementar nº 236/2026: suspendem a exigibilidade do crédito tributário a moratória (I), o depósito do montante integral (II), as impugnações, os recursos e a manifestação de inconformidade (III), a medida liminar em mandado de segurança (IV), a medida liminar ou a tutela provisória (V), o parcelamento (VI), a instituição da arbitragem especial tributária e aduaneira (VII), a proposta de transação aceita pela administração (VIII), o acordo decorrente de mediação, até a sua eventual dissolução (IX), e a aceitação de garantia pelo credor, nos termos da regulamentação dos órgãos de cobrança (X).",
+        "CTN, art. 131, II e III: são pessoalmente responsáveis o sucessor a qualquer título e o cônjuge meeiro, pelos tributos devidos pelo falecido até a data da partilha ou adjudicação, limitada a responsabilidade ao montante do quinhão, do legado ou da meação; e o espólio, pelos tributos devidos pelo falecido até a data da abertura da sucessão.",
+        "CPC, art. 659, caput e § 2º: a partilha amigável entre partes capazes é homologada de plano; transitada em julgado a sentença, lavra-se o formal de partilha ou a carta de adjudicação e expedem-se os alvarás, com intimação do fisco para o lançamento administrativo do imposto de transmissão e de outros tributos porventura incidentes.",
+        "CPC, art. 662, caput e § 2º: no arrolamento não são conhecidas nem apreciadas questões relativas ao lançamento, ao pagamento ou à quitação de taxas judiciárias e de tributos incidentes sobre a transmissão da propriedade dos bens do espólio; o imposto de transmissão é objeto de lançamento administrativo.",
+        "CPC, art. 664, caput e § 5º: quando o valor dos bens do espólio for igual ou inferior a 1.000 salários mínimos, o inventário se processa na forma de arrolamento; provada a quitação dos tributos relativos aos bens do espólio e às suas rendas, o juiz julgará a partilha.",
+        "CPC, art. 654, caput e parágrafo único (inventário pelo rito comum): pago o imposto de transmissão e juntada certidão ou informação negativa de dívida para com a Fazenda Pública, o juiz julga a partilha; a existência de dívida não impede o julgamento, desde que o seu pagamento esteja devidamente garantido."
+      ],
+      "analise": [
+        "A Turma leu a exigência de prova de quitação do art. 192 do CTN em conjunto com os arts. 205 e 206: se a lei tributária dá à certidão positiva com efeito de negativa os mesmos efeitos da certidão negativa, não há razão para tratar as duas de modo diferente no encerramento do inventário. O interesse da Fazenda fica preservado pela responsabilidade pessoal dos sucessores e, se o crédito voltar a ser exigível, pelos meios ordinários de cobrança. A referência à Lei Complementar nº 236/2026 tem consequência prática: com mais causas de suspensão da exigibilidade no art. 151 do CTN, mais situações permitem obter a certidão.",
+        "Para empresas familiares, o efeito está no tempo. Enquanto a partilha não é homologada, quotas, ações e imóveis do sócio falecido permanecem no espólio; a decisão permite concluir a sucessão sem quitar à vista débitos que estão parcelados, garantidos ou em discussão. É possível sustentar, em tese, que a mesma razão vale para o inventário pelo rito comum, em que o art. 654, parágrafo único, do CPC admite o julgamento da partilha quando o pagamento da dívida está garantido, mas a nota trata apenas do arrolamento sumário. A decisão é de turma, o acórdão não foi lido, e a nota não descreve o caso nem declara o resultado do recurso. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Decisão de turma, sem efeito vinculante: o juízo do inventário pode exigir certidão negativa ou a quitação do débito.",
+        "Perda do efeito da certidão depois da partilha, por rescisão do parcelamento ou revogação da medida que suspendia a exigibilidade: os sucessores respondem pelo débito no limite do quinhão, do legado ou da meação (CTN, art. 131, II).",
+        "Certidão vencida no momento do julgamento da partilha.",
+        "ITCMD e exigências da Fazenda estadual ou distrital não são resolvidos pela certidão: a nota exclui o imposto de transmissão da discussão.",
+        "Acórdão não lido: a nota não informa o recorrente, o resultado do recurso nem as particularidades do caso."
+      ],
+      "oportunidades": [
+        "Concluir a partilha sem antecipar o pagamento de débitos parcelados, garantidos ou em discussão.",
+        "Reduzir o tempo em que participações societárias e imóveis ficam vinculados ao espólio.",
+        "Considerar, na organização da sucessão, a regularização prévia da exigibilidade dos débitos do titular do patrimônio."
+      ],
+      "estrategia_principal": "Havendo débitos tributários do falecido ou do espólio com a exigibilidade suspensa, garantidos por penhora ou não vencidos, obter a certidão positiva com efeito de negativa e requerer, com base nela e no precedente, o julgamento da partilha e a expedição do formal, com a ciência dos sucessores sobre a responsabilidade que permanece.",
+      "estrategias_subsidiarias": [
+        "Se não houver causa de suspensão, avaliar o parcelamento, a transação ou a garantia do débito, para obter a certidão.",
+        "Se o juízo exigir certidão negativa, sustentar a equiparação do art. 206 do CTN e, no rito comum, o art. 654, parágrafo único, do CPC.",
+        "Prever na partilha a distribuição, entre os sucessores, dos débitos pendentes e das parcelas a vencer."
+      ],
+      "recomendacoes": [
+        "Ler o acórdão antes de citá-lo em peças.",
+        "Conferir a validade da certidão na data do pedido e na data do julgamento.",
+        "Manter em dia o parcelamento ou a garantia depois da partilha."
+      ],
+      "links": [
+        {"rotulo": "STJ, Informativo de Jurisprudência (a nota está na edição nº 913, de 09/12/2026)", "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo.ea"},
+        {"rotulo": "Código Tributário Nacional", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"},
+        {"rotulo": "Código de Processo Civil", "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"}
+      ],
+      "providencias": [
+        "Levantar os débitos tributários do falecido e do espólio, por ente tributante",
+        "Identificar a causa de suspensão, a garantia ou o vencimento de cada débito",
+        "Emitir a certidão positiva com efeito de negativa",
+        "Requerer o julgamento da partilha e a expedição do formal",
+        "Registrar a responsabilidade dos sucessores pelos débitos pendentes"
+      ],
+      "documentos": [
+        "Certidões fiscais federal, estadual ou distrital e municipal em nome do falecido e do espólio",
+        "Comprovantes do parcelamento, da garantia ou da decisão que suspende a exigibilidade",
+        "Plano de partilha e declarações do inventariante",
+        "Contrato social e registros das participações societárias do falecido",
+        "Matrículas dos imóveis do espólio"
+      ],
+      "conferencia": "Processo, órgão, relator, data do julgamento, resultado por unanimidade e teor do destaque lidos na nota do Informativo de Jurisprudência nº 913 do STJ, de 09/12/2026, em 11/12/2026, por perguntas dirigidas e por conferência de uma lista de afirmações, com trechos literais curtos. A nota não traz a data de publicação do acórdão, não identifica as partes nem o recorrente e não declara o resultado do recurso; informa que o tribunal de origem havia considerado a certidão suficiente e conclui no mesmo sentido. A nota menciona o inciso VI do art. 151 do CTN sem dizer que se trata do parcelamento; a correspondência vem do texto do Código. No corpo, a nota remete ao art. 131, II e III, do CTN; no campo de legislação, cita o art. 131, I e II. O texto da tese do Tema 1.074 não é transcrito na nota e não foi lido. O acórdão não foi lido. Arts. 131, 151, 192, 205 e 206 do CTN (texto compilado, com as alterações da Lei Complementar nº 236/2026) e arts. 654, 659, 662 e 664 do CPC lidos no Planalto na mesma data; os incisos III, V e VII a X do art. 151 do CTN foram lidos em trechos, e não por inteiro. O link do informativo abre a edição mais recente; a nota está na edição nº 913."
+    },
     {
       "id": "2026-12-07-congresso-lei-15574-itr-calamidade",
       "data": "2026-12-07",
