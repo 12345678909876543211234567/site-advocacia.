@@ -1,6 +1,276 @@
 {
-  "atualizado": "2026-12-11",
+  "atualizado": "2026-12-14",
   "registros": [
+    {
+      "id": "2026-12-11-congresso-ec-143-compensacao-beneficios",
+      "data": "2026-12-11",
+      "registro": "2026-12-14",
+      "area": "Fiscal",
+      "orgao": "Congresso",
+      "tipo": "Ato normativo",
+      "temas": ["Compensação", "Créditos tributários", "Incentivos fiscais", "IPI"],
+      "impacto": "Alto",
+      "favoravel": false,
+      "titulo": "Emenda Constitucional nº 143/2026: o que muda na compensação de tributos e nos benefícios fiscais, e o que ainda depende de regulamentação",
+      "resumo": "A Emenda Constitucional nº 143, de 11/12/2026 (DOU de 13/12/2026, edição extra), em vigor desde a publicação, cria um mecanismo de contenção ligado à dívida pública. Quando o Banco Central apurar crescimento interanual da dívida bruta do governo geral, em percentual do PIB, o projeto de lei orçamentária e a respectiva lei observam limites, entre os quais a vedação de compensação de débitos dos tributos de que trata o art. 195 da Constituição com créditos relativos a outros tributos administrados pela Receita Federal e o teto de 80% do valor total do demonstrativo de gastos tributários (art. 166, § 21, III e V). O mecanismo produz efeito a partir da lei orçamentária de 2027 (§ 23), e a vedação não alcança a compensação de créditos de PIS/Pasep e de Cofins com débitos da CBS (§ 25). A emenda também torna nula a norma que conceda, amplie ou prorrogue benefício tributário sem estimativa de impacto e medidas de compensação (art. 164-B) e mantém o IPI sobre produtos considerados prejudiciais à saúde ou ao meio ambiente até a cobrança do imposto seletivo (ADCT, arts. 126 e 126-A). O texto não diz como a vedação será aplicada às declarações de compensação; até 14/12/2026, não localizamos ato da Receita Federal sobre o tema.",
+      "precedentes": ["Emenda Constitucional nº 143/2026", "Constituição Federal, arts. 164-B, 164-C e 166, §§ 21 a 25", "ADCT, arts. 126 e 126-A", "Lei Complementar nº 200/2023, art. 6º-F", "Lei nº 9.430/1996, art. 74"],
+      "alerta": {"texto": "Compensação de contribuições sociais com créditos de outros tributos: a vedação da Emenda Constitucional nº 143/2026 produz efeito a partir da lei orçamentária de 2027. Rever o cronograma de uso dos créditos.", "prazo": null},
+      "antes": "A declaração de compensação alcança débitos próprios relativos a quaisquer tributos e contribuições administrados pela Receita Federal (Lei nº 9.430/1996, art. 74), regime que se aplica também às contribuições previdenciárias de quem as apura pelo eSocial, com restrições quanto a períodos anteriores (Lei nº 11.457/2007, art. 26-A). A Lei Complementar nº 239/2026 havia autorizado o Executivo a reduzir, por ato próprio e sob condições, a compensação com créditos de outros tributos, sem vedá-la (LC nº 200/2023, art. 6º-F). Quanto ao IPI, o art. 126 do ADCT previa, a partir de 2027, alíquota zero, exceto para os produtos com industrialização incentivada na Zona Franca de Manaus.",
+      "agora": "Nos exercícios em que o Banco Central apurar crescimento interanual da dívida bruta do governo geral, em percentual do PIB, em relação ao exercício anterior à elaboração do projeto de lei orçamentária, a lei orçamentária observa seis limites. Dois interessam diretamente ao contribuinte: os gastos tributários ficam limitados a 80% do valor total do demonstrativo, nos termos de ato do Executivo e ressalvadas as hipóteses previstas na Constituição (art. 166, § 21, III), e fica vedada a compensação de débitos dos tributos do art. 195 com créditos relativos a outros tributos administrados pela Receita Federal (inciso V). A regra produz efeito a partir da lei orçamentária de 2027 (§ 23) e não alcança a compensação de créditos de PIS/Pasep e de Cofins com débitos da CBS (§ 25). Além disso, é nula a norma que conceda, amplie ou prorrogue benefício ou incentivo tributário sem estimativa de impacto e medidas de compensação, em qualquer ente da Federação (art. 164-B, caput e §§ 1º e 4º); a exigência não alcança os atos editados e as proposições aprovadas até a promulgação (Emenda, art. 7º). O IPI passa a ter alíquota zero em 2027, exceto para os produtos com industrialização incentivada na Zona Franca de Manaus e para os enquadrados como prejudiciais à saúde ou ao meio ambiente, sobre os quais deixa de incidir quando o imposto seletivo passar a ser cobrado (ADCT, arts. 126, III, e 126-A).",
+      "aplicar": [
+        "Classificar os débitos que a empresa costuma compensar: tributos do art. 195 da Constituição (entre eles, as contribuições sobre a folha, sobre a receita ou o faturamento e sobre o lucro, a contribuição do importador e a CBS) e demais tributos administrados pela Receita Federal. A vedação refere-se aos primeiros (art. 166, § 21, V).",
+        "Classificar os créditos por tributo de origem e por natureza (judicial habilitado, pagamento indevido ou a maior, saldo negativo, ressarcimento), para separar o crédito do mesmo tributo do débito e o crédito de outro tributo.",
+        "Destacar os créditos de PIS/Pasep e de Cofins destinados a débitos da CBS, que ficam fora da vedação (art. 166, § 25).",
+        "Refazer o cronograma de utilização dos créditos para os exercícios alcançados pelo mecanismo, sem perder de vista o prazo de cinco anos para a primeira declaração de compensação do crédito judicial e o limite mensal dos créditos a partir de R$ 10 milhões (Lei nº 9.430/1996, art. 74-A).",
+        "Manter a transmissão das declarações de compensação pelo regime vigente (Lei nº 9.430/1996, art. 74) enquanto não houver ato que discipline a vedação, com a documentação de suporte em ordem.",
+        "Levantar os benefícios e incentivos fiscais que a empresa utiliza e verificar a base legal, a data do ato concessivo e eventuais exigências de habilitação, teto ou contrapartida (arts. 164-B e 164-C, § 1º).",
+        "Conferir se os produtos da empresa continuam sujeitos ao IPI em 2027 (ADCT, arts. 126, III, e 126-A)."
+      ],
+      "fundamentacao": [
+        "Constituição Federal, art. 166, § 21, caput (incluído pela Emenda Constitucional nº 143/2026): se o Banco Central apurar crescimento interanual da dívida bruta do governo geral, em percentual do PIB, em relação ao exercício anterior à elaboração do projeto de lei orçamentária, o projeto e a respectiva lei, inclusive os créditos adicionais, observam os limites dos incisos I a VI.",
+        "Constituição Federal, art. 166, § 21, III: limite de 80% do valor total previsto em demonstrativo de gastos tributários, nos termos de ato do Poder Executivo, ressalvadas as hipóteses previstas na Constituição.",
+        "Constituição Federal, art. 166, § 21, V: vedação de compensação de débitos de tributos de que trata o art. 195 da Constituição com créditos relativos a outros tributos administrados pela Secretaria Especial da Receita Federal do Brasil.",
+        "Constituição Federal, art. 166, §§ 23 e 25: o § 21 produz efeito a partir da lei orçamentária anual de 2027; a vedação do inciso V não se aplica à compensação de créditos da contribuição para o PIS/Pasep (art. 239) e da Cofins (art. 195, I, \"b\", e IV) com débitos da CBS (art. 195, V).",
+        "Constituição Federal, art. 195, I a V: contribuições do empregador, da empresa e da entidade equiparada sobre a folha de salários e demais rendimentos do trabalho, sobre a receita ou o faturamento e sobre o lucro; do trabalhador e dos demais segurados; sobre a receita de concursos de prognósticos; do importador; e sobre bens e serviços.",
+        "Emenda Constitucional nº 143/2026, art. 2º, § 6º: alternativamente ao montante do art. 6º-F da Lei Complementar nº 200/2023, o Executivo federal fica autorizado a fazer a redução prevista naquele artigo até o valor destinado ao resultado primário, conforme o demonstrativo de redução da despesa primária ou, em 2027, o primeiro relatório bimestral.",
+        "Constituição Federal, art. 164-B, caput e §§ 1º a 4º: a proposição legislativa ou o ato normativo que conceda, amplie ou prorrogue benefício ou incentivo de natureza tributária, ou implique renúncia de receita, deve estar acompanhado de estimativa do impacto orçamentário-financeiro no exercício de início da vigência e nos dois seguintes e de medidas de compensação, com as dispensas do § 3º; é nula a norma que não atenda ao artigo. O § 1º não se aplica aos atos editados e às proposições aprovadas até a promulgação (Emenda, art. 7º).",
+        "Constituição Federal, art. 164-C, caput e § 1º: a União manterá programa permanente de aperfeiçoamento da gestão de benefícios, que se aplica também a benefícios e incentivos tributários, inclusive quanto à previsão, para pessoas jurídicas, de prévia habilitação ou autorização administrativa, de teto quantitativo global e de exigência de contrapartidas.",
+        "ADCT, arts. 126, I a III, e 126-A (redação da Emenda Constitucional nº 143/2026): a partir de 2027, é cobrada a CBS, são extintas as contribuições do art. 195, I, \"b\", e IV, e a contribuição para o PIS, e o IPI tem as alíquotas reduzidas a zero, exceto para os produtos com industrialização incentivada na Zona Franca de Manaus e para os enquadrados como prejudiciais à saúde ou ao meio ambiente; a partir da produção de efeito das alíquotas do imposto seletivo, este passa a ser cobrado e o IPI deixa de incidir sobre esses últimos produtos.",
+        "Constituição Federal, art. 149, § 5º: a União instituirá contribuição de intervenção no domínio econômico relativa a agentes econômicos de grande porte que prestem serviços digitais.",
+        "Lei nº 9.430/1996, arts. 74 e 74-A, e Lei nº 11.457/2007, art. 26-A: regime legal da declaração de compensação, que a emenda não altera expressamente.",
+        "Lei Complementar nº 200/2023, art. 6º-F (incluído pela Lei Complementar nº 239/2026): autorização ao Executivo para reduzir, por ato próprio, a compensação de débitos com créditos relativos a outros tributos."
+      ],
+      "analise": [
+        "A vedação está redigida como um dos limites que a lei orçamentária deve observar quando a dívida cresce, e não como alteração da lei que disciplina a compensação. O texto não indica como a proibição chega à declaração de compensação, a partir de que data do exercício vale nem o que ocorre com as declarações já transmitidas. É possível sustentar, em tese, que a compensação se rege pela lei vigente na data do encontro de contas (STJ, Tema 345) e que as declarações transmitidas antes da produção de efeito da regra permanecem sob o regime anterior; o ponto depende da regulamentação e da leitura que a Receita Federal adotar.",
+        "O alcance também não é evidente. A vedação refere-se a débitos dos tributos do art. 195, o que inclui a CBS, a contribuição sobre o lucro e as contribuições sobre a folha, mas não, em princípio, os impostos, como o IRPJ e o IPI. Quanto aos créditos, a expressão \"outros tributos\" pode significar tributo diferente daquele do débito, como no art. 6º-F da Lei Complementar nº 200/2023, e não apenas tributo estranho ao art. 195: a ressalva do § 25 menciona a Cofins, que é contribuição do art. 195. Na leitura mais restritiva, o débito de contribuição social só poderia ser compensado com crédito do mesmo tributo, salvo a hipótese do § 25. Convém planejar com essa leitura até que a regulamentação esclareça o ponto.",
+        "A emenda trata da compensação, e não do direito creditório: o crédito reconhecido por decisão transitada em julgado permanece íntegro (Constituição Federal, art. 5º, XXXVI) e continua utilizável contra débitos não alcançados pela vedação. O texto não fixa prazo final para o mecanismo, que se aplica quando a condição se verificar na apuração do Banco Central. Para os benefícios fiscais, o teto de 80% depende de ato do Executivo, que definirá onde recai a redução; segundo a Agência Câmara, ficam de fora as exceções constitucionais, como o Simples Nacional e a Zona Franca de Manaus. A regra de nulidade do art. 164-B dirige-se aos Poderes e órgãos autônomos da União, dos Estados, do Distrito Federal e dos Municípios e recomenda cautela com incentivos concedidos depois da promulgação. Este registro traz a leitura inicial do escritório; a análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Declarações de compensação de débitos de contribuições sociais com créditos de outros tributos, transmitidas em exercício alcançado pela vedação, podem não ser admitidas; a forma e as consequências dependem de regulamentação ainda não editada.",
+        "Acúmulo de créditos sem possibilidade de uso no ritmo planejado, com impacto no caixa e risco de perda do prazo de cinco anos para a primeira declaração do crédito judicial (Lei nº 9.430/1996, art. 74-A, § 2º).",
+        "Leitura restritiva de \"outros tributos\", que limitaria a compensação de contribuições sociais a créditos do mesmo tributo.",
+        "Redução de benefícios e incentivos fiscais por ato do Executivo nos exercícios alcançados pelo teto de 80% dos gastos tributários, sem que se saiba, hoje, quais serão atingidos.",
+        "Benefício concedido, ampliado ou prorrogado depois da promulgação sem estimativa de impacto e medidas de compensação: norma sujeita a nulidade (art. 164-B, § 4º).",
+        "Exigência futura de habilitação prévia, teto global e contrapartidas para a fruição de benefícios por pessoas jurídicas (art. 164-C, § 1º).",
+        "Texto recente, sem regulamentação e sujeito a questionamento judicial: as conclusões deste registro são provisórias."
+      ],
+      "oportunidades": [
+        "Créditos de PIS/Pasep e de Cofins continuam compensáveis com débitos da CBS, por ressalva constitucional expressa (art. 166, § 25).",
+        "Débitos de tributos que não são do art. 195, como o IRPJ, não estão na vedação: é possível, em tese, direcionar a eles os créditos de outros tributos.",
+        "A regra produz efeito a partir da lei orçamentária de 2027: há espaço para rever, ainda neste exercício, o cronograma de utilização dos créditos já habilitados.",
+        "A exigência de estimativa de impacto e de compensação não alcança os atos editados e as proposições aprovadas até a promulgação (Emenda, art. 7º)."
+      ],
+      "estrategia_principal": "Montar a matriz de créditos e débitos da empresa (tributo de origem do crédito, natureza do débito, valor e prazo) e refazer o cronograma de compensações para os exercícios alcançados pelo mecanismo, priorizando os usos que a emenda não veda e preservando os prazos de cada crédito.",
+      "estrategias_subsidiarias": [
+        "Para o crédito apurado na via administrativa que não puder ser compensado, avaliar o pedido de restituição.",
+        "Para o crédito reconhecido em juízo, comparar a compensação possível com o recebimento por precatório, considerando que a mesma emenda alterou regras dos precatórios (Constituição Federal, art. 100, §§ 5º-A a 5º-F).",
+        "Se a regulamentação alcançar declarações já transmitidas ou créditos reconhecidos por decisão transitada em julgado, examinar, caso a caso, as medidas administrativas e judiciais cabíveis (Constituição Federal, art. 5º, XXXVI; STJ, Tema 345).",
+        "Para os benefícios fiscais, reunir a documentação do ato concessivo e das condições cumpridas e acompanhar o ato do Executivo sobre o teto dos gastos tributários."
+      ],
+      "recomendacoes": [
+        "Acompanhar a divulgação, pelo Banco Central, da dívida bruta do governo geral e a tramitação da lei orçamentária de 2027.",
+        "Acompanhar os atos da Receita Federal e do Ministério da Fazenda sobre a compensação e sobre os gastos tributários.",
+        "Incluir nas projeções de caixa de 2027 um cenário sem compensação de contribuições sociais com créditos de outros tributos.",
+        "Ler o texto integral da emenda antes de decidir."
+      ],
+      "rj": "Empresas em recuperação judicial que contam com créditos tributários para quitar contribuições correntes devem refazer as projeções de caixa do plano para os exercícios alcançados pelo mecanismo. O uso de direito creditório transitado em julgado para amortizar dívida transacionada (Lei nº 13.988/2020, art. 11, V) não é mencionado na emenda e é alternativa a comparar, com atenção à regulamentação.",
+      "links": [
+        {"rotulo": "Emenda Constitucional nº 143/2026", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"},
+        {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"rotulo": "Agência Senado, notícia de 11/12/2026 sobre a promulgação da Emenda Constitucional nº 143/2026", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"},
+        {"rotulo": "Agência Câmara, notícia sobre a aprovação e a promulgação da emenda do ajuste fiscal", "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira"},
+        {"rotulo": "Lei Complementar nº 200/2023", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"},
+        {"rotulo": "Lei nº 9.430/1996", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"},
+        {"rotulo": "Lei nº 11.457/2007", "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11457.htm"}
+      ],
+      "providencias": [
+        "Mapear os créditos por tributo de origem e por natureza",
+        "Mapear os débitos compensados e separar os de contribuições sociais",
+        "Refazer o cronograma de compensações para 2027",
+        "Levantar os benefícios fiscais em uso e os respectivos atos concessivos",
+        "Acompanhar a regulamentação da Receita Federal e a lei orçamentária de 2027"
+      ],
+      "documentos": [
+        "Relação dos créditos habilitados, com decisão judicial, trânsito em julgado e despacho de habilitação",
+        "Declarações de compensação transmitidas e respectivos despachos",
+        "Apuração mensal da CBS, da CSLL e das contribuições sobre a folha",
+        "Atos concessivos de benefícios e incentivos fiscais",
+        "Projeções de caixa de 2027"
+      ],
+      "conferencia": "Número, data, ementa, publicação (DOU de 13/12/2026, edição extra, conforme a página do Planalto) e vigência lidos, em 14/12/2026, no texto da Emenda Constitucional nº 143/2026 no Planalto, por índice e por perguntas dirigidas a cada dispositivo: arts. 149, § 5º, 164-B, 164-C e 166, §§ 21 a 25, da Constituição; arts. 126 e 126-A do ADCT; e arts. 2º, 7º, 8º e 9º da Emenda. Os mesmos dispositivos foram conferidos no texto compilado da Constituição, que já traz as alterações. A ferramenta de leitura não devolve transcrição contínua: do inciso V do § 21 do art. 166 foram conferidos literalmente o começo (\"vedação de compensação de débitos de tributos de que trata o art. 195\") e o fim (\"relativos a outros tributos administrados pela Secretaria Especial da Receita Federal do Brasil\"); o restante foi lido em paráfrase e conferido por lista de afirmações. Art. 195, I a V, da Constituição, arts. 74 e 74-A da Lei nº 9.430/1996, art. 6º-F da Lei Complementar nº 200/2023 e art. 26-A da Lei nº 11.457/2007 lidos no Planalto na mesma data. O art. 5º, XXXVI, da Constituição, o Tema 345 do STJ e o art. 11, V, da Lei nº 13.988/2020 são citados como constam de registros anteriores deste Monitor. A menção às exceções do teto de gastos tributários (Simples Nacional e Zona Franca de Manaus) vem da notícia da Agência Câmara; o ato do Executivo que definirá a aplicação do teto não foi localizado. Não foram localizados, até 14/12/2026, ato do Banco Central sobre a apuração da condição para 2027 nem ato da Receita Federal sobre a vedação de compensação. A edição do Diário Oficial não foi aberta."
+    },
+    {
+      "id": "2026-12-11-congresso-ec-143-concessoes-pagamento",
+      "data": "2026-12-11",
+      "registro": "2026-12-14",
+      "area": "Licitações e contratos públicos",
+      "orgao": "Congresso",
+      "tipo": "Ato normativo",
+      "temas": ["Contratos administrativos", "Reequilíbrio econômico-financeiro", "Concessões e PPPs"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "Emenda Constitucional nº 143/2026: pagamentos do poder público em concessões e PPPs seguem o contrato e ficam fora do regime de precatórios",
+      "resumo": "A Emenda Constitucional nº 143, de 11/12/2026 (DOU de 13/12/2026, edição extra), incluiu o art. 175-A na Constituição. As obrigações pecuniárias da União, dos Estados, do Distrito Federal e dos Municípios, e de suas autarquias e fundações, assumidas em contratos de concessão comum, patrocinada ou administrativa, serão pagas na forma e nos prazos do contrato, sem aplicação do art. 100 da Constituição, que trata dos precatórios. A regra abrange contraprestações, aportes de recursos, recomposição do equilíbrio econômico-financeiro e indenizações decorrentes da extinção do contrato (§ 1º). Cada orçamento deve trazer a dotação das obrigações exigíveis no exercício, e o orçamento seguinte, a das vencidas e não pagas (§ 2º). Sem dotação ou pagamento, o juízo competente, a pedido do credor, fixa prazo para a agência reguladora ou o órgão gestor definir e implementar a forma de recomposição; esgotado o prazo, cabe o sequestro da quantia devida (§ 3º). A emenda entrou em vigor na data da publicação.",
+      "precedentes": ["Emenda Constitucional nº 143/2026", "Constituição Federal, arts. 100, 167, § 4º, e 175-A", "Lei nº 11.079/2004, arts. 2º, 5º, 6º e 8º", "Lei nº 8.987/1995, arts. 9º e 35 a 37"],
+      "alerta": null,
+      "antes": "Os pagamentos devidos pelas Fazendas Públicas em virtude de sentença judicial são feitos exclusivamente na ordem cronológica de apresentação dos precatórios (Constituição Federal, art. 100, caput), com inclusão no orçamento dos apresentados até 1º de fevereiro e pagamento até o fim do exercício seguinte (§ 5º); o sequestro só é admitido por preterição do direito de precedência ou por falta de alocação orçamentária (§ 6º). Em regra, a contraprestação, o aporte, o reequilíbrio ou a indenização não pagos pelo poder concedente e cobrados em juízo sujeitavam-se a esse regime. As leis de concessões e de parcerias público-privadas já previam a recomposição do equilíbrio (Lei nº 8.987/1995, art. 9º, §§ 2º a 4º), a indenização dos investimentos não amortizados (arts. 36 e 37) e garantias para as obrigações pecuniárias do parceiro público (Lei nº 11.079/2004, art. 8º), mas não havia regra constitucional própria para o pagamento dessas obrigações.",
+      "agora": "As obrigações pecuniárias do poder público nos contratos de concessão comum, patrocinada e administrativa passam a ter regime constitucional próprio: pagam-se na forma e nos prazos do contrato, e o art. 100 não se aplica a elas (art. 175-A, caput). Estão abrangidas as contraprestações, os aportes de recursos, a recomposição do equilíbrio econômico-financeiro e as indenizações decorrentes da extinção do contrato (§ 1º). A dotação das obrigações exigíveis é obrigatória em cada orçamento, e as vencidas e não pagas entram integralmente no orçamento seguinte, com os acréscimos previstos no contrato (§ 2º). Se não houver dotação ou pagamento no exercício, o juízo competente, a pedido do credor, fixa prazo para que a agência reguladora ou, na falta dela, o órgão gestor do contrato defina e implemente a forma de recomposição; findo o prazo sem recomposição, ocorre o sequestro da quantia devida (§ 3º). Estados, Distrito Federal e Municípios podem vincular as receitas do § 4º do art. 167 ao pagamento e à garantia dessas obrigações (§ 4º), que ficam ressalvadas de restrições à execução orçamentária e financeira previstas na legislação infraconstitucional (§ 5º).",
+      "aplicar": [
+        "Identificar, em cada contrato de concessão ou de parceria público-privada, as obrigações pecuniárias do poder concedente: contraprestação, aporte, valores de reequilíbrio e indenizações (art. 175-A, § 1º).",
+        "Conferir no contrato a forma, os prazos e os acréscimos por atraso: são eles que regem o pagamento (art. 175-A, caput e § 2º).",
+        "Acompanhar a lei orçamentária do ente contratante e verificar a dotação das obrigações exigíveis no exercício e das vencidas e não pagas (§ 2º).",
+        "Diante de falta de dotação ou de pagamento no exercício, avaliar o pedido ao juízo competente para a fixação de prazo à agência reguladora ou ao órgão gestor e, esgotado o prazo, o sequestro da quantia devida (§ 3º).",
+        "Em contratos estaduais e municipais, avaliar a negociação de vinculação de receitas para pagamento e garantia (art. 175-A, § 4º; Constituição Federal, art. 167, § 4º).",
+        "Não estender a regra, sem análise própria, a contratos administrativos que não sejam de concessão: o texto refere-se à concessão comum, à patrocinada e à administrativa."
+      ],
+      "fundamentacao": [
+        "Constituição Federal, art. 175-A, caput (incluído pela Emenda Constitucional nº 143/2026): as obrigações pecuniárias da União, dos Estados, do Distrito Federal e dos Municípios, e de suas autarquias e fundações, em contratos de concessão comum, patrocinada ou administrativa são pagas na forma e nos prazos do contrato, não se lhes aplicando o disposto no art. 100.",
+        "Constituição Federal, art. 175-A, §§ 1º e 2º: a regra abrange contraprestações, aportes de recursos, recomposição do equilíbrio econômico-financeiro e indenizações decorrentes da extinção do contrato; cada orçamento inclui a dotação das obrigações exigíveis no exercício, e o seguinte, a dotação para o pagamento integral das vencidas e não pagas, com os acréscimos do contrato.",
+        "Constituição Federal, art. 175-A, § 3º: não havendo dotação ou pagamento no exercício, o juízo competente, a requerimento do credor, fixa prazo para que a agência reguladora ou, na falta dela, o órgão gestor defina e implemente a forma de recomposição; esgotado o prazo sem recomposição, ocorre o sequestro da quantia devida.",
+        "Constituição Federal, art. 175-A, §§ 4º e 5º: Estados, Distrito Federal e Municípios podem vincular as receitas do § 4º do art. 167 ao pagamento e à garantia dessas obrigações, que ficam ressalvadas de restrições à execução orçamentária e financeira previstas na legislação infraconstitucional.",
+        "Constituição Federal, art. 100, caput e §§ 5º e 6º: os pagamentos devidos pelas Fazendas Públicas em virtude de sentença judicial seguem a ordem cronológica de apresentação dos precatórios; os apresentados até 1º de fevereiro entram no orçamento e são pagos até o fim do exercício seguinte; o sequestro cabe exclusivamente nos casos de preterição do direito de precedência ou de não alocação orçamentária.",
+        "Constituição Federal, art. 167, § 4º: permite a vinculação das receitas ali indicadas para pagamento de débitos com a União e para prestar-lhe garantia ou contragarantia.",
+        "Lei nº 11.079/2004, art. 2º, caput e §§ 1º a 3º: parceria público-privada é o contrato de concessão na modalidade patrocinada, em que há contraprestação pecuniária do parceiro público além da tarifa, ou administrativa, em que a Administração é usuária direta ou indireta do serviço; a concessão comum não envolve contraprestação pecuniária do parceiro público.",
+        "Lei nº 11.079/2004, arts. 5º, VI, 6º e 8º: o contrato prevê os fatos que caracterizam a inadimplência pecuniária do parceiro público e os modos e prazos de regularização; a contraprestação pode ser feita por ordem bancária, cessão de créditos não tributários e outros meios admitidos em lei, e o contrato pode prever aporte de recursos em favor do parceiro privado; as obrigações pecuniárias da Administração podem ser garantidas por vinculação de receitas, fundos especiais, seguro-garantia, fundo garantidor e outros mecanismos.",
+        "Lei nº 8.987/1995, arts. 9º, §§ 2º a 4º, e 35 a 37: revisão da tarifa para manter o equilíbrio econômico-financeiro, restabelecimento do equilíbrio em caso de alteração unilateral e indenização dos investimentos em bens reversíveis ainda não amortizados, prévia no caso de encampação."
+      ],
+      "analise": [
+        "O art. 175-A responde a um dos principais riscos dos contratos de longo prazo com o poder público: o de que a obrigação inadimplida, uma vez levada a juízo, seja paga por precatório, em prazo e ordem estranhos ao contrato. Ao afastar o art. 100 e mandar pagar na forma e nos prazos contratuais, a Constituição dá a essas obrigações dotação obrigatória e um mecanismo judicial de sequestro.",
+        "Vários pontos dependem de interpretação. O texto não distingue contratos novos de contratos em curso; é possível sustentar que alcança as obrigações exigíveis a partir de sua vigência, qualquer que seja a data do contrato, mas não há definição sobre valores já convertidos em precatório ou em discussão judicial. O § 3º fala em \"forma de recomposição\" definida e implementada pela agência reguladora ou pelo órgão gestor antes do sequestro, o que sugere, em tese, que a satisfação do crédito pode ocorrer por outros meios além do pagamento em dinheiro. O juízo competente e o procedimento não estão definidos. A regra menciona os entes federativos, suas autarquias e fundações; empresas estatais não são citadas.",
+        "Para quem contrata com a Administração fora do regime de concessão, o texto não traz mudança: os créditos reconhecidos em juízo continuam, em regra, sujeitos ao art. 100. A análise de cada contrato define a estratégia."
+      ],
+      "riscos": [
+        "Regra recente, sem lei ou precedente que defina o juízo competente, o procedimento e o alcance do sequestro.",
+        "Dúvida sobre a aplicação a contratos em curso, a obrigações vencidas antes da vigência da emenda e a valores já objeto de precatório.",
+        "A recomposição do § 3º pode, em tese, ser implementada por meios diversos do pagamento em dinheiro, a critério da agência reguladora ou do órgão gestor.",
+        "Insuficiência orçamentária do ente contratante: a dotação obrigatória não elimina o risco de atraso.",
+        "Empresas estatais e contratos que não sejam de concessão não constam do texto.",
+        "Possível questionamento judicial da emenda."
+      ],
+      "oportunidades": [
+        "Maior previsibilidade de recebimento de contraprestações, aportes, reequilíbrios e indenizações.",
+        "Fundamento constitucional para exigir, no orçamento seguinte, a dotação das obrigações vencidas e não pagas, com os acréscimos do contrato.",
+        "Possibilidade de garantia por vinculação de receitas em contratos estaduais e municipais.",
+        "Base para rever a matriz de riscos e as cláusulas de inadimplemento do poder concedente em novos contratos e aditivos."
+      ],
+      "estrategia_principal": "Levantamento das obrigações pecuniárias do poder concedente em cada contrato, com as datas de exigibilidade, e acompanhamento da dotação orçamentária; diante de inadimplemento, comunicação formal ao ente e à agência reguladora ou ao órgão gestor com fundamento no art. 175-A da Constituição.",
+      "estrategias_subsidiarias": [
+        "Avaliar o pedido judicial de fixação de prazo para a recomposição e, esgotado o prazo, de sequestro da quantia devida (art. 175-A, § 3º).",
+        "Negociar termo aditivo que detalhe forma, prazos e acréscimos de pagamento e, em contratos estaduais e municipais, a vinculação de receitas (art. 175-A, § 4º).",
+        "Acionar as garantias contratuais das obrigações do parceiro público, quando previstas (Lei nº 11.079/2004, art. 8º)."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral da emenda antes de decidir.",
+        "Registrar formalmente cada obrigação vencida e não paga, com a memória de cálculo dos acréscimos contratuais.",
+        "Em novos contratos, definir com precisão os fatos que caracterizam a inadimplência pecuniária do parceiro público e os prazos de regularização (Lei nº 11.079/2004, art. 5º, VI).",
+        "Acompanhar a legislação e as primeiras decisões sobre o art. 175-A."
+      ],
+      "links": [
+        {"rotulo": "Emenda Constitucional nº 143/2026", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"},
+        {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"rotulo": "Lei nº 11.079/2004", "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2004/lei/l11079.htm"},
+        {"rotulo": "Lei nº 8.987/1995", "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987cons.htm"}
+      ],
+      "providencias": [
+        "Listar os contratos de concessão e de parceria público-privada em vigor",
+        "Relacionar as obrigações pecuniárias do poder concedente, vencidas e a vencer",
+        "Verificar a dotação dessas obrigações na lei orçamentária do ente contratante",
+        "Formalizar a cobrança das obrigações vencidas com fundamento no art. 175-A",
+        "Acompanhar a regulamentação e as primeiras decisões sobre o dispositivo"
+      ],
+      "documentos": [
+        "Contrato, aditivos e matriz de riscos",
+        "Faturas, medições e comprovantes das contraprestações e dos aportes devidos",
+        "Decisões da agência reguladora ou do órgão gestor sobre pedidos de reequilíbrio",
+        "Lei orçamentária e quadros de dotação do ente contratante",
+        "Correspondência com o poder concedente sobre pagamentos em atraso"
+      ],
+      "conferencia": "Art. 175-A, caput e §§ 1º a 5º, lido, em 14/12/2026, no texto da Emenda Constitucional nº 143/2026 no Planalto (número, data, publicação no DOU de 13/12/2026, edição extra, e vigência na data da publicação) e conferido no texto compilado da Constituição, que já traz o artigo. A ferramenta de leitura não devolve transcrição contínua: do caput foi conferida literalmente a expressão \"não se lhes aplicando o disposto no art. 100 desta Constituição\"; do § 3º, a expressão \"defina e implemente a forma de recomposição\"; os parágrafos foram lidos em paráfrase, por perguntas dirigidas a cada um, e conferidos por lista de afirmações. Arts. 100, caput e §§ 5º e 6º, 167, § 4º, e 175 da Constituição; arts. 2º, 5º, 6º, 7º e 8º da Lei nº 11.079/2004; e arts. 9º, 10 e 35 a 38 da Lei nº 8.987/1995 lidos no Planalto na mesma data. As observações sobre contratos em curso, sobre o conteúdo da recomposição do § 3º e sobre empresas estatais são leitura do escritório, não constam do texto e dependem de regulamentação e de decisões futuras. Não foram lidos a exposição de motivos da proposta nem os pareceres das comissões. A edição do Diário Oficial não foi aberta."
+    },
+    {
+      "id": "2026-12-11-congresso-ec-143-doacoes-campanha",
+      "data": "2026-12-11",
+      "registro": "2026-12-14",
+      "area": "Eleitoral",
+      "orgao": "Congresso",
+      "tipo": "Ato normativo",
+      "temas": ["Financiamento de campanha", "Doações de pessoas jurídicas"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "Emenda Constitucional nº 143/2026 volta a permitir doações de pessoas jurídicas a campanhas eleitorais, nos termos de lei que ainda será editada",
+      "resumo": "A Emenda Constitucional nº 143, de 11/12/2026 (DOU de 13/12/2026, edição extra), incluiu o § 10 no art. 17 da Constituição: \"É permitido, nos termos da lei, o financiamento de campanhas eleitorais por meio de doações de pessoas físicas e jurídicas.\" Segundo a Agência Senado, o financiamento por empresas estava proibido pelo STF desde 2015. A permissão não opera por si: depende de lei que fixe condições e limites. A legislação em vigor não prevê a doação de pessoa jurídica a campanhas (Lei nº 9.504/1997, arts. 20 e 23; o art. 81 foi revogado) e veda aos partidos receber recursos de pessoas jurídicas de qualquer natureza (Lei nº 9.096/1995, art. 31, II). A mesma emenda limita o Fundo Especial de Financiamento de Campanha a 70% da dotação de 2026, corrigida pelo IPCA, nos exercícios em que o Banco Central apurar crescimento da dívida pública (art. 166, § 21, IV).",
+      "precedentes": ["Emenda Constitucional nº 143/2026", "Constituição Federal, arts. 16, 17, § 10, e 166, § 21, IV", "Lei nº 9.504/1997, arts. 16-C, 20, 23 e 24", "Lei nº 9.096/1995, art. 31, II"],
+      "alerta": null,
+      "antes": "Na legislação em vigor, o candidato financia a campanha com recursos repassados pelo partido, inclusive do fundo partidário, com recursos próprios e com doações de pessoas físicas (Lei nº 9.504/1997, art. 20, na redação da Lei nº 13.165/2015), estas limitadas a 10% dos rendimentos brutos do doador no ano anterior à eleição (art. 23, § 1º), além do Fundo Especial de Financiamento de Campanha (art. 16-C). O art. 81 da mesma lei, que tratava das doações de pessoas jurídicas, foi revogado pela Lei nº 13.165/2015. Os partidos não podem receber contribuição de pessoas jurídicas de qualquer natureza, ressalvadas as dotações referidas no art. 38 da mesma lei e as do Fundo Especial de Financiamento de Campanha (Lei nº 9.096/1995, art. 31, II, na redação da Lei nº 13.488/2017). Segundo a Agência Senado, o financiamento de campanhas por empresas estava proibido pelo STF desde 2015.",
+      "agora": "A Constituição passa a permitir, nos termos da lei, o financiamento de campanhas eleitorais por doações de pessoas físicas e jurídicas (art. 17, § 10). O dispositivo refere-se a campanhas eleitorais e não traz limites, vedações ou condições: a matéria foi remetida à lei. Segundo a Agência Senado e a Agência Câmara, a Câmara dos Deputados retirou do texto as limitações aprovadas no Senado, que condicionavam as doações ao mecanismo de contenção de despesas e a 30% do Fundo Eleitoral de 2026, e uma lei definirá as regras. Enquanto essa lei não for editada, permanecem as regras da Lei nº 9.504/1997 e da Lei nº 9.096/1995. Nos exercícios em que o Banco Central apurar crescimento interanual da dívida bruta do governo geral, em percentual do PIB, o Fundo Especial de Financiamento de Campanha fica limitado a 70% do valor total da dotação de 2026, corrigida pelo IPCA (art. 166, § 21, IV); segundo a Agência Câmara, o efeito ocorre a partir do orçamento de 2028.",
+      "aplicar": [
+        "Não receber nem fazer doação de pessoa jurídica a campanha ou a partido enquanto não houver lei que discipline o § 10 do art. 17: as vedações da Lei nº 9.096/1995, art. 31, II, e da Lei nº 9.504/1997, art. 24, continuam em vigor.",
+        "Acompanhar o projeto de lei que vier a regulamentar as doações: limites por doador, vedações, forma de registro e prestação de contas.",
+        "Considerar a anterioridade eleitoral: a lei que alterar o processo eleitoral entra em vigor na data da publicação, mas não se aplica à eleição que ocorra até um ano da data de sua vigência (Constituição Federal, art. 16).",
+        "Para partidos e pré-candidatos, projetar o financiamento das próximas campanhas em dois cenários, com e sem doações de pessoas jurídicas, e com o Fundo Especial de Financiamento de Campanha no limite de 70% da dotação de 2026 corrigida.",
+        "Para empresas, definir previamente a governança de eventuais doações (quem decide, critérios, limites internos e registro) e verificar as vedações que as alcancem, como a de concessionário ou permissionário de serviço público (Lei nº 9.504/1997, art. 24, III)."
+      ],
+      "fundamentacao": [
+        "Constituição Federal, art. 17, § 10 (incluído pela Emenda Constitucional nº 143/2026): \"É permitido, nos termos da lei, o financiamento de campanhas eleitorais por meio de doações de pessoas físicas e jurídicas.\"",
+        "Constituição Federal, art. 16: a lei que alterar o processo eleitoral entra em vigor na data de sua publicação e não se aplica à eleição que ocorra até um ano da data de sua vigência.",
+        "Constituição Federal, art. 166, § 21, IV, e § 23: quando o Banco Central apurar crescimento interanual da dívida bruta do governo geral, em percentual do PIB, a lei orçamentária limita o Fundo Especial de Financiamento de Campanha a 70% do valor total da dotação de 2026, corrigida pelo IPCA; o § 21 produz efeito a partir da lei orçamentária anual de 2027.",
+        "Lei nº 9.504/1997, art. 20: o candidato faz a administração financeira da campanha usando recursos repassados pelo partido, inclusive os relativos à cota do fundo partidário, recursos próprios ou doações de pessoas físicas.",
+        "Lei nº 9.504/1997, art. 23, caput e § 1º: pessoas físicas podem fazer doações em dinheiro ou estimáveis em dinheiro para campanhas eleitorais, limitadas a 10% dos rendimentos brutos auferidos pelo doador no ano anterior à eleição.",
+        "Lei nº 9.504/1997, art. 24, caput, III e § 4º: é vedado a partido e candidato receber doação das fontes ali listadas, entre elas concessionário ou permissionário de serviço público; o recurso de fonte vedada deve ser devolvido e, não sendo possível identificar a fonte, transferido para a conta única do Tesouro Nacional.",
+        "Lei nº 9.096/1995, art. 31, II: é vedado ao partido receber, direta ou indiretamente, contribuição ou auxílio de entes públicos e pessoas jurídicas de qualquer natureza, ressalvadas as dotações referidas no art. 38 da mesma lei e as do Fundo Especial de Financiamento de Campanha."
+      ],
+      "analise": [
+        "A emenda muda o parâmetro constitucional: a doação de pessoa jurídica a campanhas passa a ter previsão expressa na Constituição e a depender de escolha do legislador. Como o § 10 remete a matéria à lei e a legislação vigente não autoriza a doação empresarial, é possível sustentar que nada muda na arrecadação até a edição da lei regulamentadora; a leitura contrária, de aplicação imediata, não parece encontrar apoio no texto.",
+        "É possível sustentar, também, que a lei que disciplinar as doações altera o processo eleitoral e se sujeita ao art. 16 da Constituição: para valer em uma eleição, precisaria estar em vigor um ano antes. O § 10 fala em campanhas eleitorais; a contribuição de pessoa jurídica aos partidos continua vedada pelo art. 31, II, da Lei nº 9.096/1995, e sua liberação também dependeria de lei. Segundo as agências do Senado e da Câmara, os limites discutidos no Congresso foram retirados do texto constitucional, o que deixa para a lei a definição de tetos, vedações e transparência.",
+        "Para candidatos e partidos, a mudança amplia, em tese, as fontes de financiamento, em um cenário de possível redução do Fundo Especial de Financiamento de Campanha. Para as empresas, a doação, quando regulamentada, exigirá governança própria e atenção às vedações que permanecerem. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Receber doação de pessoa jurídica antes da lei regulamentadora: recurso de fonte vedada, com dever de devolução ou de transferência ao Tesouro Nacional (Lei nº 9.504/1997, art. 24, § 4º) e reflexos na prestação de contas.",
+        "Lei regulamentadora publicada a menos de um ano da eleição: em tese, não se aplica a ela (Constituição Federal, art. 16).",
+        "Limites, vedações e regras de transparência ainda desconhecidos.",
+        "Possível questionamento da emenda ou da futura lei no STF.",
+        "Redução do Fundo Especial de Financiamento de Campanha nos exercícios alcançados pelo mecanismo de contenção.",
+        "Para a empresa doadora, riscos de conformidade e de reputação, além das vedações específicas que continuarem em vigor."
+      ],
+      "oportunidades": [
+        "Candidatos e partidos podem planejar a diversificação das fontes de financiamento para as eleições que vierem a ser alcançadas pela lei.",
+        "Partidos podem estruturar, desde já, regras internas de captação, registro e transparência de doações.",
+        "Empresas podem definir sua política de doações eleitorais antes da regulamentação."
+      ],
+      "estrategia_principal": "Acompanhar a regulamentação do § 10 do art. 17 da Constituição e preparar, com antecedência, as regras internas de captação e de doação, sem arrecadar recursos de pessoa jurídica antes da lei.",
+      "estrategias_subsidiarias": [
+        "Enquanto a lei não é editada, manter a arrecadação restrita às fontes hoje admitidas: recursos do partido, recursos próprios e doações de pessoas físicas, no limite de 10% dos rendimentos brutos do doador no ano anterior à eleição (Lei nº 9.504/1997, arts. 20 e 23, § 1º).",
+        "Rever as projeções de receita das campanhas considerando o limite do Fundo Especial de Financiamento de Campanha (Constituição Federal, art. 166, § 21, IV)."
+      ],
+      "recomendacoes": [
+        "Ler o texto da emenda e acompanhar a tramitação da lei regulamentadora.",
+        "Conferir, a cada eleição, as resoluções do TSE sobre arrecadação, gastos e prestação de contas.",
+        "Documentar a origem de todas as doações recebidas."
+      ],
+      "links": [
+        {"rotulo": "Emenda Constitucional nº 143/2026", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"},
+        {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"rotulo": "Agência Senado, notícia de 11/12/2026 sobre a promulgação da Emenda Constitucional nº 143/2026", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/11/congresso-promulga-emenda-do-ajuste-que-pode-poupar-r-1-trilhao-em-10-anos"},
+        {"rotulo": "Agência Câmara, notícia sobre a aprovação e a promulgação da emenda do ajuste fiscal", "url": "https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-dois-turnos-texto-foi-promulgado-nesta-sexta-feira"},
+        {"rotulo": "Lei nº 9.504/1997", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9504.htm"},
+        {"rotulo": "Lei nº 9.096/1995", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9096.htm"}
+      ],
+      "providencias": [
+        "Acompanhar o projeto de lei de regulamentação das doações de pessoas jurídicas",
+        "Rever as projeções de receita das próximas campanhas",
+        "Elaborar regras internas de captação e de registro de doações",
+        "Verificar as vedações que alcancem cada doador em potencial",
+        "Conferir o calendário da anterioridade eleitoral"
+      ],
+      "documentos": [
+        "Estatuto do partido e normas internas de arrecadação",
+        "Prestações de contas das últimas campanhas",
+        "Política de doações e de conformidade da empresa, se houver",
+        "Contratos de concessão ou permissão de serviço público de que a empresa seja parte",
+        "Texto da Emenda Constitucional nº 143/2026"
+      ],
+      "conferencia": "Art. 17, § 10, lido, em 14/12/2026, no texto da Emenda Constitucional nº 143/2026 no Planalto (número, data, publicação no DOU de 13/12/2026, edição extra, e vigência na data da publicação) e conferido, com a redação transcrita, no texto compilado da Constituição. Art. 166, § 21, IV, e § 23 lidos na mesma página, por perguntas dirigidas. Art. 16 da Constituição; arts. 16-C, 20, 23, 24, 79 e 81 da Lei nº 9.504/1997; e arts. 31 e 39 da Lei nº 9.096/1995 lidos no Planalto na mesma data. A referência à proibição pelo STF desde 2015 e a retirada, pela Câmara dos Deputados, das limitações aprovadas no Senado vêm das notícias da Agência Senado (11/12/2026, atualizada em 12/12/2026) e da Agência Câmara; a decisão do STF não foi lida nem identificada por número nesta ronda, e o texto aprovado no Senado não foi comparado. O início do efeito do limite do fundo no orçamento de 2028 vem da Agência Câmara. A sujeição da futura lei ao art. 16 da Constituição é leitura do escritório. Não foi localizado projeto de lei de regulamentação. A edição do Diário Oficial não foi aberta."
+    },
     {
       "id": "2026-11-30-pgfn-parecer-3207-ibs-cbs-ipi",
       "data": "2026-11-30",
@@ -16,9 +286,9 @@
       "precedentes": ["Parecer SEI nº 3207/2026/MF", "STJ, Tema 1.304", "Constituição Federal, arts. 153, IV, 156-A, § 1º, IX, e 195, § 17", "CTN, art. 47"],
       "alerta": null,
       "antes": "A Emenda Constitucional nº 132/2023 indicou as bases de cálculo em que o IBS e a CBS não entram: a deles próprios, a do imposto do art. 153, VIII, a das contribuições do art. 195, I, \"b\", e IV, e a da contribuição para o PIS (Constituição Federal, arts. 156-A, § 1º, IX, e 195, § 17). O IPI não está nessa lista, e a Lei Complementar nº 214/2025 tratou apenas do caminho inverso, ao excluir o IPI da base do IBS e da CBS (art. 12, § 2º, II). Faltava posição oficial sobre o efeito dos novos tributos na base do IPI, que, na saída do produto, é o valor da operação (CTN, art. 47, II, \"a\").",
-      "agora": "Para a PGFN, o IBS e a CBS não integram a base de cálculo do IPI: são tributos calculados por fora, cujos montantes não integram a grandeza sobre a qual incidem, e falta fundamento normativo para incorporá-los ao valor da operação tributável pelo IPI. O silêncio da Constituição quanto ao IPI não equivale a autorização, e a razão de decidir do Tema 1.304 do STJ não se aplica; segundo o noticiário, esse precedente manteve o ICMS, o PIS e a Cofins na base do IPI, e o parecer o distingue por se tratar de tributos calculados por dentro. Os procuradores ficam autorizados a não contestar e a não recorrer (Lei nº 10.522/2002, art. 19, II), e o resumo oficial afirma que a conclusão vincula todos os órgãos da administração pública federal. O alcance prático depende do produto: a partir de 2027, as alíquotas do IPI são reduzidas a zero, exceto para os produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios de lei complementar (ADCT, art. 126, III, \"a\"). Segundo o noticiário, o parecer não se estende à inclusão do IBS e da CBS nas bases do ICMS e do ISS.",
+      "agora": "Para a PGFN, o IBS e a CBS não integram a base de cálculo do IPI: são tributos calculados por fora, cujos montantes não integram a grandeza sobre a qual incidem, e falta fundamento normativo para incorporá-los ao valor da operação tributável pelo IPI. O silêncio da Constituição quanto ao IPI não equivale a autorização, e a razão de decidir do Tema 1.304 do STJ não se aplica; segundo o noticiário, esse precedente manteve o ICMS, o PIS e a Cofins na base do IPI, e o parecer o distingue por se tratar de tributos calculados por dentro. Os procuradores ficam autorizados a não contestar e a não recorrer (Lei nº 10.522/2002, art. 19, II), e o resumo oficial afirma que a conclusão vincula todos os órgãos da administração pública federal. O alcance prático depende do produto: a partir de 2027, as alíquotas do IPI são reduzidas a zero, exceto para os produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios de lei complementar, e, desde a Emenda Constitucional nº 143/2026, para os produtos enquadrados como prejudiciais à saúde ou ao meio ambiente, até que o imposto seletivo passe a ser cobrado (ADCT, arts. 126, III, e 126-A). Segundo o noticiário, o parecer não se estende à inclusão do IBS e da CBS nas bases do ICMS e do ISS.",
       "aplicar": [
-        "Verificar se os produtos da empresa continuam sujeitos ao IPI a partir de 2027: as alíquotas são reduzidas a zero, exceto para os produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios de lei complementar (ADCT, art. 126, III, \"a\").",
+        "Verificar se os produtos da empresa continuam sujeitos ao IPI a partir de 2027: as alíquotas são reduzidas a zero, exceto para os produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios de lei complementar, e para os enquadrados como prejudiciais à saúde ou ao meio ambiente, enquanto o imposto seletivo não for cobrado (ADCT, arts. 126, III, e 126-A, na redação da Emenda Constitucional nº 143/2026).",
         "Calcular o IPI sobre o valor da operação de que decorre a saída do produto, sem somar o IBS e a CBS (CTN, art. 47, II, \"a\"), e conferir a parametrização dos sistemas de faturamento e dos documentos fiscais.",
         "Nas ações judiciais em que se discute a exclusão, requerer a aplicação do parecer: o procurador que atua no feito reconhece a procedência do pedido ou manifesta desinteresse em recorrer (Lei nº 10.522/2002, art. 19, II e § 1º).",
         "Em fiscalização ou cobrança em sentido contrário, invocar o parecer e a regra de que os Auditores-Fiscais adotam, em suas decisões, o entendimento a que estão vinculados, inclusive na revisão de ofício do lançamento e na repetição de indébito administrativa (Lei nº 10.522/2002, art. 19-A, § 1º).",
@@ -28,7 +298,7 @@
         "Constituição Federal, art. 153, IV e § 3º, II: compete à União instituir imposto sobre produtos industrializados, que é não cumulativo.",
         "Constituição Federal, art. 156-A, § 1º, IX: o IBS não integra a sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, e 195, I, \"b\", IV e V, nem a da contribuição para o PIS de que trata o art. 239.",
         "Constituição Federal, art. 195, § 17: a CBS não integra a sua própria base de cálculo nem a dos tributos previstos nos arts. 153, VIII, 156-A e 195, I, \"b\", e IV, nem a da contribuição para o PIS de que trata o art. 239.",
-        "ADCT, art. 126, III: a partir de 2027, o IPI tem as alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar, e não incide de forma cumulativa com o imposto do art. 153, VIII.",
+        "ADCT, arts. 126, III, e 126-A (redação da Emenda Constitucional nº 143/2026): a partir de 2027, o IPI tem as alíquotas reduzidas a zero, exceto em relação aos produtos que tenham industrialização incentivada na Zona Franca de Manaus, conforme critérios estabelecidos em lei complementar, e aos enquadrados nas hipóteses de bens considerados prejudiciais à saúde ou ao meio ambiente; sobre estes, o IPI deixa de incidir a partir da produção de efeito das alíquotas do imposto do art. 153, VIII.",
         "CTN, arts. 46, II, e 47, II, \"a\": na saída do produto do estabelecimento, a base de cálculo do IPI é o valor da operação de que decorrer a saída da mercadoria.",
         "Lei Complementar nº 214/2025, art. 12, caput e § 2º, I e II: a base de cálculo do IBS e da CBS é o valor da operação; não a integram o montante do IBS e da CBS incidentes sobre a operação nem o montante do IPI.",
         "Lei nº 10.522/2002, art. 19, II e § 1º: a PGFN fica dispensada de contestar, de oferecer contrarrazões e de interpor recursos em tema que seja objeto de parecer, vigente e aprovado, que conclua no mesmo sentido do pleito do particular; o procurador reconhece a procedência do pedido ou manifesta desinteresse em recorrer.",
@@ -37,7 +307,7 @@
       ],
       "analise": [
         "O parecer resolve a favor do contribuinte uma dúvida que a reforma tributária deixou em aberto. A lógica é a do tributo calculado por fora: o IBS e a CBS incidem sobre o valor da operação e não compõem a própria base (Lei Complementar nº 214/2025, art. 12, § 2º, I); como a base do IPI é o valor da operação (CTN, art. 47, II, \"a\"), não há fundamento para somar a ela tributos que não o integram. A PGFN afasta, ainda, a leitura de que a lista constitucional de bases em que o IBS e a CBS não entram funcionaria, pelo silêncio, como autorização para incluí-los nas demais.",
-        "O efeito concreto é delimitado. A partir de 2027, o IPI subsiste apenas para os produtos com industrialização incentivada na Zona Franca de Manaus, segundo critérios de lei complementar, de modo que a questão interessa a quem fabrica ou importa esses produtos. Para os demais tributos, o parecer é argumento, e não solução: é possível sustentar, em tese, que a razão adotada pela PGFN vale para outras bases formadas pelo valor da operação, como as do ICMS e do ISS no período de transição, mas esses impostos são de competência estadual e municipal, e a controvérsia continua aberta. O texto integral do parecer não foi lido: as conclusões são as do resumo oficial. A análise de cada caso define a estratégia."
+        "O efeito concreto é delimitado. A partir de 2027, o IPI subsiste para os produtos com industrialização incentivada na Zona Franca de Manaus, segundo critérios de lei complementar, e, desde a Emenda Constitucional nº 143/2026, para os produtos considerados prejudiciais à saúde ou ao meio ambiente, até a cobrança do imposto seletivo, de modo que a questão interessa a quem fabrica ou importa esses produtos. Para os demais tributos, o parecer é argumento, e não solução: é possível sustentar, em tese, que a razão adotada pela PGFN vale para outras bases formadas pelo valor da operação, como as do ICMS e do ISS no período de transição, mas esses impostos são de competência estadual e municipal, e a controvérsia continua aberta. O texto integral do parecer não foi lido: as conclusões são as do resumo oficial. A análise de cada caso define a estratégia."
       ],
       "riscos": [
         "Texto integral não lido: ressalvas e condições do parecer podem não constar do resumo oficial.",
@@ -66,6 +336,7 @@
         {"rotulo": "PGFN, Portal da Cidadania Tributária, pareceres de 2026", "url": "https://www.gov.br/pgfn/pt-br/cidadania-tributaria/por-tipo-de-ato/pareceres-pgfn-cat-1/pareceres-pgfn-2026"},
         {"rotulo": "PGFN, Portal da Cidadania Tributária, entendimentos sobre a CBS", "url": "https://www.gov.br/pgfn/pt-br/cidadania-tributaria/por-assunto/cbs/cbs-contribuicao-sobre-bens-e-servicos"},
         {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"rotulo": "Emenda Constitucional nº 143/2026", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"},
         {"rotulo": "Código Tributário Nacional", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"},
         {"rotulo": "Lei Complementar nº 214/2025 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"},
         {"rotulo": "Lei nº 10.522/2002 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10522compilado.htm"},
@@ -85,7 +356,7 @@
         "Memória de cálculo dos preços para 2027",
         "Texto do Parecer SEI nº 3207/2026/MF"
       ],
-      "conferencia": "Número do parecer, conclusão (o IBS e a CBS não devem ser incluídos na base de cálculo do IPI), fundamento no silêncio dos arts. 156-A, § 1º, IX, e 195, § 17, da Constituição Federal, inaplicabilidade da razão de decidir do Tema 1.304 do STJ, autorização para não contestar e não recorrer e efeito vinculante decorrente da aprovação pelo Ministro da Fazenda lidos, em 11/12/2026, nos resumos publicados pela PGFN no Portal da Cidadania Tributária: página de pareceres de 2026 (atualizada em 01/12/2026) e página de entendimentos sobre a CBS (atualizada em 30/11/2026). Essas páginas não informam a data do parecer nem a da aprovação; a data deste registro é a da atualização da página sobre a CBS. O arquivo do parecer, indicado na página de pareceres, não pôde ser aberto: o texto integral não foi lido. Vêm só do noticiário de 09 e 10/12/2026, e devem ser confirmados no texto, a data da aprovação ministerial (17/11/2026), o conteúdo do Tema 1.304 do STJ, a distinção entre tributos calculados por dentro e por fora feita a propósito desse precedente e a ressalva quanto ao ICMS e ao ISS. Arts. 153, IV e § 3º, 156-A, § 1º, IX, e 195, § 17, da Constituição Federal e art. 126, III, do ADCT; arts. 46 e 47 do CTN; art. 12 da Lei Complementar nº 214/2025; arts. 19 e 19-A da Lei nº 10.522/2002; e arts. 11 a 13 e 40 a 42 da Lei Complementar nº 73/1993 lidos no Planalto na mesma data, por perguntas dirigidas a cada dispositivo. O parecer é anterior à data de corte desta ronda e passou a ser noticiado em 09/12/2026."
+      "conferencia": "Número do parecer, conclusão (o IBS e a CBS não devem ser incluídos na base de cálculo do IPI), fundamento no silêncio dos arts. 156-A, § 1º, IX, e 195, § 17, da Constituição Federal, inaplicabilidade da razão de decidir do Tema 1.304 do STJ, autorização para não contestar e não recorrer e efeito vinculante decorrente da aprovação pelo Ministro da Fazenda lidos, em 11/12/2026, nos resumos publicados pela PGFN no Portal da Cidadania Tributária: página de pareceres de 2026 (atualizada em 01/12/2026) e página de entendimentos sobre a CBS (atualizada em 30/11/2026). Essas páginas não informam a data do parecer nem a da aprovação; a data deste registro é a da atualização da página sobre a CBS. O arquivo do parecer, indicado na página de pareceres, não pôde ser aberto: o texto integral não foi lido. Vêm só do noticiário de 09 e 10/12/2026, e devem ser confirmados no texto, a data da aprovação ministerial (17/11/2026), o conteúdo do Tema 1.304 do STJ, a distinção entre tributos calculados por dentro e por fora feita a propósito desse precedente e a ressalva quanto ao ICMS e ao ISS. Arts. 153, IV e § 3º, 156-A, § 1º, IX, e 195, § 17, da Constituição Federal e art. 126, III, do ADCT; arts. 46 e 47 do CTN; art. 12 da Lei Complementar nº 214/2025; arts. 19 e 19-A da Lei nº 10.522/2002; e arts. 11 a 13 e 40 a 42 da Lei Complementar nº 73/1993 lidos no Planalto na mesma data, por perguntas dirigidas a cada dispositivo. O parecer é anterior à data de corte desta ronda e passou a ser noticiado em 09/12/2026. Atualização de 14/12/2026: a Emenda Constitucional nº 143/2026 (DOU de 13/12/2026, edição extra) deu nova redação ao inciso III do art. 126 do ADCT e incluiu o art. 126-A; as menções ao IPI a partir de 2027 foram ajustadas com base no texto da emenda e no texto compilado da Constituição, lidos no Planalto nessa data."
     },
     {
       "id": "2026-11-04-pgfn-parecer-conjunto-46-reequilibrio-contratos",
@@ -1464,6 +1735,13 @@
             "No presente momento, não existem mudanças: as declarações de compensação seguem o regime vigente.",
             "Seguimos acompanhando o ato do Executivo e a instrução normativa da Receita Federal, e registraremos neste Monitor qualquer medida com efeito prático."
           ]
+        },
+        {
+          "titulo": "Atualização de 14/12/2026: Emenda Constitucional nº 143/2026",
+          "paragrafos": [
+            "A Emenda Constitucional nº 143, de 11/12/2026 (DOU de 13/12/2026, edição extra), acrescentou à Constituição a vedação de compensação de débitos dos tributos do art. 195 com créditos relativos a outros tributos administrados pela Receita Federal, nos exercícios em que o Banco Central apurar crescimento interanual da dívida bruta do governo geral, em percentual do PIB. A regra produz efeito a partir da lei orçamentária de 2027 e não alcança a compensação de créditos de PIS/Pasep e de Cofins com débitos da CBS (Constituição Federal, art. 166, §§ 21, V, 23 e 25).",
+            "A emenda também autorizou o Executivo federal a fazer a redução prevista no art. 6º-F, alternativamente ao montante ali indicado, até o valor destinado ao resultado primário (Emenda Constitucional nº 143/2026, art. 2º, § 6º). O tema é tratado no registro deste Monitor sobre a emenda, de 11/12/2026. As seções anteriores descrevem a situação em 1º/12/2026."
+          ]
         }
       ],
       "analise": [],
@@ -1474,6 +1752,7 @@
       "recomendacoes": [],
       "links": [
         {"rotulo": "Lei Complementar nº 239/2026", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"},
+        {"rotulo": "Emenda Constitucional nº 143/2026", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"},
         {"rotulo": "Lei Complementar nº 200/2023", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"},
         {"rotulo": "Lei nº 9.430/1996", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"},
         {"rotulo": "Código Tributário Nacional", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"},
@@ -1500,7 +1779,7 @@
         "Declarações de compensação já transmitidas",
         "EFD-Contribuições e DCTF dos períodos de origem"
       ],
-      "conferencia": "A redação dos arts. 6º-C a 6º-F da LC nº 200/2023 e do art. 15 da LC nº 239/2026 foi conferida em 1º/12/2026 no texto publicado no portal da Presidência da República. O julgamento das ADIs foi conferido no Informativo STF nº 1.229. A posição da Administração sobre a CBS foi extraída de reportagem do Valor Econômico, reproduzida pela APET."
+      "conferencia": "A redação dos arts. 6º-C a 6º-F da LC nº 200/2023 e do art. 15 da LC nº 239/2026 foi conferida em 1º/12/2026 no texto publicado no portal da Presidência da República. O julgamento das ADIs foi conferido no Informativo STF nº 1.229. A posição da Administração sobre a CBS foi extraída de reportagem do Valor Econômico, reproduzida pela APET. A seção de atualização de 14/12/2026 foi redigida com base no texto da Emenda Constitucional nº 143/2026, lido no Planalto nessa data."
     },
     {
       "id": "2026-11-17-stj-taxa-fruicao-lote",
