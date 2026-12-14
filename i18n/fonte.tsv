@@ -17,9 +17,10 @@ b7ff7f0	1 registro
 af48fb2	{n} registros
 266e516	{a} de {b} registros
 00de935	Continuar a faixa de novidades
+b2b674a	Fechar todos
 # ---- index.html
 1060bd8	Fernando Pinto Advogados | Advocacia empresarial estratégica B2B e B2G
-4aa8836	Advocacia empresarial estratégica B2B e B2G: fiscal, societário, contratos, cível, consumo, licitações, concessões e PPPs. Atuação sem limites territoriais, no Brasil e no exterior.
+af1a875	Advocacia empresarial estratégica B2B e B2G, consultiva e contenciosa (administrativa e judicial): fiscal, societário, contratos, cível, consumo, licitações, concessões e PPPs. Atuação sem limites territoriais, no Brasil e no exterior.
 f71b4e3	Fernando Pinto Advogados
 a7fecf2	Advocacia empresarial estratégica B2B e B2G: fiscal, societário, contratos, licitações e concessões, no Brasil e no exterior.
 db12a9c	Ir para o conteúdo
@@ -52,8 +53,33 @@ e4b85da	Advocacia Empresarial Estratégica
 cf1e8c7	Estratégia.
 7c4987c	Risco.
 6d6a705	Resultado.
-d2a4c8a	Fiscal, societário, contratos, cível e consumo para empresas que negociam entre si (B2B). Licitações, concessões e regulação para as que contratam com o poder público (B2G). No Brasil e no exterior.
-b41aca5	Fernando Pinto Advogados atua em duas frentes: nas relações entre empresas (B2B) e nas relações das empresas com o poder público (B2G). Em ambas, o trabalho une conhecimento técnico, visão de negócios e tecnologia, e cada demanda é conduzida de forma personalizada.
+8467e0c	O escritório orienta e defende empresas nas relações entre si (B2B) e com o poder público (B2G): no consultivo, para prevenir riscos e estruturar decisões, e no contencioso administrativo e judicial, para defender seus interesses até o resultado. No Brasil e no exterior.
+9bddc21	Como o escritório atua
+f872fdf	B2B<1>Relações entre empresas</1>
+cc9d152	Consultivo
+caed849	Estruturar e prevenir
+317e125	Planejamento fiscal, recuperação de créditos, societário, contratos, fusões e aquisições e compliance.
+9eaa017	Conversar sobre isso
+b66d648	Ver temas
+7c07b1a	Contencioso administrativo e judicial
+c6b7ea3	Defender a empresa
+6fe49d9	Defesas fiscais perante a Receita, o CARF e o Judiciário, litígios empresariais, arbitragem, consumo e recuperação de ativos.
+208e800	B2G<1>Relações com o poder público</1>
+a2f05ce	Contratar com o poder público
+5b92e27	Editais e propostas, concessões e PPPs, PMIs e modelagens, regulação setorial e relações governamentais.
+7f10b4e	Defender o contrato e a empresa
+2c74b7e	Impugnações e recursos em licitações, reequilíbrio econômico-financeiro, Tribunais de Contas, processos sancionadores e ações contra a administração.
+980ea94	Fernando Pinto Advogados pratica Advocacia Empresarial Estratégica: une conhecimento técnico, visão de negócios e tecnologia para orientar e defender empresas nas relações entre si e com o poder público.
+6ef7097	Como o escritório trabalha
+516fb54	Cada demanda começa por objetivos definidos com o cliente. A partir deles, o escritório traça a estratégia, conduz o caso de forma personalizada e presta contas em todas as etapas.
+9849669	Consultivo e contencioso, na mesma estratégia
+396fe4c	No consultivo, o trabalho é prevenir riscos e estruturar operações, contratos e decisões. No contencioso, é defender a empresa perante órgãos administrativos, tribunais administrativos e o Judiciário. As duas frentes se apoiam: o que se aprende nos litígios orienta a prevenção, e a prevenção fortalece a defesa.
+cc6f170	B2B e B2G
+89c239b	Na frente B2B, o escritório cuida das relações entre empresas e da gestão jurídica do negócio, com ênfase em fiscal, societário, contratos, cível e consumo. Na frente B2G, assessora empresas em tudo o que envolve o poder público, de licitações e contratos públicos a concessões, PPPs, regulação e controle externo.
+95a544a	Onde o escritório atua
+7c73452	Com endereços em Recife e Natal, o escritório atende sem limites territoriais, onde estiverem os interesses dos clientes, no Brasil e no exterior, em português, espanhol e inglês.
+53d17c6	Valores
+b179b88	Abrir todos
 05f734f	Foco no resultado
 582e092	Cada demanda parte de objetivos definidos com o cliente e é conduzida com planejamento, acompanhamento e prestação de contas em todas as etapas.
 c414975	Ética e lealdade
@@ -67,7 +93,7 @@ d6eeb11	Relações duradouras
 cfc6e96	Sem limites territoriais
 14c14c7	O escritório atua onde estiverem os interesses dos clientes, no Brasil e no exterior.
 a297337	Advocacia empresarial estratégica B2B e B2G
-5d41a1a	A atuação se organiza em três frentes. Na B2B, o escritório cuida das relações entre empresas e da gestão jurídica do negócio. Na B2G, assessora empresas em tudo o que envolve o poder público. Na eleitoral, assessora candidatos, partidos e empresas no período eleitoral. Em cada área, os temas mostram situações recorrentes e caminhos possíveis.
+72c9fed	A atuação se organiza em três frentes, sempre nas duas dimensões: a consultiva, para prevenir e estruturar, e a contenciosa, nas esferas administrativa e judicial. Na B2B, o escritório cuida das relações entre empresas e da gestão jurídica do negócio. Na B2G, assessora empresas em tudo o que envolve o poder público. Na eleitoral, assessora candidatos, partidos e empresas no período eleitoral. Em cada área, os temas mostram situações recorrentes e caminhos possíveis.
 2a4db64	Advocacia empresarial B2B <1>Relações entre empresas</1>
 8ac0cd9	Fiscal
 e080800	Planejamento e gestão fiscal, recuperação de tributos e créditos, transação e regularização fiscal, pareceres e contencioso administrativo e judicial.
@@ -144,6 +170,12 @@ f34b49d	Emenda Constitucional nº 143/2026: pagamentos do poder público em conc
 5ce2178	Infraestrutura, energia, saúde, tecnologia, segurança, cidades inteligentes, urbanismo, mobilidade, portos e logística, agronegócio, desporto, imobiliário e serviços.
 c739b91	São os setores em que o escritório concentra sua atuação, tanto em operações privadas quanto em projetos com o poder público.
 e4112e6	Sem limites territoriais: o escritório atende onde estiverem os interesses dos clientes, no Brasil e no exterior.
+0e53b84	Sobre o que você quer conversar?
+9644ba1	Fiscal e tributário
+f53d2ad	Societário e contratos
+ae84a35	Licitações e contratos públicos
+0d04579	Eleitoral
+9bb6541	Outro assunto
 2a64294	WhatsApp: <1>linha principal</1> ou <2>segunda linha</2>. E-mail: <3>fernandopinto@fernandopintoadv.com.br</3>.
 95e625a	Fernando Pinto Advogados Associados<1/>Sociedade de advocacia inscrita na OAB/PE sob o nº 3.792
 52130a5	© <1>2026</1> Fernando Pinto Advogados
@@ -573,7 +605,6 @@ b9ee67b	<1>Base legal:</1> Constituição Federal, art. 58, § 3º; Lei nº 1.57
 98cd436	Lei nº 1.579/1952
 4d8fc56	Sua empresa ou entidade foi convidada ou convocada por uma comissão parlamentar?
 6d9d3bb	Sabe o que a comissão pode exigir e o que você pode apresentar?
-0d04579	Eleitoral
 61e99ef	Candidaturas, partidos e período eleitoral
 # ---- simulador.html
 c7cafcd	Simulador da reforma tributária: CBS e IBS em 2027 | Fernando Pinto Advogados
@@ -763,7 +794,6 @@ bea29e9	Histórico
 e22cc74	Filtrar os registros
 abb84c0	Área
 8a3c344	Todas
-ae84a35	Licitações e contratos públicos
 add4c63	Órgão
 a4114a8	Todos
 dbdffcb	STF
