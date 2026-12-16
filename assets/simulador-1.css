@@ -1,0 +1,55 @@
+/* Simulador da reforma tributária (simulador.html). Carregado só nessa página; usa as variáveis de site-NN.css. */
+.sim{display:grid;gap:clamp(30px,3.6vw,48px);max-width:46em}
+.sim fieldset{margin:0;padding:0;border:0;min-width:0}
+.sim legend{padding:0;margin-bottom:14px;font-size:clamp(20px,1.8vw,24px);font-weight:500;line-height:1.2}
+.sim-ciencia ol{margin:12px 0 0;padding-left:1.35em;display:grid;gap:10px;font-size:16px;line-height:1.5}
+.sim-aceite{display:flex;gap:12px;align-items:flex-start;margin-top:22px;padding:16px 18px;border:1px solid var(--tinta);background:var(--papel)}
+.sim-aceite input{width:22px;height:22px;margin:3px 0 0;flex:none;accent-color:#000}
+.sim-aceite label{font-size:17px;font-weight:500;line-height:1.4;cursor:pointer}
+.sim-dados{display:grid;gap:22px;transition:opacity .25s ease}
+.sim-dados[disabled]{opacity:.42}
+.sim .campo{display:grid;gap:6px}
+.sim .campo label,.sim-param summary{font-size:16px;font-weight:500;line-height:1.35}
+.sim input[type=text],.sim select{font:inherit;font-size:18px;font-weight:400;color:var(--tinta);background:var(--papel);border:1px solid var(--tinta);border-radius:0;padding:12px;width:100%;min-width:0;font-variant-numeric:tabular-nums}
+.sim select{text-overflow:ellipsis}
+.sim .dica,.sim-resultado .dica{font-size:14.5px;line-height:1.45;color:#444}
+.sim-param{border-top:1px solid var(--fio);border-bottom:1px solid var(--fio);padding-block:14px}
+.sim-param summary{cursor:pointer}
+.sim-param-campos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-block:16px 12px}
+.sim-param .elo{margin-top:12px;font-size:15px}
+.sim-erro{font-size:16px;font-weight:500;border-left:3px solid var(--tinta);padding-left:12px}
+.sim button.botao{border:0;cursor:pointer}
+.sim-dados[disabled] button.botao{cursor:default}
+.sim-resultado{margin-top:clamp(34px,4vw,56px);max-width:62em}
+.sim-resultado h3{font-size:clamp(22px,2vw,28px);font-weight:500;line-height:1.2}
+.sim-resultado h3:focus{outline:0}
+.sim-linha{margin-top:18px}
+.sim-linha>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;padding-block:12px;border-top:1px solid var(--tinta);border-bottom:1px solid var(--tinta)}
+.sim-linha dt{font-size:16px}
+.sim-linha dd{font-size:20px;font-weight:500;font-variant-numeric:tabular-nums}
+.sim-cartoes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;margin-top:18px;background:var(--fio);border:1px solid var(--fio)}
+.sim-cartao{background:var(--papel);padding:20px clamp(14px,1.6vw,22px) 22px}
+.sim-soma{background:#f6f5f4}
+.sim-cartao h4{margin:0;font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.sim-cartao dl{display:grid;gap:0;margin-top:12px}
+.sim-cartao dl>div{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;padding-block:9px;border-top:1px solid var(--fio)}
+.sim-cartao dl>div[hidden]{display:none}
+.sim-cartao dt{font-size:14.5px;line-height:1.35}
+.sim-cartao dd{font-size:16px;font-weight:500;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap;margin-left:auto}
+.sim-cartao .recolher dt{font-weight:600}
+.sim-cartao .recolher dd{font-size:19px;font-weight:600}
+.sim-resultado .dica{margin-top:16px;max-width:46em}
+.sim-lista{margin:0;padding-left:1.2em;list-style:disc;display:grid;gap:12px;max-width:46em}
+.sim-lista+p,.sim-fontes{margin-top:20px;max-width:46em}
+.sim-fontes{font-size:15.5px;line-height:1.5}
+.sim-fontes a{text-underline-offset:3px}
+@media (max-width:900px){
+  .sim-cartoes{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .sim-param-campos{grid-template-columns:1fr}
+  .sim input[type=text],.sim select{font-size:17px}
+}
+@media print{
+  .sim-aceite,.sim .acoes,.sim-param .elo{display:none}
+}

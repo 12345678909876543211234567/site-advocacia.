@@ -126,7 +126,7 @@ assert cab_monitor.count('aria-current="page"') == 1, 'o item Monitor do menu n�
 
 def sub(trecho):
     """Ajusta os caminhos para as páginas que ficam na pasta monitor/."""
-    for a in ('index.html', 'temas.html', 'monitor.html', 'assets/'):
+    for a in ('index.html', 'temas.html', 'monitor.html', 'simulador.html', 'assets/'):
         trecho = trecho.replace('href="' + a, 'href="../' + a).replace('src="' + a, 'src="../' + a)
     return trecho
 
@@ -431,8 +431,37 @@ ini, k = re.subn(r'<!-- monitor:inicio -->.*?<!-- monitor:fim -->', lambda m: no
 assert k == 1, 'marcadores do monitor não encontrados em index.html'
 gravar('index.html', ini)
 
+# ---------- simulador da reforma tributária (simulador.html)
+# O conteúdo fica em simulador/conteudo.html; a moldura (cabeçalho, rodapé e janela de contato) é a de temas.html, como no
+# Monitor. O estilo e o script próprios estão em assets/simulador-N.css e assets/simulador-N.js (o script é chamado no fim
+# do conteúdo). Ao mudar o conteúdo, os parâmetros ou os arquivos, atualizar SIMULADOR_ATUALIZADO.
+# SIMULADOR_PUBLICO = False: página de teste, em português, para aprovação do titular (sem item no menu, fora do
+# sitemap, com "noindex"; a faixa de idiomas leva à página inicial de cada idioma). Para torná-la pública: pôr True,
+# acrescentar <a href="simulador.html">Simulador</a> ao menu de temas.html e de index.html, incluir 'simulador.html'
+# em paginas() e na ordem dos grupos de i18n/gerar_idiomas.py e traduzir as unidades novas nos quatro idiomas.
+SIMULADOR_ATUALIZADO = '2026-12-16'
+SIMULADOR_PUBLICO = False
+tem_simulador = os.path.exists(os.path.join(RAIZ, 'simulador', 'conteudo.html'))
+if tem_simulador:
+    extra_sim = '<link rel="stylesheet" href="assets/simulador-1.css">\n'
+    if SIMULADOR_PUBLICO:
+        cab_sim = cab.replace('<a href="simulador.html">Simulador</a>', '<a href="simulador.html" aria-current="page">Simulador</a>')
+        assert cab_sim.count('aria-current="page"') == 1, 'o item Simulador do menu não foi encontrado em temas.html'
+    else:
+        cab_sim, k = re.subn(r'href="(en|ru|es|fr)/temas\.html"', r'href="\1/"', cab)
+        assert k == 4, 'faixa de idiomas de temas.html fora do formato esperado'
+        cab_sim = cab_sim.replace('<a class="idioma-pt" href="temas.html"', '<a class="idioma-pt" href="simulador.html"')
+        extra_sim = '<meta name="robots" content="noindex, nofollow">\n' + extra_sim
+    gravar('simulador.html', pagina(
+        'Simulador da reforma tributária: CBS e IBS em 2027',
+        'Estimativa da CBS e do IBS sobre uma operação em 2027, com a alíquota de referência fixada pelo Senado Federal e as '
+        'alíquotas de transição do IBS. Cálculo feito no navegador, de caráter informativo.',
+        'simulador.html', ler('simulador/conteudo.html').rstrip('\n'), cab_sim, extra_head=extra_sim))
+
 # ---------- sitemap
 urls = [('', dados['atualizado']), ('temas.html', dados['atualizado']), ('monitor.html', dados['atualizado'])]
+if tem_simulador and SIMULADOR_PUBLICO:
+    urls.append(('simulador.html', SIMULADOR_ATUALIZADO))
 urls += [('monitor/%s.html' % r['id'], r['registro']) for r in regs]
 gravar('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join(
     '  <url><loc>%s/%s</loc><lastmod>%s</lastmod></url>' % (SITE, u, d) for u, d in urls))
