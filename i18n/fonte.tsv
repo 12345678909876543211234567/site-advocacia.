@@ -143,7 +143,7 @@ ea8942b	Relações governamentais
 ae3b0cb	Contencioso público
 d2042f4	Ações judiciais que envolvem a administração pública.
 7d84843	Assessoria a candidatos, partidos, federações e coligações, e a empresas e entidades alcançadas pelas regras do período eleitoral: registro de candidatura, propaganda, arrecadação e gastos de campanha, prestação de contas e contencioso na Justiça Eleitoral.
-3bb7d70	Mapa-múndi com sinais em Amazonas, Pará, Maranhão, Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Bahia, Distrito Federal, Minas Gerais, Espírito Santo, Rio de Janeiro, São Paulo, Paraná, Santa Catarina, Rio Grande do Sul; e em Portugal, Itália, Turquia, Síria, Emirados Árabes Unidos, Índia, Rússia, Argentina, México, Chicago, Nova York e Orlando
+34f4272	Mapa-múndi com sinais em Amazonas, Pará, Maranhão, Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Bahia, Distrito Federal, Minas Gerais, Espírito Santo, Rio de Janeiro, São Paulo, Paraná, Santa Catarina, Rio Grande do Sul; e em Lisboa, Roma, Ancara, Damasco, Abu Dhabi, Nova Délhi, Moscou, São Petersburgo, Buenos Aires, Cidade do México, Chicago, Nova York e Orlando
 81a6ff1	Amazonas (AM)
 432e040	Pará (PA)
 fd2408c	Maranhão (MA)
@@ -160,16 +160,34 @@ e8dd72d	Rio de Janeiro (RJ)
 d122388	Paraná (PR)
 fd09841	Santa Catarina (SC)
 35b3cdf	Rio Grande do Sul (RS)
+c986947	Lisboa: Portugal
+fa0754b	Lisboa
 a495190	Portugal
+6c764f3	Roma: Itália
+de5429d	Roma
 039735c	Itália
+bc3e1d8	Ancara: Turquia
+5ee6142	Ancara
 f29b116	Turquia
+07eeba4	Damasco: Síria
+e29a57f	Damasco
 a77ed16	Síria
+03c267b	Abu Dhabi: Emirados Árabes Unidos
+7ce4be2	Abu Dhabi
 a0fa7ce	Emirados Árabes Unidos
+bf83858	Nova Délhi: Índia
+585072e	Nova Délhi
 8625bec	Índia
-755ff51	Rússia: Mandato de Representação de Empresas
-6a9651f	Rússia
-67e2d02	Mandato de Representação de Empresas
+c77d206	Moscou: Rússia · Mandato de Representação de Empresas
+d665203	Moscou
+41b2bd2	Rússia · Mandato de Representação de Empresas
+b38cd02	São Petersburgo: Rússia · Mandato de Representação de Empresas
+092617c	São Petersburgo
+f591401	Buenos Aires: Argentina
+713a626	Buenos Aires
 354bf98	Argentina
+b7aedfe	Cidade do México: México
+351bfef	Cidade do México
 e9d4eca	México
 bb60a18	Chicago: Estados Unidos
 34971b8	Chicago
@@ -212,6 +230,19 @@ b44e36d	Paraná
 e593b17	Rio Grande do Sul
 54561fd	RS
 e2dac4a	Exterior
+ac53dc6	Lisboa, Portugal
+257c3ae	Roma, Itália
+74ee53d	Ancara, Turquia
+1611c3b	Damasco, Síria
+bd48373	Abu Dhabi, Emirados Árabes Unidos
+0d2bd42	Nova Délhi, Índia
+4b9abcd	Moscou, Rússia
+c982e00	São Petersburgo, Rússia
+a348cc7	Buenos Aires, Argentina
+d06c037	Cidade do México, México
+5e4db3a	Chicago, Estados Unidos
+4b09561	Nova York, Estados Unidos
+f686c7e	Orlando, Estados Unidos
 f58bf8c	Os dados dos nossos clientes são protegidos em conformidade com o <1>art. 42, IV, do Código de Ética e Disciplina da OAB (Resolução CFOAB nº 02/2015)</1>.
 0223ee1	Temas por área
 4a722cd	Em cada área de atuação, os temas mostram situações recorrentes na vida das empresas e caminhos jurídicos possíveis para tratá-las. São 69 temas.
