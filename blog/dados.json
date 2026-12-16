@@ -1,0 +1,81 @@
+{
+  "atualizado": "2026-12-16",
+  "apresentacao": "Artigos de Fernando Pinto de Araújo Neto, advogado e fundador do escritório, e o registro do que a imprensa publicou sobre a sua atuação, no Brasil e no exterior.",
+  "artigos": [],
+  "na_imprensa_intro": [
+    "Em setembro de 2026, Fernando Pinto acompanhou em Moscou as eleições para a Duma de Estado, a câmara baixa do parlamento russo, como observador internacional. Agências e jornais da Rússia e do Brasil publicaram as suas impressões.",
+    "Cada item traz a reprodução da página e o link para a publicação original, no site do veículo."
+  ],
+  "na_imprensa": [
+    {
+      "id": "ria-novosti-2026-09-20",
+      "veiculo": "RIA Novosti",
+      "data": "2026-09-20",
+      "idioma": "ru",
+      "titulo": "Международный наблюдатель отметил высокую вовлеченность россиян в выборы",
+      "resumo": "A agência registra a avaliação de Fernando Pinto sobre a alta participação dos russos na eleição e a sua defesa de mais confiança do eleitor nas eleições do Brasil.",
+      "url": "https://ria.ru/20260920/nablyudatel-2119093336.html",
+      "print": "assets/blog/ria-novosti-2026-09-20.jpg"
+    },
+    {
+      "id": "inosmi-2026-09-21",
+      "veiculo": "InoSMI",
+      "data": "2026-09-21",
+      "idioma": "ru",
+      "titulo": "Подсчет голосов на выборах в Госдуму подходит к концу",
+      "resumo": "Na cobertura da apuração, o portal cita a observação de Fernando Pinto, observador vindo do Brasil, sobre o envolvimento dos eleitores russos na votação.",
+      "url": "https://inosmi.ru/20260921/vybory-280255563.html",
+      "print": "assets/blog/inosmi-2026-09-21.jpg"
+    },
+    {
+      "id": "sputnik-brasil-2026-09-20",
+      "veiculo": "Sputnik Brasil",
+      "data": "2026-09-20",
+      "idioma": "pt",
+      "titulo": "Eleições parlamentares russas são encerradas e apuração mostra partido Rússia Unida à frente",
+      "resumo": "Fernando Pinto diz que acompanhar a eleição russa “quebrou paradigmas” e defende estimular a confiança da população nas eleições e nas instituições do Brasil.",
+      "url": "https://noticiabrasil.net.br/20260920/54323585.html",
+      "print": "assets/blog/sputnik-brasil-2026-09-20.jpg"
+    },
+    {
+      "id": "tribuna-do-sertao-2026-09-20",
+      "veiculo": "Tribuna do Sertão",
+      "data": "2026-09-20",
+      "idioma": "pt",
+      "titulo": "Observadores internacionais atestam transparência em eleição na Rússia (VÍDEOS)",
+      "resumo": "Reportagem da Sputnik Brasil com observadores latino-americanos em uma seção eleitoral de Moscou. Fernando Pinto destaca o voto espontâneo, sem assédio, e a confiança do eleitor no sistema de votação.",
+      "url": "https://www.tribunadosertao.com.br/geral/2026/09/20/982174-observadores-internacionais-atestam-transparencia-em-eleicao-na-russia-videos",
+      "print": "assets/blog/tribuna-do-sertao-2026-09-20.jpg"
+    },
+    {
+      "id": "tribuna-do-agreste-2026-09-20",
+      "veiculo": "Tribuna do Agreste",
+      "data": "2026-09-20",
+      "idioma": "pt",
+      "titulo": "Observadores internacionais elogiam processo eleitoral na Rússia",
+      "resumo": "A mesma reportagem da Sputnik Brasil, republicada pelo jornal alagoano, com o depoimento de Fernando Pinto sobre o voto livre e a confiança do eleitorado.",
+      "url": "https://www.tribunadoagreste.com.br/geral/2026/09/20/982175-observadores-internacionais-elogiam-processo-eleitoral-na-russia",
+      "print": "assets/blog/tribuna-do-agreste-2026-09-20.jpg"
+    },
+    {
+      "id": "reporter-maceio-observadores-latino-americanos",
+      "veiculo": "Repórter Maceió",
+      "data": "2026-09-20",
+      "idioma": "pt",
+      "titulo": "Observadores latino-americanos destacam transparência e diversidade de votação nas eleições da Duma de Estado na Rússia",
+      "resumo": "Reportagem sobre os observadores latino-americanos na eleição para a Duma de Estado, com o depoimento de Fernando Pinto.",
+      "url": "https://reportermaceio.com.br/observadores-latino-americanos-destacam-transparencia-e-diversidade-de-votacao-nas-eleicoes-da-duma-de-estado-na-russia/",
+      "print": ""
+    },
+    {
+      "id": "reporter-maceio-observadores-internacionais",
+      "veiculo": "Repórter Maceió",
+      "data": "2026-09-20",
+      "idioma": "pt",
+      "titulo": "Observadores Internacionais Aprestam Lisura e Transparência nas Eleições da Duma na Rússia com Métodos de Votação Diversificados",
+      "resumo": "Reportagem sobre a lisura do processo eleitoral russo e os diferentes métodos de votação, com o depoimento de Fernando Pinto.",
+      "url": "https://reportermaceio.com.br/observadores-internacionais-aprestam-lisura-e-transparencia-nas-eleicoes-da-duma-na-russia-com-metodos-de-votacao-diversificados/",
+      "print": ""
+    }
+  ]
+}
