@@ -1,0 +1,94 @@
+/* Assistente do site (robô com a marca FP) e quadros de uso do Monitor — ver assets/robo-1.js */
+:root{--robo-sobe:0px;--robo-azul:#5ab6e6;--robo-folha:var(--folha,#fbfbf9);--robo-fio:var(--fio,#d3d2ce)}
+
+/* ---------- botão flutuante: o monograma FP como rosto, com o "visor" no vão do P */
+.robo-botao{position:fixed;z-index:60;right:clamp(14px,2.4vw,28px);bottom:calc(clamp(14px,2.4vw,28px) + var(--robo-sobe));
+  width:64px;height:64px;padding:0;border:0;background:#000;color:#fff;cursor:pointer;
+  clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,0 100%);
+  box-shadow:0 14px 28px -14px rgba(0,0,0,.6);transition:bottom .25s ease,transform .2s ease}
+.robo-botao:hover,.robo-botao:focus-visible{transform:translateY(-2px)}
+.robo-botao:focus-visible{outline:3px solid var(--robo-azul);outline-offset:3px}
+.robo-botao svg{width:40px;height:46px;display:block;margin:auto}
+.robo-dica{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.robo-mono{fill:#fff}
+.robo-antena{stroke:#fff;stroke-width:4;stroke-linecap:square}
+.robo-sinal{fill:var(--robo-azul);transform-origin:42px -14px;animation:robo-sinal 2.6s ease-in-out infinite}
+.robo-olhos rect{fill:var(--robo-azul)}
+.robo-olhos{transform-origin:48px 42px;animation:robo-pisca 5.5s infinite}
+@keyframes robo-sinal{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+@keyframes robo-pisca{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.robo-aberto .robo-botao{background:#1b1b1b}
+
+/* ---------- painel de conversa */
+.robo-painel{position:fixed;z-index:61;right:clamp(14px,2.4vw,28px);bottom:calc(clamp(14px,2.4vw,28px) + 76px + var(--robo-sobe));
+  width:min(392px,calc(100vw - 28px));height:min(580px,calc(100vh - 140px - var(--robo-sobe)));display:flex;flex-direction:column;
+  background:var(--robo-folha);color:#000;border-top:3px solid #000;font-family:var(--fonte,inherit);font-size:15px;line-height:1.45;
+  box-shadow:0 1px 0 rgba(0,0,0,.06),0 30px 60px -24px rgba(0,0,0,.5),0 0 0 1px rgba(0,0,0,.06)}
+.robo-painel[hidden]{display:none}
+.robo-cabeca{display:flex;align-items:center;gap:12px;padding:14px 14px 12px 16px;border-bottom:1px solid var(--robo-fio)}
+.robo-avatar{flex:none;display:grid;place-items:center;width:40px;height:40px;background:#000;clip-path:polygon(0 0,calc(100% - 9px) 0,100% 9px,100% 100%,0 100%)}
+.robo-avatar svg{width:25px;height:29px}
+.robo-cabeca p{flex:1;margin:0;line-height:1.25}
+.robo-cabeca b{display:block;font-weight:600;font-size:16px}
+.robo-cabeca span{font-size:13px;color:#5a5a58}
+.robo-fechar{position:relative;flex:none;width:36px;height:36px;padding:0;border:0;background:none;cursor:pointer}
+.robo-fechar::before,.robo-fechar::after{content:"";position:absolute;left:9px;right:9px;top:17px;height:2px;background:#000;transform:rotate(45deg)}
+.robo-fechar::after{transform:rotate(-45deg)}
+.robo-conversa{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;overscroll-behavior:contain}
+.robo-msg{max-width:88%;padding:10px 13px;background:#fff;box-shadow:0 1px 0 rgba(0,0,0,.06),0 8px 16px -12px rgba(0,0,0,.35)}
+.robo-msg p{margin:0}
+.robo-msg p+p,.robo-msg p+ul,.robo-msg ul+p{margin-top:8px}
+.robo-msg ul{margin:0;padding-left:18px}
+.robo-msg a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.robo-msg.eu{align-self:flex-end;background:#000;color:#fff;box-shadow:none}
+.robo-convite{padding-top:8px;border-top:1px solid var(--robo-fio);display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.robo-time{font:inherit;font-size:14px;font-weight:500;color:#fff;background:#000;border:0;padding:7px 14px 7px 11px;cursor:pointer;
+  clip-path:polygon(0 0,calc(100% - 7px) 0,100% 7px,100% 100%,0 100%)}
+.robo-msg.digitando{display:flex;gap:5px;padding:13px 14px}
+.robo-msg.digitando i{width:6px;height:6px;border-radius:50%;background:#8b8a88;animation:robo-ponto 1s infinite}
+.robo-msg.digitando i:nth-child(2){animation-delay:.15s}.robo-msg.digitando i:nth-child(3){animation-delay:.3s}
+@keyframes robo-ponto{0%,100%{opacity:.25}50%{opacity:1}}
+.robo-sugestoes{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 10px}
+.robo-sugestoes:empty{display:none}
+.robo-sugestoes button{font:inherit;font-size:13.5px;background:none;border:1px solid #000;padding:5px 11px;cursor:pointer}
+.robo-sugestoes button:hover{background:#000;color:#fff}
+.robo-forma{display:flex;border-top:1px solid var(--robo-fio)}
+.robo-forma input{flex:1;min-width:0;font:inherit;font-size:16px;border:0;padding:13px 16px;background:#fff}
+.robo-forma input:focus{outline:2px solid var(--robo-azul);outline-offset:-2px}
+.robo-forma button{position:relative;flex:none;width:52px;border:0;background:#000;cursor:pointer}
+.robo-forma button::before{content:"";position:absolute;left:50%;top:50%;width:0;height:0;margin:-7px 0 0 -4px;border-style:solid;border-width:7px 0 7px 11px;border-color:transparent transparent transparent #fff}
+.robo-nota{margin:0;padding:8px 16px 11px;font-size:11.5px;line-height:1.35;color:#6b6a68;background:var(--robo-folha)}
+.robo-oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:560px){
+  .robo-painel{left:0;right:0;bottom:0;width:100%;height:min(86vh,640px)}
+  .robo-aberto .robo-botao{display:none}
+  .robo-botao{width:56px;height:56px}
+  .robo-botao svg{width:34px;height:40px}
+}
+
+/* ---------- quadro interativo de uso (antes dos informes do Monitor) */
+.quadro-uso{margin:clamp(24px,3vw,40px) 0;border-top:2px solid #000;padding-top:18px}
+.quadro-uso-cabeca{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:8px clamp(24px,5vw,80px);align-items:baseline;margin-bottom:16px}
+.quadro-uso-cabeca h2{margin:0;font-size:clamp(19px,1.6vw,22px);font-weight:500;line-height:1.2}
+.quadro-uso-cabeca p{margin:0;color:#414141;font-size:16px}
+.quadro-uso-grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:10px}
+.quadro-uso-item{position:relative;display:flex;align-items:flex-start;gap:12px;min-height:84px;padding:14px 16px;text-decoration:none;color:#000;
+  background:var(--robo-folha);box-shadow:0 1px 0 rgba(0,0,0,.06),0 14px 24px -20px rgba(0,0,0,.5);transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.quadro-uso-item:hover,.quadro-uso-item:focus-visible{transform:translateY(-2px);box-shadow:0 1px 0 rgba(0,0,0,.07),0 18px 28px -18px rgba(0,0,0,.55)}
+.quadro-uso-item:focus-visible{outline:2px solid #000;outline-offset:2px}
+.quadro-uso-num{flex:none;font-weight:600;font-size:14px;letter-spacing:.04em;color:#8b8a88;padding-top:2px}
+.quadro-uso-texto b{display:block;font-weight:600;font-size:16px;line-height:1.25}
+.quadro-uso-texto small{display:block;margin-top:4px;font-size:14px;color:#5a5a58;line-height:1.3}
+.quadro-uso-item.com-robo,.quadro-uso-item.com-time{background:#000;color:#fff;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+.quadro-uso-item.com-robo small,.quadro-uso-item.com-time small{color:#c9c8c5}
+.quadro-uso-item.com-robo .quadro-uso-num{width:24px;padding:0}
+.quadro-uso-item.com-robo .quadro-uso-num svg{width:24px;height:28px;display:block}
+.quadro-uso-item.com-time{background:#414141}
+.quadro-uso-secao{padding-block:clamp(28px,3.6vw,48px) 0}
+.quadro-uso-secao .contido-livre{width:100%;max-width:var(--largura,1240px);margin-inline:auto;padding-inline:var(--margem,24px)}
+.quadro-uso-secao .quadro-uso{margin:0}
+#monitor .quadro-uso{margin-top:20px}
+#monitor .quadro-uso-cabeca{grid-template-columns:1fr}
+@media (max-width:720px){.quadro-uso-cabeca{grid-template-columns:1fr}}
+@media print{.robo-botao,.robo-painel,.quadro-uso,.quadro-uso-secao{display:none!important}}
+@media (prefers-reduced-motion:reduce){.robo-sinal,.robo-olhos,.robo-msg.digitando i{animation:none}.robo-botao,.quadro-uso-item{transition:none}}
