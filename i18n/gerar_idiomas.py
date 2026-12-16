@@ -58,6 +58,11 @@ JS_TEXTOS = ['Menu', 'Fechar', 'Nome', 'Empresa', 'Telefone', 'Mensagem (sem doc
 VAZIOS = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 EM_LINHA = {'a', 'b', 'i', 'em', 'strong', 'small', 'span', 'br', 'abbr', 'sup', 'sub', 'u', 'mark', 'time', 'wbr'}
 PULAR = {'script', 'style', 'svg', 'template'}
+
+
+def pula(n):
+    """Etiquetas que não se traduzem; o mapa de atuação (svg.mapa-svg) tem nomes de lugares e se traduz."""
+    return n['tag'] in PULAR and not (n['tag'] == 'svg' and 'mapa-svg' in (attr(n, 'class') or '').split())
 ATRIBUTOS = ('aria-label', 'alt', 'title', 'placeholder')
 LETRA = re.compile(r'[A-Za-zÀ-ÿА-яЁё]')
 MARCA = re.compile(r'(</?\d+/?>)')
@@ -142,7 +147,7 @@ def limpa(txt):
 def tem_texto(n):
     if n['t'] == 'txt':
         return bool(LETRA.search(html.unescape(n['v'])))
-    if n['t'] != 'el' or n['tag'] in PULAR:
+    if n['t'] != 'el' or pula(n):
         return False
     return any(tem_texto(f) for f in n['f'])
 
@@ -155,7 +160,7 @@ def serie(nos, marcas):
             out.append(n['v'])
         elif n['t'] == 'el':
             marcas.append(n); k = len(marcas)
-            if n.get('vazio') or n['tag'] in PULAR:
+            if n.get('vazio') or pula(n):
                 out.append('<%d/>' % k)
             else:
                 out.append('<%d>%s</%d>' % (k, serie(n['f'], marcas), k))
@@ -164,7 +169,7 @@ def serie(nos, marcas):
 
 def unidades(n, achar):
     """Percorre a árvore; achar(tipo, fonte, dados) recebe cada unidade e devolve a tradução ou None."""
-    if n['t'] != 'el' or n['tag'] in PULAR or attr(n, 'translate') == 'no':
+    if n['t'] != 'el' or pula(n) or attr(n, 'translate') == 'no':
         return
     if n['tag'] != '#raiz':
         mudou = False
