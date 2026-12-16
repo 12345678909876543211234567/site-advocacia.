@@ -1,6 +1,282 @@
 {
-  "atualizado": "2026-12-14",
+  "atualizado": "2026-12-16",
   "registros": [
+    {
+      "id": "2026-12-09-stj-tema-1362-irpj-csll-habilitacao",
+      "data": "2026-12-09",
+      "registro": "2026-12-16",
+      "area": "Fiscal",
+      "orgao": "STJ",
+      "tipo": "Precedente qualificado",
+      "temas": ["IRPJ/CSLL", "Habilitação de crédito", "Compensação", "Créditos tributários"],
+      "impacto": "Alto",
+      "favoravel": false,
+      "titulo": "STJ fixa em repetitivo: crédito tributário ilíquido reconhecido em juízo é tributado pelo IRPJ e pela CSLL no deferimento da habilitação",
+      "resumo": "No Tema 1.362, a Primeira Seção do STJ decidiu em 09/12/2026, por unanimidade (REsp 2.172.434/SP, 2.153.547/SP, 2.153.817/SP e 2.153.492/SP, relator ministro Teodoro Silva Santos), que, no crédito tributário ilíquido reconhecido judicialmente e submetido à compensação administrativa, a disponibilidade jurídica da renda, para fins de IRPJ e de CSLL, se aperfeiçoa com o deferimento da habilitação do crédito perante a Receita Federal, independentemente da posterior apresentação de declaração de compensação ou de sua ulterior homologação. O tribunal afastou os outros três marcos em disputa: o trânsito em julgado, a primeira declaração de compensação e a homologação. O julgamento consta do Informativo de Jurisprudência nº 914, de 15/12/2026. A tese fixada não coincide com a pedida pelo contribuinte no caso descrito, que queria a tributação só na homologação; o registro entra no Monitor porque define o período em que a empresa deve reconhecer a receita e exige conferência do que já foi feito. O acórdão não havia sido lido até 16/12/2026, e o informativo não menciona modulação de efeitos.",
+      "precedentes": ["STJ, Tema 1.362 (REsp 2.172.434/SP)", "CTN, art. 43", "Lei nº 9.430/1996, arts. 74 e 74-A"],
+      "alerta": {"texto": "Crédito judicial ilíquido com habilitação deferida: conferir em que período a receita foi oferecida à tributação do IRPJ e da CSLL (STJ, Tema 1.362).", "prazo": null},
+      "antes": "O momento da tributação do crédito reconhecido em juízo, quando a decisão não fixa o valor, era controvertido. O Informativo registra quatro marcos em disputa: o trânsito em julgado da decisão, o deferimento da habilitação do crédito, a primeira declaração de compensação e a homologação da compensação. No caso descrito, uma sociedade limitada pedia, em mandado de segurança, que os créditos só entrassem na base de cálculo quando as compensações fossem homologadas pelo Fisco. Desde a afetação do tema (acórdão publicado em 18/06/2025), estavam suspensos os processos sobre a matéria em que houvesse recurso especial ou agravo em recurso especial, na segunda instância ou no STJ (CPC, art. 1.037, II).",
+      "agora": "Há tese em recurso repetitivo, a ser seguida por juízes e tribunais: no crédito tributário ilíquido reconhecido judicialmente e submetido à compensação administrativa, a renda se torna juridicamente disponível, para o IRPJ e a CSLL, com o deferimento da habilitação do crédito pela Receita Federal, independentemente da posterior apresentação de declaração de compensação ou de sua ulterior homologação. Segundo o Informativo: a disponibilidade jurídica do art. 43 do CTN não exige recebimento financeiro nem definitividade do crédito; a habilitação é o primeiro controle administrativo indispensável e dá ao crédito aptidão concreta de uso econômico; a primeira declaração de compensação é manifestação unilateral do contribuinte, sem controle estatal prévio suficiente; a homologação não tem natureza constitutiva, e exigi-la deslocaria indevidamente o fato gerador para o futuro; a glosa parcial posterior e a condição resolutória da homologação não descaracterizam a disponibilidade já adquirida; e o reconhecimento no simples trânsito em julgado da sentença ilíquida seria prematuro. O informativo não menciona modulação de efeitos, não trata dos juros nem diz como ajustar a tributação se parte do crédito for glosada. A redação final da tese deve ser conferida no acórdão.",
+      "aplicar": [
+        "Levantar os créditos reconhecidos por decisão judicial transitada em julgado sem valor fixado na decisão e a situação de cada um: habilitação ainda não pedida, pedida ou deferida, com a data do despacho (IN RFB nº 2.055/2021, arts. 102 a 106).",
+        "Para as habilitações já deferidas, conferir em que período de apuração o crédito foi oferecido à tributação do IRPJ e da CSLL e comparar com a data do deferimento.",
+        "Se a receita foi reconhecida em período posterior ao do deferimento (na primeira declaração de compensação, a cada compensação ou na homologação), medir a diferença de tributo e de juros e avaliar a regularização espontânea antes de qualquer procedimento de fiscalização (CTN, art. 138).",
+        "Para as habilitações ainda não pedidas, planejar a data do pedido com atenção ao período de apuração em que o deferimento deve ocorrer e ao prazo de cinco anos, contado da certificação do trânsito em julgado (CTN, art. 168, §§ 2º e 3º).",
+        "Preparar memória de cálculo do crédito na data do deferimento, separando principal e juros, para sustentar o valor levado à tributação.",
+        "Nos créditos a partir de R$ 10 milhões, projetar o caixa: o tributo sobre a receita é devido no período do deferimento, e a compensação segue limite mensal (Lei nº 9.430/1996, art. 74-A).",
+        "Nos processos suspensos pela afetação, acompanhar a retomada e a aplicação da tese."
+      ],
+      "fundamentacao": [
+        "CTN, art. 43, caput: o imposto sobre a renda e proventos de qualquer natureza tem como fato gerador a aquisição da disponibilidade econômica ou jurídica de renda ou de proventos. Segundo o Informativo, a disponibilidade jurídica não exige recebimento financeiro nem definitividade do crédito.",
+        "Lei nº 9.430/1996, art. 74, caput e §§ 1º, 2º e 5º: o crédito, inclusive o judicial com trânsito em julgado, pode ser usado na compensação de débitos próprios, por declaração que extingue o crédito tributário sob condição resolutória de sua ulterior homologação, no prazo de cinco anos contado da entrega.",
+        "Lei nº 9.430/1996, art. 74-A: a compensação de crédito de decisão judicial transitada em julgado observa limite mensal fixado em ato do Ministro da Fazenda, não inferior a 1/60 do valor total e inaplicável a créditos inferiores a R$ 10 milhões; a primeira declaração deve ser apresentada em até cinco anos, contados do trânsito em julgado ou da homologação da desistência da execução.",
+        "IN RFB nº 2.055/2021, arts. 102 a 106: habilitação prévia do crédito reconhecido por decisão judicial, requisitos, efeitos e prazo.",
+        "CTN, art. 168, §§ 2º e 3º (incluídos pela Lei Complementar nº 236/2026): o prazo de cinco anos aplica-se à habilitação do indébito perante a administração tributária e conta-se da certificação do trânsito em julgado.",
+        "CTN, art. 138 (redação da Lei Complementar nº 236/2026): a denúncia espontânea, acompanhada, se for o caso, do pagamento do tributo e dos juros de mora, exclui a responsabilidade por infração, inclusive a multa de mora, desde que apresentada antes do início de procedimento administrativo ou de medida de fiscalização relacionados à infração.",
+        "CTN, art. 170-A: é vedada a compensação com tributo objeto de contestação judicial antes do trânsito em julgado da decisão.",
+        "STJ, Tema 118, citado no Informativo: o reconhecimento judicial do direito à compensação não afasta a fiscalização administrativa posterior.",
+        "CPC, art. 1.037, II: suspensão dos processos sobre a questão afetada, determinada no acórdão de afetação."
+      ],
+      "analise": [
+        "A tese escolhe um marco intermediário. Para o contribuinte, é mais gravoso do que a primeira declaração de compensação e do que a homologação, e menos gravoso do que o trânsito em julgado. O efeito prático é de caixa: o IRPJ e a CSLL sobre o crédito passam a ser devidos no período em que a habilitação é deferida, antes de qualquer compensação. Nos créditos sujeitos ao limite mensal do art. 74-A da Lei nº 9.430/1996, e naqueles cuja compensação pode ser restringida pela Emenda Constitucional nº 143/2026 (Constituição Federal, art. 166, § 21, V), o tributo pode ser exigido muito antes de o crédito ser aproveitado por inteiro.",
+        "A tese foi fixada para o crédito ilíquido submetido à compensação administrativa. É possível sustentar, em tese, que ela não se estende automaticamente a situações que o Informativo não descreve, como o crédito cujo valor já vem definido na decisão judicial e o crédito recebido por precatório, e que o valor a reconhecer no deferimento é o do crédito tal como apurado naquela data, com ajuste posterior se a Receita Federal glosar parte dele: o tribunal afirmou que a glosa parcial não descaracteriza a disponibilidade já adquirida, mas o texto lido não trata do ajuste. Esses pontos dependem da leitura do acórdão.",
+        "Para quem reconheceu a receita depois do deferimento, a discussão passa a ser de período de apuração: o tributo teria sido recolhido mais tarde, e não deixado de ser pago. É possível sustentar que a diferença se resolve com juros de mora e que a regularização espontânea afasta a multa (CTN, art. 138), e é possível pedir a modulação de efeitos em embargos de declaração, dado que a orientação era controvertida e os processos estavam suspensos. Nenhuma dessas teses está assegurada. Este registro traz a leitura inicial do escritório, que pode não ser a dominante; a análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Autuação de IRPJ e de CSLL, com multa de ofício e juros, quando a habilitação foi deferida em período anterior àquele em que a receita foi reconhecida, dentro do prazo de decadência.",
+        "Descasamento de caixa: tributo devido no deferimento da habilitação e crédito aproveitado ao longo de meses ou anos, sobretudo nos créditos a partir de R$ 10 milhões (Lei nº 9.430/1996, art. 74-A).",
+        "Tributação de valor depois reduzido por glosa ou por não homologação, sem que o texto lido indique como se faz o ajuste.",
+        "Aplicação da tese a fatos passados: o informativo não menciona modulação de efeitos.",
+        "Diferença entre o destaque do informativo e o acórdão publicado, ou ajuste da tese em embargos de declaração.",
+        "Perda do prazo de cinco anos para a habilitação ou para a primeira declaração de compensação por quem adiar o pedido para escolher o período de tributação (CTN, art. 168, §§ 2º e 3º; Lei nº 9.430/1996, art. 74-A, § 2º)."
+      ],
+      "oportunidades": [
+        "O trânsito em julgado, sozinho, não torna a renda disponível no crédito ilíquido: fica afastada a tributação na data da decisão definitiva.",
+        "A data da tributação passa a depender de um ato identificável, o despacho de habilitação, o que permite prever o período de apuração em que a receita será reconhecida.",
+        "Quem ainda não pediu a habilitação pode organizar o pedido para que o deferimento ocorra em período mais adequado à apuração da empresa, respeitados os prazos.",
+        "Quem tributou o crédito ilíquido no trânsito em julgado, antes da habilitação, pode avaliar, em tese, a revisão do período de reconhecimento."
+      ],
+      "estrategia_principal": "Inventariar os créditos judiciais ilíquidos, com as datas de trânsito em julgado, de pedido e de deferimento da habilitação e de reconhecimento da receita, e decidir, caso a caso, entre manter o tratamento adotado, regularizar espontaneamente a diferença de período ou planejar a data das habilitações futuras.",
+      "estrategias_subsidiarias": [
+        "Nos processos em curso sobre o tema, adequar os pedidos à tese e discutir o que ela não resolveu: valor a reconhecer, tratamento da glosa e dos juros.",
+        "Acompanhar eventuais embargos de declaração e pedido de modulação de efeitos.",
+        "Para créditos de valor elevado, comparar a compensação com o recebimento por precatório, considerando as regras novas da Emenda Constitucional nº 143/2026 (Constituição Federal, art. 100, §§ 5º-A a 5º-E).",
+        "Havendo autuação, examinar a decadência e o cálculo da multa e dos juros a partir do período correto."
+      ],
+      "recomendacoes": [
+        "Ler o acórdão quando publicado, antes de retificar apurações de valor relevante.",
+        "Não adiar a habilitação além do prazo legal para escolher o período de tributação.",
+        "Documentar o critério contábil e fiscal adotado para cada crédito e a data de cada despacho.",
+        "Alinhar o tratamento com a contabilidade e com a auditoria independente."
+      ],
+      "rj": "Para a empresa em recuperação judicial, o tributo sobre o crédito passa a ser devido no deferimento da habilitação, antes de o benefício chegar ao caixa, o que deve constar das projeções do plano. O uso de direito creditório transitado em julgado para amortizar dívida transacionada (Lei nº 13.988/2020, art. 11, V) continua sendo alternativa a comparar.",
+      "links": [
+        {"rotulo": "STJ, Informativo de Jurisprudência (a nota está na edição nº 914, de 15/12/2026)", "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo.ea"},
+        {"rotulo": "STJ, acórdão de afetação do REsp 2.153.547/SP (publicado em 18/06/2025)", "url": "https://scon.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202402331075&dt_publicacao=18%2F06%2F2025"},
+        {"rotulo": "Código Tributário Nacional", "url": "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"},
+        {"rotulo": "Lei nº 9.430/1996", "url": "https://www.planalto.gov.br/ccivil_03/leis/l9430.htm"}
+      ],
+      "providencias": [
+        "Inventariar os créditos judiciais ilíquidos e as datas de cada habilitação",
+        "Conferir o período em que a receita foi tributada",
+        "Medir diferenças de IRPJ, de CSLL e de juros",
+        "Planejar a data das habilitações ainda não pedidas",
+        "Ler o acórdão quando publicado"
+      ],
+      "documentos": [
+        "Decisões judiciais e certidões de trânsito em julgado",
+        "Pedidos e despachos de habilitação do crédito",
+        "Declarações de compensação e despachos de homologação",
+        "Memória de cálculo do crédito, com principal e juros",
+        "Apurações do IRPJ e da CSLL dos períodos envolvidos"
+      ],
+      "conferencia": "Processos, relator, órgão, data do julgamento (09/12/2026), resultado por unanimidade e destaque conferidos no Informativo de Jurisprudência nº 914 do STJ, de 15/12/2026, aberto em 16/12/2026. A ferramenta de leitura não devolve transcrição contínua: do destaque foram conferidos literalmente o começo (\"Em se tratando de crédito tributário ilíquido reconhecido judicialmente e submetido à compensação administrativa\") e o fim (\"independentemente da posterior apresentação de declaração de compensação ou de sua ulterior homologação\"); o trecho central e as informações do inteiro teor foram lidos em paráfrase e conferidos por lista de afirmações. O informativo não informa a data de publicação do acórdão, que não foi lido, nem o resultado de cada recurso, e não menciona modulação de efeitos, juros ou ajuste em caso de glosa. A questão afetada, a publicação do acórdão de afetação (18/06/2025) e a suspensão de processos foram lidas no acórdão de afetação do REsp 2.153.547/SP. A página do Tema 1.362 no STJ não abriu. Arts. 43, 138, 168, §§ 2º e 3º, e 170-A do CTN e arts. 74 e 74-A da Lei nº 9.430/1996 lidos no Planalto na mesma data; o art. 100, §§ 5º-A a 5º-E, da Constituição, também. Os arts. 102 a 106 da IN RFB nº 2.055/2021, o art. 166, § 21, V, da Constituição e o art. 11, V, da Lei nº 13.988/2020 são citados como constam de registros anteriores deste Monitor. A orientação anterior da Receita Federal sobre o marco da tributação não foi conferida em ato oficial e por isso não é citada."
+    },
+    {
+      "id": "2026-12-04-rfb-in-2355-puc-creditos-pis-cofins-cbs",
+      "data": "2026-12-04",
+      "registro": "2026-12-16",
+      "area": "Fiscal",
+      "orgao": "RFB",
+      "tipo": "Ato normativo",
+      "temas": ["PIS/Cofins", "IBS/CBS", "Compensação", "Ressarcimento"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "IN RFB nº 2.355/2026 cria o Pedido de Utilização de Créditos: saldo credor de PIS/Pasep e de Cofins poderá compensar débitos da CBS",
+      "resumo": "A Instrução Normativa RFB nº 2.355, de 04/12/2026, regulamenta o Pedido de Utilização de Créditos (PUC), pelo qual os saldos credores da não cumulatividade da contribuição para o PIS/Pasep e da Cofins, válidos e disponíveis em 31/12/2026, podem ser usados para compensar débitos próprios da CBS. Segundo a notícia publicada pela Receita Federal em 14/12/2026, o pedido é feito no PER/DCOMP, vinculado aos créditos da EFD-Contribuições, abrange todo o saldo credor remanescente de cada trimestre-calendário e, depois de deferido, leva o valor para a apuração assistida da CBS, onde é usado automaticamente, primeiro nos débitos do período e depois nos períodos seguintes. O PUC não gera crédito novo nem reinicia prazos, e cabe manifestação de inconformidade contra o indeferimento. A base é o art. 378 da Lei Complementar nº 214/2025. O texto da instrução está no sistema de normas da Receita Federal, que não pôde ser aberto nesta data: o registro se apoia na notícia oficial e na lei complementar.",
+      "precedentes": ["IN RFB nº 2.355/2026", "Lei Complementar nº 214/2025, arts. 378 e 382", "Constituição Federal, art. 166, § 25"],
+      "alerta": null,
+      "antes": "O art. 378 da Lei Complementar nº 214/2025 já assegurava que os créditos da contribuição para o PIS/Pasep e da Cofins, inclusive presumidos, não apropriados ou não utilizados até a extinção dessas contribuições permanecem válidos e utilizáveis, podem ser compensados com a CBS e podem ser ressarcidos em dinheiro ou compensados com outros tributos federais, se atendidas as condições da legislação. Faltava o procedimento. Em notícia de 03/06/2026, a Receita Federal havia informado que o PER/DCOMP Web teria funcionalidade específica para a nova forma de uso e que os saldos seriam recuperados da EFD-Contribuições de dezembro de 2026; informou também que cerca de 100 mil empresas têm créditos, em torno de R$ 140 bilhões, e que havia divergências nos valores de cerca de 12 mil delas.",
+      "agora": "A IN RFB nº 2.355/2026 regulamenta o Pedido de Utilização de Créditos (PUC). Segundo a notícia da Receita Federal: podem ser usados os saldos credores válidos e disponíveis em 31/12/2026, para compensar débitos próprios da CBS; o uso depende de PUC prévio, feito pelo PER/DCOMP e vinculado aos créditos da EFD-Contribuições; o pedido abrange todo o saldo credor remanescente de cada trimestre-calendário, pelo montante efetivamente disponível, descontados usos anteriores, ressarcimentos, estornos e reduções; os créditos sujeitos às regras de ressarcimento vigentes até 31/12/2026 podem seguir em pedido de ressarcimento; depois do deferimento, o valor vai para a apuração assistida da CBS e é usado automaticamente, primeiro nos débitos do período e depois em períodos futuros, sem novo pedido a cada compensação; o sistema confere o saldo, impede o uso da mesma parcela em mais de uma modalidade e controla retificações, cancelamentos e glosas; cabe manifestação de inconformidade em caso de indeferimento; e o PUC não gera novo crédito nem reinicia prazos, preservadas a natureza, a origem e os limites legais dos créditos. A Receita Federal publicou manual do PUC. Segundo o noticiário especializado, a instrução foi publicada no Diário Oficial de 11/12/2026 e altera a IN RFB nº 2.055/2021; o PUC só pode ser transmitido depois da EFD-Contribuições de dezembro de 2026, pelo estabelecimento matriz; o saldo vem da escrituração e não pode ser editado no pedido; o PUC não cabe para créditos de pagamento indevido ou a maior, de terceiros, já incluídos integralmente em PER/DCOMP, extintos pelo decurso do prazo ou cujo valor possa ser alterado por decisão em processo judicial ou administrativo em curso; e pode ser retificado ou cancelado enquanto não houver decisão. Esses pontos devem ser conferidos no texto da instrução.",
+      "aplicar": [
+        "Levantar o saldo credor de PIS/Pasep e de Cofins por trimestre-calendário e por natureza do crédito, com a data de apuração de cada parcela.",
+        "Conferir e, se preciso, retificar a EFD-Contribuições antes da escrituração de dezembro de 2026: segundo a Receita Federal, é dela que o sistema recupera os saldos.",
+        "Decidir, por trimestre, o destino do saldo: compensação com a CBS, por PUC (Lei Complementar nº 214/2025, art. 378, III), ou ressarcimento e compensação com outros tributos federais, quando a legislação admitir (art. 378, IV).",
+        "Considerar, na decisão, que a compensação de créditos de PIS/Pasep e de Cofins com débitos da CBS está ressalvada da vedação da Emenda Constitucional nº 143/2026 (Constituição Federal, art. 166, § 25), ao passo que a compensação desses créditos com débitos de outras contribuições do art. 195 pode ser alcançada por ela (§ 21, V).",
+        "Projetar o consumo do crédito na apuração da CBS: a compensação com créditos de PIS/Pasep e de Cofins tem preferência sobre os créditos de que trata o art. 53 da Lei Complementar nº 214/2025 (art. 382).",
+        "Controlar o prazo de cada parcela do saldo: o PUC não reinicia prazos.",
+        "Transmitir o PUC quando a funcionalidade estiver disponível e acompanhar o despacho; em caso de indeferimento, apresentar manifestação de inconformidade."
+      ],
+      "fundamentacao": [
+        "Lei Complementar nº 214/2025, art. 378, caput e I a IV: os créditos da contribuição para o PIS/Pasep e da Cofins, inclusive presumidos, não apropriados ou não utilizados até a data de extinção dessas contribuições permanecem válidos e utilizáveis, mantida a contagem do prazo de utilização; devem estar registrados no ambiente de escrituração dessas contribuições; podem ser usados para compensação com a CBS; e podem ser ressarcidos em dinheiro ou compensados com outros tributos federais, desde que atendam às condições da legislação das contribuições na data da extinção e às regras de ressarcimento vigentes na data do pedido ou da declaração.",
+        "Lei Complementar nº 214/2025, art. 382: a compensação com os créditos de PIS/Pasep e de Cofins tem preferência sobre os créditos da CBS de que trata o art. 53.",
+        "Lei Complementar nº 214/2025, arts. 379 a 381 e 383: regras próprias para os créditos por devoluções de vendas anteriores a 2027, por depreciação, amortização ou quota mensal em curso e sobre estoques em 1º/01/2027, com extinção do direito em cinco anos, contados do último dia do período de apropriação; a notícia sobre o PUC não trata deles.",
+        "Constituição Federal, art. 166, § 25 (incluído pela Emenda Constitucional nº 143/2026): a vedação de compensação do § 21, V, não se aplica à compensação de créditos da contribuição para o PIS/Pasep e da Cofins com débitos da CBS.",
+        "Lei nº 9.430/1996, art. 74: regime da declaração de compensação, aplicável à compensação com outros tributos federais.",
+        "IN RFB nº 2.055/2021, arts. 49 a 52: dispositivos indicados pela Receita Federal, na notícia de 03/06/2026, sobre o uso dos créditos da contribuição para o PIS/Pasep e da Cofins."
+      ],
+      "analise": [
+        "O PUC dá forma a um direito que a lei complementar já previa. Para a empresa com saldo credor acumulado, a novidade é operacional e favorável: o crédito de PIS/Pasep e de Cofins passa a abater o tributo novo de modo automático, sem depender de ressarcimento em dinheiro. Para os créditos que não seriam ressarcíveis nem compensáveis com outros tributos, a compensação com a CBS tende a ser o uso possível; segundo o noticiário, o PUC os admite.",
+        "A escolha entre PUC e ressarcimento pede conta. A parcela levada ao PUC serve para débitos da CBS; a parcela mantida em ressarcimento segue as regras anteriores e, se destinada a compensar outras contribuições sociais, pode ser alcançada pela vedação da Emenda Constitucional nº 143/2026 nos exercícios em que o mecanismo se aplicar. A compensação com a CBS tem ressalva constitucional expressa (art. 166, § 25). Como o crédito antigo é consumido antes dos créditos da própria CBS (art. 382), empresas que tendem a acumular crédito do tributo novo devem projetar o efeito sobre esse saldo.",
+        "O material lido não esclarece três pontos: se a divisão do saldo de cada trimestre entre PUC e ressarcimento pode ser revista depois do deferimento; como fica o crédito cujo valor depende de processo judicial ou administrativo em curso, que, segundo o noticiário, não pode ser objeto de PUC; e o que ocorre com a parcela já consumida se houver glosa posterior. É possível sustentar que o crédito deixado fora do PUC por estar em discussão continua válido e utilizável quando a discussão terminar, porque o art. 378 da lei complementar não condiciona o direito ao procedimento; o ponto depende do texto da instrução e da prática da Receita Federal. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Saldo recuperado da EFD-Contribuições diferente do controlado pela empresa: segundo o noticiário, o valor não pode ser editado no pedido, e a divergência exige retificação da escrituração.",
+        "Indeferimento ou glosa do crédito, com débitos da CBS em aberto e acréscimos, se o valor já tiver sido consumido na apuração.",
+        "Perda de parcelas antigas pelo decurso do prazo, que o PUC não reinicia.",
+        "Créditos em discussão judicial ou administrativa fora do PUC, segundo o noticiário, com incerteza sobre o momento de uso.",
+        "Escolha entre PUC e ressarcimento feita sem simulação, com crédito vinculado a débitos da CBS que a empresa não terá no volume esperado.",
+        "Registro baseado na notícia oficial e em noticiário: o texto da instrução não foi lido e pode conter condições não descritas aqui."
+      ],
+      "oportunidades": [
+        "Usar o saldo credor acumulado de PIS/Pasep e de Cofins para reduzir o desembolso com a CBS desde os primeiros períodos de 2027.",
+        "Dar destino a créditos que não poderiam ser ressarcidos em dinheiro nem compensados com outros tributos.",
+        "Manter o crédito fora do alcance da vedação de compensação da Emenda Constitucional nº 143/2026, pela ressalva do art. 166, § 25, da Constituição.",
+        "Aproveitar a preparação para regularizar a escrituração e documentar a origem de cada parcela do saldo."
+      ],
+      "estrategia_principal": "Fechar o saldo credor de PIS/Pasep e de Cofins por trimestre, regularizar a EFD-Contribuições até a escrituração de dezembro de 2026 e simular o destino de cada parcela, entre a compensação com a CBS por PUC e o ressarcimento, antes de transmitir os pedidos.",
+      "estrategias_subsidiarias": [
+        "Para créditos ressarcíveis de valor elevado, comparar o tempo esperado do ressarcimento com o ritmo de consumo na apuração da CBS.",
+        "Para créditos em discussão administrativa ou judicial, acompanhar o desfecho e preservar a prova da origem e do prazo.",
+        "Em caso de indeferimento do PUC, apresentar manifestação de inconformidade no prazo.",
+        "Se o PER/DCOMP não puder ser usado, verificar a via alternativa prevista na instrução; segundo o noticiário, admite-se o Requerimento Web."
+      ],
+      "recomendacoes": [
+        "Ler a IN RFB nº 2.355/2026 e o manual do PUC antes de transmitir o pedido.",
+        "Não deixar a conferência da EFD-Contribuições para depois da escrituração de dezembro.",
+        "Incluir o consumo do crédito antigo nas projeções da CBS de 2027.",
+        "Guardar a documentação de origem dos créditos enquanto o saldo puder ser fiscalizado."
+      ],
+      "rj": "Para a empresa em recuperação judicial, o saldo credor de PIS/Pasep e de Cofins passa a reduzir o desembolso com a CBS a partir de 2027, o que entra na projeção de caixa do plano. O crédito só chega à apuração depois do deferimento do pedido, e a regularidade da escrituração é condição prática para isso.",
+      "links": [
+        {"rotulo": "Receita Federal, notícia de 14/12/2026 sobre a IN RFB nº 2.355/2026 e o Pedido de Utilização de Créditos", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"},
+        {"rotulo": "Receita Federal, manual do Pedido de Utilização de Crédito (página do arquivo)", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/puc-pedido-de-utilizacao-de-credito.pdf/view"},
+        {"rotulo": "Receita Federal, notícia de 03/06/2026 sobre o uso de créditos de PIS/Cofins na transição para a CBS", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/junho/receita-federal-esclarece-as-regras-para-uso-de-creditos-de-pis-cofins-na-transicao-para-a-cbs"},
+        {"rotulo": "Lei Complementar nº 214/2025 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"},
+        {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"}
+      ],
+      "providencias": [
+        "Fechar o saldo credor por trimestre e por natureza",
+        "Conferir e retificar a EFD-Contribuições",
+        "Simular PUC e ressarcimento para cada parcela",
+        "Ler a instrução e o manual do PUC",
+        "Transmitir os pedidos e acompanhar os despachos"
+      ],
+      "documentos": [
+        "EFD-Contribuições dos períodos com saldo credor",
+        "Demonstrativo do saldo por trimestre, com usos, ressarcimentos e estornos",
+        "Pedidos de ressarcimento e declarações de compensação já transmitidos",
+        "Documentos fiscais e contratos que dão origem aos créditos",
+        "Projeção dos débitos da CBS de 2027"
+      ],
+      "conferencia": "Número e data da IN RFB nº 2.355/2026, o Pedido de Utilização de Créditos e as características atribuídas à Receita Federal neste registro lidos na notícia publicada pela Receita Federal em 14/12/2026, às 12h28, aberta em 16/12/2026, e conferidos por lista de afirmações. A notícia não informa a publicação no Diário Oficial, a data a partir da qual o PUC pode ser transmitido nem prazo final para o pedido. O texto da instrução está no sistema de normas da Receita Federal, que não pôde ser lido, e a edição do Diário Oficial não foi aberta. A página do manual do PUC informa a publicação em 07/12/2026; o arquivo não pôde ser aberto. A publicação no Diário Oficial de 11/12/2026, a alteração da IN RFB nº 2.055/2021, a transmissão só depois da EFD-Contribuições de dezembro de 2026, pela matriz, as hipóteses em que o PUC não cabe, a impossibilidade de editar o saldo, a retificação e o cancelamento enquanto não houver decisão, a admissão de créditos não ressarcíveis e o Requerimento Web vêm de boletim de escritório de 14/12/2026 e de noticiário de 15/12/2026 e devem ser confirmados no texto. Arts. 378 a 383 da Lei Complementar nº 214/2025 lidos no texto compilado do Planalto na mesma data; do caput do art. 378 foram conferidos literalmente o começo e o fim; o art. 53 não foi lido. Os números sobre empresas com créditos e a menção aos arts. 49 a 52 da IN RFB nº 2.055/2021 vêm da notícia da Receita Federal de 03/06/2026, lida na mesma data. O art. 74 da Lei nº 9.430/1996 foi lido no Planalto nesta data; o art. 166, §§ 21, V, e 25, da Constituição é citado como consta de registro anterior deste Monitor."
+    },
+    {
+      "id": "2026-12-11-congresso-ec-143-precatorios-foro",
+      "data": "2026-12-11",
+      "registro": "2026-12-16",
+      "area": "Estratégia empresarial",
+      "orgao": "Congresso",
+      "tipo": "Ato normativo",
+      "temas": ["Precatórios", "Competência", "Restituição"],
+      "impacto": "Alto",
+      "favoravel": false,
+      "titulo": "Emenda Constitucional nº 143/2026: precatórios ganham incidente de conformidade e, na União, conciliação com deságio; causas contra a União perdem o foro do DF",
+      "resumo": "A Emenda Constitucional nº 143, de 11/12/2026 (DOU de 13/12/2026, edição extra), em vigor desde a publicação, criou duas etapas anteriores ao pagamento de precatórios. A primeira é o incidente de conformidade, apreciado por órgão colegiado do Conselho Nacional de Justiça com participação do Poder Executivo: instaurado até 31 de dezembro, impede a apresentação do precatório; instaurado entre 31 de dezembro e 1º de fevereiro, suspende o pagamento (Constituição Federal, art. 100, §§ 5º-A a 5º-C). A segunda é a câmara de conciliação do Poder Executivo, para os precatórios de elevado valor a incluir no orçamento da União: as propostas têm condições uniformes e deságio mínimo, e o precatório sem acordo homologado vai para a proposta orçamentária do exercício seguinte, com pagamento no subsequente (§§ 5º-D e 5º-E). Pela regra de transição, a União pode promover o incidente em até 30 dias da publicação, com sobrestamento do pagamento (Emenda, art. 3º). A emenda também retirou o Distrito Federal dos foros em que podem ser propostas as causas contra a União (art. 109, § 2º). Os critérios de conformidade, o valor que define o precatório de elevado valor e os deságios dependem de atos ainda não localizados. O Conselho Federal da OAB questionou as regras sobre precatórios no Supremo Tribunal Federal.",
+      "precedentes": ["Emenda Constitucional nº 143/2026, art. 3º", "Constituição Federal, art. 100, §§ 5º-A a 5º-F", "Constituição Federal, art. 109, § 2º", "CPC, arts. 43 e 51"],
+      "alerta": {"texto": "Precatórios: a União pode promover o incidente de conformidade em até 30 dias da publicação da Emenda Constitucional nº 143/2026 (13/12/2026), com sobrestamento do pagamento. Conferir a situação de cada precatório.", "prazo": "2027-01-12"},
+      "antes": "Os precatórios apresentados até 1º de fevereiro entravam no orçamento e eram pagos até o fim do exercício seguinte, na ordem cronológica de apresentação (Constituição Federal, art. 100, caput e § 5º), sem as duas etapas criadas pela emenda. As causas contra a União podiam ser propostas na seção judiciária do domicílio do autor, naquela em que ocorreu o ato ou fato que deu origem à demanda, naquela em que estivesse situada a coisa ou, ainda, no Distrito Federal (art. 109, § 2º, na redação anterior).",
+      "agora": "Incidente de conformidade: ato do Poder Executivo, com base em diretrizes do Conselho Nacional de Justiça, definirá critérios de conformidade; com base neles cabe incidente processual, apreciado por órgão colegiado específico do Conselho, com participação do Poder Executivo na composição (art. 100, § 5º-A). Instaurado até 31 de dezembro, o precatório não pode ser apresentado ao Executivo até a conclusão; se homologado, segue o § 5º; se houver vício de conformidade, volta ao juízo de origem para verificação e saneamento (§ 5º-B). Instaurado entre 31 de dezembro e 1º de fevereiro, o precatório já apresentado tem o pagamento suspenso até a conclusão (§ 5º-C). O texto não fixa prazo para a conclusão do incidente nem prevê expressamente a participação do credor. Conciliação: antes de entrar no orçamento da União, os precatórios de elevado valor, assim definidos em ato do Executivo, serão submetidos a câmara de conciliação no âmbito do Poder Executivo, para pagamento por acordo direto com os credores (§ 5º-D). As propostas têm condições uniformes, são publicadas até 1º de março de cada exercício e trazem deságio mínimo por faixa de valor e natureza do crédito, vedada condição individual mais favorável e admitido o parcelamento; a conciliação termina até 30 de junho do ano de apresentação; sem acordo homologado, o precatório vai para a proposta orçamentária do exercício seguinte, para pagamento no subsequente; o acordo homologado é pago por dotação específica, vedados redução, limitação de empenho e remanejamento; o cessionário pode aderir nas mesmas condições do titular; nenhum precatório passa pelo procedimento mais de uma vez; e a composição e o funcionamento da câmara dependem de lei (§ 5º-E). Transição: em até 30 dias da publicação, a União pode promover o incidente, com sobrestamento do pagamento até a conclusão; em 60 dias, o Poder Judiciário reapresenta a lista de precatórios, retirados os que estiverem sob homologação, que serão inscritos na lei orçamentária anual no exercício subsequente; e, até o ato do Conselho com as diretrizes, a Advocacia-Geral da União pode propor o incidente quando houver indícios de fraude ou simulação, de inobservância de requisito de expedição, de divergência entre o requisitório e o título ou a decisão, de erro material no cálculo ou na atualização, de requisição em duplicidade ou de parcela já satisfeita, de irregularidade na identificação do beneficiário ou da entidade devedora ou de falta da comunicação de cessão (Emenda, art. 3º). Foro: as causas contra a União podem ser propostas na seção judiciária do domicílio do autor, na do local do ato ou fato que deu origem à demanda ou na da situação da coisa; o Distrito Federal deixou de constar do § 2º do art. 109.",
+      "aplicar": [
+        "Relacionar os precatórios de que a empresa é titular ou cessionária, com tribunal, ente devedor, data de apresentação, exercício de pagamento previsto, valor e natureza do crédito.",
+        "Conferir, em cada precatório federal, os pontos que a regra de transição trata como indícios: requisitos de expedição, correspondência entre o requisitório e o título ou a decisão, cálculo e atualização, duplicidade de requisição e identificação do beneficiário e da entidade devedora (Emenda, art. 3º, § 2º).",
+        "Nos precatórios cedidos ou adquiridos, verificar se a cessão foi comunicada por petição ao tribunal de origem e ao ente devedor (Constituição Federal, art. 100, § 14): a falta da comunicação é uma das hipóteses do incidente.",
+        "Acompanhar eventual incidente promovido pela União nos 30 dias seguintes à publicação e, depois, a lista que o Poder Judiciário deve reapresentar em 60 dias (Emenda, art. 3º, caput e § 1º).",
+        "Para os precatórios que possam ser classificados como de elevado valor, preparar a decisão sobre a conciliação: comparar o deságio mínimo das propostas, a publicar até 1º de março, com o custo de esperar mais um exercício (art. 100, § 5º-E, I e II).",
+        "Rever as projeções de caixa e as operações apoiadas em precatórios, como cessão e garantia, com um cenário de sobrestamento ou de atraso de um exercício.",
+        "Nas ações novas contra a União, escolher o foro entre os três previstos no art. 109, § 2º, e rever o planejamento das ações que seriam propostas no Distrito Federal.",
+        "Nas ações já distribuídas no Distrito Federal, considerar que a competência se determina no registro ou na distribuição da petição inicial (CPC, art. 43) e acompanhar a posição dos tribunais."
+      ],
+      "fundamentacao": [
+        "Constituição Federal, art. 100, caput e § 5º: os pagamentos devidos pelas Fazendas Públicas por sentença judiciária seguem a ordem cronológica de apresentação dos precatórios; os apresentados até 1º de fevereiro entram no orçamento e são pagos até o fim do exercício seguinte.",
+        "Constituição Federal, art. 100, § 5º-A (incluído pela Emenda Constitucional nº 143/2026): ato do Poder Executivo, com base em diretrizes fixadas pelo Conselho Nacional de Justiça, define critérios de conformidade que autorizam incidente processual, apreciado por órgão colegiado específico do Conselho, garantida a participação do Poder Executivo na composição. O parágrafo não se limita aos precatórios da União nem indica quem instaura o incidente.",
+        "Constituição Federal, art. 100, §§ 5º-B e 5º-C: instaurado o incidente até 31 de dezembro, fica vedada a apresentação do precatório ao Poder Executivo até a conclusão, com remessa ao juízo de origem para verificação e saneamento se houver vício de conformidade; instaurado entre 31 de dezembro e 1º de fevereiro, o precatório apresentado tem o pagamento suspenso até a conclusão.",
+        "Constituição Federal, art. 100, §§ 5º-D e 5º-E: os precatórios de elevado valor, definido em ato do Poder Executivo, serão submetidos, antes da inclusão no orçamento da União, a câmara de conciliação, com propostas de condições uniformes publicadas até 1º de março, deságio mínimo por faixa de valor e natureza do crédito, conclusão até 30 de junho, inclusão do precatório sem acordo na proposta orçamentária do exercício seguinte, pagamento do acordo por dotação específica, adesão do cessionário nas mesmas condições e vedação de novo procedimento para o mesmo precatório.",
+        "Constituição Federal, art. 100, § 5º-F: os precatórios de que são titulares Estados, Distrito Federal e Municípios com dívidas vencidas e não pagas perante entes públicos passam por procedimento de compensação, com contraditório, antes de entrar no orçamento.",
+        "Constituição Federal, art. 100, §§ 11, 13 e 14: uso de créditos em precatórios conforme lei do ente devedor; cessão a terceiros sem concordância do devedor; eficácia da cessão depois de comunicação, por petição, ao tribunal de origem e ao ente devedor.",
+        "Emenda Constitucional nº 143/2026, art. 3º, caput e §§ 1º a 3º: autorização à União para promover o incidente em até 30 dias da publicação, com sobrestamento do pagamento até a conclusão; reapresentação da lista de precatórios pelo Poder Judiciário em 60 dias, retirados os que estiverem sob homologação; hipóteses em que a Advocacia-Geral da União, incluídos os órgãos de representação das autarquias e fundações federais, pode propor o incidente até a publicação das diretrizes do Conselho Nacional de Justiça.",
+        "Emenda Constitucional nº 143/2026, art. 9º: vigência na data da publicação.",
+        "Constituição Federal, art. 109, § 2º (redação da Emenda Constitucional nº 143/2026): as causas intentadas contra a União poderão ser aforadas na seção judiciária em que for domiciliado o autor, naquela onde houver ocorrido o ato ou fato que deu origem à demanda ou onde esteja situada a coisa.",
+        "CPC, art. 51, parágrafo único: o texto do Código, sem nota de alteração na página lida, ainda prevê que a ação contra a União pode ser proposta no foro do domicílio do autor, no de ocorrência do ato ou fato que originou a demanda, no de situação da coisa ou no Distrito Federal.",
+        "CPC, art. 43: a competência é determinada no momento do registro ou da distribuição da petição inicial, sendo irrelevantes as modificações posteriores do estado de fato ou de direito, salvo quando suprimirem órgão judiciário ou alterarem a competência absoluta."
+      ],
+      "analise": [
+        "As duas etapas atingem o tempo e o valor do recebimento. O incidente pode impedir a apresentação do precatório ou suspender o pagamento sem prazo de conclusão previsto no texto. A conciliação, para os precatórios de elevado valor da União, põe o credor diante de uma escolha entre aceitar deságio em condições uniformes e esperar mais um exercício. A adesão ao acordo é do credor, e o mesmo precatório não passa duas vezes pelo procedimento, mas a recusa tem custo certo: o precatório vai para a proposta orçamentária do exercício seguinte, com pagamento no subsequente.",
+        "É possível sustentar, em tese, que o incidente não pode reabrir o mérito nem o valor fixado por decisão transitada em julgado (Constituição Federal, art. 5º, XXXVI), limitando-se aos requisitos formais do requisitório, como sugere a lista do art. 3º, § 2º, da Emenda; que o sobrestamento sem prazo e o adiamento do pagamento para quem recusa o deságio são questionáveis diante da ordem cronológica e do pagamento até o fim do exercício seguinte (art. 100, caput e § 5º); e que o credor deve ser ouvido no incidente, embora o texto não o diga. São teses não testadas nos tribunais. O Conselho Federal da OAB ajuizou ação direta de inconstitucionalidade, com pedido de medida cautelar, contra os §§ 5º-A a 5º-F do art. 100 e o art. 3º da Emenda, entre outros dispositivos, invocando a coisa julgada, a separação dos Poderes e a isonomia; segundo o noticiário, a ação foi proposta em 12/12/2026. O número da ação e eventual decisão não foram localizados.",
+        "Quanto ao foro, a mudança é imediata para as ações novas. O art. 51, parágrafo único, do CPC ainda menciona o Distrito Federal, e é possível sustentar que a lei pode prever foro além dos listados na Constituição; a leitura contrária, de que a emenda retirou essa opção e de que o Código não subsiste nesse ponto, parece a mais provável, e propor ação no Distrito Federal com base apenas no Código envolve risco de declinação de competência. Para as ações já distribuídas, é possível sustentar que a competência se mantém (CPC, art. 43), por se tratar de critério territorial. Na petição lida, a OAB não impugna o art. 109, § 2º. Este registro traz a leitura inicial do escritório, que pode não ser a dominante; a análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Pagamento sobrestado, ou precatório retirado da lista reapresentada pelo Poder Judiciário, em razão de incidente promovido pela União na janela de 30 dias da regra de transição.",
+        "Incidente sem prazo de conclusão previsto no texto, com retorno do precatório ao juízo de origem se houver vício de conformidade.",
+        "Para os precatórios de elevado valor da União, deságio mínimo ainda desconhecido e atraso de um exercício para quem não aderir ao acordo.",
+        "Definições entregues a atos ainda não localizados: critérios de conformidade, valor que caracteriza o precatório de elevado valor e faixas de deságio.",
+        "Perda de valor de precatórios em operações de cessão e de garantia e revisão de planos que contavam com o recebimento no exercício previsto.",
+        "Declinação de competência em ações propostas no Distrito Federal depois de 13/12/2026 sem outro critério de ligação com esse foro.",
+        "Texto recente, sem regulamentação e questionado no Supremo Tribunal Federal: as conclusões deste registro são provisórias."
+      ],
+      "oportunidades": [
+        "Sanear desde já os pontos formais do requisitório reduz a exposição ao incidente.",
+        "O acordo homologado na câmara de conciliação é pago por dotação específica, vedados redução, limitação de empenho e remanejamento (art. 100, § 5º-E, III): para quem precisa de previsibilidade, é alternativa a comparar.",
+        "O cessionário pode aderir à conciliação nas mesmas condições do titular (§ 5º-E, IV).",
+        "Nenhum precatório é submetido à conciliação mais de uma vez (§ 5º-E, VI).",
+        "Para o crédito tributário reconhecido em juízo, a compensação administrativa continua disponível como alternativa ao precatório, com as restrições e os efeitos fiscais tratados em outros registros deste Monitor."
+      ],
+      "estrategia_principal": "Auditar cada precatório da empresa quanto aos pontos formais listados na regra de transição, acompanhar a janela de 30 dias e a lista reapresentada pelo Poder Judiciário e, para os de elevado valor da União, preparar a decisão sobre a conciliação com os números em mãos.",
+      "estrategias_subsidiarias": [
+        "Instaurado o incidente, atuar nele e no juízo de origem para demonstrar a regularidade do requisitório e pedir a conclusão em prazo razoável.",
+        "Se o pagamento for sobrestado ou adiado sem fundamento nos requisitos formais, examinar, caso a caso, as medidas judiciais cabíveis (Constituição Federal, art. 5º, XXXVI, e art. 100, caput e § 5º).",
+        "Para créditos tributários, comparar o precatório com a compensação administrativa e com o uso do crédito em transação (Lei nº 13.988/2020, art. 11, V).",
+        "Nas ações novas contra a União, usar o foro do domicílio do autor ou o do local do ato ou fato."
+      ],
+      "recomendacoes": [
+        "Acompanhar os atos do Poder Executivo e do Conselho Nacional de Justiça sobre os critérios de conformidade e sobre o valor dos precatórios sujeitos à conciliação.",
+        "Acompanhar a ação da OAB no Supremo Tribunal Federal, em especial o pedido de medida cautelar.",
+        "Avisar financiadores e cessionários quando houver precatório cedido ou dado em garantia.",
+        "Ler o texto integral da emenda antes de decidir."
+      ],
+      "rj": "Empresas em recuperação judicial que contam com precatórios no fluxo de caixa do plano, como fonte de pagamento ou como ativo a ceder, devem refazer as projeções com um cenário de sobrestamento ou de adiamento por um exercício e avaliar a comunicação ao juízo e aos credores quando a mudança afetar obrigações do plano.",
+      "links": [
+        {"rotulo": "Emenda Constitucional nº 143/2026", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"},
+        {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"rotulo": "Código de Processo Civil", "url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"},
+        {"rotulo": "Conselho Federal da OAB, petição inicial da ação direta contra a Emenda Constitucional nº 143/2026 (texto publicado pela OAB)", "url": "https://s.oab.org.br/arquivos/2026/12/30138e12-2eee-4fc2-b935-34b2826dd85c.pdf"}
+      ],
+      "providencias": [
+        "Relacionar os precatórios e a situação de cada um",
+        "Conferir requisitos formais, cálculos e comunicações de cessão",
+        "Acompanhar incidentes e a lista reapresentada pelo Judiciário",
+        "Simular a conciliação com deságio e a espera de um exercício",
+        "Rever o foro das ações a propor contra a União"
+      ],
+      "documentos": [
+        "Ofícios requisitórios e certidões dos precatórios",
+        "Decisões e cálculos homologados no processo de origem",
+        "Instrumentos de cessão e petições de comunicação ao tribunal e ao ente devedor",
+        "Contratos com garantia ou lastro em precatórios",
+        "Relação das ações em curso e a propor contra a União"
+      ],
+      "conferencia": "Número, data, publicação (DOU de 13/12/2026, edição extra, conforme a página do Planalto) e vigência (art. 9º) lidos, em 16/12/2026, no texto da Emenda Constitucional nº 143/2026 no Planalto, por perguntas dirigidas a cada dispositivo: art. 100, §§ 5º-A a 5º-F, e art. 109, § 2º, da Constituição, e art. 3º da Emenda. Os mesmos dispositivos foram conferidos no texto compilado da Constituição, que traz as alterações e, no art. 109, § 2º, a redação anterior com a expressão \"ou, ainda, no Distrito Federal\". A ferramenta de leitura não devolve transcrição contínua: os dispositivos foram lidos em paráfrase, com expressões-chave literais, e conferidos por lista de afirmações, que confirmou que o texto não fixa prazo para a conclusão do incidente, não limita o § 5º-A aos precatórios da União, não indica quem o instaura e não prevê a oitiva do credor. Art. 100, caput e §§ 5º, 11, 13 e 14, lidos no mesmo texto. Arts. 43 e 51 do CPC lidos, na mesma data, no Portal da Legislação da Presidência da República. A data de 12/01/2027 no alerta é a contagem do escritório para os 30 dias da publicação. A petição inicial da ação do Conselho Federal da OAB foi lida no endereço da própria entidade, até o ponto em que a leitura alcançou; a data do ajuizamento (12/12/2026) vem de noticiário de 14/12/2026; o número da ação, o relator e eventual decisão não foram localizados, porque o portal do Supremo Tribunal Federal não pôde ser lido. O art. 5º, XXXVI, da Constituição e o art. 11, V, da Lei nº 13.988/2020 são citados como constam de registros anteriores deste Monitor. Não foram localizados, até 16/12/2026, o ato do Poder Executivo com os critérios de conformidade e com a definição de precatório de elevado valor, as diretrizes do Conselho Nacional de Justiça, a lei sobre a câmara de conciliação nem notícia oficial de incidente já promovido. A edição do Diário Oficial não foi aberta."
+    },
     {
       "id": "2026-12-11-congresso-ec-143-compensacao-beneficios",
       "data": "2026-12-11",
