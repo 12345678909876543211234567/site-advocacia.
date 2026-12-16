@@ -473,7 +473,7 @@ if tem_blog:
     for p in imprensa:
         assert p['url'].startswith('https://') and p['idioma'] in IDIOMAS_PUB, p['id']
         assert not p['print'] or os.path.exists(os.path.join(RAIZ, p['print'])), p['id']
-    extra_blog = '<link rel="stylesheet" href="assets/blog-1.css">\n'
+    extra_blog = '<link rel="stylesheet" href="assets/blog-2.css">\n'
     cab_blog = cab.replace('<a href="blog.html">Blog</a>', '<a href="blog.html" aria-current="page">Blog</a>')
     assert cab_blog.count('aria-current="page"') == 1, 'o item Blog do menu não foi encontrado em temas.html'
 
@@ -507,10 +507,28 @@ if tem_blog:
                 a['id'], e(a['titulo']), extenso(a['data']), e(a['resumo'])) for a in artigos)
     else:
         lista_artigos = '        <p class="blog-vazio">Os artigos assinados por Fernando Pinto de Araújo Neto serão publicados aqui.</p>'
-    corpo_blog = '''  <section class="interna">
+    au = blog['autor']
+    assert re.fullmatch(r'\+\d{12,13}', au['telefone']), 'telefone do autor fora do formato +55DDDNÚMERO'
+    assert not au['foto'] or os.path.exists(os.path.join(RAIZ, au['foto'])), 'foto do autor não encontrada'
+    if au['foto']:
+        foto_autor = '<img class="blog-autor-foto" src="%s" width="160" height="160" alt="Fernando Pinto de Araújo Neto">' % au['foto']
+    else:  # sem foto ainda: iniciais no lugar
+        foto_autor = '<span class="blog-autor-foto blog-autor-iniciais" aria-hidden="true" translate="no">FP</span>'
+    cartao_autor = '''      <aside class="blog-autor" aria-label="Contato com Fernando Pinto">
+        {f}
+        <div>
+          <p class="blog-autor-nome" translate="no">{n}</p>
+          <p class="blog-autor-cargo">{c}</p>
+          <a class="blog-autor-fone" href="tel:{t}">Ligar para Fernando Pinto: <span translate="no">{tx}</span></a>
+        </div>
+      </aside>'''.format(f=foto_autor, n=e(au['nome']), c=e(au['cargo']), t=au['telefone'], tx=e(au['telefone_exibido']))
+    corpo_blog = '''  <section class="interna blog-topo">
     <div class="contido">
-      <h1>Blog</h1>
-      <p class="resumo">{ap}</p>
+      <div class="blog-cabeca">
+        <h1>Blog</h1>
+        <p class="resumo">{ap}</p>
+      </div>
+{autor}
     </div>
   </section>
 
@@ -533,7 +551,7 @@ if tem_blog:
         </div>
       </div>
     </div>
-  </section>'''.format(ap=e(blog['apresentacao']), artigos=lista_artigos,
+  </section>'''.format(ap=e(blog['apresentacao']), autor=cartao_autor, artigos=lista_artigos,
                        intro='\n'.join('        <p>%s</p>' % e(t) for t in blog['na_imprensa_intro']),
                        itens='\n'.join(item_imprensa(p) for p in imprensa))
     gravar('blog.html', pagina('Blog: artigos e publicações de Fernando Pinto', blog['apresentacao'], 'blog.html',

@@ -24,3 +24,13 @@
 .blog-data{font-size:15.5px;margin:0 0 10px}
 @media (max-width:760px){.np-item{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){.np-print img{transition:none}}
+/* Topo do blog: sem a foto do escritório; cartão com a foto e o telefone de Fernando Pinto no canto superior */
+.blog-topo .contido{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(20px,3vw,48px);align-items:start}
+.blog-autor{display:flex;gap:14px;align-items:center;max-width:340px;padding:14px 16px;border:1px solid var(--fio);background:var(--papel)}
+.blog-autor p{margin:0}
+.blog-autor-foto{flex:none;width:72px;height:72px;border-radius:50%;object-fit:cover}
+.blog-autor-iniciais{display:grid;place-items:center;background:var(--tinta);color:var(--papel);font-size:24px;font-weight:500;letter-spacing:.04em}
+.blog-autor-nome{font-size:16px;font-weight:600;line-height:1.25}
+.blog-autor-cargo{font-size:14.5px;margin-top:2px!important}
+.blog-autor-fone{display:inline-block;margin-top:8px;font-size:15px;font-weight:500;text-underline-offset:4px}
+@media (max-width:760px){.blog-topo .contido{grid-template-columns:minmax(0,1fr)}.blog-autor{order:-1}}
