@@ -80,6 +80,8 @@
   .sim-param-campos,.sim-grade{grid-template-columns:1fr}
   .sim textarea,.sim input[type=email],.sim input[type=tel]{font-size:17px}
   .sim-numero{font-size:clamp(25px,8.2vw,34px)}
+  .sim-proc-doc p{text-align:left}
+  .sim-proc-doc .sim-assina{text-align:center}
   .sim-numeros{min-height:17.5em}
   .sim input[type=text],.sim select{font-size:17px}
 }
