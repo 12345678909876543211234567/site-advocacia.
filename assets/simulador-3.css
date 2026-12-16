@@ -54,6 +54,23 @@
 .sim-opcao{margin-top:0;border-color:var(--fio)}
 .sim-opcao label{font-weight:400;font-size:16px}
 .sim>p{max-width:46em}
+/* itens da operação e quadro por item */
+.sim-itens{display:grid;gap:26px}
+.sim-item{display:grid;gap:14px;padding-top:18px;border-top:1px solid var(--tinta)}
+.sim-item-titulo{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.sim button.elo{background:none;border:0;padding:0;cursor:pointer;font:inherit;font-weight:500;font-size:16px;color:var(--tinta);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px;justify-self:start}
+.sim-dados[disabled] button.elo{cursor:default}
+.sim-mais{display:grid;gap:8px;padding-bottom:6px;border-bottom:1px solid var(--tinta)}
+.sim-mais .dica{padding-bottom:14px}
+.sim-quadro{margin-top:18px;overflow-x:auto}
+.sim-tabela{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.sim-tabela th,.sim-tabela td{padding:9px 10px 9px 0;border-bottom:1px solid var(--fio);text-align:left;vertical-align:top}
+.sim-tabela th{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border-bottom-color:var(--tinta)}
+.sim-tabela th:nth-child(n+3),.sim-tabela td:nth-child(n+3){text-align:right;white-space:nowrap;padding-right:0;padding-left:10px}
+/* envio do relatório por e-mail */
+.sim-envio{margin-top:30px;padding-top:22px;border-top:1px solid var(--tinta);gap:18px}
+.sim-envio-titulo{font-size:clamp(19px,1.7vw,22px);font-weight:500;line-height:1.2}
+.sim-certo{font-size:16px;font-weight:500;border-left:3px solid var(--verde);padding-left:12px}
 /* números públicos: painel escuro, como a faixa de novidades */
 .sim-numeros{margin-top:clamp(30px,3.6vw,48px);max-width:46em;background:#000;color:#fff;padding:clamp(22px,3vw,34px) clamp(18px,2.6vw,30px) clamp(20px,2.6vw,28px);border-top:2px solid var(--azul);min-height:15.5em}
 .sim-numeros-titulo{font-size:13.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--azul)}
@@ -86,7 +103,7 @@
   .sim input[type=text],.sim select{font-size:17px}
 }
 @media print{
-  .sim-aceite,.sim .acoes,.sim-param .elo,.sim-numeros,.sim-resultado .acoes{display:none}
+  .sim-aceite,.sim .acoes,.sim-param .elo,.sim-numeros,.sim-resultado .acoes,.sim-envio,.sim-mais,.sim-item .elo{display:none}
   .sim-so-impressao{display:block}
   /* impressão só do relatório (sim-so-rel) ou só da procuração (sim-so-proc): o script põe a classe no <html> */
   html.sim-so-rel body *,html.sim-so-proc body *{visibility:hidden}

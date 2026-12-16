@@ -62,19 +62,66 @@
     [].forEach.call(res.querySelectorAll(sel), function (n) { n.hidden = !sim; });
   }
 
+  /* ---------- itens da operação: até oito, cada um com valor e tratamento ---------- */
+  var itens = el('sim-itens'), MAX_ITENS = 8, contador = 1, ultimo = null;
+  function nosItens() { return [].slice.call(itens.querySelectorAll('[data-item]')); }
+  function renumerar() {
+    var ns = nosItens();
+    ns.forEach(function (n, i) {
+      n.querySelector('[data-n]').textContent = String(i + 1);
+      n.querySelector('[data-remover]').hidden = ns.length < 2;
+    });
+    el('sim-item-mais').hidden = ns.length >= MAX_ITENS;
+  }
+  function novoItem() {
+    if (nosItens().length >= MAX_ITENS) return;
+    var n = nosItens()[0].cloneNode(true), pre = 'sim-i' + (++contador) + '-';
+    [].forEach.call(n.querySelectorAll('[id]'), function (c) {
+      c.id = c.id.replace(/^sim-i\d+-/, pre);
+      if (c.tagName === 'SELECT') c.selectedIndex = 0; else c.value = '';
+    });
+    [].forEach.call(n.querySelectorAll('label[for]'), function (l) { l.setAttribute('for', l.getAttribute('for').replace(/^sim-i\d+-/, pre)); });
+    itens.appendChild(n);
+    renumerar();
+    n.querySelector('[data-c="valor"]').focus();
+  }
+  el('sim-item-mais').addEventListener('click', novoItem);
+  itens.addEventListener('click', function (ev) {
+    var b = ev.target.closest ? ev.target.closest('[data-remover]') : null;
+    if (!b || nosItens().length < 2) return;
+    var n = b.closest('[data-item]');
+    n.parentNode.removeChild(n);
+    renumerar();
+  });
+  function campo(n, c) { return n.querySelector('[data-c="' + c + '"]'); }
+  function lerItens() {
+    return nosItens().map(function (n, i) {
+      var s = campo(n, 'trat'), o = s.options[s.selectedIndex];
+      return { n: i + 1, titulo: texto(n.querySelector('.sim-item-titulo')), valor: ler(campo(n, 'valor').value), trat: parseFloat(s.value) || 0,
+               tratTxt: texto(o).split(':')[0], desc: campo(n, 'desc').value.replace(/\s+/g, ' ').trim(), ncm: campo(n, 'ncm').value.replace(/\s+/g, ' ').trim(),
+               rotValor: texto(n.querySelector('label[for="' + campo(n, 'valor').id + '"]')) };
+    });
+  }
+
   /* ---------- cálculo ---------- */
   function calcular() {
-    var valor = ler(el('sim-valor').value), aq = ler(el('sim-aquis').value);
-    var red = (parseFloat(el('sim-trat').value) || 0) / 100;
+    var lista = lerItens(), aq = ler(el('sim-aquis').value);
     var meses = parseInt(el('sim-meses').value, 10) || 1;
     var a = { cbs: ler(par.cbs.value), e: ler(par.e.value), m: ler(par.m.value) };
-    var valido = valor > 0 && [a.cbs, a.e, a.m].every(function (x) { return x >= 0 && x <= 100; });
+    var valido = lista.length > 0 && lista.every(function (i) { return i.valor > 0; }) && [a.cbs, a.e, a.m].every(function (x) { return x >= 0 && x <= 100; });
     erro.hidden = valido;
     if (!valido) { res.hidden = true; return false; }
     if (!(aq > 0)) aq = 0;
-    var f = 1 - red;
-    var t = { cbs: a.cbs * f, e: a.e * f, m: a.m * f };
-    var deb = { cbs: centavos(valor * t.cbs / 100), ibs: centavos(valor * (t.e + t.m) / 100) };
+    var valor = 0, deb = { cbs: 0, ibs: 0 }, pond = { cbs: 0, e: 0, m: 0 };
+    lista.forEach(function (i) {
+      var f = 1 - i.trat / 100;
+      i.cbs = centavos(i.valor * a.cbs * f / 100);
+      i.ibs = centavos(i.valor * (a.e + a.m) * f / 100);
+      valor += i.valor; deb.cbs += i.cbs; deb.ibs += i.ibs;
+      pond.cbs += i.valor * a.cbs * f; pond.e += i.valor * a.e * f; pond.m += i.valor * a.m * f;
+    });
+    valor = centavos(valor); deb.cbs = centavos(deb.cbs); deb.ibs = centavos(deb.ibs);
+    var t = { cbs: pond.cbs / valor, e: pond.e / valor, m: pond.m / valor };   // alíquotas médias, ponderadas pelo valor
     var cre = { cbs: centavos(aq * a.cbs / 100), ibs: centavos(aq * (a.e + a.m) / 100) };
     var rec = { cbs: Math.max(0, centavos(deb.cbs - cre.cbs)), ibs: Math.max(0, centavos(deb.ibs - cre.ibs)) };
     var sal = { cbs: Math.max(0, centavos(cre.cbs - deb.cbs)), ibs: Math.max(0, centavos(cre.ibs - deb.ibs)) };
@@ -104,19 +151,37 @@
     mostrar('[data-so="saldo"]', sal.cbs + sal.ibs > 0);
     mostrar('[data-so="periodo"]', meses > 1);
     mostrar('[data-so="periodo-saldo"]', meses > 1 && sal.cbs + sal.ibs > 0);
-    // dados informados, para o relatório impresso
-    var rel = el('sim-rel-dados');
-    if (rel) {
-      rel.textContent = '';
-      ['sim-valor', 'sim-trat', 'sim-aquis', 'sim-meses', 'sim-munic', 'sim-ncm'].forEach(function (id) {
-        var v = valorDe(id);
-        if (!v) return;
-        var linha = d.createElement('div'), dt = d.createElement('dt'), dd = d.createElement('dd');
-        dt.textContent = rotulo(id) + ':'; dd.textContent = v;
-        linha.appendChild(dt); linha.appendChild(dd); rel.appendChild(linha);
+    // quadro por item (com mais de um item)
+    var corpo = el('sim-o-itens-corpo');
+    corpo.textContent = '';
+    lista.forEach(function (i) {
+      var tr = d.createElement('tr');
+      [i.n + (i.desc ? '. ' + i.desc : '') + (i.ncm ? ' (' + i.ncm + ')' : ''), i.tratTxt, moeda(i.valor), moeda(i.cbs), moeda(i.ibs)].forEach(function (c) {
+        var td = d.createElement('td'); td.textContent = c; tr.appendChild(td);
       });
-      try { escrever('sim-rel-data', new Intl.DateTimeFormat(lang, { dateStyle: 'long' }).format(new Date())); }
-      catch (x) { escrever('sim-rel-data', new Date().toLocaleDateString()); }
+      corpo.appendChild(tr);
+    });
+    el('sim-o-itens').hidden = lista.length < 2;
+    // dados informados, para o relatório impresso e para a mensagem de e-mail
+    var rel = el('sim-rel-dados');
+    rel.textContent = '';
+    function linhaRel(rot, v) {
+      var linha = d.createElement('div'), dt = d.createElement('dt'), dd = d.createElement('dd');
+      dt.textContent = rot + ':'; dd.textContent = v;
+      linha.appendChild(dt); linha.appendChild(dd); rel.appendChild(linha);
+    }
+    lista.forEach(function (i) {
+      linhaRel(i.titulo, [i.desc, i.ncm, moeda(i.valor), i.tratTxt].filter(function (x) { return x; }).join(' · '));
+    });
+    ['sim-aquis', 'sim-meses', 'sim-munic'].forEach(function (id) { var v = valorDe(id); if (v) linhaRel(rotulo(id), v); });
+    try { escrever('sim-rel-data', new Intl.DateTimeFormat(lang, { dateStyle: 'long' }).format(new Date())); }
+    catch (x) { escrever('sim-rel-data', new Date().toLocaleDateString()); }
+    // dados estruturados da última simulação (para o envio do relatório por e-mail)
+    ultimo = { v: 1, idioma: lang, itens: lista.map(function (i) { return { valor: i.valor, trat: i.trat, desc: i.desc, ncm: i.ncm }; }),
+               aquis: aq, meses: meses, munic: valorDe('sim-munic'), cbs: a.cbs, e: a.e, m: a.m };
+    if (envio) {
+      envio.hidden = !servico;
+      ['sim-envio-erro', 'sim-envio-falha', 'sim-envio-ok'].forEach(function (id) { el(id).hidden = true; });
     }
     return true;
   }
@@ -236,6 +301,27 @@
     el('sim-proc-imprimir').addEventListener('click', function () { imprimir('sim-so-proc'); });
   }
 
+  /* ---------- envio do relatório por e-mail: só existe quando o endereço do serviço está em data-servico ---------- */
+  var envio = el('sim-envio'), servico = envio ? (envio.getAttribute('data-servico') || '') : '';
+  if (envio) {
+    envio.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      if (!servico || !ultimo || !aceite.checked) return;
+      var email = valorDe('sim-envio-email'), botao = envio.querySelector('button[type=submit]');
+      var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && el('sim-envio-aceite').checked;
+      el('sim-envio-erro').hidden = ok; el('sim-envio-falha').hidden = true; el('sim-envio-ok').hidden = true;
+      if (!ok) return;
+      var dadosEnvio = JSON.parse(JSON.stringify(ultimo)); dadosEnvio.email = email;
+      botao.disabled = true;
+      // o aviso de envio só aparece depois da confirmação do serviço
+      fetch(servico, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(dadosEnvio) })
+        .then(function (r) { return r.json(); })
+        .then(function (j) { el(j && j.ok ? 'sim-envio-ok' : 'sim-envio-falha').hidden = false; })
+        .catch(function () { el('sim-envio-falha').hidden = false; })
+        .then(function () { botao.disabled = false; });
+    });
+  }
+
   /* ---------- impressão só do relatório ou só da procuração ---------- */
   function imprimir(classe) {
     var raiz = d.documentElement;
@@ -256,6 +342,7 @@
   }
 
   padroes();
+  renumerar();
   aceite.checked = false;          // a ciência é dada a cada visita
   ciencia();
   aceite.addEventListener('change', ciencia);

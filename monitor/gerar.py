@@ -443,7 +443,7 @@ SIMULADOR_ATUALIZADO = '2026-12-16'
 SIMULADOR_PUBLICO = False
 tem_simulador = os.path.exists(os.path.join(RAIZ, 'simulador', 'conteudo.html'))
 if tem_simulador:
-    extra_sim = '<link rel="stylesheet" href="assets/simulador-2.css">\n'
+    extra_sim = '<link rel="stylesheet" href="assets/simulador-3.css">\n'
     if SIMULADOR_PUBLICO:
         cab_sim = cab.replace('<a href="simulador.html">Simulador</a>', '<a href="simulador.html" aria-current="page">Simulador</a>')
         assert cab_sim.count('aria-current="page"') == 1, 'o item Simulador do menu não foi encontrado em temas.html'

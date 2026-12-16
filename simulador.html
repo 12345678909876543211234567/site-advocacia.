@@ -21,7 +21,7 @@
 <script>/*anima*/document.documentElement.className+=' anima';setTimeout(function(){if(!window.FP_REV)document.documentElement.className=document.documentElement.className.replace(' anima','')},3500)</script>
 <link rel="stylesheet" href="assets/site-27.css">
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="assets/simulador-2.css">
+<link rel="stylesheet" href="assets/simulador-3.css">
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
@@ -126,19 +126,38 @@
 
           <fieldset class="sim-dados" id="sim-dados" disabled>
             <legend>Dados da operação</legend>
-            <div class="campo">
-              <label for="sim-valor">Valor das operações no mês, sem CBS e IBS (R$)</label>
-              <input type="text" id="sim-valor" inputmode="decimal" autocomplete="off">
+            <div class="sim-itens" id="sim-itens">
+              <div class="sim-item" data-item>
+                <p class="sim-item-titulo">Item <span data-n>1</span></p>
+                <div class="sim-grade">
+                  <div class="campo">
+                    <label for="sim-i1-valor">Valor no mês, sem CBS e IBS (R$)</label>
+                    <input type="text" id="sim-i1-valor" data-c="valor" inputmode="decimal" autocomplete="off">
+                  </div>
+                  <div class="campo">
+                    <label for="sim-i1-trat">Tratamento</label>
+                    <select id="sim-i1-trat" data-c="trat">
+                      <option value="0">Alíquota padrão</option>
+                      <option value="30">Redução de 30%: serviços de profissões regulamentadas (art. 127)</option>
+                      <option value="60">Redução de 60%: educação, saúde, alimentos e demais hipóteses do art. 128</option>
+                      <option value="100">Alíquota zero: cesta básica e demais hipóteses dos arts. 125 e 143</option>
+                    </select>
+                  </div>
+                  <div class="campo">
+                    <label for="sim-i1-desc">Bem ou serviço (opcional)</label>
+                    <input type="text" id="sim-i1-desc" data-c="desc" autocomplete="off" maxlength="60">
+                  </div>
+                  <div class="campo">
+                    <label for="sim-i1-ncm">Código NCM ou NBS (opcional)</label>
+                    <input type="text" id="sim-i1-ncm" data-c="ncm" autocomplete="off" maxlength="20">
+                  </div>
+                </div>
+                <button type="button" class="elo" data-remover hidden>Remover o item</button>
+              </div>
             </div>
-            <div class="campo">
-              <label for="sim-trat">Tratamento da operação</label>
-              <select id="sim-trat">
-                <option value="0">Alíquota padrão</option>
-                <option value="30">Redução de 30%: serviços de profissões regulamentadas (art. 127)</option>
-                <option value="60">Redução de 60%: educação, saúde, alimentos e demais hipóteses do art. 128</option>
-                <option value="100">Alíquota zero: cesta básica e demais hipóteses dos arts. 125 e 143</option>
-              </select>
-              <p class="dica">O enquadramento depende do bem ou do serviço e dos requisitos da Lei Complementar nº 214/2025.</p>
+            <div class="sim-mais">
+              <button type="button" class="elo" id="sim-item-mais">Acrescentar item</button>
+              <p class="dica">Até oito itens, um para cada bem ou serviço com tratamento próprio. O enquadramento depende do bem ou do serviço e dos requisitos da Lei Complementar nº 214/2025.</p>
             </div>
             <div class="campo">
               <label for="sim-aquis">Aquisições com direito a crédito no mês, sem CBS e IBS (R$)</label>
@@ -155,17 +174,11 @@
               </select>
               <p class="dica">A estimativa repete os valores do mês em todo o período.</p>
             </div>
-            <div class="sim-grade">
-              <div class="campo">
-                <label for="sim-munic">Município e Estado de destino (opcional)</label>
-                <input type="text" id="sim-munic" autocomplete="off" maxlength="80">
-              </div>
-              <div class="campo">
-                <label for="sim-ncm">Código NCM ou NBS (opcional)</label>
-                <input type="text" id="sim-ncm" autocomplete="off" maxlength="40">
-              </div>
+            <div class="campo">
+              <label for="sim-munic">Município e Estado de destino (opcional)</label>
+              <input type="text" id="sim-munic" autocomplete="off" maxlength="80">
+              <p class="dica">O município, a descrição e o código não alteram o cálculo nesta versão: acompanham o relatório e o pedido de consulta formal.</p>
             </div>
-            <p class="dica">O município e o código não alteram o cálculo nesta versão: acompanham o relatório e o pedido de consulta formal.</p>
             <details class="sim-param">
               <summary>Parâmetros do cálculo</summary>
               <div class="sim-param-campos">
@@ -185,7 +198,7 @@
               <p class="dica">Valores de 2027: CBS de 10,4% (alíquota de referência de 10,5%, reduzida em 0,1 ponto percentual) e IBS de 0,05% estadual e 0,05% municipal. Altere os campos para simular outras hipóteses.</p>
               <button type="button" class="elo" id="sim-restaurar">Restaurar os parâmetros de 2027</button>
             </details>
-            <p class="sim-erro" id="sim-erro" role="alert" hidden>Informe o valor da operação em reais, maior que zero, e alíquotas entre 0 e 100.</p>
+            <p class="sim-erro" id="sim-erro" role="alert" hidden>Informe o valor de cada item em reais, maior que zero, e alíquotas entre 0 e 100.</p>
             <div class="acoes">
               <button type="submit" class="botao">Simular</button>
             </div>
@@ -216,11 +229,18 @@
           <dl class="sim-linha">
             <div><dt>Valor das operações no mês</dt><dd id="sim-o-valor"></dd></div>
           </dl>
+          <div class="sim-quadro" id="sim-o-itens" hidden>
+            <table class="sim-tabela">
+              <caption class="sim-oculta">Débitos por item, no mês</caption>
+              <thead><tr><th scope="col">Item</th><th scope="col">Tratamento</th><th scope="col">Valor no mês</th><th scope="col">CBS</th><th scope="col">IBS</th></tr></thead>
+              <tbody id="sim-o-itens-corpo"></tbody>
+            </table>
+          </div>
           <div class="sim-cartoes">
             <div class="sim-cartao">
               <h4>CBS</h4>
               <dl>
-                <div><dt>Alíquota aplicada</dt><dd id="sim-o-cbs-aliq"></dd></div>
+                <div><dt>Alíquota média aplicada</dt><dd id="sim-o-cbs-aliq"></dd></div>
                 <div><dt>Débito sobre a operação</dt><dd id="sim-o-cbs-deb"></dd></div>
                 <div data-so="credito"><dt>Crédito das aquisições</dt><dd id="sim-o-cbs-cre"></dd></div>
                 <div class="recolher"><dt>Valor a recolher</dt><dd id="sim-o-cbs-rec"></dd></div>
@@ -230,7 +250,7 @@
             <div class="sim-cartao">
               <h4>IBS</h4>
               <dl>
-                <div><dt>Alíquota aplicada, estadual e municipal</dt><dd id="sim-o-ibs-aliq"></dd></div>
+                <div><dt>Alíquota média aplicada, estadual e municipal</dt><dd id="sim-o-ibs-aliq"></dd></div>
                 <div><dt>Débito sobre a operação</dt><dd id="sim-o-ibs-deb"></dd></div>
                 <div data-so="credito"><dt>Crédito das aquisições</dt><dd id="sim-o-ibs-cre"></dd></div>
                 <div class="recolher"><dt>Valor a recolher</dt><dd id="sim-o-ibs-rec"></dd></div>
@@ -240,7 +260,7 @@
             <div class="sim-cartao sim-soma">
               <h4>CBS e IBS</h4>
               <dl>
-                <div><dt>Alíquota aplicada</dt><dd id="sim-o-tot-aliq"></dd></div>
+                <div><dt>Alíquota média aplicada</dt><dd id="sim-o-tot-aliq"></dd></div>
                 <div><dt>Débito sobre a operação</dt><dd id="sim-o-tot-deb"></dd></div>
                 <div data-so="credito"><dt>Crédito das aquisições</dt><dd id="sim-o-tot-cre"></dd></div>
                 <div class="recolher"><dt>Valor a recolher</dt><dd id="sim-o-tot-rec"></dd></div>
@@ -258,6 +278,24 @@
           <div class="acoes">
             <button type="button" class="elo" id="sim-rel-imprimir">Imprimir ou salvar o relatório em PDF</button>
           </div>
+          <form class="sim sim-envio" id="sim-envio" data-servico="" novalidate hidden>
+            <h4 class="sim-envio-titulo">Receber o relatório por e-mail</h4>
+            <p class="dica">Opcional. O resultado já está nesta página; o envio serve para guardar uma cópia do relatório.</p>
+            <div class="campo">
+              <label for="sim-envio-email">E-mail</label>
+              <input type="email" id="sim-envio-email" autocomplete="email" maxlength="120">
+            </div>
+            <div class="sim-aceite sim-opcao">
+              <input type="checkbox" id="sim-envio-aceite">
+              <label for="sim-envio-aceite">Autorizo o envio do relatório a este e-mail e o registro do pedido pelo escritório, apenas para esse fim (Lei nº 13.709/2018, art. 7º, I). Posso pedir a exclusão dos dados a qualquer momento (art. 18).</label>
+            </div>
+            <p class="sim-erro" id="sim-envio-erro" role="alert" hidden>Informe um e-mail válido e marque a autorização.</p>
+            <p class="sim-erro" id="sim-envio-falha" role="alert" hidden>Não foi possível enviar agora. O relatório pode ser impresso ou salvo em PDF.</p>
+            <p class="sim-certo" id="sim-envio-ok" role="status" hidden>O relatório foi enviado para o e-mail informado. A estimativa é preliminar: a definitiva depende dos documentos indicados na consulta formal.</p>
+            <div class="acoes">
+              <button type="submit" class="botao">Enviar o relatório</button>
+            </div>
+          </form>
         </div>
       </div>
     </div>
@@ -453,7 +491,7 @@
       </div>
     </div>
   </section>
-  <script src="assets/simulador-2.js" defer></script>
+  <script src="assets/simulador-3.js" defer></script>
 </main>
 
 <footer class="rodape">
