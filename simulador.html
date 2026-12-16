@@ -21,7 +21,7 @@
 <script>/*anima*/document.documentElement.className+=' anima';setTimeout(function(){if(!window.FP_REV)document.documentElement.className=document.documentElement.className.replace(' anima','')},3500)</script>
 <link rel="stylesheet" href="assets/site-27.css">
 <meta name="robots" content="noindex, nofollow">
-<link rel="stylesheet" href="assets/simulador-1.css">
+<link rel="stylesheet" href="assets/simulador-2.css">
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
@@ -114,7 +114,8 @@
               <li>os valores são estimativas, calculadas de forma automática a partir de parâmetros gerais da legislação e dos dados que informei, sem garantia de exatidão, em conformidade com o art. 1º e com o art. 3º, II, do Provimento nº 205/2021 do CFOAB e com o art. 2º, parágrafo único, II, do Código de Ética e Disciplina da OAB, que exigem informação objetiva, verdadeira e que não induza a erro;</li>
               <li>não há promessa de resultado, vedada pelo art. 6º, parágrafo único, do Provimento nº 205/2021 do CFOAB, e a situação concreta de cada empresa pode levar a valores diferentes;</li>
               <li>a ferramenta foi desenvolvida com apoio de inteligência artificial, sob responsabilidade do escritório, informação prestada em atenção aos itens 4.1 e 4.2 da Recomendação nº 001/2024 do CFOAB;</li>
-              <li>o uso da ferramenta não importa oferta de serviços nem contratação, em conformidade com os arts. 5º e 7º do Código de Ética e Disciplina da OAB.</li>
+              <li>o uso da ferramenta não importa oferta de serviços nem contratação, em conformidade com os arts. 5º e 7º do Código de Ética e Disciplina da OAB;</li>
+              <li>a consulta formal, com análise de documentos por advogado do escritório, só ocorre a meu pedido: nesse caso, serei direcionado ao envio dos dados e à proposta do escritório, contratada por escrito na forma do art. 48 do Código de Ética e Disciplina da OAB, e a procuração só é outorgada depois do aceite da proposta, em conformidade com os arts. 5º e 15, § 3º, da Lei nº 8.906/1994 (Estatuto da Advocacia); os dados e os documentos enviados ficam sob o sigilo profissional dos arts. 35 e 36 do mesmo Código.</li>
             </ol>
             <div class="sim-aceite">
               <input type="checkbox" id="sim-aceite">
@@ -126,7 +127,7 @@
           <fieldset class="sim-dados" id="sim-dados" disabled>
             <legend>Dados da operação</legend>
             <div class="campo">
-              <label for="sim-valor">Valor da operação, sem CBS e IBS (R$)</label>
+              <label for="sim-valor">Valor das operações no mês, sem CBS e IBS (R$)</label>
               <input type="text" id="sim-valor" inputmode="decimal" autocomplete="off">
             </div>
             <div class="campo">
@@ -140,10 +141,31 @@
               <p class="dica">O enquadramento depende do bem ou do serviço e dos requisitos da Lei Complementar nº 214/2025.</p>
             </div>
             <div class="campo">
-              <label for="sim-aquis">Aquisições com direito a crédito, sem CBS e IBS (R$)</label>
+              <label for="sim-aquis">Aquisições com direito a crédito no mês, sem CBS e IBS (R$)</label>
               <input type="text" id="sim-aquis" inputmode="decimal" autocomplete="off">
               <p class="dica">Opcional. Considera aquisições tributadas pela alíquota padrão, com os débitos pagos.</p>
             </div>
+            <div class="campo">
+              <label for="sim-meses">Período da estimativa</label>
+              <select id="sim-meses">
+                <option value="1">1 mês</option>
+                <option value="3">3 meses</option>
+                <option value="6">6 meses</option>
+                <option value="12" selected>12 meses</option>
+              </select>
+              <p class="dica">A estimativa repete os valores do mês em todo o período.</p>
+            </div>
+            <div class="sim-grade">
+              <div class="campo">
+                <label for="sim-munic">Município e Estado de destino (opcional)</label>
+                <input type="text" id="sim-munic" autocomplete="off" maxlength="80">
+              </div>
+              <div class="campo">
+                <label for="sim-ncm">Código NCM ou NBS (opcional)</label>
+                <input type="text" id="sim-ncm" autocomplete="off" maxlength="40">
+              </div>
+            </div>
+            <p class="dica">O município e o código não alteram o cálculo nesta versão: acompanham o relatório e o pedido de consulta formal.</p>
             <details class="sim-param">
               <summary>Parâmetros do cálculo</summary>
               <div class="sim-param-campos">
@@ -170,10 +192,29 @@
           </fieldset>
         </form>
 
+        <div class="sim-numeros" id="sim-numeros" hidden>
+          <p class="sim-numeros-titulo">Números públicos</p>
+          <p class="sim-numero" id="sim-numero" aria-hidden="true"></p>
+          <p class="sim-numero-legenda" id="sim-numero-legenda" aria-live="polite"></p>
+          <ul id="sim-numeros-lista" hidden>
+            <li><b>R$ 1,208 trilhão</b> <span>Reserva de liquidez do Tesouro Nacional em agosto de 2026, suficiente para 7,18 meses de vencimentos da dívida pública. Fonte: Tesouro Nacional, Relatório Mensal da Dívida.</span></li>
+            <li><b>R$ 9,29 trilhões</b> <span>Estoque da Dívida Pública Federal em agosto de 2026. Fonte: Tesouro Nacional, Relatório Mensal da Dívida.</span></li>
+            <li><b>R$ 400 bilhões</b> <span>Passivo estimado da exclusão do ICMS da base do PIS e da Cofins, a chamada tese do século, a valores da época, sem correção. Fonte: Ministério da Fazenda, Boletim Resultado Fiscal Estrutural, dezembro de 2025.</span></li>
+            <li><b>R$ 140 bilhões</b> <span>Créditos de PIS/Pasep e de Cofins acumulados por cerca de 100 mil empresas. Fonte: Receita Federal, 03/06/2026.</span></li>
+            <li><b>10,5%</b> <span>Alíquota de referência da CBS para 2027. Fonte: Resolução do Senado Federal nº 61/2026.</span></li>
+          </ul>
+          <p class="sim-numeros-nota">A estimativa aparece em seguida.</p>
+          <button type="button" class="elo" id="sim-numeros-pular">Ver a estimativa agora</button>
+        </div>
+
         <div class="sim-resultado" id="sim-resultado" hidden>
           <h3 id="sim-titulo" tabindex="-1">Estimativa</h3>
+          <div class="sim-so-impressao">
+            <p>Fernando Pinto Advogados. Relatório da estimativa de CBS e IBS, montado em <span id="sim-rel-data"></span>.</p>
+            <dl class="sim-rel-dados" id="sim-rel-dados"></dl>
+          </div>
           <dl class="sim-linha">
-            <div><dt>Valor da operação</dt><dd id="sim-o-valor"></dd></div>
+            <div><dt>Valor das operações no mês</dt><dd id="sim-o-valor"></dd></div>
           </dl>
           <div class="sim-cartoes">
             <div class="sim-cartao">
@@ -208,9 +249,15 @@
             </div>
           </div>
           <dl class="sim-linha">
-            <div><dt>Valor da operação com CBS e IBS</dt><dd id="sim-o-total"></dd></div>
+            <div><dt>Valor das operações com CBS e IBS, no mês</dt><dd id="sim-o-total"></dd></div>
+            <div data-so="periodo"><dt>CBS e IBS a recolher em <span id="sim-o-meses-1"></span></dt><dd id="sim-o-per-rec"></dd></div>
+            <div data-so="periodo-saldo"><dt>Saldo credor acumulado em <span id="sim-o-meses-2"></span></dt><dd id="sim-o-per-sal"></dd></div>
           </dl>
           <p class="dica">Estimativa com os parâmetros indicados. ICMS, ISS e os demais tributos não entram no cálculo. Os créditos consideram aquisições tributadas pela alíquota padrão, com os débitos pagos; CBS e IBS são apurados em separado, sem compensação entre um e outro.</p>
+          <p class="dica">Estimativa preliminar, com base nos dados informados. A estimativa definitiva depende da análise dos documentos indicados na consulta formal e é feita depois da contratação, com outorga de procuração. As etapas estão <a href="#consulta">ao final desta página</a>.</p>
+          <div class="acoes">
+            <button type="button" class="elo" id="sim-rel-imprimir">Imprimir ou salvar o relatório em PDF</button>
+          </div>
         </div>
       </div>
     </div>
@@ -228,6 +275,7 @@
           <li><b>Créditos.</b> O contribuinte do regime regular apropria créditos quando os débitos das aquisições são extintos; CBS e IBS são apurados em separado, sem compensação entre um e outro (Lei Complementar nº 214/2025, art. 47, caput e §§ 1º e 2º). O crédito não utilizado no período compensa débitos seguintes ou pode ser objeto de pedido de ressarcimento (art. 53, III e § 1º).</li>
         </ul>
         <p class="sim-fontes">Fontes: <a href="https://legis.senado.gov.br/sdleg-getter/documento/download/7f4d3873-8d5d-4886-9fa6-c94f650ae982?disposition=inline&amp;rendition_principal=S&amp;ts=1796930303980" target="_blank" rel="noopener">Resolução do Senado Federal nº 61/2026</a>, <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm" target="_blank" rel="noopener">Lei Complementar nº 214/2025</a>, <a href="https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm" target="_blank" rel="noopener">Constituição Federal (ADCT)</a> e <a href="https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027" target="_blank" rel="noopener">notícia da Agência Senado de 09/12/2026</a>. Parâmetros conferidos em 16/12/2026.</p>
+        <p class="sim-fontes">Números públicos exibidos durante a simulação: <a href="https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/55919_1762808/Texto_RMD_Ago_26.pdf" target="_blank" rel="noopener">Tesouro Nacional, Relatório Mensal da Dívida de agosto de 2026</a>, <a href="https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/transparencia-fiscal/boletim-resultado-fiscal-estrutural/2025/boletim-rfe-24-semestre-1-25.pdf" target="_blank" rel="noopener">Ministério da Fazenda, Boletim Resultado Fiscal Estrutural</a> e <a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/junho/receita-federal-esclarece-as-regras-para-uso-de-creditos-de-pis-cofins-na-transicao-para-a-cbs" target="_blank" rel="noopener">notícia da Receita Federal de 03/06/2026</a>.</p>
       </div>
     </div>
   </section>
@@ -247,7 +295,165 @@
       </div>
     </div>
   </section>
-  <script src="assets/simulador-1.js" defer></script>
+  <section class="secao" id="consulta">
+    <div class="contido">
+      <h2>Consulta formal</h2>
+      <div>
+        <p>A simulação é genérica. A consulta formal é a análise do caso por advogado do escritório, com base nos documentos da empresa, e só é feita a pedido do interessado. As etapas são estas:</p>
+        <ol class="sim-etapas">
+          <li><b>Envio dos dados.</b> O interessado preenche os dados da empresa no formulário abaixo e os envia por e-mail ao escritório.</li>
+          <li><b>Proposta.</b> O escritório responde com a proposta de trabalho, por escrito, com o objeto e as condições da contratação (Código de Ética e Disciplina da OAB, art. 48, caput e § 1º).</li>
+          <li><b>Aceite e procuração.</b> Aceita a proposta, o interessado outorga procuração ao advogado, com indicação da sociedade de que ele faz parte, para os atos necessários à análise (Lei nº 8.906/1994, arts. 5º e 15, § 3º).</li>
+          <li><b>Documentos.</b> Os documentos são enviados depois do aceite, pelo canal que o escritório indicar, e ficam sob sigilo profissional (Código de Ética e Disciplina da OAB, arts. 35 e 36).</li>
+        </ol>
+
+        <h3 class="sim-sub">Documentos para a consulta formal</h3>
+        <ul class="sim-lista">
+          <li>Contrato ou estatuto social consolidado e comprovante de inscrição no CNPJ.</li>
+          <li>Regime de tributação adotado e atividades exercidas, com os códigos CNAE.</li>
+          <li>Faturamento dos últimos doze meses, por produto ou serviço, com os códigos NCM e NBS.</li>
+          <li>Principais aquisições de bens e serviços no mesmo período, por fornecedor e natureza.</li>
+          <li>Escriturações fiscais do período: EFD-Contribuições, EFD ICMS/IPI e, se houver, ECF.</li>
+          <li>Apurações do PIS/Pasep, da Cofins, do ICMS e do ISS no período.</li>
+          <li>Contratos de longo prazo com clientes, fornecedores e poder público, com as cláusulas de preço e de reajuste.</li>
+          <li>Benefícios e incentivos fiscais em uso, com os atos concessivos.</li>
+          <li>Saldos credores e créditos em discussão administrativa ou judicial.</li>
+          <li>Procuração assinada pelo representante legal, depois do aceite da proposta.</li>
+        </ul>
+        <p class="dica">A lista é geral: a proposta indica os documentos de cada caso. Não envie documentos antes do aceite.</p>
+
+        <h3 class="sim-sub">Dados para a consulta formal</h3>
+        <form class="sim" id="sim-consulta" novalidate>
+          <fieldset class="sim-dados" id="sim-cf-dados" disabled>
+            <legend class="sim-oculta">Dados para a consulta formal</legend>
+            <p class="dica">Os campos são liberados depois da ciência das declarações do início da página.</p>
+            <p id="sim-cf-assunto" hidden>Consulta formal: reforma tributária (CBS e IBS)</p>
+            <p id="sim-cf-abertura" hidden>Solicito proposta para consulta formal sobre os efeitos da reforma tributária. Dados da empresa:</p>
+            <div class="sim-grade">
+              <div class="campo">
+                <label for="sim-cf-razao">Razão social</label>
+                <input type="text" id="sim-cf-razao" autocomplete="organization" maxlength="140">
+              </div>
+              <div class="campo">
+                <label for="sim-cf-cnpj">CNPJ</label>
+                <input type="text" id="sim-cf-cnpj" inputmode="numeric" autocomplete="off" maxlength="20">
+              </div>
+              <div class="campo">
+                <label for="sim-cf-nome">Nome do responsável</label>
+                <input type="text" id="sim-cf-nome" autocomplete="name" maxlength="100">
+              </div>
+              <div class="campo">
+                <label for="sim-cf-cargo">Cargo</label>
+                <input type="text" id="sim-cf-cargo" autocomplete="organization-title" maxlength="80">
+              </div>
+              <div class="campo">
+                <label for="sim-cf-email">E-mail</label>
+                <input type="email" id="sim-cf-email" autocomplete="email" maxlength="120">
+              </div>
+              <div class="campo">
+                <label for="sim-cf-fone">Telefone (opcional)</label>
+                <input type="tel" id="sim-cf-fone" autocomplete="tel" maxlength="30">
+              </div>
+              <div class="campo">
+                <label for="sim-cf-regime">Regime de tributação</label>
+                <select id="sim-cf-regime">
+                  <option value="">Selecione</option>
+                  <option value="real">Lucro real</option>
+                  <option value="presumido">Lucro presumido</option>
+                  <option value="simples">Simples Nacional</option>
+                  <option value="outro">Outro</option>
+                </select>
+              </div>
+              <div class="campo">
+                <label for="sim-cf-ativ">Atividade principal</label>
+                <input type="text" id="sim-cf-ativ" autocomplete="off" maxlength="140">
+              </div>
+            </div>
+            <div class="campo">
+              <label for="sim-cf-pedido">O que deseja ver analisado</label>
+              <textarea id="sim-cf-pedido" rows="4" maxlength="600"></textarea>
+              <p class="dica">Sem documentos nem informações sigilosas neste primeiro contato.</p>
+            </div>
+            <div class="sim-aceite sim-opcao">
+              <input type="checkbox" id="sim-cf-incluir">
+              <label for="sim-cf-incluir">Incluir no e-mail os dados e o resultado da última simulação.</label>
+            </div>
+            <p class="dica">Os dados servem apenas para responder ao pedido e preparar a proposta (Lei nº 13.709/2018, arts. 6º, I a III, e 7º, V), ficam sob sigilo profissional (Código de Ética e Disciplina da OAB, arts. 35 e 36) e podem ser corrigidos ou excluídos a pedido do titular (Lei nº 13.709/2018, art. 18). O envio não estabelece, por si só, a contratação do escritório. Este site não guarda nem transmite os dados: o botão abre o seu programa de e-mail com a mensagem pronta, e o envio é feito por você.</p>
+            <p class="sim-erro" id="sim-cf-erro" role="alert" hidden>Informe a razão social, o nome do responsável e um e-mail válido.</p>
+            <div class="acoes">
+              <button type="submit" class="botao">Preparar o e-mail</button>
+              <button type="button" class="elo" id="sim-cf-copiar" hidden>Copiar a mensagem</button>
+            </div>
+            <div class="campo" id="sim-cf-previa-bloco" hidden>
+              <label for="sim-cf-previa">Mensagem preparada</label>
+              <textarea id="sim-cf-previa" rows="9" readonly></textarea>
+              <p class="dica">Se o programa de e-mail não abrir, copie a mensagem e envie para <b id="sim-cf-endereco" translate="no">fiscal@fernandopintoadv.com.br</b>.</p>
+            </div>
+          </fieldset>
+        </form>
+
+        <h3 class="sim-sub">Procuração</h3>
+        <form class="sim" id="sim-proc" novalidate>
+          <p>Depois de recebida e aceita a proposta do escritório, os campos abaixo montam a minuta da procuração. A minuta é montada no próprio navegador: nada é enviado nem guardado. O instrumento é redigido em português, impresso, assinado pelo representante legal e encaminhado ao escritório.</p>
+          <div class="sim-aceite">
+            <input type="checkbox" id="sim-proc-aceite">
+            <label for="sim-proc-aceite">Recebi a proposta do escritório e aceitei os seus termos.</label>
+          </div>
+          <fieldset class="sim-dados" id="sim-proc-dados" disabled>
+            <legend class="sim-oculta">Dados do outorgante</legend>
+            <div class="sim-grade">
+              <div class="campo">
+                <label for="sim-proc-razao">Razão social do outorgante</label>
+                <input type="text" id="sim-proc-razao" autocomplete="organization" maxlength="140">
+              </div>
+              <div class="campo">
+                <label for="sim-proc-cnpj">CNPJ do outorgante</label>
+                <input type="text" id="sim-proc-cnpj" inputmode="numeric" autocomplete="off" maxlength="20">
+              </div>
+            </div>
+            <div class="campo">
+              <label for="sim-proc-sede">Endereço da sede</label>
+              <input type="text" id="sim-proc-sede" autocomplete="street-address" maxlength="200">
+            </div>
+            <div class="sim-grade">
+              <div class="campo">
+                <label for="sim-proc-nome">Nome do representante legal</label>
+                <input type="text" id="sim-proc-nome" autocomplete="name" maxlength="100">
+              </div>
+              <div class="campo">
+                <label for="sim-proc-cargo">Cargo do representante legal</label>
+                <input type="text" id="sim-proc-cargo" autocomplete="organization-title" maxlength="80">
+              </div>
+              <div class="campo">
+                <label for="sim-proc-cpf">CPF do representante legal</label>
+                <input type="text" id="sim-proc-cpf" inputmode="numeric" autocomplete="off" maxlength="18">
+              </div>
+              <div class="campo">
+                <label for="sim-proc-local">Cidade e Estado da assinatura</label>
+                <input type="text" id="sim-proc-local" autocomplete="off" maxlength="80">
+              </div>
+            </div>
+            <p class="sim-erro" id="sim-proc-erro" role="alert" hidden>Preencha todos os campos da procuração.</p>
+            <div class="acoes">
+              <button type="submit" class="botao">Montar a minuta</button>
+              <button type="button" class="elo" id="sim-proc-imprimir" hidden>Imprimir ou salvar em PDF</button>
+            </div>
+          </fieldset>
+        </form>
+        <div class="sim-proc-doc" id="sim-proc-doc" lang="pt-BR" translate="no" tabindex="-1" hidden></div>
+        <template id="sim-proc-modelo">
+          <h3>PROCURAÇÃO</h3>
+          <p><b>OUTORGANTE:</b> <span data-campo="razao"></span>, pessoa jurídica inscrita no CNPJ sob o nº <span data-campo="cnpj"></span>, com sede em <span data-campo="sede"></span>, neste ato representada por <span data-campo="nome"></span>, <span data-campo="cargo"></span>, inscrito(a) no CPF sob o nº <span data-campo="cpf"></span>.</p>
+          <p><b>OUTORGADO:</b> FERNANDO PINTO DE ARAÚJO NETO, advogado inscrito na OAB/PE sob o nº 25.231, integrante de FERNANDO PINTO ADVOGADOS ASSOCIADOS, sociedade de advocacia inscrita na OAB/PE sob o nº 3.792, com endereço profissional na Av. Conselheiro Aguiar, 4599, Boa Viagem, Recife/PE, CEP 51021-020.</p>
+          <p><b>PODERES:</b> os necessários para, em nome do outorgante, requerer e obter informações, certidões, cópias e vista de processos administrativos e de documentos fiscais perante as administrações tributárias da União, dos Estados, do Distrito Federal e dos Municípios e a Procuradoria-Geral da Fazenda Nacional, com o fim específico de analisar a situação fiscal do outorgante e os efeitos da reforma tributária do consumo (CBS e IBS) sobre as suas operações. Ficam excluídos os poderes de receber citação, confessar, transigir, desistir, renunciar a direito, receber valores e dar quitação.</p>
+          <p><b>PRAZO:</b> um ano, contado da data da assinatura.</p>
+          <p><span data-campo="local"></span>, <span data-campo="data"></span>.</p>
+          <p class="sim-assina">______________________________________________<br><span data-campo="razao"></span><br><span data-campo="nome"></span>, <span data-campo="cargo"></span></p>
+        </template>
+      </div>
+    </div>
+  </section>
+  <script src="assets/simulador-2.js" defer></script>
 </main>
 
 <footer class="rodape">
