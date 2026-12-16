@@ -42,6 +42,7 @@ d1d4745	Licitações, contratos públicos e infraestrutura
 697e9dd	Candidaturas, campanhas e Justiça Eleitoral
 0fbb1d6	Todas as áreas e serviços
 ec0f106	Monitor
+27df347	Simulador
 bc1412d	Setores
 56661c0	Contato
 71a9a44	Novidades do Monitor
@@ -574,6 +575,167 @@ b9ee67b	<1>Base legal:</1> Constituição Federal, art. 58, § 3º; Lei nº 1.57
 6d9d3bb	Sabe o que a comissão pode exigir e o que você pode apresentar?
 0d04579	Eleitoral
 61e99ef	Candidaturas, partidos e período eleitoral
+# ---- simulador.html
+c7cafcd	Simulador da reforma tributária: CBS e IBS em 2027 | Fernando Pinto Advogados
+21d98b7	Estimativa da CBS e do IBS sobre uma operação em 2027, com a alíquota de referência fixada pelo Senado Federal e as alíquotas de transição do IBS. Cálculo feito no navegador, de caráter informativo.
+61956b4	Simulador da reforma tributária
+8d5c8d1	Estimativa da CBS e do IBS sobre uma operação, com os parâmetros de 2027: a alíquota de referência da CBS fixada pelo Senado Federal e as alíquotas de transição do IBS. O cálculo é feito no próprio navegador: os valores informados não são enviados nem guardados.
+a564184	Simulação
+4cea36b	Antes de simular
+aedcbad	Declaro estar ciente de que:
+344a2b4	esta simulação tem caráter meramente informativo, na forma do art. 39 do Código de Ética e Disciplina da OAB e do art. 3º, caput, do Provimento nº 205/2021 do Conselho Federal da OAB (CFOAB), regras que alcançam a internet em conformidade com o art. 46 do mesmo Código;
+8492cc6	ela não constitui consulta, parecer ou orientação jurídica nem substitui a análise de um advogado, em conformidade com o Anexo Único do Provimento nº 205/2021 do CFOAB, que não admite resposta automática e indiscriminada a consultas jurídicas, e com o item 3.1 da Recomendação nº 001/2024 do CFOAB, segundo o qual nenhuma atividade privativa da advocacia é delegada a sistemas;
+0f0bb5f	os valores são estimativas, calculadas de forma automática a partir de parâmetros gerais da legislação e dos dados que informei, sem garantia de exatidão, em conformidade com o art. 1º e com o art. 3º, II, do Provimento nº 205/2021 do CFOAB e com o art. 2º, parágrafo único, II, do Código de Ética e Disciplina da OAB, que exigem informação objetiva, verdadeira e que não induza a erro;
+7a0f0e0	não há promessa de resultado, vedada pelo art. 6º, parágrafo único, do Provimento nº 205/2021 do CFOAB, e a situação concreta de cada empresa pode levar a valores diferentes;
+b76d1fa	a ferramenta foi desenvolvida com apoio de inteligência artificial, sob responsabilidade do escritório, informação prestada em atenção aos itens 4.1 e 4.2 da Recomendação nº 001/2024 do CFOAB;
+0549f25	o uso da ferramenta não importa oferta de serviços nem contratação, em conformidade com os arts. 5º e 7º do Código de Ética e Disciplina da OAB;
+c9296b2	a consulta formal, com análise de documentos por advogado do escritório, só ocorre a meu pedido: nesse caso, serei direcionado ao envio dos dados e à proposta do escritório, contratada por escrito na forma do art. 48 do Código de Ética e Disciplina da OAB, e a procuração só é outorgada depois do aceite da proposta, em conformidade com os arts. 5º e 15, § 3º, da Lei nº 8.906/1994 (Estatuto da Advocacia); os dados e os documentos enviados ficam sob o sigilo profissional dos arts. 35 e 36 do mesmo Código.
+2a7cc35	Li e estou ciente das declarações acima.
+bc40e44	O simulador depende de JavaScript, que está desativado neste navegador.
+c2571fb	Dados da operação
+886604b	Item <1>1</1>
+8f5e2dc	Valor no mês, sem CBS e IBS (R$)
+6fe8493	Tratamento
+34d10be	Alíquota padrão
+704437e	Redução de 30%: serviços de profissões regulamentadas (art. 127)
+970f416	Redução de 60%: educação, saúde, alimentos e demais hipóteses do art. 128
+a76e3c1	Alíquota zero: cesta básica e demais hipóteses dos arts. 125 e 143
+c9202b1	Bem ou serviço (opcional)
+cce5f29	Código NCM ou NBS (opcional)
+6a826c1	Remover o item
+8ba3c7f	Acrescentar item
+88992cc	Até oito itens, um para cada bem ou serviço com tratamento próprio. O enquadramento depende do bem ou do serviço e dos requisitos da Lei Complementar nº 214/2025.
+49de43a	Aquisições com direito a crédito no mês, sem CBS e IBS (R$)
+6b3ec1b	Opcional. Considera aquisições tributadas pela alíquota padrão, com os débitos pagos.
+36def3a	Período da estimativa
+2aae7a0	1 mês
+93b0380	3 meses
+a662f32	6 meses
+5985311	12 meses
+611b031	A estimativa repete os valores do mês em todo o período.
+c18e733	Município e Estado de destino (opcional)
+2104931	O município, a descrição e o código não alteram o cálculo nesta versão: acompanham o relatório e o pedido de consulta formal.
+c3424b7	Parâmetros do cálculo
+2dea5a3	Alíquota padrão da CBS (%)
+f8c280d	Alíquota estadual do IBS (%)
+72ff2d1	Alíquota municipal do IBS (%)
+30d2ef5	Valores de 2027: CBS de 10,4% (alíquota de referência de 10,5%, reduzida em 0,1 ponto percentual) e IBS de 0,05% estadual e 0,05% municipal. Altere os campos para simular outras hipóteses.
+14927e7	Restaurar os parâmetros de 2027
+aa6c768	Informe o valor de cada item em reais, maior que zero, e alíquotas entre 0 e 100.
+a72e166	Simular
+9563d58	Números públicos
+a27935d	R$ 1,208 trilhão
+150954e	Reserva de liquidez do Tesouro Nacional em agosto de 2026, suficiente para 7,18 meses de vencimentos da dívida pública. Fonte: Tesouro Nacional, Relatório Mensal da Dívida.
+c40f28b	R$ 9,29 trilhões
+e0d0982	Estoque da Dívida Pública Federal em agosto de 2026. Fonte: Tesouro Nacional, Relatório Mensal da Dívida.
+37f5b38	R$ 400 bilhões
+1eb2e2b	Passivo estimado da exclusão do ICMS da base do PIS e da Cofins, a chamada tese do século, a valores da época, sem correção. Fonte: Ministério da Fazenda, Boletim Resultado Fiscal Estrutural, dezembro de 2025.
+a277619	R$ 140 bilhões
+9144810	Créditos de PIS/Pasep e de Cofins acumulados por cerca de 100 mil empresas. Fonte: Receita Federal, 03/06/2026.
+1d0c9f0	Alíquota de referência da CBS para 2027. Fonte: Resolução do Senado Federal nº 61/2026.
+263db22	A estimativa aparece em seguida.
+9d6b42b	Ver a estimativa agora
+8acaffc	Estimativa
+de19d14	Fernando Pinto Advogados. Relatório da estimativa de CBS e IBS, montado em <1></1>.
+dbd1b00	Valor das operações no mês
+5dd9b31	Débitos por item, no mês
+ecdda59	Item
+6af243c	Valor no mês
+66454da	CBS
+4f20154	IBS
+d5a45c1	Alíquota média aplicada
+4d9d88f	Débito sobre a operação
+9696be2	Crédito das aquisições
+0609ce9	Valor a recolher
+ddb4347	Saldo credor
+9849922	Alíquota média aplicada, estadual e municipal
+9b08260	CBS e IBS
+a4d10c5	Valor das operações com CBS e IBS, no mês
+272bfc3	CBS e IBS a recolher em <1></1>
+2f16a07	Saldo credor acumulado em <1></1>
+c25dbff	Estimativa com os parâmetros indicados. ICMS, ISS e os demais tributos não entram no cálculo. Os créditos consideram aquisições tributadas pela alíquota padrão, com os débitos pagos; CBS e IBS são apurados em separado, sem compensação entre um e outro.
+1fb9882	Estimativa preliminar, com base nos dados informados. A estimativa definitiva depende da análise dos documentos indicados na consulta formal e é feita depois da contratação, com outorga de procuração. As etapas estão <1>ao final desta página</1>.
+df09818	Imprimir ou salvar o relatório em PDF
+e9521a1	Receber o relatório por e-mail
+82d71b1	Opcional. O resultado já está nesta página; o envio serve para guardar uma cópia do relatório.
+0d01e2e	E-mail
+93b9e62	Autorizo o envio do relatório a este e-mail e o registro do pedido pelo escritório, apenas para esse fim (Lei nº 13.709/2018, art. 7º, I). Posso pedir a exclusão dos dados a qualquer momento (art. 18).
+0bfc8fa	Informe um e-mail válido e marque a autorização.
+8ac3d6f	Não foi possível enviar agora. O relatório pode ser impresso ou salvo em PDF.
+1222d98	O relatório foi enviado para o e-mail informado. A estimativa é preliminar: a definitiva depende dos documentos indicados na consulta formal.
+91eeed2	Enviar o relatório
+a9ea8ec	Parâmetros e base legal
+be18ec0	<1>CBS.</1> Alíquota de referência de 10,5% para 2027 (Resolução do Senado Federal nº 61/2026, art. 1º), que vale se a União não fixar alíquota própria por lei (Lei Complementar nº 214/2025, art. 14, § 3º). Em 2027 e 2028, a alíquota é reduzida em 0,1 ponto percentual (ADCT, art. 127; Lei Complementar nº 214/2025, art. 347), o que resulta em 10,4%.
+5bea9d9	<1>IBS.</1> Em 2027 e 2028, alíquota estadual de 0,05% e alíquota municipal de 0,05% (ADCT, art. 127; Lei Complementar nº 214/2025, art. 344).
+9e8e4fe	<1>Base de cálculo.</1> O valor da operação, sem o IBS e a CBS incidentes sobre ela (Lei Complementar nº 214/2025, art. 12, caput e § 2º, I).
+dce7dd5	<1>Reduções.</1> Redução de 30% (art. 127), redução de 60% (art. 128) e alíquota zero (arts. 125 e 143), aplicadas sobre as alíquotas de cada ente (art. 126, § 4º). Em 2027 e 2028, as alíquotas do IBS e a redução de 0,1 ponto percentual da CBS acompanham a mesma proporção (arts. 344, parágrafo único, I, e 347, § 1º, I).
+aa258fc	<1>Créditos.</1> O contribuinte do regime regular apropria créditos quando os débitos das aquisições são extintos; CBS e IBS são apurados em separado, sem compensação entre um e outro (Lei Complementar nº 214/2025, art. 47, caput e §§ 1º e 2º). O crédito não utilizado no período compensa débitos seguintes ou pode ser objeto de pedido de ressarcimento (art. 53, III e § 1º).
+d172ff1	Fontes: <1>Resolução do Senado Federal nº 61/2026</1>, <2>Lei Complementar nº 214/2025</2>, <3>Constituição Federal (ADCT)</3> e <4>notícia da Agência Senado de 09/12/2026</4>. Parâmetros conferidos em 16/12/2026.
+b8c732a	Números públicos exibidos durante a simulação: <1>Tesouro Nacional, Relatório Mensal da Dívida de agosto de 2026</1>, <2>Ministério da Fazenda, Boletim Resultado Fiscal Estrutural</2> e <3>notícia da Receita Federal de 03/06/2026</3>.
+6a5986d	O que a estimativa não considera
+b8af821	ICMS, ISS e os demais tributos, que continuam devidos em 2027 e 2028: as alíquotas do ICMS e do ISS só começam a ser reduzidas em 2029, e os dois impostos são extintos em 2033 (ADCT, arts. 128 e 129).
+b1077fa	O Imposto Seletivo.
+ed6f380	Os regimes específicos, como os de combustíveis, serviços financeiros e planos de saúde, o Simples Nacional e as compras governamentais.
+a10e594	Os demais tratamentos próprios que a lei prevê para determinados bens, serviços ou pessoas.
+c2df16f	Alíquota da CBS que a União venha a fixar por lei e as alíquotas de referência dos anos seguintes, que o Senado Federal ainda fixará (Lei Complementar nº 214/2025, art. 18).
+4d323fb	O enquadramento de cada operação depende da análise do caso.
+671c478	Consulta formal
+39865c6	A simulação é genérica. A consulta formal é a análise do caso por advogado do escritório, com base nos documentos da empresa, e só é feita a pedido do interessado. As etapas são estas:
+8061ffb	<1>Envio dos dados.</1> O interessado preenche os dados da empresa no formulário abaixo e os envia por e-mail ao escritório.
+6c32041	<1>Proposta.</1> O escritório responde com a proposta de trabalho, por escrito, com o objeto e as condições da contratação (Código de Ética e Disciplina da OAB, art. 48, caput e § 1º).
+997d0c2	<1>Aceite e procuração.</1> Aceita a proposta, o interessado outorga procuração ao advogado, com indicação da sociedade de que ele faz parte, para os atos necessários à análise (Lei nº 8.906/1994, arts. 5º e 15, § 3º).
+999339f	<1>Documentos.</1> Os documentos são enviados depois do aceite, pelo canal que o escritório indicar, e ficam sob sigilo profissional (Código de Ética e Disciplina da OAB, arts. 35 e 36).
+8c27cb4	Documentos para a consulta formal
+4a8d8ea	Contrato ou estatuto social consolidado e comprovante de inscrição no CNPJ.
+9262c81	Regime de tributação adotado e atividades exercidas, com os códigos CNAE.
+d4cbe2b	Faturamento dos últimos doze meses, por produto ou serviço, com os códigos NCM e NBS.
+4f48cdf	Principais aquisições de bens e serviços no mesmo período, por fornecedor e natureza.
+9c77ec3	Escriturações fiscais do período: EFD-Contribuições, EFD ICMS/IPI e, se houver, ECF.
+f690eec	Apurações do PIS/Pasep, da Cofins, do ICMS e do ISS no período.
+a53a906	Contratos de longo prazo com clientes, fornecedores e poder público, com as cláusulas de preço e de reajuste.
+b60038d	Benefícios e incentivos fiscais em uso, com os atos concessivos.
+990ab6b	Saldos credores e créditos em discussão administrativa ou judicial.
+e6ae399	Procuração assinada pelo representante legal, depois do aceite da proposta.
+007a22a	A lista é geral: a proposta indica os documentos de cada caso. Não envie documentos antes do aceite.
+bcb9a4b	Dados para a consulta formal
+ac62d05	Os campos são liberados depois da ciência das declarações do início da página.
+7ab959c	Consulta formal: reforma tributária (CBS e IBS)
+26c285d	Solicito proposta para consulta formal sobre os efeitos da reforma tributária. Dados da empresa:
+e20fa88	Razão social
+a2d9583	CNPJ
+30d4935	Nome do responsável
+6c98e86	Cargo
+52ac093	Telefone (opcional)
+6d9f5f1	Regime de tributação
+ba8aed3	Selecione
+8c81deb	Lucro real
+7fa2009	Lucro presumido
+37aa1be	Simples Nacional
+7c10b18	Outro
+1cc652f	Atividade principal
+9cc85a8	O que deseja ver analisado
+9d44982	Sem documentos nem informações sigilosas neste primeiro contato.
+580bf16	Incluir no e-mail os dados e o resultado da última simulação.
+32f7002	Os dados servem apenas para responder ao pedido e preparar a proposta (Lei nº 13.709/2018, arts. 6º, I a III, e 7º, V), ficam sob sigilo profissional (Código de Ética e Disciplina da OAB, arts. 35 e 36) e podem ser corrigidos ou excluídos a pedido do titular (Lei nº 13.709/2018, art. 18). O envio não estabelece, por si só, a contratação do escritório. Este site não guarda nem transmite os dados: o botão abre o seu programa de e-mail com a mensagem pronta, e o envio é feito por você.
+c20236f	Informe a razão social, o nome do responsável e um e-mail válido.
+21ec7b3	Preparar o e-mail
+da7c2f8	Copiar a mensagem
+255bee3	Mensagem preparada
+d48b201	Se o programa de e-mail não abrir, copie a mensagem e envie para
+67732c7	Procuração
+d59cb28	Depois de recebida e aceita a proposta do escritório, os campos abaixo montam a minuta da procuração. A minuta é montada no próprio navegador: nada é enviado nem guardado. O instrumento é redigido em português, impresso, assinado pelo representante legal e encaminhado ao escritório.
+e38cde8	Recebi a proposta do escritório e aceitei os seus termos.
+6e6a35d	Dados do outorgante
+e0a5a52	Razão social do outorgante
+4be5b71	CNPJ do outorgante
+e7f7133	Endereço da sede
+79b8a3c	Nome do representante legal
+5ad1422	Cargo do representante legal
+1022b10	CPF do representante legal
+2e0f267	Cidade e Estado da assinatura
+85bf824	Preencha todos os campos da procuração.
+c19220c	Montar a minuta
+ce925c0	Imprimir ou salvar em PDF
 # ---- monitor
 dfde478	Monitor jurídico | Fernando Pinto Advogados
 bf971e2	Precedentes, atos normativos e mudanças operacionais que impactam o setor empresarial e o contribuinte, nas áreas de atuação do escritório, com os dispositivos legais aplicáveis, a fonte oficial e a aplicação prática.
@@ -1202,7 +1364,6 @@ f138c95	Memória de cálculo atualizada
 fa0449b	Projeção de débitos a compensar
 765074c	Declarações de compensação já transmitidas
 ef5824b	Limpar as marcações
-ce925c0	Imprimir ou salvar em PDF
 37c22d4	Voltar ao monitor
 eb9cf92	Fernando Pinto Advogados. Informe de caráter informativo, com a interpretação do escritório, que não é necessariamente a dominante e não substitui a análise de cada caso. As estratégias são hipóteses a avaliar conforme o contexto. Fontes e limites da conferência estão indicados acima.
 c40dc97	CARF aprova súmulas que reconhecem os expurgos inflacionários na atualização de indébitos e admitem estimativas parceladas no saldo negativo | Fernando Pinto Advogados

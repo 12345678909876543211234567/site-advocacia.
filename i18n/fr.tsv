@@ -2454,3 +2454,165 @@ bc941c1 Décisions et calculs homologués dans la procédure d’origine
 45b38fe Actes de cession et requêtes de communication au tribunal et à l’entité débitrice
 b943444 Contrats garantis par des créances judiciaires sur l’État (precatórios) ou adossés à celles-ci
 fe76259 Liste des actions en cours et à introduire contre l’Union
+
+# ---- simulador (página simulador.html)
+27df347 Simulateur
+c7cafcd Simulateur de la réforme fiscale : CBS et IBS en 2027 | Fernando Pinto Advogados
+21d98b7 Estimation de la CBS et de l’IBS sur une opération en 2027, avec le taux de référence fixé par le Sénat fédéral et les taux de transition de l’IBS. Calcul effectué dans le navigateur, à caractère informatif.
+61956b4 Simulateur de la réforme fiscale
+8d5c8d1 Estimation de la CBS et de l’IBS sur une opération, avec les paramètres de 2027 : le taux de référence de la CBS fixé par le Sénat fédéral et les taux de transition de l’IBS. Le calcul est effectué dans le navigateur lui-même : les valeurs saisies ne sont ni envoyées ni conservées.
+a564184 Simulation
+4cea36b Avant de simuler
+aedcbad Je déclare avoir connaissance de ce que :
+344a2b4 cette simulation a un caractère purement informatif, dans les termes de l’art. 39 du Code d’éthique et de discipline de l’OAB et de l’art. 3, caput, du Provimento n° 205/2021 du Conseil fédéral de l’OAB (CFOAB), règles qui s’étendent à l’internet conformément à l’art. 46 du même Code ;
+8492cc6 elle ne constitue ni consultation, ni avis, ni conseil juridique et ne remplace pas l’analyse d’un avocat, conformément à l’annexe unique du Provimento n° 205/2021 du CFOAB, qui n’admet pas de réponse automatique et indiscriminée aux consultations juridiques, et au point 3.1 de la Recommandation n° 001/2024 du CFOAB, selon lequel aucune activité réservée aux avocats n’est déléguée à des systèmes ;
+0f0bb5f les montants sont des estimations, calculées de manière automatique à partir de paramètres généraux de la législation et des données que j’ai fournies, sans garantie d’exactitude, conformément à l’art. 1er et à l’art. 3, II, du Provimento n° 205/2021 du CFOAB et à l’art. 2, paragraphe unique, II, du Code d’éthique et de discipline de l’OAB, qui exigent une information objective, véridique et qui n’induise pas en erreur ;
+7a0f0e0 il n’y a pas de promesse de résultat, interdite par l’art. 6, paragraphe unique, du Provimento n° 205/2021 du CFOAB, et la situation concrète de chaque entreprise peut conduire à des montants différents ;
+b76d1fa l’outil a été développé avec l’appui de l’intelligence artificielle, sous la responsabilité du cabinet, information fournie eu égard aux points 4.1 et 4.2 de la Recommandation n° 001/2024 du CFOAB ;
+0549f25 l’utilisation de l’outil n’emporte ni offre de services ni engagement du cabinet, conformément aux art. 5 et 7 du Code d’éthique et de discipline de l’OAB ;
+c9296b2 la consultation formelle, avec analyse de documents par un avocat du cabinet, n’a lieu qu’à ma demande : dans ce cas, je serai orienté vers l’envoi des données et vers la proposition du cabinet, contractualisée par écrit dans les termes de l’art. 48 du Code d’éthique et de discipline de l’OAB, et la procuration n’est donnée qu’après l’acceptation de la proposition, conformément aux art. 5 et 15, § 3, de la loi n° 8.906/1994 (Statut de la profession d’avocat [Estatuto da Advocacia]) ; les données et les documents envoyés sont placés sous le secret professionnel des art. 35 et 36 du même Code.
+2a7cc35 J’ai lu les déclarations ci-dessus et j’en ai pris connaissance.
+bc40e44 Le simulateur nécessite JavaScript, qui est désactivé dans ce navigateur.
+c2571fb Données de l’opération
+886604b Poste <1>1</1>
+8f5e2dc Valeur sur le mois, hors CBS et IBS (R$)
+6fe8493 Traitement
+34d10be Taux normal
+704437e Réduction de 30 % : services de professions réglementées (art. 127)
+970f416 Réduction de 60 % : éducation, santé, aliments et autres cas de l’art. 128
+a76e3c1 Taux zéro : panier alimentaire de base (cesta básica) et autres cas des art. 125 et 143
+c9202b1 Bien ou service (facultatif)
+cce5f29 Code NCM ou NBS (facultatif)
+6a826c1 Supprimer le poste
+8ba3c7f Ajouter un poste
+88992cc Jusqu’à huit postes, un pour chaque bien ou service ayant un traitement propre. La qualification dépend du bien ou du service et des conditions de la loi complémentaire n° 214/2025.
+49de43a Acquisitions ouvrant droit à crédit sur le mois, hors CBS et IBS (R$)
+6b3ec1b Facultatif. Tient compte d’acquisitions imposées au taux normal, dont la taxe due a été payée.
+36def3a Période de l’estimation
+2aae7a0 1 mois
+93b0380 3 mois
+a662f32 6 mois
+5985311 12 mois
+611b031 L’estimation répète les valeurs du mois sur toute la période.
+c18e733 Commune et État de destination (facultatif)
+2104931 La commune, la description et le code ne modifient pas le calcul dans cette version : ils accompagnent le rapport et la demande de consultation formelle.
+c3424b7 Paramètres du calcul
+2dea5a3 Taux normal de la CBS (%)
+f8c280d Taux étatique de l’IBS (%)
+72ff2d1 Taux municipal de l’IBS (%)
+30d2ef5 Valeurs de 2027 : CBS de 10,4 % (taux de référence de 10,5 %, réduit de 0,1 point de pourcentage) et IBS de 0,05 % pour le taux étatique et de 0,05 % pour le taux municipal. Modifiez les champs pour simuler d’autres hypothèses.
+14927e7 Rétablir les paramètres de 2027
+aa6c768 Indiquez la valeur de chaque poste en reais, supérieure à zéro, et des taux compris entre 0 et 100.
+a72e166 Simuler
+9563d58 Chiffres publics
+a27935d R$ 1 208 milliards
+150954e Réserve de liquidité du Trésor national en août 2026, suffisante pour 7,18 mois d’échéances de la dette publique. Source : Trésor national, Rapport mensuel de la dette (Relatório Mensal da Dívida).
+c40f28b R$ 9 290 milliards
+e0d0982 Encours de la dette publique fédérale en août 2026. Source : Trésor national, Rapport mensuel de la dette (Relatório Mensal da Dívida).
+37f5b38 R$ 400 milliards
+1eb2e2b Passif estimé de l’exclusion de l’ICMS de la base du PIS et de la Cofins, la « thèse du siècle » (tese do século), aux valeurs de l’époque, sans actualisation. Source : ministère des Finances, Bulletin du résultat budgétaire structurel (Boletim Resultado Fiscal Estrutural), décembre 2025.
+a277619 R$ 140 milliards
+9144810 Crédits de PIS/Pasep et de Cofins accumulés par environ 100 000 entreprises. Source : Receita Federal, 03/06/2026.
+1d0c9f0 Taux de référence de la CBS pour 2027. Source : résolution du Sénat fédéral n° 61/2026.
+263db22 L’estimation s’affiche ensuite.
+9d6b42b Voir l’estimation maintenant
+8acaffc Estimation
+de19d14 Fernando Pinto Advogados. Rapport de l’estimation de CBS et d’IBS, établi le <1></1>.
+dbd1b00 Valeur des opérations sur le mois
+5dd9b31 Taxe due par poste, sur le mois
+ecdda59 Poste
+6af243c Valeur sur le mois
+66454da CBS
+4f20154 IBS
+d5a45c1 Taux moyen appliqué
+4d9d88f Taxe due sur l’opération
+9696be2 Crédit sur les acquisitions
+0609ce9 Montant à payer
+ddb4347 Solde créditeur
+9849922 Taux moyen appliqué, étatique et municipal
+9b08260 CBS et IBS
+a4d10c5 Valeur des opérations avec CBS et IBS, sur le mois
+272bfc3 CBS et IBS à payer sur <1></1>
+2f16a07 Solde créditeur accumulé sur <1></1>
+c25dbff Estimation avec les paramètres indiqués. L’ICMS, l’ISS et les autres impôts n’entrent pas dans le calcul. Les crédits tiennent compte d’acquisitions imposées au taux normal, dont la taxe due a été payée ; la CBS et l’IBS sont déterminés séparément, sans compensation entre l’une et l’autre.
+1fb9882 Estimation préliminaire, fondée sur les données fournies. L’estimation définitive dépend de l’analyse des documents indiqués dans la consultation formelle et est réalisée après l’engagement du cabinet, avec octroi d’une procuration. Les étapes figurent <1>à la fin de cette page</1>.
+df09818 Imprimer ou enregistrer le rapport en PDF
+e9521a1 Recevoir le rapport par e-mail
+82d71b1 Facultatif. Le résultat figure déjà sur cette page ; l’envoi sert à conserver une copie du rapport.
+0d01e2e E-mail
+93b9e62 J’autorise l’envoi du rapport à cette adresse e-mail et l’enregistrement de la demande par le cabinet, à cette seule fin (loi n° 13.709/2018, art. 7, I). Je peux demander la suppression des données à tout moment (art. 18).
+0bfc8fa Indiquez une adresse e-mail valide et cochez l’autorisation.
+8ac3d6f L’envoi n’a pas pu être effectué pour le moment. Le rapport peut être imprimé ou enregistré en PDF.
+1222d98 Le rapport a été envoyé à l’adresse e-mail indiquée. L’estimation est préliminaire : l’estimation définitive dépend des documents indiqués dans la consultation formelle.
+91eeed2 Envoyer le rapport
+a9ea8ec Paramètres et base légale
+be18ec0 <1>CBS.</1> Taux de référence de 10,5 % pour 2027 (résolution du Sénat fédéral n° 61/2026, art. 1er), qui s’applique si l’Union ne fixe pas son propre taux par une loi (loi complémentaire n° 214/2025, art. 14, § 3). En 2027 et 2028, le taux est réduit de 0,1 point de pourcentage (ADCT, art. 127 ; loi complémentaire n° 214/2025, art. 347), ce qui donne 10,4 %.
+5bea9d9 <1>IBS.</1> En 2027 et 2028, taux étatique de 0,05 % et taux municipal de 0,05 % (ADCT, art. 127 ; loi complémentaire n° 214/2025, art. 344).
+9e8e4fe <1>Base de calcul.</1> La valeur de l’opération, sans l’IBS et la CBS dus sur celle-ci (loi complémentaire n° 214/2025, art. 12, caput et § 2, I).
+dce7dd5 <1>Réductions.</1> Réduction de 30 % (art. 127), réduction de 60 % (art. 128) et taux zéro (art. 125 et 143), appliqués aux taux de chaque entité fédérée (art. 126, § 4). En 2027 et 2028, les taux de l’IBS et la réduction de 0,1 point de pourcentage de la CBS suivent la même proportion (art. 344, paragraphe unique, I, et 347, § 1, I).
+aa258fc <1>Crédits.</1> Le contribuable relevant du régime normal (regime regular) comptabilise des crédits lorsque les dettes afférentes aux acquisitions sont éteintes ; la CBS et l’IBS sont déterminés séparément, sans compensation entre l’une et l’autre (loi complémentaire n° 214/2025, art. 47, caput et §§ 1 et 2). Le crédit non utilisé au cours de la période compense des dettes ultérieures ou peut faire l’objet d’une demande de remboursement (art. 53, III et § 1).
+d172ff1 Sources : <1>résolution du Sénat fédéral n° 61/2026</1>, <2>loi complémentaire n° 214/2025</2>, <3>Constitution fédérale (ADCT)</3> et <4>annonce de l’Agência Senado du 09/12/2026</4>. Paramètres vérifiés le 16/12/2026.
+b8c732a Chiffres publics affichés pendant la simulation : <1>Trésor national, Rapport mensuel de la dette (Relatório Mensal da Dívida) d’août 2026</1>, <2>ministère des Finances, Bulletin du résultat budgétaire structurel (Boletim Resultado Fiscal Estrutural)</2> et <3>annonce de la Receita Federal du 03/06/2026</3>.
+6a5986d Ce que l’estimation ne prend pas en compte
+b8af821 L’ICMS, l’ISS et les autres impôts, qui restent dus en 2027 et 2028 : les taux de l’ICMS et de l’ISS ne commencent à être réduits qu’en 2029, et les deux impôts sont supprimés en 2033 (ADCT, art. 128 et 129).
+b1077fa L’impôt sélectif (Imposto Seletivo).
+ed6f380 Les régimes spécifiques, comme ceux des combustibles, des services financiers et des plans de santé, le Simples Nacional et les achats publics.
+a10e594 Les autres traitements propres que la loi prévoit pour certains biens, services ou personnes.
+c2df16f Le taux de la CBS que l’Union viendrait à fixer par une loi et les taux de référence des années suivantes, que le Sénat fédéral doit encore fixer (loi complémentaire n° 214/2025, art. 18).
+4d323fb La qualification de chaque opération dépend de l’analyse du cas.
+671c478 Consultation formelle
+39865c6 La simulation est générique. La consultation formelle est l’analyse du cas par un avocat du cabinet, sur la base des documents de l’entreprise, et n’est réalisée qu’à la demande de l’intéressé. Les étapes sont les suivantes :
+8061ffb <1>Envoi des données.</1> L’intéressé saisit les données de l’entreprise dans le formulaire ci-dessous et les envoie par e-mail au cabinet.
+6c32041 <1>Proposition.</1> Le cabinet répond par la proposition de mission, par écrit, avec l’objet et les conditions de son engagement (Code d’éthique et de discipline de l’OAB, art. 48, caput et § 1).
+997d0c2 <1>Acceptation et procuration.</1> Une fois la proposition acceptée, l’intéressé donne procuration à l’avocat, avec indication de la société d’avocats dont il fait partie, pour les actes nécessaires à l’analyse (loi n° 8.906/1994, art. 5 et 15, § 3).
+999339f <1>Documents.</1> Les documents sont envoyés après l’acceptation, par le canal que le cabinet indiquera, et sont placés sous le secret professionnel (Code d’éthique et de discipline de l’OAB, art. 35 et 36).
+8c27cb4 Documents pour la consultation formelle
+4a8d8ea Statuts consolidés et justificatif d’inscription au CNPJ.
+9262c81 Régime d’imposition adopté et activités exercées, avec les codes CNAE.
+d4cbe2b Chiffre d’affaires des douze derniers mois, par produit ou service, avec les codes NCM et NBS.
+4f48cdf Principales acquisitions de biens et de services sur la même période, par fournisseur et par nature.
+9c77ec3 Écritures fiscales numériques de la période : EFD-Contribuições, EFD ICMS/IPI et, le cas échéant, ECF.
+f690eec Déterminations du PIS/Pasep, de la Cofins, de l’ICMS et de l’ISS sur la période.
+a53a906 Contrats de longue durée conclus avec les clients, les fournisseurs et les pouvoirs publics, avec les clauses de prix et de révision.
+b60038d Avantages fiscaux et incitations fiscales en cours d’utilisation, avec les actes d’octroi.
+990ab6b Soldes créditeurs et crédits en litige administratif ou judiciaire.
+e6ae399 Procuration signée par le représentant légal, après l’acceptation de la proposition.
+007a22a La liste est générale : la proposition indique les documents de chaque cas. N’envoyez pas de documents avant l’acceptation.
+bcb9a4b Données pour la consultation formelle
+ac62d05 Les champs sont activés après la prise de connaissance des déclarations du début de la page.
+7ab959c Consultation formelle : réforme fiscale (CBS et IBS)
+26c285d Je sollicite une proposition pour une consultation formelle sur les effets de la réforme fiscale. Données de l’entreprise :
+e20fa88 Dénomination sociale
+a2d9583 CNPJ
+30d4935 Nom du responsable
+6c98e86 Fonction
+52ac093 Téléphone (facultatif)
+6d9f5f1 Régime d’imposition
+ba8aed3 Sélectionnez
+8c81deb Bénéfice réel (lucro real)
+7fa2009 Bénéfice présumé (lucro presumido)
+37aa1be Simples Nacional
+7c10b18 Autre
+1cc652f Activité principale
+9cc85a8 Ce que vous souhaitez voir analysé
+9d44982 Sans documents ni informations confidentielles lors de ce premier contact.
+580bf16 Inclure dans l’e-mail les données et le résultat de la dernière simulation.
+32f7002 Les données servent uniquement à répondre à la demande et à préparer la proposition (loi n° 13.709/2018, art. 6, I à III, et 7, V), sont placées sous le secret professionnel (Code d’éthique et de discipline de l’OAB, art. 35 et 36) et peuvent être rectifiées ou supprimées à la demande de la personne concernée (loi n° 13.709/2018, art. 18). L’envoi n’emporte pas, à lui seul, l’engagement du cabinet. Ce site ne conserve ni ne transmet les données : le bouton ouvre votre logiciel de messagerie avec le message prêt, et c’est vous qui effectuez l’envoi.
+c20236f Indiquez la dénomination sociale, le nom du responsable et une adresse e-mail valide.
+21ec7b3 Préparer l’e-mail
+da7c2f8 Copier le message
+255bee3 Message préparé
+d48b201 Si le logiciel de messagerie ne s’ouvre pas, copiez le message et envoyez-le à
+67732c7 Procuration
+d59cb28 Une fois la proposition du cabinet reçue et acceptée, les champs ci-dessous permettent d’établir le projet de procuration. Le projet est établi dans le navigateur lui-même : rien n’est envoyé ni conservé. L’acte est rédigé en portugais, imprimé, signé par le représentant légal et transmis au cabinet.
+e38cde8 J’ai reçu la proposition du cabinet et j’en ai accepté les termes.
+6e6a35d Données du mandant
+e0a5a52 Dénomination sociale du mandant
+4be5b71 CNPJ du mandant
+e7f7133 Adresse du siège social
+79b8a3c Nom du représentant légal
+5ad1422 Fonction du représentant légal
+1022b10 CPF du représentant légal
+2e0f267 Ville et État de signature
+85bf824 Remplissez tous les champs de la procuration.
+c19220c Établir le projet

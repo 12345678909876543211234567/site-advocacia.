@@ -10,22 +10,30 @@
   if (!form) return;
   var lang = d.documentElement.lang || 'pt-BR';
   var pontoDecimal = /^en/i.test(lang);   // inglês: ponto decimal; demais idiomas do site: vírgula
+  var loc = /^en$/i.test(lang) ? 'en-GB' : lang;   // números e datas: inglês britânico, como o texto do site
+  var DP = /^fr/i.test(lang) ? ' : ' : ': ';        // dois-pontos entre rótulo e valor (o francês pede espaço antes)
   var menosMov = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
   function el(id) { return d.getElementById(id); }
   var aceite = el('sim-aceite'), dados = el('sim-dados'), res = el('sim-resultado'), erro = el('sim-erro');
   var par = { cbs: el('sim-cbs'), e: el('sim-ibs-e'), m: el('sim-ibs-m') };
 
   function numero(n, casas) {
-    try { return new Intl.NumberFormat(lang, { maximumFractionDigits: casas }).format(n); }
+    try { return new Intl.NumberFormat(loc, { maximumFractionDigits: casas }).format(n); }
     catch (x) { return String(n); }
   }
   function moeda(n) {
-    try { return new Intl.NumberFormat(lang, { style: 'currency', currency: 'BRL' }).format(n); }
-    catch (x) { return 'R$ ' + n.toFixed(2); }
+    // "R$" em todos os idiomas (sem isso o espanhol mostra "BRL") e milhar sempre separado
+    try { return new Intl.NumberFormat(loc, { style: 'currency', currency: 'BRL', currencyDisplay: 'narrowSymbol', useGrouping: 'always' }).format(n); }
+    catch (x) {
+      try { return new Intl.NumberFormat(loc, { style: 'currency', currency: 'BRL' }).format(n); }
+      catch (y) { return 'R$ ' + n.toFixed(2); }
+    }
   }
   function pct(n) {
-    try { return new Intl.NumberFormat(lang, { style: 'percent', maximumFractionDigits: 4 }).format(n / 100); }
-    catch (x) { return n + '%'; }
+    var t;
+    try { t = new Intl.NumberFormat(loc, { style: 'percent', maximumFractionDigits: 4 }).format(n / 100); }
+    catch (x) { t = n + '%'; }
+    return /^fr/i.test(lang) ? t : t.replace(/\s+%/, '%');   // como no texto do site: "10,4%"; no francês, "10,4 %"
   }
   function centavos(n) { return Math.round((n + Number.EPSILON) * 100) / 100; }
   function texto(n) { return n ? n.textContent.replace(/\s+/g, ' ').trim() : ''; }
@@ -98,7 +106,7 @@
     return nosItens().map(function (n, i) {
       var s = campo(n, 'trat'), o = s.options[s.selectedIndex];
       return { n: i + 1, titulo: texto(n.querySelector('.sim-item-titulo')), valor: ler(campo(n, 'valor').value), trat: parseFloat(s.value) || 0,
-               tratTxt: texto(o).split(':')[0], desc: campo(n, 'desc').value.replace(/\s+/g, ' ').trim(), ncm: campo(n, 'ncm').value.replace(/\s+/g, ' ').trim(),
+               tratTxt: texto(o).split(':')[0].trim(), desc: campo(n, 'desc').value.replace(/\s+/g, ' ').trim(), ncm: campo(n, 'ncm').value.replace(/\s+/g, ' ').trim(),
                rotValor: texto(n.querySelector('label[for="' + campo(n, 'valor').id + '"]')) };
     });
   }
@@ -167,14 +175,15 @@
     rel.textContent = '';
     function linhaRel(rot, v) {
       var linha = d.createElement('div'), dt = d.createElement('dt'), dd = d.createElement('dd');
-      dt.textContent = rot + ':'; dd.textContent = v;
+      dt.textContent = rot + DP.replace(/ $/, ''); dd.textContent = v;
       linha.appendChild(dt); linha.appendChild(dd); rel.appendChild(linha);
     }
     lista.forEach(function (i) {
       linhaRel(i.titulo, [i.desc, i.ncm, moeda(i.valor), i.tratTxt].filter(function (x) { return x; }).join(' · '));
     });
-    ['sim-aquis', 'sim-meses', 'sim-munic'].forEach(function (id) { var v = valorDe(id); if (v) linhaRel(rotulo(id), v); });
-    try { escrever('sim-rel-data', new Intl.DateTimeFormat(lang, { dateStyle: 'long' }).format(new Date())); }
+    if (aq > 0) linhaRel(rotulo('sim-aquis'), moeda(aq));
+    ['sim-meses', 'sim-munic'].forEach(function (id) { var v = valorDe(id); if (v) linhaRel(rotulo(id), v); });
+    try { escrever('sim-rel-data', new Intl.DateTimeFormat(loc, { dateStyle: 'long' }).format(new Date())); }
     catch (x) { escrever('sim-rel-data', new Date().toLocaleDateString()); }
     // dados estruturados da última simulação (para o envio do relatório por e-mail)
     ultimo = { v: 1, idioma: lang, itens: lista.map(function (i) { return { valor: i.valor, trat: i.trat, desc: i.desc, ncm: i.ncm }; }),
@@ -234,14 +243,14 @@
   var CAMPOS_CF = ['sim-cf-razao', 'sim-cf-cnpj', 'sim-cf-nome', 'sim-cf-cargo', 'sim-cf-email', 'sim-cf-fone', 'sim-cf-regime', 'sim-cf-ativ', 'sim-cf-pedido'];
   function mensagemCF() {
     var linhas = [texto(el('sim-cf-abertura')), ''];
-    CAMPOS_CF.forEach(function (id) { var v = valorDe(id); if (v) linhas.push(rotulo(id) + ': ' + v); });
+    CAMPOS_CF.forEach(function (id) { var v = valorDe(id); if (v) linhas.push(rotulo(id) + DP + v); });
     if (el('sim-cf-incluir').checked && !res.hidden) {
-      linhas.push('', texto(el('sim-titulo')) + ':');
+      linhas.push('', texto(el('sim-titulo')) + DP.replace(/ $/, ''));
       [].forEach.call(el('sim-rel-dados').children, function (n) { linhas.push(texto(n.querySelector('dt')) + ' ' + texto(n.querySelector('dd'))); });
       [].forEach.call(res.querySelectorAll('.sim-linha > div, .sim-cartao dl > div'), function (n) {
         if (n.hidden) return;
         var cartao = n.closest('.sim-cartao'), pre = cartao ? texto(cartao.querySelector('h4')) + ' / ' : '';
-        linhas.push(pre + texto(n.querySelector('dt')) + ': ' + texto(n.querySelector('dd')));
+        linhas.push(pre + texto(n.querySelector('dt')) + DP + texto(n.querySelector('dd')));
       });
     }
     return linhas.join('\n');

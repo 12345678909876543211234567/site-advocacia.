@@ -440,7 +440,7 @@ gravar('index.html', ini)
 # acrescentar <a href="simulador.html">Simulador</a> ao menu de temas.html e de index.html, incluir 'simulador.html'
 # em paginas() e na ordem dos grupos de i18n/gerar_idiomas.py e traduzir as unidades novas nos quatro idiomas.
 SIMULADOR_ATUALIZADO = '2026-12-16'
-SIMULADOR_PUBLICO = False
+SIMULADOR_PUBLICO = True
 tem_simulador = os.path.exists(os.path.join(RAIZ, 'simulador', 'conteudo.html'))
 if tem_simulador:
     extra_sim = '<link rel="stylesheet" href="assets/simulador-3.css">\n'
