@@ -16,10 +16,10 @@
 .fpia-brilho{fill:none;stroke:#fff;stroke-width:.9;stroke-linecap:round;opacity:.7}
 .fpia-visor{fill:url(#fpia-vidro);fill-opacity:.92;stroke:#cdae62;stroke-width:.7}
 .fpia-reflexo{fill:none;stroke:#fff;stroke-width:.8;stroke-linecap:round;opacity:.35}
-.fpia-ouro{fill:url(#fpia-vidro-placa);stroke:#cdae62;stroke-width:.45}
-.fpia-ouro-topo{fill:url(#fpia-vidro-topo);stroke:#cdae62;stroke-width:.55}
-.fpia-haste{fill:none;stroke:#d4b76e;stroke-width:.8;stroke-linecap:round}
-.fpia-mola{fill:none;stroke:#cdae62;stroke-width:.7;stroke-linecap:round}
+.fpia-ouro{fill:url(#fpia-vidro-ouro);stroke:#a8741c;stroke-width:.45}
+.fpia-ouro-topo{fill:url(#fpia-vidro-ouro-topo);stroke:#b07d22;stroke-width:.55}
+.fpia-haste{fill:none;stroke:#c89232;stroke-width:.9;stroke-linecap:round}
+.fpia-mola{fill:none;stroke:#c89232;stroke-width:.8;stroke-linecap:round}
 .fpia-chip{fill:url(#fpia-vidro-corpo);stroke:#cdae62;stroke-width:.6}
 .fpia-trilha{fill:none;stroke:#c89232;stroke-width:.35;opacity:.8}
 .fpia-nucleo{fill:url(#fpia-led)}
@@ -32,7 +32,7 @@
 .fpia-sorriso{fill:none;stroke:#7dffa6;stroke-width:1.2;stroke-linecap:round}
 .fpia-halo{fill:#7dffa6;opacity:.28}
 .fpia-led{fill:url(#fpia-led)}
-.fpia-antena{fill:none;stroke:#d4b76e;stroke-width:.9;stroke-linecap:round}
+.fpia-antena{fill:none;stroke:#c89232;stroke-width:1;stroke-linecap:round}
 .fpia-pescoco{fill:url(#fpia-vidro-corpo);stroke:#cdae62;stroke-width:.5}
 .fpia-terno{fill:url(#fpia-vidro-corpo);stroke:#cdae62;stroke-width:.6}
 .fpia-brilho-vidro{fill:none;stroke:#fff;stroke-width:1;stroke-linecap:round;opacity:.85}
