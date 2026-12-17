@@ -25,6 +25,9 @@
     emailPadrao: 'fernandopinto@fernandopintoadv.com.br',
     emailFiscal: 'fiscal@fernandopintoadv.com.br',
     codigoEtica: 'https://www.oab.org.br/leisnormas/legislacao/resolucoes/02-2015',
+    // IA (opcional): endereço da ponte em servidor/assistente-ia.js. Vazio = só as respostas locais.
+    // Mesmo com a IA ligada, as regras abaixo continuam: pergunta complexa = outorga; 2ª pergunta = aviso de ética.
+    ia: '',
     // sinais de pergunta complexa, sobre caso concreto ou que pede resposta assertiva (texto já sem acentos)
     complexas: [
       /\b(meu|minha|meus|minhas|nosso|nossa|nossos|nossas|comigo|conosco)\b/,
@@ -142,11 +145,34 @@
     return PARAMETROS.complexas.some(function (re) { return re.test(n); });
   }
 
-  // ---------------------------------------------------------------- marca do robô
-  var MARCA = '<svg viewBox="-6 -22 96 109" aria-hidden="true" focusable="false">' +
-    '<path class="robo-antena" d="M42 -2V-10"/><circle class="robo-sinal" cx="42" cy="-14" r="5"/>' +
-    '<path class="robo-mono" d="M0 0H72L84 12H12V57L0 45Z M24 24H84V60H36V81L24 69V48H72V36H24Z"/>' +
-    '<g class="robo-olhos"><rect x="33" y="38.5" width="9" height="7" rx="1"/><rect x="54" y="38.5" width="9" height="7" rx="1"/></g></svg>';
+  // ---------------------------------------------------------------- marca do robô: alienzinho FP (cabeça em gota, terno preto, gravata fina verde)
+  // Os gradientes ficam num SVG próprio, sempre renderizado, para servirem a todas as cópias do desenho.
+  var DEFS = '<svg class="alien-defs" aria-hidden="true" focusable="false" width="0" height="0"><defs>' +
+    '<radialGradient id="alien-pele" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#f1fde9"/><stop offset=".42" stop-color="#bdeaa6"/><stop offset=".8" stop-color="#7cc46b"/><stop offset="1" stop-color="#4f9a4c"/></radialGradient>' +
+    '<radialGradient id="alien-olho" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#3a3f3a"/><stop offset="1" stop-color="#050605"/></radialGradient>' +
+    '<linearGradient id="alien-terno" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset=".55" stop-color="#111"/><stop offset="1" stop-color="#000"/></linearGradient>' +
+    '<linearGradient id="alien-gravata" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f9e57"/><stop offset=".5" stop-color="#7fd89a"/><stop offset="1" stop-color="#1f7a3f"/></linearGradient>' +
+    '</defs></svg>';
+  var MARCA = '<svg class="alien" viewBox="0 0 64 82" aria-hidden="true" focusable="false">' +
+    '<ellipse class="alien-sombra" cx="32" cy="78.5" rx="13" ry="2.6"/>' +
+    '<g class="alien-corpo">' +
+      '<g class="alien-perna alien-perna-e"><path d="M28 63V73"/><ellipse cx="26.6" cy="74.4" rx="3.6" ry="2"/></g>' +
+      '<g class="alien-perna alien-perna-d"><path d="M36 63V73"/><ellipse cx="37.4" cy="74.4" rx="3.6" ry="2"/></g>' +
+      '<path class="alien-braco alien-braco-e" d="M23.5 52.5Q19 57 19.5 62"/><circle class="alien-mao alien-braco-e" cx="19.6" cy="62.6" r="2"/>' +
+      '<path class="alien-braco alien-braco-d" d="M40.5 52.5Q45 57 44.5 62"/><circle class="alien-mao alien-braco-d" cx="44.4" cy="62.6" r="2"/>' +
+      '<path class="alien-terno" d="M23 51.5Q32 47 41 51.5L42.5 64Q32 67.5 21.5 64Z"/>' +
+      '<path class="alien-camisa" d="M28 49.6L32 57.5L36 49.6Q32 48.6 28 49.6Z"/>' +
+      '<path class="alien-gravata" d="M30.9 50.2H33.1L32.7 52.4H31.3Z M31.3 52.4L30.5 60.6L32 62.4L33.5 60.6L32.7 52.4Z"/>' +
+      '<g class="alien-cabeca">' +
+        '<path class="alien-antena" d="M32 6.5Q33.5 2.5 36.5 1.6"/><circle class="alien-sinal" cx="37.4" cy="1.6" r="1.9"/>' +
+        '<path class="alien-pele" d="M32 5C26 13 11.5 19 11.5 32.5C11.5 44 20.5 50.5 32 50.5C43.5 50.5 52.5 44 52.5 32.5C52.5 19 38 13 32 5Z"/>' +
+        '<ellipse class="alien-brilho" cx="23" cy="22" rx="4.6" ry="2.6" transform="rotate(-35 23 22)"/>' +
+        '<g class="alien-olhos"><ellipse cx="24.6" cy="32.5" rx="5.1" ry="6.6" transform="rotate(-12 24.6 32.5)"/><ellipse cx="39.4" cy="32.5" rx="5.1" ry="6.6" transform="rotate(12 39.4 32.5)"/>' +
+          '<circle class="alien-luz" cx="23" cy="30" r="1.7"/><circle class="alien-luz" cx="37.8" cy="30" r="1.7"/></g>' +
+        '<path class="alien-sorriso" d="M28.2 42.2Q32 45.4 35.8 42.2"/>' +
+        '<ellipse class="alien-bochecha" cx="19.4" cy="40.6" rx="2.6" ry="1.5"/><ellipse class="alien-bochecha" cx="44.6" cy="40.6" rx="2.6" ry="1.5"/>' +
+      '</g>' +
+    '</g></svg>';
 
   // ---------------------------------------------------------------- painel de conversa
   var botao = el('button', 'robo-botao');
@@ -169,7 +195,9 @@
     '<form class="robo-forma" autocomplete="off"><label class="robo-oculto" for="robo-campo">Sua pergunta</label>' +
     '<input id="robo-campo" type="text" maxlength="' + PARAMETROS.maxCaracteres + '" placeholder="Escreva sua pergunta" enterkeyhint="send">' +
     '<button type="submit" aria-label="Enviar"></button></form>' +
-    '<p class="robo-nota">Respostas automáticas, de caráter informativo (Provimento nº&nbsp;205/2021 do CFOAB). O que você escreve fica só no seu navegador: não é gravado nem enviado.</p>';
+    '<p class="robo-nota">' + (PARAMETROS.ia
+      ? 'Respostas automáticas, de caráter informativo. Para responder, a pergunta é processada fora do seu navegador: não escreva dados pessoais nem detalhes do seu caso.'
+      : 'Respostas automáticas, de caráter informativo (Provimento nº&nbsp;205/2021 do CFOAB). O que você escreve fica só no seu navegador: não é gravado nem enviado.') + '</p>';
 
   var conversa, sugestoes, campo, iniciado = false;
   var juridicas = +(sessionStorage.getItem('robo-juridicas') || 0);
@@ -186,6 +214,14 @@
     var t = fala('robo', function (m) { m.classList.add('digitando'); m.innerHTML = '<i></i><i></i><i></i>'; m.setAttribute('aria-label', 'Escrevendo'); });
     setTimeout(function () { t.remove(); depois(); }, reduzir ? 150 : 650);
   }
+  function digitandoAte(promessa) {
+    return new Promise(function (ok) {
+      var t = fala('robo', function (m) { m.classList.add('digitando'); m.innerHTML = '<i></i><i></i><i></i>'; m.setAttribute('aria-label', 'Escrevendo'); });
+      var minimo = new Promise(function (ok2) { setTimeout(ok2, reduzir ? 150 : 650); });
+      Promise.all([promessa, minimo]).then(function (v) { t.remove(); ok(v[0]); });
+    });
+  }
+
   function p(m, texto) { var e = el('p', null, texto); m.appendChild(e); return e; }
   function link(pai, rotulo, href) { var a = el('a', null, rotulo); a.href = (href.charAt(0) === '#' || /^https?:\/\//.test(href)) ? href : raiz + href; pai.appendChild(a); return a; }
   function convite(m, assunto, area) {
@@ -237,6 +273,18 @@
       });
     });
   }
+  // Pergunta à IA (se ligada). Devolve o texto ou null; em qualquer falha, o site usa a resposta local.
+  function perguntarIA(pergunta, r) {
+    if (!PARAMETROS.ia || !w.fetch) return Promise.resolve(null);
+    var corpo = { pergunta: pergunta, informe: r ? { titulo: r.titulo, area: r.area, resumo: r.resumo } : null };
+    var tempo = new Promise(function (ok) { setTimeout(function () { ok(null); }, 15000); });
+    var pedido = fetch(PARAMETROS.ia, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(corpo) })
+      .then(function (x) { return x.ok ? x.json() : null; })
+      .then(function (j) { return j && j.texto ? String(j.texto) : null; })
+      .catch(function () { return null; });
+    return Promise.race([pedido, tempo]);
+  }
+
   function responder(pergunta) {
     carregarBase().then(function () {
       var r = sobreEsteInforme(pergunta) ? (base || []).filter(function (x) { return x.id === idInforme; })[0] : melhorInforme(pergunta);
@@ -246,22 +294,26 @@
       sessionStorage.setItem('robo-juridicas', juridicas);
       var assunto = r ? 'Monitor: ' + r.titulo : 'Contato pelo site';
       var area = r ? r.area : '';
-      digitando(function () {
+      var etica = juridicas > PARAMETROS.perguntasLivres, outorga = !etica && complexa(pergunta);
+      var usaIA = !etica && !outorga && !(r && r.cautela);
+      var espera = digitandoAte(usaIA ? perguntarIA(pergunta, r) : Promise.resolve(null));
+      espera.then(function (textoIA) {
         fala('robo', function (m) {
-          if (juridicas > PARAMETROS.perguntasLivres) return respostaEtica(m, assunto, area);
-          if (complexa(pergunta)) return respostaOutorga(m, assunto, area);
-          if (!r) {
-            p(m, 'Não encontrei esse assunto entre os informes do Monitor jurídico. Questões assim dependem de análise do time, que é serviço sujeito a outorga.');
-            return convite(m, assunto, area);
-          }
-          if (r.cautela) {
+          if (etica) return respostaEtica(m, assunto, area);
+          if (outorga) return respostaOutorga(m, assunto, area);
+          if (r && r.cautela) {
             p(m, 'Esse tema está no Monitor, mas pede análise cuidadosa de cada situação antes de qualquer conclusão. É informação que depende de outorga.');
             var e1 = p(m, ''); link(e1, 'Ler o informe: ' + r.titulo, 'monitor/' + r.id + '.html');
             return convite(m, assunto, area);
           }
-          p(m, 'Em linhas gerais: ' + frases(r.resumo, PARAMETROS.frasesResumo));
-          if (r.id !== idInforme) { var e2 = p(m, ''); link(e2, 'Ler o informe completo', 'monitor/' + r.id + '.html'); }
-          p(m, 'Como isso se aplica à sua empresa é análise que depende de outorga.');
+          if (textoIA) textoIA.split(/\n{2,}/).forEach(function (t) { if (t.trim()) p(m, t.trim()); });
+          else if (!r) {
+            p(m, 'Não encontrei esse assunto entre os informes do Monitor jurídico. Questões assim dependem de análise do time, que é serviço sujeito a outorga.');
+            return convite(m, assunto, area);
+          }
+          else p(m, 'Em linhas gerais: ' + frases(r.resumo, PARAMETROS.frasesResumo));
+          if (r && r.id !== idInforme) { var e2 = p(m, ''); link(e2, 'Ler o informe completo', 'monitor/' + r.id + '.html'); }
+          p(m, r ? 'Como isso se aplica à sua empresa é análise que depende de outorga.' : 'Como isso se aplica ao seu caso é análise do time, que depende de outorga.');
           convite(m, assunto, area);
         });
         chips(['Como usar o site', 'Falar com o time']);
@@ -308,6 +360,7 @@
   }
 
   function montar() {
+    d.body.insertAdjacentHTML('afterbegin', DEFS);
     d.body.appendChild(painel);
     d.body.appendChild(botao);
     conversa = painel.querySelector('.robo-conversa');
@@ -420,8 +473,8 @@
   }
 
   function estilo() {
-    if (d.querySelector('link[href$="robo-1.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-1.css';
+    if (d.querySelector('link[href$="robo-2.css"]')) return;
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }
