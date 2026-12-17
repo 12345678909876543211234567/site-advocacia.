@@ -1,0 +1,112 @@
+/* Giro, versão 3 (17/12/2026): símbolo FP em vidro com cristais entrelaçados, dourado mesclado com cinza e azulado.
+   Giro, versão 2 (17/12/2026): serviços e seções do site em carrossel 3D em volta das iniciais FP em bloco 3D.
+   Primeira seção da página inicial. Sem JavaScript, com movimento reduzido ou no botão "Ver em lista", vira uma grade simples. */
+.giro{--giro-topo:0px;--giro-alto:100svh;--carW:clamp(124px,15vw,212px);--carH:clamp(92px,10.5vw,138px);--fpS:clamp(118px,17vw,214px);position:relative;background:var(--nevoa,#eeede9);border-bottom:1px solid var(--fio,#d3d2ce)}
+.giro-palco{position:relative}
+.giro-chamada{font-size:14px;color:var(--grafite,#414141)}
+.giro h2{font-weight:500;font-size:clamp(28px,3.4vw,46px);line-height:1.08;letter-spacing:-.01em}
+.giro-foco .f-tipo{font-size:13px;color:var(--grafite,#414141)}
+.giro-foco .f-nome{font-weight:500;font-size:clamp(18px,1.7vw,22px);line-height:1.25;margin-top:2px}
+.giro-foco .f-texto{font-size:15px;line-height:1.5;margin-top:4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.giro-foco .f-ir{display:inline-block;margin-top:6px;font-weight:500;font-size:15px}
+.giro-ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.giro-ctrl button{font:inherit;font-size:14px;min-height:44px;min-width:44px;padding:0 14px;background:var(--papel,#fff);color:var(--tinta);border:1px solid var(--tinta);cursor:pointer}
+.giro-ctrl button:hover{background:var(--tinta);color:var(--papel,#fff)}
+.giro-ctrl .g-seta{font-size:20px;line-height:1;padding:0}
+.giro-ctrl [hidden]{display:none}
+
+.giro-cartao{position:relative;display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 16px;background:var(--folha,#fbfbf9);color:var(--tinta);text-decoration:none;box-shadow:var(--relevo,0 12px 24px -12px rgba(0,0,0,.42));transition:background-color .25s,color .25s}
+.giro-cartao .c-tipo{font-size:12px;color:var(--grafite,#414141)}
+.giro-cartao b{font-weight:500;font-size:clamp(15px,1.35vw,19px);line-height:1.2}
+.giro-cartao .c-texto{font-size:15px;line-height:1.5;margin-top:4px}
+.giro-cartao .c-seta{margin-top:auto;font-size:15px}
+.giro-cartao .c-acao{display:none}
+
+/* Bloco FP: só aparece no carrossel */
+.giro-bloco{display:none}
+
+/* Grade (modo lista) */
+.giro:not(.giro-3d) .giro-palco{max-width:var(--largura,1240px);margin-inline:auto;padding:clamp(56px,7vw,104px) var(--margem,20px) clamp(48px,6.5vw,96px);display:flex;flex-direction:column}
+.giro:not(.giro-3d) .giro-cabeca{max-width:720px}
+.giro:not(.giro-3d) .giro-foco{display:none}
+.giro:not(.giro-3d) .giro-pe{order:-1}
+.giro:not(.giro-3d) .giro-anel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px;margin-top:32px}
+.giro:not(.giro-3d) .giro-cartao .c-seta{display:none}
+.giro:not(.giro-3d) .giro-cartao:hover{background:var(--tinta);color:var(--papel,#fff)}
+.giro:not(.giro-3d) .giro-cartao:hover .c-tipo{color:#c9c9c9}
+.giro:not(.giro-3d) .giro-pe{order:2}
+
+/* Carrossel 3D */
+.giro-3d{height:calc(var(--giro-alto)*2.2)}
+.giro-3d .giro-palco{position:sticky;top:var(--giro-topo);height:var(--giro-alto);overflow:hidden;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:grab}
+.giro-3d .giro-palco.arrastando{cursor:grabbing}
+.giro-3d .giro-cabeca{position:absolute;left:0;right:0;top:clamp(14px,3.2vh,32px);z-index:5;text-align:center;padding-inline:20px;pointer-events:none}
+.giro-3d .giro-pe{position:absolute;left:50%;bottom:clamp(12px,3vh,28px);z-index:120;width:min(560px,calc(100% - 32px));transform:translateX(-50%);text-align:center;cursor:auto}
+.giro-3d .giro-ctrl{justify-content:center}
+.giro-3d .giro-anel{position:absolute;inset:0}
+.giro-3d .giro-anel li{position:absolute;left:50%;top:50%;width:var(--carW);height:var(--carH);margin:calc(var(--carH)/-2) 0 0 calc(var(--carW)/-2);will-change:transform,opacity}
+.giro-3d .giro-cartao .c-texto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+/* quadros com relativa transparência */
+.giro-3d .giro-cartao{background:rgba(251,251,249,.58);-webkit-backdrop-filter:blur(7px) saturate(1.1);backdrop-filter:blur(7px) saturate(1.1);border:1px solid rgba(255,255,255,.55);box-shadow:0 14px 28px -16px rgba(0,0,0,.45)}
+.giro-3d .giro-cartao.na-frente{background:rgba(12,12,12,.74);color:var(--papel,#fff);border-color:rgba(255,255,255,.14)}
+.giro-3d .giro-cartao.na-frente .c-tipo{color:#cfcfcf}
+.giro-3d .giro-cartao:focus-visible{outline-offset:4px}
+
+/* Iniciais FP em bloco 3D, no centro do anel */
+.giro-3d .giro-bloco{display:block;position:absolute;left:50%;top:44%;width:var(--fpS);height:calc(var(--fpS)*81/84);margin:calc(var(--fpS)*-81/168) 0 0 calc(var(--fpS)/-2);z-index:50;perspective:900px;pointer-events:none}
+.giro-fp{position:relative;width:100%;height:100%;transform-style:preserve-3d;--luz-lado:92;--fundo:calc(var(--fpS)*.26)}
+.giro-fp .fp-c{position:absolute;inset:0;width:100%;height:100%;overflow:visible;transform:translateZ(calc(var(--z)*var(--fundo)));backface-visibility:visible}
+.giro-fp .fp-meio path{fill:hsl(205 14% calc((var(--luz-lado) - 4)*1%));fill-opacity:.2}
+.giro-fp .fp-frente path,.giro-fp .fp-tras path{fill:url(#fp-degrade);fill-opacity:.48;stroke:url(#fp-linha);stroke-width:1.25px;stroke-linejoin:miter;vector-effect:non-scaling-stroke}
+
+/* Quadro que cresce com a página (sem rolagem própria): palco solto, da altura da tela */
+.giro-3d.giro-fixo{height:auto}
+.giro-3d.giro-fixo .giro-palco{position:relative;top:auto}
+
+@media (max-width:700px){
+  .giro{--carW:118px;--carH:84px;--fpS:104px}
+  .giro-3d{height:calc(var(--giro-alto)*2)}
+  .giro h2{font-size:26px}
+  .giro-chamada{font-size:13px}
+  .giro-foco .f-tipo{display:none}
+  .giro-foco .f-nome{font-size:17px}
+  .giro-foco .f-texto{font-size:14px}
+  .giro-ctrl{margin-top:8px;gap:6px}
+  .giro-ctrl button{padding:0 10px;font-size:13px}
+  .giro-cartao{padding:10px 12px}
+  .giro-cartao b{font-size:14px}
+  .giro-cartao .c-tipo{font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){.giro-cartao{transition:none}}
+@media print{.giro-3d{height:auto}.giro-ctrl{display:none}}
+
+/* Trilhas de circuito na marca e fios dourados da máquina FP até cada quadro, como num computador quântico (17/12/2026) */
+.giro-fp .fp-c .fp-circ path{fill:none;stroke:#a89062;stroke-width:.6px;stroke-opacity:.85;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.giro-fp .fp-c .fp-circ circle{fill:#f3ead3;stroke:#a89062;stroke-width:.6px;vector-effect:non-scaling-stroke}
+.giro-fios{display:none}
+.giro-3d .giro-fios{display:block;position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none;overflow:visible}
+.giro-fios .fio{fill:none;stroke:#b3a06f;stroke-width:.6;stroke-opacity:.6}
+.giro-fios .pulso{fill:none;stroke:#d9c48e;stroke-width:1.1;stroke-opacity:.8;stroke-linecap:round;stroke-dasharray:1.5 22;animation:fp-pulso 2.4s linear infinite}
+.giro-fios .no{fill:#f3ead3;stroke:#a89062;stroke-width:.7}
+.giro-fios .con{fill:#a89062;opacity:.85}
+.giro-fios .fio-frente .fio{stroke-width:1;stroke-opacity:.9}
+.giro-fios .fio-frente .pulso{stroke-width:1.6}
+@keyframes fp-pulso{to{stroke-dashoffset:-23.5}}
+@media (prefers-reduced-motion:reduce){.giro-fios .pulso{animation:none}}
+@media print{.giro-fios{display:none}}
+.giro-3d .giro-fios-frente{z-index:55}
+/* luz que corre pelo contorno da marca, dando vida e fluidez ao símbolo */
+.giro-fp .fp-c .fp-luz{fill:none;stroke:#ead6a0;stroke-width:2px;stroke-linecap:round;stroke-dasharray:7 93;vector-effect:non-scaling-stroke;animation:fp-luz 6s linear infinite}
+.giro-fp .fp-tras .fp-luz{animation-delay:-3s}
+@keyframes fp-luz{to{stroke-dashoffset:-100}}
+@media (prefers-reduced-motion:reduce){.giro-fp .fp-c .fp-luz{animation:none;stroke-opacity:0}}
+
+/* Cristais entrelaçados entre as faces (opção 3 mesclada, 17/12/2026): dourado, cinza e azulado, com nervura dourada */
+.giro-fp .fp-cr{position:absolute;display:block;backface-visibility:visible;pointer-events:none;
+ background:linear-gradient(90deg,transparent 48.5%,rgba(160,128,72,.85) 50%,transparent 51.5%),
+ linear-gradient(115deg,rgba(214,228,236,.92),rgba(222,222,222,.9) 35%,rgba(234,216,174,.92) 65%,rgba(206,222,234,.92));
+ box-shadow:inset 0 0 0 1px rgba(255,255,255,.65)}
+.giro-fp .fp-cr.h{width:calc(var(--fundo)*1.12);height:calc(var(--fpS)*.0655);clip-path:polygon(0 50%,20% 0,80% 0,100% 50%,80% 100%,20% 100%)}
+.giro-fp .fp-cr.v{width:calc(var(--fpS)*.0655);height:calc(var(--fundo)*1.12);clip-path:polygon(50% 0,100% 20%,100% 80%,50% 100%,0 80%,0 20%);
+ background:linear-gradient(0deg,transparent 48.5%,rgba(160,128,72,.85) 50%,transparent 51.5%),
+ linear-gradient(25deg,rgba(214,228,236,.92),rgba(222,222,222,.9) 35%,rgba(234,216,174,.92) 65%,rgba(206,222,234,.92))}
