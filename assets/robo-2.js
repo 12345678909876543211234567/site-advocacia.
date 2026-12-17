@@ -27,7 +27,7 @@
     codigoEtica: 'https://www.oab.org.br/leisnormas/legislacao/resolucoes/02-2015',
     // IA (opcional): endereço da ponte em servidor/assistente-ia.js. Vazio = só as respostas locais.
     // Mesmo com a IA ligada, as regras abaixo continuam: pergunta complexa = outorga; 3ª pergunta = direcionamento ao time com o aviso de ética.
-    ia: '',
+    ia: 'https://assistente-ia.fernandopinto.workers.dev/',
     // sinais de pergunta complexa, sobre caso concreto ou que pede resposta assertiva (texto já sem acentos)
     complexas: [
       /\b(meu|minha|meus|minhas|nosso|nossa|nossos|nossas|comigo|conosco)\b/,
