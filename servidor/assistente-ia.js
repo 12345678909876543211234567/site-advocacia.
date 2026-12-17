@@ -1,6 +1,6 @@
 /* Ponte entre o assistente do site e a IA (Google Gemini API), para rodar como Cloudflare Worker.
    A chave fica só no servidor (segredo GEMINI_API_KEY), nunca no site. Nada é gravado aqui.
-   Variáveis: GEMINI_API_KEY (segredo), MODELO (ex.: o modelo Pro mais recente do Gemini), ORIGEM (https://fernandopintoadv.com.br).
+   Só é preciso cadastrar o segredo GEMINI_API_KEY. MODELO e ORIGEM são opcionais (padrões abaixo).
    Use a chave de um projeto com faturamento ativo: no nível gratuito o Google pode usar o conteúdo para treinar e revisar por pessoas. */
 
 const INSTRUCOES = `Você é o FP IA, assistente virtual do site do escritório Fernando Pinto Advogados (Recife e Natal). Responde dúvidas jurídicas em linhas gerais, com foco em Direito Tributário (fiscal) e Societário, à luz da legislação brasileira.
@@ -20,8 +20,11 @@ const json = (corpo, status, origem) => new Response(JSON.stringify(corpo), {
   status, headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': origem,
     'access-control-allow-methods': 'POST, OPTIONS', 'access-control-allow-headers': 'content-type', 'vary': 'origin' } });
 
+const PADRAO = { MODELO: 'gemini-4-argon', ORIGEM: 'https://fernandopintoadv.com.br' };
+
 export default {
-  async fetch(req, env) {
+  async fetch(req, env0) {
+    const env = { MODELO: env0.MODELO || PADRAO.MODELO, ORIGEM: env0.ORIGEM || PADRAO.ORIGEM, GEMINI_API_KEY: env0.GEMINI_API_KEY };
     const origem = req.headers.get('origin') || '';
     const permitida = origem === env.ORIGEM || origem === env.ORIGEM.replace('://', '://www.');
     if (!permitida) return new Response('origem não permitida', { status: 403 });
