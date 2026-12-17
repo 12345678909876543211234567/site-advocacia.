@@ -152,12 +152,14 @@
     return PARAMETROS.complexas.some(function (re) { return re.test(n); });
   }
 
-  // ---------------------------------------------------------------- marca do robô: robô FP IA (cabeça = monograma FP em 3D, visor com olhos, "IA" no peito)
+  // ---------------------------------------------------------------- marca do robô: robô FP IA (cabeça = robô quântico dourado, visor com olhos, "IA" no peito)
   // Os gradientes ficam num SVG próprio, sempre renderizado, para servirem a todas as cópias do desenho.
   var DEFS = '<svg class="fpia-defs" aria-hidden="true" focusable="false" width="0" height="0"><defs>' +
     '<linearGradient id="fpia-placa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#effde8"/><stop offset=".38" stop-color="#b6e8a0"/><stop offset=".78" stop-color="#6fc160"/><stop offset="1" stop-color="#3aa463"/></linearGradient>' +
     '<linearGradient id="fpia-terno" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset=".55" stop-color="#111"/><stop offset="1" stop-color="#000"/></linearGradient>' +
     '<radialGradient id="fpia-led" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#eafff0"/><stop offset=".45" stop-color="#7dffa6"/><stop offset="1" stop-color="#2f9e57"/></radialGradient>' +
+    '<linearGradient id="fpia-ouro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a4e12"/><stop offset=".3" stop-color="#e9be55"/><stop offset=".55" stop-color="#fff1b8"/><stop offset=".8" stop-color="#c89232"/><stop offset="1" stop-color="#6b4510"/></linearGradient>' +
+    '<radialGradient id="fpia-vidro" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#1d3a2a"/><stop offset="1" stop-color="#05080a"/></radialGradient>' +
     '</defs></svg>';
   var MONOGRAMA = 'M0 0 L72 0 L84 12 L12 12 L12 57 L0 45 Z M24 24 L84 24 L84 60 L36 60 L36 81 L24 69 L24 48 L72 48 L72 36 L24 36 Z';
   var MARCA = '<svg class="fpia" viewBox="0 0 64 82" aria-hidden="true" focusable="false">' +
@@ -165,18 +167,23 @@
     '<g class="fpia-corpo">' +
       '<g class="fpia-perna fpia-perna-e"><path d="M28 63.5V73"/><ellipse cx="26.6" cy="74.4" rx="3.6" ry="2"/></g>' +
       '<g class="fpia-perna fpia-perna-d"><path d="M36 63.5V73"/><ellipse cx="37.4" cy="74.4" rx="3.6" ry="2"/></g>' +
-      '<rect class="fpia-pescoco" x="24" y="43" width="6" height="4.5" rx="1"/>' +
+      '<rect class="fpia-pescoco" x="29" y="43" width="6" height="4.5" rx="1"/>' +
       '<path class="fpia-terno" d="M22 46.5H42Q44.5 46.5 44.5 49V61Q44.5 63.5 42 63.5H22Q19.5 63.5 19.5 61V49Q19.5 46.5 22 46.5Z"/>' +
       '<rect class="fpia-tela" x="24" y="50" width="16" height="9.6" rx="2"/>' +
       '<text class="fpia-ia" x="32" y="57.5" text-anchor="middle">IA</text>' +
       '<g class="fpia-cabeca">' +
-        '<path class="fpia-antena" d="M41 4Q41.5 0 43.6 -1.6"/><circle class="fpia-sinal" cx="44.2" cy="-2" r="1.9"/>' +
-        '<path class="fpia-placa-fundo" transform="translate(12.2 4.6) scale(.5)" d="' + MONOGRAMA + '"/>' +
-        '<path class="fpia-placa" transform="translate(11 3.5) scale(.5)" d="' + MONOGRAMA + '"/>' +
-        '<path class="fpia-brilho" d="M12.5 4.6H45.5"/>' +
-        '<rect class="fpia-visor" x="23.4" y="21.8" width="23" height="5.4" rx="2.7"/>' +
-        '<g class="fpia-olhos"><circle class="fpia-halo" cx="30.6" cy="24.5" r="2.6"/><circle class="fpia-halo" cx="39.6" cy="24.5" r="2.6"/>' +
-          '<circle class="fpia-led" cx="30.6" cy="24.5" r="1.6"/><circle class="fpia-led" cx="39.6" cy="24.5" r="1.6"/></g>' +
+        // cabeça = robô quântico: candelabro dourado em três andares, visor de vidro com os olhos, molas de cobre e o chip de qubits
+        '<path class="fpia-antena" d="M32 2.2V-1.4"/>' +
+        '<g class="fpia-sinal"><circle class="fpia-bloch" cx="32" cy="-5" r="3.4"/><ellipse class="fpia-orbita" cx="32" cy="-5" rx="3.4" ry="1.1"/><path class="fpia-vetor" d="M32 -5L34.1 -7.4"/><circle class="fpia-qubit" cx="34.1" cy="-7.4" r=".8"/></g>' +
+        '<path class="fpia-haste" d="M12.6 6V22.5M51.4 6V22.5M19.8 25V34.6M44.2 25V34.6"/>' +
+        '<path class="fpia-ouro" d="M11 3.8V6.4A21 3 0 0 0 53 6.4V3.8Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="3.8" rx="21" ry="3"/>' +
+        '<rect class="fpia-visor" x="15.5" y="9" width="33" height="11" rx="4.2"/><path class="fpia-reflexo" d="M18.5 11.2H29"/>' +
+        '<g class="fpia-olhos"><circle class="fpia-halo" cx="26.6" cy="14.6" r="2.8"/><circle class="fpia-halo" cx="37.4" cy="14.6" r="2.8"/>' +
+          '<circle class="fpia-led" cx="26.6" cy="14.6" r="1.7"/><circle class="fpia-led" cx="37.4" cy="14.6" r="1.7"/></g>' +
+        '<path class="fpia-ouro" d="M15 22.2V24.4A17 2.5 0 0 0 49 24.4V22.2Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="22.2" rx="17" ry="2.5"/>' +
+        '<path class="fpia-mola" d="M21.5 25.2Q23.1 25.94 21.5 26.68Q19.9 27.42 21.5 28.16Q23.1 28.90 21.5 29.64Q19.9 30.38 21.5 31.12Q23.1 31.86 21.5 32.60"/><path class="fpia-mola" d="M27 25.2Q28.6 25.94 27 26.68Q25.4 27.42 27 28.16Q28.6 28.90 27 29.64Q25.4 30.38 27 31.12Q28.6 31.86 27 32.60"/><path class="fpia-mola" d="M37 25.2Q38.6 25.94 37 26.68Q35.4 27.42 37 28.16Q38.6 28.90 37 29.64Q35.4 30.38 37 31.12Q38.6 31.86 37 32.60"/><path class="fpia-mola" d="M42.5 25.2Q44.1 25.94 42.5 26.68Q40.9 27.42 42.5 28.16Q44.1 28.90 42.5 29.64Q40.9 30.38 42.5 31.12Q44.1 31.86 42.5 32.60"/>' +
+        '<path class="fpia-ouro" d="M20 33.6V35.4A12 2 0 0 0 44 35.4V33.6Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="33.6" rx="12" ry="2"/>' +
+        '<rect class="fpia-chip" x="27" y="37" width="10" height="6.2" rx="1.2"/><path class="fpia-trilha" d="M29 38.6H35M29 41.6H35M30 37.6V42.6M34 37.6V42.6"/><circle class="fpia-nucleo" cx="32" cy="40.1" r="1.3"/>' +
       '</g>' +
       // braços por cima, para os gestos aparecerem; em repouso ficam ao lado do corpo
       '<g class="fpia-membro fpia-braco-e"><path class="fpia-braco" d="M19.5 49.5Q15.5 54.5 16 60.5"/><circle class="fpia-mao" cx="16.1" cy="61.2" r="2"/></g>' +
