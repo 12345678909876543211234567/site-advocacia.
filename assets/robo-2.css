@@ -27,17 +27,21 @@
 .fpia-orbita{fill:none;stroke:#e9be55;stroke-width:.45;stroke-dasharray:1 .7}
 .fpia-vetor{fill:none;stroke:#7dffa6;stroke-width:.6;stroke-linecap:round}
 .fpia-qubit{fill:#7dffa6}
+.fpia-brilho-olho{fill:#fff}
+.fpia-bochecha{fill:#ff9aa8;opacity:.45}
+.fpia-sorriso{fill:none;stroke:#7dffa6;stroke-width:1.2;stroke-linecap:round}
 .fpia-halo{fill:#7dffa6;opacity:.28}
 .fpia-led{fill:url(#fpia-led)}
 .fpia-antena{fill:none;stroke:#c89232;stroke-width:1.2;stroke-linecap:round}
-.fpia-pescoco{fill:#2a2a2a;stroke:#9a6a1c;stroke-width:.4}
-.fpia-terno{fill:url(#fpia-terno)}
+.fpia-pescoco{fill:#e6eaee;stroke:#9aa4ad;stroke-width:.5}
+.fpia-terno{fill:url(#fpia-terno);stroke:#aab3bb;stroke-width:.8}
 .fpia-tela{fill:#0b0f0c;stroke:#3aa463;stroke-width:.7}
-.fpia-ia{fill:#7dffa6;font:700 7.4px/1 Jost,Arial,sans-serif;letter-spacing:.5px}
-.fpia-braco{fill:none;stroke:#151515;stroke-width:3.2;stroke-linecap:round}
+.fpia-ia{fill:#7dffa6;font:700 6.4px/1 Jost,Arial,sans-serif;letter-spacing:.2px}
+.fpia-ia-fp{fill:#f6d77e}
+.fpia-braco{fill:none;stroke:#c9d0d6;stroke-width:3.2;stroke-linecap:round}
 .fpia-mao{fill:#e9be55;stroke:#9a6a1c;stroke-width:.5}
-.fpia-perna path{fill:none;stroke:#151515;stroke-width:3.8;stroke-linecap:round}
-.fpia-perna ellipse{fill:#000}
+.fpia-perna path{fill:none;stroke:#c9d0d6;stroke-width:3.8;stroke-linecap:round}
+.fpia-perna ellipse{fill:#8f9aa4}
 .fpia-sombra{fill:rgba(0,0,0,.16)}
 /* vida do robô: o robo-2.js alterna andar, mão no queixo e coçar a cabeça */
 .fpia-gesto{display:none}
@@ -69,7 +73,7 @@
 @keyframes fpia-coca{0%{transform:rotate(150deg) scale(.4);opacity:0}16%{transform:rotate(0) scale(1);opacity:1}22%,32%,42%,52%,62%,72%{transform:rotate(5deg)}27%,37%,47%,57%,67%,80%{transform:rotate(-3deg)}100%{transform:rotate(150deg) scale(.4);opacity:0}}
 @keyframes fpia-inclina{0%,100%{transform:rotate(0)}18%,80%{transform:rotate(-6deg)}}
 .robo-botao .fpia-sinal{transform-origin:32px -5px;animation:fpia-sinal 2.6s ease-in-out infinite}
-.fpia-olhos{transform-origin:32px 14.6px;animation:fpia-pisca 5.5s infinite}
+.fpia-olhos{transform-origin:32px 13.3px;animation:fpia-pisca 5.5s infinite}
 @keyframes fpia-sinal{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
 @keyframes fpia-pisca{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
 .robo-aberto .robo-botao .fpia-corpo{transform:translateY(-1px)}
