@@ -1,6 +1,279 @@
 {
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-17",
   "registros": [
+    {
+      "id": "2026-12-15-congresso-lei-15588-cide-digital-imposto-seletivo",
+      "data": "2026-12-15",
+      "registro": "2026-12-17",
+      "area": "Fiscal",
+      "orgao": "Congresso",
+      "tipo": "Ato normativo",
+      "temas": ["Imposto Seletivo", "Plataformas digitais", "IRPJ/CSLL", "Aplicações financeiras"],
+      "impacto": "Alto",
+      "favoravel": false,
+      "titulo": "Lei nº 15.588/2026 cria a CIDE-Digital, fixa as alíquotas do Imposto Seletivo de 2027 e tributa em 5% os rendimentos de LCI, LCA, CRI e CRA",
+      "resumo": "A Lei nº 15.588, de 15/12/2026 (DOU de 16/12/2026), reúne mudanças tributárias com datas diferentes de início. Cria a CIDE-Digital, de 5% sobre a receita bruta mensal de serviços digitais (exploração da atenção digital, intermediação digital e exploração econômica de dados) prestados por agentes com receita bruta global de € 750 milhões e de R$ 100 milhões ou mais no Brasil, com retenção pela pessoa jurídica do País que pagar ou remeter valores a beneficiário no exterior (arts. 1º a 13). Fixa em 25% a CSLL das pessoas jurídicas do art. 1º, § 1º, I, da Lei Complementar nº 105/2001, que a Agência Senado identifica como bancos (art. 16). Estabelece as alíquotas do Imposto Seletivo para veículos, aeronaves, embarcações, produtos fumígenos, bebidas alcoólicas e açucaradas e concursos de prognósticos, com efeitos a partir de 02/02/2027 (arts. 17 a 34). Sujeita ao imposto de renda na fonte de 5% os rendimentos de LCI, CRI, LCA, CRA e LIG auferidos por pessoas físicas, a partir de 1º/01/2027, sem alcançar os títulos emitidos e integralizados até 31/12/2026 (arts. 36 a 38). E permite às instituições da Lei nº 14.467/2022 converter em crédito compensável o IRPJ e a CSLL sobre o saldo de perdas com créditos, por opção comunicada à Receita Federal até 31/12/2026 (art. 15). A CIDE-Digital e a nova alíquota da CSLL produzem efeitos a partir do primeiro dia do quarto mês subsequente ao da publicação (art. 40, I). O registro entra no Monitor como mudança que exige atenção: a maior parte das empresas não é contribuinte da CIDE-Digital, mas pode ser alcançada pela retenção, pelo custo dos serviços digitais, pelo Imposto Seletivo na cadeia ou pela tributação dos títulos.",
+      "precedentes": ["Lei nº 15.588/2026", "Constituição Federal, arts. 149, § 5º, e 153, VIII", "Lei nº 11.033/2004, art. 3º, II e IV", "Medida Provisória nº 1.399/2026"],
+      "alerta": {"texto": "Lei nº 15.588/2026: LCI, CRI, LCA, CRA e LIG emitidos e integralizados até 31/12/2026 seguem as regras anteriores de imposto de renda; a opção das instituições da Lei nº 14.467/2022 sobre perdas com créditos deve ser comunicada à Receita Federal até a mesma data.", "prazo": "2026-12-31"},
+      "antes": "Não havia contribuição federal sobre a receita de serviços digitais: a Emenda Constitucional nº 143/2026 incluiu na Constituição a autorização para a União instituir contribuição de intervenção no domínio econômico sobre agentes econômicos de grande porte que prestem serviços digitais (art. 149, § 5º). O Imposto Seletivo está previsto no art. 153, VIII, da Constituição, com alíquotas fixadas em lei ordinária (§ 6º, VI); as de 2027 constavam da Medida Provisória nº 1.399, de 04/11/2026, que o quadro do Planalto ainda indica como em tramitação. A remuneração de letras hipotecárias, CRI e LCI e a de CDA, WA, CDCA, LCA e CRA eram isentas do imposto de renda, na fonte e na declaração de ajuste anual das pessoas físicas (Lei nº 11.033/2004, art. 3º, II e IV, na redação que o Planalto exibia em 17/12/2026). Segundo a Agência Senado, a CSLL dos bancos era de 20%, e a Receita Federal retinha 3,5% das contribuições destinadas ao Sistema S.",
+      "agora": "CIDE-Digital (Capítulo I). Contribuinte é o agente econômico de grande porte, no País ou no exterior, que no ano-calendário anterior tenha tido, cumulativamente, receita bruta global de € 750 milhões e receita bruta de R$ 100 milhões ou mais com serviços digitais a usuários no Brasil ou com dados de titulares no Brasil, somadas as receitas do grupo econômico (arts. 2º e 5º). São alcançadas a exploração da atenção digital (publicidade ou conteúdo patrocinado exibido a usuário no Brasil), a intermediação digital com ao menos uma parte no Brasil e a exploração econômica de dados de titular localizado no Brasil. Ficam fora, entre outros, os serviços financeiros e de pagamento de instituições autorizadas pelo Banco Central ou pela CVM, as telecomunicações, o fornecimento de bens, serviços ou conteúdo digital pelo próprio prestador, a publicidade em interface cuja finalidade principal seja conteúdo jornalístico sob responsabilidade editorial do contribuinte ou de empresa do grupo e os serviços de segurança da informação (art. 2º, parágrafo único). A base é a receita bruta mensal, excluídos os tributos cobrados do tomador, os descontos incondicionais, os valores repassados a outro contribuinte pelo mesmo anúncio e os valores de terceiros, de modo que, na intermediação, conta a remuneração do intermediário (art. 7º). A alíquota é de 5%, pode ser reduzida pelo Poder Executivo e admite redução de até 75% para quem utiliza intensivamente mão de obra com vínculo empregatício no País (art. 9º). O pagamento é feito até o último dia útil do mês seguinte (art. 10). Quando o beneficiário está no exterior, a pessoa jurídica domiciliada no País que pagar, creditar, entregar, empregar ou remeter os valores retém e recolhe a contribuição, como antecipação do devido pelo contribuinte (art. 4º, §§ 2º e 3º); as empresas do grupo domiciliadas no País respondem solidariamente (art. 5º, § 3º). CSLL (Capítulo III): 25% para as pessoas jurídicas do art. 1º, § 1º, I, da Lei Complementar nº 105/2001 (Lei nº 7.689/1988, art. 3º, II-A). Os Capítulos I e III produzem efeitos a partir do primeiro dia do quarto mês subsequente ao da publicação, o que corresponde a 1º/04/2027; a Agência Senado fala em abril de 2027. Imposto Seletivo (Capítulo IV, a partir de 02/02/2027 e até a lei prevista no art. 31): alíquotas para os bens do Anexo XVII da Lei Complementar nº 214/2025, conforme os Anexos I a VI. Entre elas: alíquota-base de 6,3% para os veículos da posição 87.03 da NCM e de 3,9% para os das posições 8704.21 e 8704.31, entre outras, com ajustes; 6,8% para aeronaves; 12% para barcos a motor e 7,8% para as demais embarcações de recreio; 66,7% mais R$ 3,50 por vintena para cigarros e cigarrilhas e 37,5% para os demais produtos fumígenos; de 8% a 24% para bebidas alcoólicas, 4,2% para cervejas de malte e 2,6% para bebidas açucaradas; e 0,5% para concursos de prognósticos (arts. 19 e 23). Na importação, aplica-se fator de ajuste de 1,17 a veículos, embarcações e aeronaves e de 1,45 a bebidas (art. 24). Há alíquota zero para veículos de pessoas com deficiência ou com transtorno do espectro autista e de motoristas de táxi, com benefício reconhecido pela Receita Federal, e para veículos, embarcações e aeronaves que atendam a critérios de sustentabilidade (art. 20); o imposto não incide sobre caminhões (art. 21). Até 31/12/2027, ficam em zero as alíquotas sobre bens minerais extraídos e as alíquotas específicas de bebidas alcoólicas e de fumígenos, salvo a dos cigarros e cigarrilhas, e pequenos produtores de bebidas alcoólicas têm redução de 10% a 40% (art. 22 e Anexo VI). O Poder Executivo enviará ao Congresso, até 31/05/2027, projeto de lei com as alíquotas aplicáveis a partir de 1º/01/2028 (art. 31). Aplicações financeiras (a partir de 1º/01/2027): os rendimentos de LCI, CRI, LCA, CRA e LIG auferidos por pessoas físicas ficam sujeitos ao imposto de renda na fonte de 5% (art. 36); os rendimentos de FII e de Fiagro nas aplicações nesses títulos, a 5% na fonte, de forma definitiva (parágrafo único); na redação nova, os incisos II e IV do art. 3º da Lei nº 11.033/2004 mencionam, respectivamente, as letras hipotecárias e CDA, WA e CDCA (art. 37); nada disso se aplica aos títulos e valores mobiliários emitidos e integralizados até 31/12/2026, ainda que alienados depois no mercado secundário (art. 38). Perdas com créditos (Capítulo II, em vigor na publicação): as instituições do art. 1º da Lei nº 14.467/2022 podem optar, de forma irrevogável e mediante comunicação à Receita Federal até 31/12/2026, por escriturar como crédito compensável o IRPJ e a CSLL sobre o saldo de perdas naquela data, com uso limitado a 5% ao ano do valor original de 2027 a 2030 e a 8% ao ano de 2031 a 2040 (arts. 6º-A e 6º-B acrescentados àquela lei). Outros pontos: a retribuição da Receita Federal pela arrecadação das contribuições do Sistema S passa a 7% a partir do exercício de 2027 (art. 35); e a pessoa jurídica pode descontar créditos de PIS/Pasep e de Cofins sobre os produtos do art. 14 da Lei nº 13.097/2015 (a seção trata de bebidas frias) adquiridos até 31/12/2026 e revendidos a partir de 1º/01/2027, na forma da regulamentação da Receita Federal (art. 39). Segundo a Agência Senado, a lei foi sancionada sem vetos.",
+      "aplicar": [
+        "Empresas que contratam publicidade digital, intermediação ou dados de fornecedor no exterior: identificar contratos e pagamentos e preparar a retenção da CIDE-Digital quando o beneficiário for agente de grande porte (Lei nº 15.588/2026, art. 4º, §§ 2º e 3º), a partir da produção de efeitos do Capítulo I (art. 40, I).",
+        "Rever cláusulas de preço e de repasse de tributos nos contratos com plataformas de publicidade, marketplaces e outros intermediários digitais, e pedir ao fornecedor declaração sobre o enquadramento como agente de grande porte.",
+        "Empresas que fabricam, importam ou revendem veículos, embarcações, aeronaves, bebidas e produtos fumígenos: simular o Imposto Seletivo com as alíquotas dos anexos e, na importação, com o fator de ajuste (arts. 19 e 24), para os fatos geradores a partir de 02/02/2027 (art. 40, III).",
+        "Verificar o enquadramento nas hipóteses de alíquota zero, de não incidência e de redução (arts. 20 a 22), inclusive a de pequenos produtores de bebidas alcoólicas (Anexo VI).",
+        "Pessoas físicas com aplicações em LCI, CRI, LCA, CRA e LIG, inclusive sócios e administradores: separar os títulos emitidos e integralizados até 31/12/2026, que seguem as regras anteriores, dos que vierem a ser emitidos ou integralizados depois (arts. 36 a 38).",
+        "Emissores e securitizadoras: conferir o cronograma de emissão e de integralização em curso, diante da data de corte do art. 38.",
+        "Empresas que revendem os produtos do art. 14 da Lei nº 13.097/2015: levantar o estoque adquirido até 31/12/2026, para o desconto de créditos de PIS/Pasep e de Cofins na revenda a partir de 1º/01/2027 (art. 39).",
+        "Instituições alcançadas pela Lei nº 14.467/2022: decidir sobre a opção do art. 6º-A e, se for o caso, comunicá-la à Receita Federal até 31/12/2026."
+      ],
+      "fundamentacao": [
+        "Lei nº 15.588/2026, arts. 2º e 5º: serviços alcançados (exploração da atenção digital, intermediação digital e exploração econômica de dados); agente econômico de grande porte (receita bruta global de € 750 milhões e receita bruta de R$ 100 milhões ou mais no Brasil, no ano-calendário anterior, somadas as receitas do grupo econômico); exclusões do parágrafo único do art. 2º; contribuintes e responsabilidade solidária das empresas do grupo domiciliadas no País.",
+        "Lei nº 15.588/2026, art. 4º, §§ 1º a 3º: o fato gerador ocorre no mês de competência da receita; quando o beneficiário é residente ou domiciliado no exterior, a pessoa jurídica domiciliada no País que pagar, creditar, entregar, empregar ou remeter os valores retém e recolhe a contribuição, e o valor retido é antecipação, deduzida da contribuição apurada no mês.",
+        "Lei nº 15.588/2026, arts. 7º, 9º, 10 e 12: base de cálculo e exclusões; alíquota de 5%, redução por ato do Poder Executivo e redução de até 75% para uso intensivo de mão de obra com vínculo empregatício no País; pagamento até o último dia útil do mês seguinte ao do fato gerador; multas por atraso ou incorreção da declaração, limitadas a 5% da receita bruta mensal sujeita à contribuição.",
+        "Lei nº 15.588/2026, art. 16: inclui o inciso II-A no art. 3º da Lei nº 7.689/1988, com alíquota de 25% da CSLL para as pessoas jurídicas referidas no art. 1º, § 1º, I, da Lei Complementar nº 105/2001.",
+        "Lei nº 15.588/2026, arts. 17 a 24 e Anexos I a VI: alíquotas e normas complementares do Imposto Seletivo, em regime de implementação gradual, para os bens relacionados no Anexo XVII da Lei Complementar nº 214/2025; alíquota zero (art. 20), não incidência (art. 21), regras transitórias até 31/12/2027 (art. 22), concursos de prognósticos (art. 23) e fator de ajuste na importação (art. 24).",
+        "Lei nº 15.588/2026, arts. 28, 30 e 31: apuração assistida pela Receita Federal, com confissão de dívida na confirmação; formas de extinção do débito, entre elas a compensação dos arts. 73 e 74 da Lei nº 9.430/1996; envio ao Congresso, até 31/05/2027, de projeto de lei com as alíquotas aplicáveis a partir de 1º/01/2028.",
+        "Lei nº 15.588/2026, arts. 36 a 38: imposto de renda na fonte de 5% sobre os rendimentos de LCI, CRI, LCA, CRA e LIG auferidos por pessoas físicas; 5% na fonte, de forma definitiva, sobre os rendimentos de FII e de Fiagro nas aplicações nesses títulos; nova redação dos incisos II e IV do art. 3º da Lei nº 11.033/2004; inaplicabilidade aos títulos e valores mobiliários emitidos e integralizados até 31/12/2026, ainda que alienados posteriormente no mercado secundário.",
+        "Lei nº 15.588/2026, art. 15: acrescenta os arts. 6º-A a 6º-D à Lei nº 14.467/2022 (opção irrevogável, comunicada à Receita Federal até 31/12/2026, com efeitos a partir de 1º/01/2027; compensação com débitos próprios de tributos administrados pela Receita Federal, limitada a 5% ao ano do valor original de 2027 a 2030 e a 8% ao ano de 2031 a 2040, sem atualização; regulamentação em 30 dias).",
+        "Lei nº 15.588/2026, arts. 35 e 39: retribuição de 7% à Receita Federal pela arrecadação das contribuições de SESI, SENAI, SESC, SENAC, SEST, SENAT, SENAR e SESCOOP, a partir do exercício de 2027 (Lei nº 11.457/2007, art. 3º, § 1º-A); nova redação do art. 29 da Lei nº 13.097/2015, que veda o desconto de créditos de PIS/Pasep e de Cofins sobre os produtos do art. 14 daquela lei revendidos até 31/12/2026 e o assegura para os adquiridos até essa data e revendidos a partir de 1º/01/2027.",
+        "Lei nº 15.588/2026, art. 40: produção de efeitos a partir do primeiro dia do quarto mês subsequente ao da publicação (Capítulos I e III), de 02/02/2027 (Capítulo IV, que vigora até o início da produção de efeitos da lei prevista no art. 31), de 1º/01/2027 (Seções I e II do Capítulo V) e da data da publicação (Capítulo II e demais dispositivos).",
+        "Constituição Federal, art. 149, caput e § 5º (parágrafo incluído pela Emenda Constitucional nº 143/2026), indicado na ementa da lei como fundamento da CIDE-Digital; art. 153, VIII e § 6º, VI: Imposto Seletivo, com alíquotas fixadas em lei ordinária.",
+        "Constituição Federal, art. 150, III, \"b\" e \"c\", e § 1º: anterioridade de exercício e de noventa dias; o imposto de renda está dispensado dos noventa dias, e o imposto do art. 153, VIII, não figura entre as exceções.",
+        "Lei nº 11.033/2004, art. 3º, II e IV: isenção do imposto de renda, na fonte e na declaração de ajuste anual das pessoas físicas, para a remuneração dos títulos ali relacionados; CRI, LCI, LCA e CRA, que constavam da redação anterior, passam ao regime do art. 36 da lei nova."
+      ],
+      "analise": [
+        "A lei completa, por lei ordinária, o ajuste fiscal iniciado com a Emenda Constitucional nº 143/2026. Segundo a Agência Senado, ela vem do Projeto de Lei nº 6.155/2026, apresentado em 07/12/2026 e aprovado no Congresso em 10/12/2026. Para a maioria das empresas, o efeito não está na condição de contribuinte da CIDE-Digital, que tende a alcançar poucos agentes, mas em três pontos de contato: os serviços digitais contratados, o Imposto Seletivo na cadeia de veículos, bebidas e fumo e a tributação dos títulos usados na captação imobiliária e do agronegócio.",
+        "A retenção do art. 4º, § 2º, recai sobre a empresa brasileira que paga ao exterior, e o texto não a limita a empresas do mesmo grupo. Para reter, a fonte pagadora precisa saber se o beneficiário é agente de grande porte e se a receita é de serviço alcançado, informações que estão com o fornecedor; a lei remete ao regulamento pontos como a conversão da receita global e a comprovação de repasses. É possível sustentar, em tese, que a responsabilidade da fonte depende de regulamentação que lhe dê meios de identificar o contribuinte. Até lá, convém obter declaração do fornecedor e tratar da retenção e do repasse do custo no contrato.",
+        "No Imposto Seletivo, a data de 02/02/2027 corresponde, pela contagem do escritório, a noventa dias da Medida Provisória nº 1.399, de 04/11/2026, e não da lei, publicada em 16/12/2026. Este registro não comparou os dois textos. Onde a lei tiver instituído ou aumentado alíquota em relação à medida provisória, é possível sustentar, em tese, que os noventa dias do art. 150, III, \"c\", da Constituição se contam da publicação da lei quanto à diferença, porque o Imposto Seletivo não está entre as exceções do § 1º do mesmo artigo. As alíquotas valem para o regime de implementação gradual: novo projeto deve ser enviado até 31/05/2027, para 2028.",
+        "Nos títulos, a regra de transição do art. 38 exige emissão e integralização até 31/12/2026; atendidos os dois requisitos, o tratamento anterior se mantém mesmo que o título seja negociado depois. Pelo texto lido, a tributação dos fundos alcança os rendimentos das aplicações da carteira nos títulos do caput do art. 36, e o art. 37 não altera o inciso III do art. 3º da Lei nº 11.033/2004, que trata dos rendimentos distribuídos por FII e Fiagro aos cotistas; a notícia da Agência Senado menciona os fundos sem essa distinção, e o ponto deve ser conferido na regulamentação. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Falta de retenção da CIDE-Digital em pagamentos a beneficiário no exterior, por não saber que o fornecedor é agente de grande porte.",
+        "Repasse da CIDE-Digital e do Imposto Seletivo aos preços de publicidade digital, de intermediação e de produtos, sem previsão contratual.",
+        "Título emitido até 31/12/2026 e integralizado depois: fica fora da regra de transição do art. 38.",
+        "Regulamentação pendente em pontos centrais: conversão da receita global, comprovação de repasses, redução por emprego, Imposto Seletivo (art. 34) e créditos sobre estoques (art. 39).",
+        "Alíquotas do Imposto Seletivo válidas para o regime de implementação gradual: nova lei é esperada para 2028.",
+        "Registro feito a partir do texto do Planalto, lido por índice e por listas de afirmações: os anexos foram conferidos só nas alíquotas citadas, e a medida provisória anterior não foi lida."
+      ],
+      "oportunidades": [
+        "Títulos emitidos e integralizados até 31/12/2026 mantêm o tratamento anterior, inclusive no mercado secundário (art. 38).",
+        "Alíquota zero, não incidência e reduções do Imposto Seletivo nas hipóteses dos arts. 20 a 22 e do Anexo VI.",
+        "Desconto de créditos de PIS/Pasep e de Cofins sobre o estoque dos produtos do art. 14 da Lei nº 13.097/2015 adquirido até 31/12/2026 e revendido a partir de 1º/01/2027 (art. 39).",
+        "Redução de até 75% da CIDE-Digital para o contribuinte que utiliza intensivamente mão de obra com vínculo empregatício no País, na forma do regulamento (art. 9º, § 3º).",
+        "Na intermediação, a base alcança a remuneração do intermediário, e não o valor repassado ao usuário ou ao prestador final (art. 7º, § 1º, IV)."
+      ],
+      "estrategia_principal": "Mapear, ainda em dezembro, os pontos de contato da empresa com a lei (pagamentos a fornecedores digitais no exterior, produtos sujeitos ao Imposto Seletivo, títulos alcançados pela nova tributação e estoques do art. 39) e ligar cada um à sua data: 31/12/2026, 1º/01/2027, 02/02/2027 e o primeiro dia do quarto mês subsequente ao da publicação.",
+      "estrategias_subsidiarias": [
+        "Para contratos com fornecedores digitais no exterior, prever no contrato a retenção, a declaração de enquadramento e o tratamento do repasse.",
+        "Para produtos sujeitos ao Imposto Seletivo, comparar as alíquotas da lei com as da Medida Provisória nº 1.399/2026 antes de definir preços e de avaliar a discussão sobre os noventa dias.",
+        "Para títulos e fundos, aguardar a regulamentação antes de alterar posições com base apenas na notícia.",
+        "Para instituições alcançadas pela Lei nº 14.467/2022, simular a opção do art. 6º-A, que é irrevogável."
+      ],
+      "recomendacoes": [
+        "Ler o texto integral e os anexos antes de qualquer decisão de preço ou de emissão.",
+        "Conferir as datas de emissão e de integralização dos títulos em carteira e em oferta.",
+        "Acompanhar os regulamentos da CIDE-Digital e do Imposto Seletivo e os atos da Receita Federal.",
+        "Registrar o estoque em 31/12/2026 dos produtos alcançados pelo art. 39."
+      ],
+      "rj": "Para a empresa em recuperação judicial, a lei pode alterar custos a partir de 2027: publicidade e intermediação digital, se houver repasse da CIDE-Digital, Imposto Seletivo na cadeia e captação por CRI ou CRA emitidos depois de 31/12/2026. Os efeitos entram na projeção de caixa do plano.",
+      "links": [
+        {"rotulo": "Lei nº 15.588/2026", "url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15588.htm"},
+        {"rotulo": "Agência Senado, notícia de 16/12/2026 sobre a sanção da Lei nº 15.588/2026", "url": "https://www12.senado.leg.br/noticias/materias/2026/12/16/sancionada-taxacao-de-big-techs-e-de-investimentos-hoje-isentos"},
+        {"rotulo": "Lei nº 11.033/2004", "url": "https://www.planalto.gov.br/CCIVIL_03/_Ato2004-2006/2004/Lei/L11033.htm"},
+        {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"},
+        {"rotulo": "Planalto, quadro das medidas provisórias de 2023 a 2026", "url": "https://www.planalto.gov.br/ccivil_03/mpv/quadro/_quadro2023-2026.htm"}
+      ],
+      "providencias": [
+        "Mapear pagamentos a fornecedores digitais no exterior",
+        "Simular o Imposto Seletivo nos produtos alcançados",
+        "Conferir emissão e integralização dos títulos até 31/12/2026",
+        "Levantar o estoque dos produtos do art. 39 em 31/12/2026",
+        "Acompanhar a regulamentação"
+      ],
+      "documentos": [
+        "Contratos e faturas de publicidade digital, intermediação e dados",
+        "Classificação fiscal (NCM) dos produtos e tabela de preços",
+        "Extratos e notas de negociação de LCI, CRI, LCA, CRA e LIG, com datas de emissão e de integralização",
+        "Inventário de estoque em 31/12/2026",
+        "Demonstrativo do saldo de perdas com créditos, no caso das instituições da Lei nº 14.467/2022"
+      ],
+      "conferencia": "Lei nº 15.588, de 15/12/2026, lida em 17/12/2026 no Portal da Legislação da Presidência da República, por índice, por perguntas dirigidas a cada capítulo e por duas listas de afirmações (37 itens). O texto e o quadro de leis de 2026 do Planalto indicam a publicação no Diário Oficial de 16/12/2026; a edição não foi aberta. Os anexos foram conferidos apenas quanto às alíquotas citadas neste registro. A data de 1º/04/2027 é contagem do escritório a partir do art. 40, I. Sanção sem vetos, origem no Projeto de Lei nº 6.155/2026, datas de tramitação, referência a abril de 2027, identificação das pessoas jurídicas do art. 1º, § 1º, I, da Lei Complementar nº 105/2001 como bancos, alíquota anterior de 20% da CSLL e percentual anterior de 3,5% do Sistema S vêm da notícia da Agência Senado de 16/12/2026, lida na mesma data. Art. 3º da Lei nº 11.033/2004 lido no Planalto em 17/12/2026: a página ainda exibia a redação anterior dos incisos II e IV, com remissão à Lei nº 15.588/2026; a saída de CRI, LCI, LCA e CRA desses incisos resulta da comparação das duas redações. Constituição Federal, arts. 149, § 5º, 150, III, \"b\" e \"c\", e § 1º, e 153, VIII e § 6º, VI, lidos no texto compilado do Planalto, por lista de afirmações. A Medida Provisória nº 1.399, de 04/11/2026, consta do quadro de medidas provisórias do Planalto como em tramitação e é citada no art. 19 da lei; seu texto não foi lido nem comparado com o da lei. Não foram lidos a Lei Complementar nº 105/2001, as Leis nº 14.467/2022, nº 7.689/1988, nº 11.457/2007, nº 13.097/2015 e nº 9.430/1996 (arts. 73 e 74) nem o Anexo XVII da Lei Complementar nº 214/2025, citados como constam da lei nova. Não foi localizada regulamentação."
+    },
+    {
+      "id": "2026-12-14-rfb-ato-conjunto-15-prazo-cbs-ibs-2027",
+      "data": "2026-12-14",
+      "registro": "2026-12-17",
+      "area": "Fiscal",
+      "orgao": "RFB",
+      "tipo": "Ato normativo",
+      "temas": ["IBS/CBS", "Prazo de pagamento", "Créditos tributários"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "CBS e IBS em 2027: saldo definitivo de janeiro a outubro vence um mês depois, com recolhimento de valor estimado no prazo normal",
+      "resumo": "O Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, institui regime excepcional e transitório para o recolhimento da CBS e do IBS dos períodos de apuração de janeiro a outubro de 2027. O saldo a recolher da CBS de janeiro a maio e do IBS de abril e maio passa a vencer no último dia útil do segundo mês subsequente ao período; o de junho a outubro, no dia 15 do segundo mês subsequente; e o saldo do IBS de janeiro a março pode ser pago até o último dia útil de abril de 2027 (arts. 2º e 3º). Em contrapartida, até o último dia útil do mês subsequente, que é o vencimento previsto no regulamento da CBS, o contribuinte recolhe um saldo estimado, calculado pela diferença entre débitos e créditos (art. 4º); fica dispensado da estimativa quem pagar o saldo integral nessa data (art. 4º, § 8º). Durante o regime, o crédito pode compensar débito ainda não vencido de período anterior (art. 5º). O ato não se aplica à importação de bens materiais (art. 7º). Segundo a Receita Federal, ele trata apenas de prazos e procedimentos de pagamento, sem alterar alíquotas, hipóteses de incidência ou regras de cálculo.",
+      "precedentes": ["Ato Conjunto RFB/CGIBS nº 15/2026", "Decreto nº 12.955/2026, arts. 26 e 44 a 46", "Lei Complementar nº 214/2025, arts. 29, 44 e 53"],
+      "alerta": null,
+      "antes": "O regulamento da CBS manda pagar o saldo a recolher até o último dia útil do mês seguinte ao do período de apuração (Decreto nº 12.955/2026, art. 45) e entregar a apuração à Receita Federal no mesmo prazo (art. 44, § 6º). O pagamento depois do vencimento sofre multa de mora de 0,33% por dia de atraso, limitada a 20%, e juros pela taxa Selic (Lei Complementar nº 214/2025, art. 29, §§ 2º e 4º; Decreto nº 12.955/2026, art. 27, §§ 2º e 4º). Os créditos são usados, nesta ordem, contra o saldo a recolher vencido de períodos anteriores, os débitos do mesmo período e os de períodos subsequentes (Lei Complementar nº 214/2025, art. 53). Para o IBS, o ato remete aos mesmos artigos da Resolução CGIBS nº 6/2026, que não foi lida. No primeiro ano de cobrança, a empresa teria cerca de um mês para fechar a apuração, apropriar os créditos, que dependem da extinção dos débitos das operações anteriores (art. 47), e pagar.",
+      "agora": "O Ato Conjunto RFB/CGIBS nº 15/2026 vale apenas para os períodos de apuração de janeiro a outubro de 2027 (arts. 1º e 7º, I). Saldo a recolher: o do IBS de janeiro a março é pago até o último dia útil de abril de 2027 (art. 2º); o da CBS de janeiro a maio e o do IBS de abril e maio vencem no último dia útil do segundo mês subsequente ao período (art. 3º, I); o da CBS e do IBS de junho a outubro, no dia 15 do segundo mês subsequente (art. 3º, II). O mesmo regime vale para os débitos dos serviços de arranjos de pagamento do art. 312-A do regulamento (art. 3º, parágrafo único). Saldo estimado: até o último dia útil do mês subsequente ao período, o contribuinte apura e recolhe a diferença positiva entre os débitos do período, inclusive ajustes a débito, e os créditos de aquisições, inclusive ajustes a crédito e crédito presumido apropriado, além, na CBS, dos demais créditos passíveis de compensação; não entram na conta os débitos já extintos por pagamento, por recolhimento na liquidação financeira, pelo adquirente ou pelo responsável (art. 4º, caput e §§ 1º a 5º). O art. 4º remete aos períodos do art. 3º, que, para o IBS, começam em abril. O valor pago extingue o débito pela ordem cronológica (§ 7º). A Receita Federal, para a CBS, e o Comitê Gestor, para o IBS, poderão oferecer apuração assistida do saldo estimado, de uso obrigatório (§ 6º). Fica dispensado de calcular e recolher a estimativa quem pagar integralmente o saldo a recolher até o último dia útil do mês subsequente (§ 8º, II). O crédito da CBS ou do IBS pode compensar débito do mesmo tributo, ainda não vencido, de período de apuração anterior (art. 5º). Se a data não for dia útil, o pagamento é feito até o dia útil imediatamente anterior (art. 6º). O ato não se aplica aos débitos incidentes na importação de bens materiais (art. 7º, II) e entra em vigor na publicação (art. 8º). Exemplo da Receita Federal: na CBS de março de 2027, o valor estimado é pago até o último dia útil de abril, e o saldo, até o último dia útil de maio. O texto não trata de multa nem de juros, não diz o que ocorre se o saldo estimado recolhido for menor que o definitivo e não altera de forma expressa o prazo de entrega da apuração.",
+      "aplicar": [
+        "Montar o calendário de 2027 com duas datas por período de apuração: a do saldo estimado, no último dia útil do mês subsequente, e a do saldo a recolher (Ato Conjunto RFB/CGIBS nº 15/2026, arts. 3º e 4º).",
+        "Calcular o saldo estimado com os documentos fiscais do período: débitos, ajustes, créditos de aquisições e crédito presumido apropriado (art. 4º, §§ 1º a 4º); usar a apuração assistida quando a Receita Federal ou o Comitê Gestor a oferecerem (§ 6º).",
+        "Usar o intervalo até o vencimento do saldo a recolher para conferir os documentos fiscais de entrada, verificar a extinção dos débitos das operações anteriores, de que depende o crédito (Lei Complementar nº 214/2025, art. 47), e registrar os ajustes.",
+        "Aplicar os créditos apropriados no mês seguinte contra o débito ainda não vencido do período anterior, quando isso reduzir o desembolso (art. 5º).",
+        "Avaliar, mês a mês, o pagamento integral no prazo normal, que dispensa o cálculo e o recolhimento da estimativa (art. 4º, § 8º, II).",
+        "Programar o pagamento do saldo do IBS de janeiro a março de 2027 até o último dia útil de abril (art. 2º).",
+        "Manter fora do regime os débitos da importação de bens materiais (art. 7º, II) e conferir o calendário de dias úteis do domicílio da matriz (Decreto nº 12.955/2026, art. 45, parágrafo único)."
+      ],
+      "fundamentacao": [
+        "Ato Conjunto RFB/CGIBS nº 15/2026, arts. 1º a 3º: regime excepcional e transitório para os períodos de apuração de janeiro a outubro de 2027; vencimento do saldo a recolher do IBS de janeiro a março no último dia útil de abril de 2027; da CBS de janeiro a maio e do IBS de abril e maio, no último dia útil do segundo mês subsequente; da CBS e do IBS de junho a outubro, no dia 15 do segundo mês subsequente; extensão aos serviços de arranjos de pagamento.",
+        "Ato Conjunto RFB/CGIBS nº 15/2026, art. 4º: recolhimento do saldo estimado até o último dia útil do mês subsequente ao período; forma de cálculo (§§ 1º a 4º); prazo da apuração do saldo estimado (§ 5º); apuração assistida de uso obrigatório (§ 6º); extinção do débito pela ordem cronológica (§ 7º); dispensa para quem paga integralmente o saldo a recolher até o último dia útil do mês subsequente ou, nos arranjos de pagamento, nas datas do art. 312-A do regulamento (§ 8º).",
+        "Ato Conjunto RFB/CGIBS nº 15/2026, arts. 5º a 8º: uso do crédito para compensar débito do mesmo tributo, ainda não vencido, de período anterior; antecipação do vencimento para o dia útil imediatamente anterior; aplicação exclusiva aos períodos de janeiro a outubro de 2027 e exclusão da importação de bens materiais; vigência na data da publicação.",
+        "Decreto nº 12.955/2026, art. 26, caput e § 1º, I: modalidades de extinção dos débitos da CBS (compensação com créditos, pagamento pelo contribuinte, recolhimento na liquidação financeira, recolhimento pelo adquirente e pagamento pelo responsável) e imputação, nas duas primeiras, pela ordem cronológica do documento fiscal.",
+        "Decreto nº 12.955/2026, arts. 44 a 46: apuração do saldo a recolher ou a recuperar, com entrega até o último dia útil do mês seguinte ao do período (art. 44, § 6º); pagamento até o último dia útil do mês seguinte (art. 45); dia útil conforme o calendário vigente no local do domicílio do estabelecimento matriz (art. 45, parágrafo único, redação do Decreto nº 13.194/2026); apuração assistida (art. 46).",
+        "Lei Complementar nº 214/2025, arts. 27 e 44: modalidades de extinção dos débitos do IBS e da CBS; o regulamento estabelece o prazo para conclusão da apuração e a data de vencimento dos tributos.",
+        "Lei Complementar nº 214/2025, art. 29, §§ 2º e 4º: multa de mora de 0,33% por dia de atraso, limitada a 20%, e juros de mora pela taxa Selic sobre o pagamento feito depois do vencimento.",
+        "Lei Complementar nº 214/2025, arts. 45, 47, 53 e 54: apuração separada do IBS e da CBS, com confissão de dívida; apropriação do crédito condicionada à extinção dos débitos das operações em que o contribuinte é adquirente; ordem de utilização dos créditos; prazo de cinco anos para utilizá-los.",
+        "Lei Complementar nº 227/2026, art. 11, caput, V: dispositivo indicado no preâmbulo do ato como fundamento da aprovação pelo Conselho Superior do Comitê Gestor do IBS, em reunião de 11/12/2026."
+      ],
+      "analise": [
+        "O ato não adia o tributo por inteiro. No vencimento normal, a empresa paga um valor estimado, e a diferença fica para o mês seguinte ou, de junho a outubro, para o dia 15 do segundo mês. O ganho é de tempo para fechar a apuração no primeiro ano de cobrança: conferir documentos, apropriar créditos que dependem do pagamento feito pelo fornecedor e corrigir erros antes de o saldo se tornar exigível. Segundo a Receita Federal, o objetivo é dar às empresas mais tempo para conferir as informações fiscais, apropriar créditos e fazer ajustes.",
+        "Dois pontos do texto pedem cuidado. O ato não diz o que acontece quando o saldo estimado recolhido fica abaixo do saldo definitivo. É possível sustentar que, paga a diferença até o novo vencimento, não há mora, porque a multa e os juros do art. 29, § 2º, da Lei Complementar nº 214/2025 pressupõem pagamento depois do vencimento, e o vencimento do saldo a recolher foi deslocado pelos arts. 2º e 3º. Mas a estimativa é obrigação com data própria, e a falta ou a insuficiência do recolhimento estimado pode, em tese, ser tratada pela administração como atraso dessa parcela. O segundo ponto é o prazo de entrega da apuração: o ato fixa prazo para apurar o saldo estimado (art. 4º, § 5º) e não menciona o art. 44, § 6º, do regulamento. Até que haja orientação, convém documentar a estimativa de cada mês e acompanhar o que a Receita Federal e o Comitê Gestor disserem sobre a data final dos ajustes.",
+        "O art. 5º amplia, na prática, o uso do crédito. Pela lei complementar, o crédito compensa o saldo vencido de períodos anteriores e os débitos do mesmo período e dos seguintes (art. 53). Com o vencimento deslocado, o crédito apropriado no mês seguinte alcança o débito do período anterior que ainda não venceu, o que reduz o saldo a pagar de quem recebe documentos com atraso ou concentra compras em determinados meses. O regime complementa o programa de conformidade de 2027, que cuida das obrigações acessórias (Ato Conjunto RFB/CGIBS nº 9/2026, objeto de registro anterior deste Monitor). A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Deixar de recolher o saldo estimado no último dia útil do mês subsequente, por entender que o prazo foi simplesmente adiado: o regime exige o pagamento estimado nessa data, salvo quitação integral.",
+        "Saldo estimado recolhido a menor: o ato não diz se há acréscimos sobre a diferença paga no vencimento do saldo a recolher.",
+        "Prazo de entrega da apuração: o ato não o altera de forma expressa (Decreto nº 12.955/2026, art. 44, § 6º).",
+        "Vencimento em dia não útil: o pagamento é antecipado, e não prorrogado, e o dia útil considera feriados estaduais e municipais e dias sem expediente bancário no domicílio da matriz.",
+        "Regime limitado aos períodos de janeiro a outubro de 2027 e inaplicável à importação de bens materiais: fora dele, valem os prazos do regulamento.",
+        "IBS: as regras dependem também da Resolução CGIBS nº 6/2026, que não foi lida para este registro."
+      ],
+      "oportunidades": [
+        "Mais tempo para fechar a apuração definitiva da CBS e do IBS e pagar a diferença: um mês, de janeiro a maio, e até o dia 15 do segundo mês, de junho a outubro.",
+        "Créditos apropriados no mês seguinte podem reduzir o débito ainda não vencido do período anterior (art. 5º).",
+        "Dispensa da estimativa para quem tiver a apuração fechada e pagar o saldo integral no prazo normal (art. 4º, § 8º, II).",
+        "Saldo do IBS do primeiro trimestre de 2027 pago de uma vez, até o último dia útil de abril (art. 2º)."
+      ],
+      "estrategia_principal": "Organizar 2027 com dois fechamentos por período de apuração: uma estimativa documentada, paga no último dia útil do mês subsequente, e a apuração definitiva, paga no novo vencimento, usando o intervalo para apropriar créditos e corrigir documentos.",
+      "estrategias_subsidiarias": [
+        "Se a apuração estiver fechada no prazo normal, pagar o saldo integral e dispensar a estimativa (art. 4º, § 8º, II).",
+        "Se a estimativa ficar abaixo do saldo definitivo, guardar a memória de cálculo que a justifica e pagar a diferença até o novo vencimento.",
+        "Se houver dúvida relevante sobre obrigação acessória ligada à apuração, documentar a interpretação adotada nos termos do programa de conformidade de 2027 (Ato Conjunto RFB/CGIBS nº 9/2026, art. 6º)."
+      ],
+      "recomendacoes": [
+        "Ajustar o sistema fiscal e a projeção de caixa de 2027 às duas datas de cada período.",
+        "Guardar a memória de cálculo do saldo estimado de cada mês.",
+        "Acompanhar a oferta da apuração assistida do saldo estimado e as orientações sobre a entrega da apuração.",
+        "Conferir, para o IBS, a Resolução CGIBS nº 6/2026."
+      ],
+      "rj": "Para a empresa em recuperação judicial, o regime não reduz o tributo, mas desloca parte do desembolso da CBS e do IBS de 2027: a diferença entre o saldo estimado e o saldo definitivo vence depois. O efeito entra na projeção de caixa do plano, com as duas datas de cada período.",
+      "links": [
+        {"rotulo": "Ato Conjunto RFB/CGIBS nº 15/2026 (texto publicado pelo Comitê Gestor do IBS)", "url": "https://cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf"},
+        {"rotulo": "Receita Federal, notícia de 16/12/2026 sobre o prazo de pagamento da CBS e do IBS de janeiro a outubro de 2027", "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-comite-gestor-ampliam-prazo-para-pagar-cbs-e-ibs-de-janeiro-a-outubro-de-2027"},
+        {"rotulo": "Decreto nº 12.955/2026", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d12955.htm"},
+        {"rotulo": "Lei Complementar nº 214/2025 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"}
+      ],
+      "providencias": [
+        "Montar o calendário de vencimentos de 2027",
+        "Calcular e documentar o saldo estimado de cada mês",
+        "Conferir créditos e documentos antes do saldo definitivo",
+        "Acompanhar a apuração assistida e as orientações oficiais"
+      ],
+      "documentos": [
+        "Documentos fiscais eletrônicos de saída e de entrada do período",
+        "Memória de cálculo do saldo estimado",
+        "Apuração da CBS e do IBS de cada período",
+        "Comprovantes de recolhimento do saldo estimado e do saldo a recolher",
+        "Controle dos créditos apropriados e dos ajustes"
+      ],
+      "conferencia": "Texto do Ato Conjunto RFB/CGIBS nº 15, de 14/12/2026, lido em 17/12/2026 no arquivo publicado pelo Comitê Gestor do IBS (cgibs.gov.br), artigo por artigo, e conferido por lista de 20 afirmações; notícia da Receita Federal de 16/12/2026 (09h47) lida na mesma data. A notícia informa a publicação em edição extra do Diário Oficial da União \"nesta terça-feira\", embora esteja datada de quarta-feira; o arquivo do ato não traz data, edição nem página da publicação, e a edição do Diário Oficial não foi aberta. Decreto nº 12.955/2026, arts. 26, 27, § 2º, e 44 a 46, e Lei Complementar nº 214/2025, arts. 27, 29, 44, 45, 47, 53 e 54, lidos no Planalto em 17/12/2026, por paráfrase e por lista de afirmações. Não foram lidos a Resolução CGIBS nº 6/2026 (IBS) nem o art. 312-A do decreto; o art. 11, V, da Lei Complementar nº 227/2026 é citado como consta do preâmbulo do ato, e o Ato Conjunto RFB/CGIBS nº 9/2026, como consta de registro anterior deste Monitor. Não foi localizada orientação oficial sobre acréscimos quando o saldo estimado for menor que o definitivo nem sobre o prazo de entrega da apuração."
+    },
+    {
+      "id": "2026-12-09-stj-tema-1427-odontologia-servicos-hospitalares",
+      "data": "2026-12-09",
+      "registro": "2026-12-17",
+      "area": "Fiscal",
+      "orgao": "STJ",
+      "tipo": "Precedente qualificado",
+      "temas": ["IRPJ/CSLL", "Base de cálculo", "Restituição", "Compensação"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "STJ, em repetitivo: serviços odontológicos com procedimento cirúrgico são serviços hospitalares para o IRPJ e a CSLL no lucro presumido",
+      "resumo": "No Tema 1.427, a Primeira Seção do STJ decidiu em 09/12/2026, por unanimidade (REsp 2.223.487/RS, 2.244.357/PR e 2.202.212/RS, relator ministro Teodoro Silva Santos), que os serviços odontológicos que envolvam procedimento cirúrgico enquadram-se no conceito de \"serviços hospitalares\", para os percentuais reduzidos de presunção do IRPJ e da CSLL (Lei nº 9.249/1995, arts. 15, § 1º, III, \"a\", e 20, na redação da Lei nº 11.727/2008), desde que a prestadora esteja organizada sob a forma de sociedade empresária e atenda às normas da Agência Nacional de Vigilância Sanitária (Anvisa). Na prática, a receita desses procedimentos sai do percentual de 32% e passa ao de 8% no IRPJ e ao de 12% na CSLL. A simples consulta odontológica fica fora. O julgamento consta do Informativo de Jurisprudência nº 914, de 15/12/2026, que não menciona modulação de efeitos; o acórdão não havia sido lido até 17/12/2026.",
+      "precedentes": ["STJ, Tema 1.427 (REsp 2.223.487/RS)", "STJ, Tema 217", "Lei nº 9.249/1995, arts. 15, § 1º, III, \"a\", e 20"],
+      "alerta": null,
+      "antes": "A lei fixa em 32% o percentual de presunção da prestação de serviços em geral e excetua os serviços hospitalares e de auxílio diagnóstico e terapia, entre outros, desde que a prestadora seja organizada sob a forma de sociedade empresária e atenda às normas da Anvisa (Lei nº 9.249/1995, art. 15, § 1º, III, \"a\"). No Tema 217 (REsp 951.251/PR e REsp 1.116.399/BA), a Primeira Seção havia definido que a expressão \"serviços hospitalares\" se interpreta de forma objetiva, pela natureza do serviço, e não pela estrutura do contribuinte, excluídas as simples consultas médicas. A aplicação desse critério à odontologia chegou ao rito dos repetitivos: segundo o Informativo, uma prestadora de serviços odontológicos pedia o recolhimento do IRPJ e da CSLL com os percentuais de 8% e de 12% sobre a receita das atividades de natureza hospitalar, e as Turmas de Direito Público já reconheciam o enquadramento dos serviços com intervenção cirúrgica.",
+      "agora": "Há tese em recurso repetitivo, a ser seguida por juízes e tribunais: os serviços odontológicos que envolvam procedimento cirúrgico enquadram-se no conceito de \"serviços hospitalares\", para os percentuais reduzidos de presunção do IRPJ e da CSLL, desde que a prestadora esteja organizada sob a forma de sociedade empresária e atenda às normas da Anvisa. Segundo o Informativo: o art. 15, § 1º, III, \"a\", da Lei nº 9.249/1995 não cria benefício autônomo e opera por exclusão, de modo que o serviço hospitalar sai da classe geral de 32% e volta ao percentual residual de 8% e, na CSLL, ao de 12% do art. 20, III; a Lei nº 11.727/2008 ampliou o rol de atividades excluídas e condicionou a exclusão a dois requisitos cumulativos, a organização como sociedade empresária e o atendimento às normas da Anvisa; e os serviços odontológicos com intervenção cirúrgica se enquadram porque exigem rotinas e procedimentos tipicamente hospitalares, espaço físico adequado e corpo técnico especializado, diferentemente da simples consulta odontológica. O Informativo não define nem exemplifica quais procedimentos odontológicos são cirúrgicos, não menciona modulação de efeitos e não informa o resultado dos recursos. A redação final da tese deve ser conferida no acórdão.",
+      "aplicar": [
+        "Sociedades de odontologia no lucro presumido: separar a receita dos procedimentos cirúrgicos da receita de consultas e dos demais serviços, por documento fiscal e por procedimento; em atividades diversificadas, aplica-se o percentual de cada atividade (Lei nº 9.249/1995, art. 15, § 2º).",
+        "Conferir os dois requisitos legais: organização sob a forma de sociedade empresária e atendimento às normas da Anvisa, com a documentação sanitária do estabelecimento (art. 15, § 1º, III, \"a\").",
+        "Aplicar os percentuais de 8% (IRPJ) e de 12% (CSLL) à receita dos procedimentos cirúrgicos, com registro que demonstre a natureza de cada procedimento (arts. 15, caput, e 20, III).",
+        "Levantar o que foi recolhido a maior nos últimos cinco anos sobre essa receita e avaliar a restituição ou a compensação (CTN, arts. 165 e 168; Lei nº 9.430/1996, art. 74).",
+        "Nos processos em curso sobre o tema, pedir a aplicação da tese.",
+        "Sociedades no Simples Nacional: a tese trata dos percentuais do art. 15 da Lei nº 9.249/1995 e não se aplica diretamente; a diferença de carga pode justificar a simulação do lucro presumido para o ano-calendário seguinte."
+      ],
+      "fundamentacao": [
+        "Lei nº 9.249/1995, art. 15, caput: a base de cálculo do imposto, em cada mês, é determinada mediante a aplicação do percentual de 8% sobre a receita bruta auferida mensalmente.",
+        "Lei nº 9.249/1995, art. 15, § 1º, III, \"a\" (redação da Lei nº 11.727/2008): percentual de 32% para a prestação de serviços em geral, exceto a de serviços hospitalares e de auxílio diagnóstico e terapia, patologia clínica, imagenologia, anatomia patológica e citopatologia, medicina nuclear e análises e patologias clínicas, desde que a prestadora destes serviços seja organizada sob a forma de sociedade empresária e atenda às normas da Anvisa.",
+        "Lei nº 9.249/1995, art. 15, § 2º: no caso de atividades diversificadas, aplica-se o percentual correspondente a cada atividade.",
+        "Lei nº 9.249/1995, art. 20, I e III (redação da Lei Complementar nº 167/2019): na CSLL, 32% para a receita bruta das atividades do inciso III do § 1º do art. 15 e 12% para as demais receitas brutas.",
+        "STJ, Tema 217 (REsp 951.251/PR e REsp 1.116.399/BA), citado no Informativo: interpretação objetiva de \"serviços hospitalares\", pela natureza do serviço prestado, excluídas as simples consultas médicas.",
+        "CTN, arts. 165 e 168: restituição do pagamento indevido e prazo de cinco anos.",
+        "Lei nº 9.430/1996, art. 74: compensação por declaração."
+      ],
+      "analise": [
+        "A tese estende à odontologia o critério objetivo do Tema 217: importa a natureza do serviço, e não o porte ou a estrutura de hospital. Para a sociedade que realiza cirurgias odontológicas, a base presumida do IRPJ cai de 32% para 8% da receita desses procedimentos, e a da CSLL, de 32% para 12%.",
+        "O limite está na prova. A tese alcança os serviços que envolvam procedimento cirúrgico; as consultas ficam em 32%, e o Informativo não define o que é procedimento cirúrgico odontológico. É possível sustentar que o conceito abrange os procedimentos que exigem ambiente, rotina e equipe próprios de intervenção, como descreve a fundamentação, mas a fronteira com os procedimentos clínicos tende a ser discutida caso a caso. A segregação da receita e a documentação de cada procedimento são o que sustenta o percentual reduzido.",
+        "Os dois requisitos da lei continuam valendo. A sociedade que não é empresária não se enquadra pela letra do art. 15, § 1º, III, \"a\"; a mudança de forma societária, se for o caso, produz efeitos para a frente. Quanto ao passado, a restituição ou a compensação depende de demonstrar, período a período, que os requisitos estavam atendidos e qual parcela da receita vinha de procedimentos cirúrgicos. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Receita não segregada: aplicação de 8% e de 12% a consultas e a procedimentos sem intervenção cirúrgica, com autuação da diferença.",
+        "Divergência com a Receita Federal sobre o que é procedimento cirúrgico: o Informativo não traz definição nem exemplos.",
+        "Falta de um dos requisitos (sociedade empresária e normas da Anvisa) em parte do período.",
+        "Pedido de restituição ou declaração de compensação sem prova por período, com indeferimento ou não homologação.",
+        "Diferença entre o destaque do Informativo e o acórdão publicado, modulação de efeitos ou ajuste da tese em embargos de declaração.",
+        "Perda, pelo prazo de cinco anos, dos valores mais antigos (CTN, art. 168)."
+      ],
+      "oportunidades": [
+        "Redução da base presumida do IRPJ e da CSLL sobre a receita de procedimentos cirúrgicos odontológicos.",
+        "Recuperação, por restituição ou compensação, do que foi recolhido a maior nos últimos cinco anos, quando os requisitos estavam atendidos.",
+        "Encerramento, com aplicação da tese, dos processos em curso sobre o tema.",
+        "Mais previsibilidade para escolher o regime de tributação e a forma societária."
+      ],
+      "estrategia_principal": "Segregar e documentar a receita dos procedimentos cirúrgicos, confirmar os requisitos de sociedade empresária e de regularidade perante a Anvisa e, só então, aplicar os percentuais de 8% e de 12% e medir o que foi recolhido a maior nos últimos cinco anos.",
+      "estrategias_subsidiarias": [
+        "Havendo dúvida sobre a natureza cirúrgica de determinado procedimento, manter o percentual de 32% para ele até definição mais segura, ou formular consulta à Receita Federal.",
+        "Se os requisitos só foram atendidos a partir de certa data, limitar a recuperação ao período posterior.",
+        "Nos processos em curso, juntar a prova da segregação da receita e pedir a aplicação da tese.",
+        "Acompanhar a publicação do acórdão e eventuais embargos de declaração."
+      ],
+      "recomendacoes": [
+        "Ler o acórdão quando publicado, antes de retificar apurações de valor relevante.",
+        "Descrever o procedimento no documento fiscal e manter o prontuário que o comprove.",
+        "Manter em dia a documentação sanitária do estabelecimento.",
+        "Alinhar o critério com a contabilidade antes da primeira apuração com o percentual reduzido."
+      ],
+      "links": [
+        {"rotulo": "STJ, Informativo de Jurisprudência (a nota está na edição nº 914, de 15/12/2026)", "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?aplicacao=informativo.ea"},
+        {"rotulo": "Lei nº 9.249/1995", "url": "https://planalto.gov.br/ccivil_03/leis/l9249.htm"}
+      ],
+      "providencias": [
+        "Segregar a receita dos procedimentos cirúrgicos",
+        "Conferir a forma societária e a documentação sanitária",
+        "Rever os percentuais de presunção aplicados",
+        "Medir o recolhimento a maior dos últimos cinco anos",
+        "Ler o acórdão quando publicado"
+      ],
+      "documentos": [
+        "Contrato social e registro da sociedade",
+        "Licença e demais documentos sanitários do estabelecimento",
+        "Documentos fiscais com a descrição dos procedimentos",
+        "Prontuários e registros dos procedimentos cirúrgicos",
+        "Apurações do IRPJ e da CSLL e comprovantes de recolhimento dos últimos cinco anos"
+      ],
+      "conferencia": "Processos, relator, órgão julgador, data do julgamento (09/12/2026), resultado por unanimidade, tese e fundamentos conferidos no Informativo de Jurisprudência nº 914 do STJ, de 15/12/2026, aberto em 17/12/2026 e conferido por lista de 12 afirmações; da tese foram conferidos literalmente o começo (\"Os serviços odontológicos que envolvam procedimento cirúrgico enquadram-se no conceito de\") e o fim (\"forma de sociedade empresária e atenda às normas da Agência Nacional de Vigilância Sanitária\"), e o trecho central, por paráfrase. O Informativo não informa a publicação do acórdão, o resultado dos recursos nem modulação de efeitos, e não define os procedimentos cirúrgicos. O acórdão e a página do tema repetitivo não foram lidos. Arts. 15 e 20 da Lei nº 9.249/1995 lidos no Planalto em 17/12/2026, por lista de afirmações, sem anotação de alteração por lei de 2025 ou de 2026 nesses dispositivos. O Tema 217 é citado como consta do Informativo; os arts. 165 e 168 do CTN e o art. 74 da Lei nº 9.430/1996, como constam de registro anterior deste Monitor. As referências ao Simples Nacional e à consulta à Receita Federal são orientação do escritório, sem dispositivo citado."
+    },
     {
       "id": "2026-12-09-stj-tema-1362-irpj-csll-habilitacao",
       "data": "2026-12-09",
