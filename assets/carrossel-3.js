@@ -104,7 +104,7 @@
   var textoAbrir = f.ir ? f.ir.textContent : '';
   var chamada = s.querySelector('.giro-chamada'), textoChamada = chamada ? chamada.textContent : '';
   var embutido = false;
-  var ligado = false, W = 0, H = 0, R = 0, amp = 0, oy = 0, base = 0, bS = 0;
+  var ligado = false, W = 0, H = 0, R = 0, amp = 0, oy = 0, base = 0, bS = 0, fpY = 0;
   var extra = 0, alvo = null, deriva = 0, frente = -1, raf = 0, antes = 0;
   var emVista = false, pausado = false, pairando = false, quieto = 0, arr = null, moveu = false;
 
@@ -129,6 +129,7 @@
     oy = -H * 0.06; // o anel e o bloco ficam um pouco acima do meio, para caber o texto embaixo
     var bl = s.querySelector('.giro-bloco');
     bS = bl ? bl.clientWidth : 0;
+    fpY = bl ? bl.offsetTop + bl.offsetHeight / 2 : 0; // centro do símbolo FP (no celular ele fica mais alto)
     if (fios) { fios.setAttribute('viewBox', '0 0 ' + W + ' ' + H); fiosFrente.setAttribute('viewBox', '0 0 ' + W + ' ' + H); }
   }
 
@@ -165,7 +166,7 @@
   }
   function ligarFio(i, x, y, k, zc) {
     var o = fio[i];
-    var cx = W / 2, cy = H * 0.44, ex = W / 2 + x, ey = H / 2 + y;
+    var cx = W / 2, cy = fpY || H * 0.44, ex = W / 2 + x, ey = H / 2 + y;
     // ponto da marca em 3D, girado como o bloco (rotateX(-14deg) rotateY(a)) e com a perspectiva de 900px
     var bH = bS * 81 / 84, px = (o.px - 42) / 84 * bS, py = (o.py - 40.5) / 81 * bH, pz = o.pz * bS * 0.26;
     var a = angFP * Math.PI / 180, b = -14 * Math.PI / 180;
