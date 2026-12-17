@@ -187,7 +187,7 @@
     setTimeout(function () { t.remove(); depois(); }, reduzir ? 150 : 650);
   }
   function p(m, texto) { var e = el('p', null, texto); m.appendChild(e); return e; }
-  function link(pai, rotulo, href) { var a = el('a', null, rotulo); a.href = href.charAt(0) === '#' ? href : raiz + href; pai.appendChild(a); return a; }
+  function link(pai, rotulo, href) { var a = el('a', null, rotulo); a.href = (href.charAt(0) === '#' || /^https?:\/\//.test(href)) ? href : raiz + href; pai.appendChild(a); return a; }
   function convite(m, assunto, area) {
     var e = el('p', 'robo-convite');
     e.appendChild(d.createTextNode('Não se acanhe: fale com o nosso time. '));
