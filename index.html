@@ -29,7 +29,7 @@
 <script>/*anima*/document.documentElement.className+=' anima';setTimeout(function(){if(!window.FP_REV)document.documentElement.className=document.documentElement.className.replace(' anima','')},3500)</script>
 <link rel="stylesheet" href="assets/site-29.css">
 <link rel="stylesheet" href="assets/mapa-atuacao-3.css">
-<link rel="stylesheet" href="assets/carrossel-1.css">
+<link rel="stylesheet" href="assets/carrossel-2.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -160,25 +160,14 @@
     </div>
   </section>
 
-  <!-- giro:inicio (17/12/2026) -->
+  <!-- giro:inicio (17/12/2026, versão 2) -->
   <section class="giro" id="explorar" aria-labelledby="giro-titulo">
     <div class="giro-palco">
-      <div class="giro-centro">
+      <div class="giro-cabeca">
         <p class="giro-chamada">Role a página, arraste ou use as setas para escolher</p>
         <h2 id="giro-titulo">Explore o escritório</h2>
-        <div class="giro-foco" aria-live="polite">
-          <p class="f-tipo"></p>
-          <p class="f-nome"></p>
-          <p class="f-texto"></p>
-          <a class="f-ir" href="#atuacao">Abrir</a>
-        </div>
-        <div class="giro-ctrl">
-          <button type="button" class="g-seta g-ant" aria-label="Item anterior" hidden>‹</button>
-          <button type="button" class="g-pausa" aria-pressed="false" hidden>Pausar</button>
-          <button type="button" class="g-lista" hidden>Ver em giro</button>
-          <button type="button" class="g-seta g-prox" aria-label="Próximo item" hidden>›</button>
-        </div>
       </div>
+      <div class="giro-bloco" aria-hidden="true"><div class="giro-fp"></div></div>
       <ul class="giro-anel" aria-label="Serviços e seções do site">
       <li><a class="giro-cartao" href="temas.html#eixo-fiscal-creditos" draggable="false"><span class="c-tipo">B2B · Serviço</span><b>Fiscal</b><span class="c-texto">Planejamento e gestão fiscal, recuperação de tributos e créditos, transação e regularização fiscal, pareceres e contencioso administrativo e judicial.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
       <li><a class="giro-cartao" href="temas.html#eixo-fiscal-transacao" draggable="false"><span class="c-tipo">B2B · Serviço</span><b>Reestruturação de passivos</b><span class="c-texto">Negociação com o Fisco e com credores, transação tributária e apoio a empresas em recuperação judicial.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
@@ -198,6 +187,20 @@
       <li><a class="giro-cartao" href="simulador.html" draggable="false"><span class="c-tipo">Conteúdo</span><b>Simulador da reforma tributária</b><span class="c-texto">Estimativa da CBS e do IBS sobre uma operação em 2027, com a alíquota de referência fixada pelo Senado Federal e as alíquotas de transição do IBS.</span><span class="c-acao" hidden>Abrir o simulador</span><span class="c-seta" aria-hidden="true">→</span></a></li>
       <li><a class="giro-cartao js-contato" href="mailto:fernandopinto@fernandopintoadv.com.br?subject=Contato%20pelo%20site" draggable="false"><span class="c-tipo">Escritório</span><b>Contato</b><span class="c-texto">Pelo WhatsApp ou por e-mail, com sigilo profissional desde a primeira mensagem.</span><span class="c-acao" hidden>Falar com o escritório</span><span class="c-seta" aria-hidden="true">→</span></a></li>
       </ul>
+      <div class="giro-pe">
+        <div class="giro-foco" aria-live="polite">
+          <p class="f-tipo"></p>
+          <p class="f-nome"></p>
+          <p class="f-texto"></p>
+          <a class="f-ir" href="#atuacao">Abrir</a>
+        </div>
+        <div class="giro-ctrl">
+          <button type="button" class="g-seta g-ant" aria-label="Item anterior" hidden>‹</button>
+          <button type="button" class="g-pausa" aria-pressed="false" hidden>Pausar</button>
+          <button type="button" class="g-lista" hidden>Ver em giro</button>
+          <button type="button" class="g-seta g-prox" aria-label="Próximo item" hidden>›</button>
+        </div>
+      </div>
     </div>
   </section>
   <!-- giro:fim -->
@@ -515,6 +518,6 @@
 </dialog>
 <script>/*mapa*/document.querySelectorAll('.mapa-mundo .pais').forEach(function(g){g.addEventListener('click',function(){g.focus()})})</script>
 <script src="assets/site-21.js" defer></script>
-<script src="assets/carrossel-1.js" defer></script>
+<script src="assets/carrossel-2.js" defer></script>
 </body>
 </html>

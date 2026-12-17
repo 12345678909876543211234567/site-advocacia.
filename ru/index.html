@@ -29,7 +29,7 @@
 <script>/*anima*/document.documentElement.className+=' anima';setTimeout(function(){if(!window.FP_REV)document.documentElement.className=document.documentElement.className.replace(' anima','')},3500)</script>
 <link rel="stylesheet" href="../assets/site-29.css">
 <link rel="stylesheet" href="../assets/mapa-atuacao-3.css">
-<link rel="stylesheet" href="../assets/carrossel-1.css">
+<link rel="stylesheet" href="../assets/carrossel-2.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -161,25 +161,14 @@
     </div>
   </section>
 
-  <!-- giro:inicio (17/12/2026) -->
+  <!-- giro:inicio (17/12/2026, versão 2) -->
   <section class="giro" id="explorar" aria-labelledby="giro-titulo">
     <div class="giro-palco">
-      <div class="giro-centro">
+      <div class="giro-cabeca">
         <p class="giro-chamada">Прокрутите страницу, перетащите или используйте стрелки, чтобы выбрать</p>
         <h2 id="giro-titulo">Знакомство с фирмой</h2>
-        <div class="giro-foco" aria-live="polite">
-          <p class="f-tipo"></p>
-          <p class="f-nome"></p>
-          <p class="f-texto"></p>
-          <a class="f-ir" href="#atuacao">Открыть</a>
-        </div>
-        <div class="giro-ctrl">
-          <button type="button" class="g-seta g-ant" aria-label="Предыдущий элемент" hidden>‹</button>
-          <button type="button" class="g-pausa" aria-pressed="false" hidden>Пауза</button>
-          <button type="button" class="g-lista" hidden>Показать каруселью</button>
-          <button type="button" class="g-seta g-prox" aria-label="Следующий элемент" hidden>›</button>
-        </div>
       </div>
+      <div class="giro-bloco" aria-hidden="true"><div class="giro-fp"></div></div>
       <ul class="giro-anel" aria-label="Услуги и разделы сайта">
       <li><a class="giro-cartao" href="temas.html#eixo-fiscal-creditos" draggable="false"><span class="c-tipo">B2B · Услуга</span><b>Налоги</b><span class="c-texto">Налоговое планирование и управление, возврат налогов и кредитов, налоговое соглашение и урегулирование задолженности, заключения, административные и судебные споры.</span><span class="c-acao" hidden>Смотреть темы</span><span class="c-seta" aria-hidden="true">→</span></a></li>
       <li><a class="giro-cartao" href="temas.html#eixo-fiscal-transacao" draggable="false"><span class="c-tipo">B2B · Услуга</span><b>Реструктуризация задолженности</b><span class="c-texto">Переговоры с налоговыми органами и кредиторами, налоговое соглашение и поддержка компаний в процедуре судебной реорганизации.</span><span class="c-acao" hidden>Смотреть темы</span><span class="c-seta" aria-hidden="true">→</span></a></li>
@@ -199,6 +188,20 @@
       <li><a class="giro-cartao" href="simulador.html" draggable="false"><span class="c-tipo">Материалы</span><b>Симулятор налоговой реформы</b><span class="c-texto">Расчёт CBS и IBS по операции в 2027 году с базовой ставкой, установленной Федеральным сенатом, и переходными ставками IBS.</span><span class="c-acao" hidden>Открыть симулятор</span><span class="c-seta" aria-hidden="true">→</span></a></li>
       <li><a class="giro-cartao js-contato" href="mailto:fernandopinto@fernandopintoadv.com.br?subject=Contato%20pelo%20site" draggable="false"><span class="c-tipo">Фирма</span><b>Контакты</b><span class="c-texto">Через WhatsApp или по электронной почте, с соблюдением адвокатской тайны с первого сообщения.</span><span class="c-acao" hidden>Связаться с фирмой</span><span class="c-seta" aria-hidden="true">→</span></a></li>
       </ul>
+      <div class="giro-pe">
+        <div class="giro-foco" aria-live="polite">
+          <p class="f-tipo"></p>
+          <p class="f-nome"></p>
+          <p class="f-texto"></p>
+          <a class="f-ir" href="#atuacao">Открыть</a>
+        </div>
+        <div class="giro-ctrl">
+          <button type="button" class="g-seta g-ant" aria-label="Предыдущий элемент" hidden>‹</button>
+          <button type="button" class="g-pausa" aria-pressed="false" hidden>Пауза</button>
+          <button type="button" class="g-lista" hidden>Показать каруселью</button>
+          <button type="button" class="g-seta g-prox" aria-label="Следующий элемент" hidden>›</button>
+        </div>
+      </div>
     </div>
   </section>
   <!-- giro:fim -->
@@ -517,6 +520,6 @@
 <script>/*mapa*/document.querySelectorAll('.mapa-mundo .pais').forEach(function(g){g.addEventListener('click',function(){g.focus()})})</script>
 <script>window.FP_T={"Menu": "Меню", "Fechar": "Закрыть", "Nome": "Имя", "Empresa": "Компания", "Telefone": "Телефон", "Mensagem (sem documentos sigilosos neste primeiro contato)": "Сообщение (без конфиденциальных документов при первом обращении)", "Olá. Escrevo a respeito do {tema}.": "Здравствуйте. Пишу по поводу: {tema}.", "Tema": "Тема", "Atuação": "Области практики", "{a} de {b} providências concluídas": "выполнено мер: {a} из {b}", "{n} em andamento": "в работе: {n}", "{a} de {b} documentos": "документов: {a} из {b}", "próximo prazo interno: {d}": "ближайший внутренний срок: {d}", "faltam {n} dias": "осталось дней: {n}", "falta 1 dia": "остался 1 день", "vence hoje": "срок истекает сегодня", "prazo encerrado": "срок истёк", "1 registro": "1 запись", "{n} registros": "записей: {n}", "{a} de {b} registros": "записей: {a} из {b}", "Pausar a faixa de novidades": "Приостановить ленту новостей", "Continuar a faixa de novidades": "Возобновить ленту новостей", "Temas": "Темы", "Abrir todos": "Раскрыть все", "Fechar todos": "Свернуть все", "Arraste ou use as setas para escolher": "Перетащите или используйте стрелки, чтобы выбрать", "Ver em lista": "Показать списком", "Ver em giro": "Показать каруселью", "Pausar": "Пауза", "Girar sozinho": "Вращать автоматически"};</script>
 <script src="../assets/site-21.js" defer></script>
-<script src="../assets/carrossel-1.js" defer></script>
+<script src="../assets/carrossel-2.js" defer></script>
 </body>
 </html>

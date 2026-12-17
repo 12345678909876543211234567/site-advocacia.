@@ -29,7 +29,7 @@
 <script>/*anima*/document.documentElement.className+=' anima';setTimeout(function(){if(!window.FP_REV)document.documentElement.className=document.documentElement.className.replace(' anima','')},3500)</script>
 <link rel="stylesheet" href="../assets/site-29.css">
 <link rel="stylesheet" href="../assets/mapa-atuacao-3.css">
-<link rel="stylesheet" href="../assets/carrossel-1.css">
+<link rel="stylesheet" href="../assets/carrossel-2.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -161,25 +161,14 @@
     </div>
   </section>
 
-  <!-- giro:inicio (17/12/2026) -->
+  <!-- giro:inicio (17/12/2026, versão 2) -->
   <section class="giro" id="explorar" aria-labelledby="giro-titulo">
     <div class="giro-palco">
-      <div class="giro-centro">
+      <div class="giro-cabeca">
         <p class="giro-chamada">Faites défiler la page, faites glisser ou utilisez les flèches pour choisir</p>
         <h2 id="giro-titulo">Découvrez le cabinet</h2>
-        <div class="giro-foco" aria-live="polite">
-          <p class="f-tipo"></p>
-          <p class="f-nome"></p>
-          <p class="f-texto"></p>
-          <a class="f-ir" href="#atuacao">Ouvrir</a>
-        </div>
-        <div class="giro-ctrl">
-          <button type="button" class="g-seta g-ant" aria-label="Élément précédent" hidden>‹</button>
-          <button type="button" class="g-pausa" aria-pressed="false" hidden>Mettre en pause</button>
-          <button type="button" class="g-lista" hidden>Voir en carrousel</button>
-          <button type="button" class="g-seta g-prox" aria-label="Élément suivant" hidden>›</button>
-        </div>
       </div>
+      <div class="giro-bloco" aria-hidden="true"><div class="giro-fp"></div></div>
       <ul class="giro-anel" aria-label="Services et rubriques du site">
       <li><a class="giro-cartao" href="temas.html#eixo-fiscal-creditos" draggable="false"><span class="c-tipo">B2B · Service</span><b>Fiscal</b><span class="c-texto">Planification et gestion fiscales, récupération d’impôts et de crédits, transaction et régularisation fiscales, avis juridiques et contentieux administratif et judiciaire.</span><span class="c-acao" hidden>Voir les thèmes</span><span class="c-seta" aria-hidden="true">→</span></a></li>
       <li><a class="giro-cartao" href="temas.html#eixo-fiscal-transacao" draggable="false"><span class="c-tipo">B2B · Service</span><b>Restructuration du passif</b><span class="c-texto">Négociation avec l’administration fiscale et avec les créanciers, transaction fiscale et appui aux entreprises en redressement judiciaire.</span><span class="c-acao" hidden>Voir les thèmes</span><span class="c-seta" aria-hidden="true">→</span></a></li>
@@ -199,6 +188,20 @@
       <li><a class="giro-cartao" href="simulador.html" draggable="false"><span class="c-tipo">Contenu</span><b>Simulateur de la réforme fiscale</b><span class="c-texto">Estimation de la CBS et de l’IBS sur une opération en 2027, avec le taux de référence fixé par le Sénat fédéral et les taux de transition de l’IBS.</span><span class="c-acao" hidden>Ouvrir le simulateur</span><span class="c-seta" aria-hidden="true">→</span></a></li>
       <li><a class="giro-cartao js-contato" href="mailto:fernandopinto@fernandopintoadv.com.br?subject=Contato%20pelo%20site" draggable="false"><span class="c-tipo">Cabinet</span><b>Contact</b><span class="c-texto">Par WhatsApp ou par e-mail, avec le secret professionnel dès le premier message.</span><span class="c-acao" hidden>Contacter le cabinet</span><span class="c-seta" aria-hidden="true">→</span></a></li>
       </ul>
+      <div class="giro-pe">
+        <div class="giro-foco" aria-live="polite">
+          <p class="f-tipo"></p>
+          <p class="f-nome"></p>
+          <p class="f-texto"></p>
+          <a class="f-ir" href="#atuacao">Ouvrir</a>
+        </div>
+        <div class="giro-ctrl">
+          <button type="button" class="g-seta g-ant" aria-label="Élément précédent" hidden>‹</button>
+          <button type="button" class="g-pausa" aria-pressed="false" hidden>Mettre en pause</button>
+          <button type="button" class="g-lista" hidden>Voir en carrousel</button>
+          <button type="button" class="g-seta g-prox" aria-label="Élément suivant" hidden>›</button>
+        </div>
+      </div>
     </div>
   </section>
   <!-- giro:fim -->
@@ -517,6 +520,6 @@
 <script>/*mapa*/document.querySelectorAll('.mapa-mundo .pais').forEach(function(g){g.addEventListener('click',function(){g.focus()})})</script>
 <script>window.FP_T={"Menu": "Menu", "Fechar": "Fermer", "Nome": "Nom", "Empresa": "Société", "Telefone": "Téléphone", "Mensagem (sem documentos sigilosos neste primeiro contato)": "Message (sans documents confidentiels lors de ce premier contact)", "Olá. Escrevo a respeito do {tema}.": "Bonjour. Je vous écris au sujet de {tema}.", "Tema": "Thème", "Atuação": "Domaines d’activité", "{a} de {b} providências concluídas": "démarches terminées : {a} sur {b}", "{n} em andamento": "{n} en cours", "{a} de {b} documentos": "documents : {a} sur {b}", "próximo prazo interno: {d}": "prochaine échéance interne : {d}", "faltam {n} dias": "{n} jours restants", "falta 1 dia": "1 jour restant", "vence hoje": "échéance aujourd’hui", "prazo encerrado": "délai expiré", "1 registro": "1 entrée", "{n} registros": "{n} entrées", "{a} de {b} registros": "{a} sur {b} entrées", "Pausar a faixa de novidades": "Mettre le bandeau d’actualités en pause", "Continuar a faixa de novidades": "Relancer le bandeau d’actualités", "Temas": "Thèmes", "Abrir todos": "Tout ouvrir", "Fechar todos": "Tout fermer", "Arraste ou use as setas para escolher": "Faites glisser ou utilisez les flèches pour choisir", "Ver em lista": "Voir en liste", "Ver em giro": "Voir en carrousel", "Pausar": "Mettre en pause", "Girar sozinho": "Tourner tout seul"};</script>
 <script src="../assets/site-21.js" defer></script>
-<script src="../assets/carrossel-1.js" defer></script>
+<script src="../assets/carrossel-2.js" defer></script>
 </body>
 </html>
