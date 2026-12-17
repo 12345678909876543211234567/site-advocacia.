@@ -28,7 +28,7 @@ export default {
     const origem = req.headers.get('origin') || '';
     const permitida = origem === env.ORIGEM || origem === env.ORIGEM.replace('://', '://www.');
     if (!permitida) return new Response('origem não permitida', { status: 403 });
-    if (req.method === 'OPTIONS') return json({}, 204, origem);
+    if (req.method === 'OPTIONS') return json({}, 200, origem);
     if (req.method !== 'POST') return json({ erro: 'método' }, 405, origem);
 
     let dados;
