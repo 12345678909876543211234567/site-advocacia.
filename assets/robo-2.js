@@ -1,6 +1,6 @@
-/* Assistente do site (robô com a marca FP) e quadros de uso do Monitor.
-   Funciona só no navegador: não usa serviço externo, não grava nem envia o que o visitante escreve.
-   A base de respostas é o próprio Monitor jurídico (monitor/dados.json), lido só quando alguém pergunta.
+/* Assistente do site (robô FP IA), disponível em todas as páginas o tempo todo, e quadros de uso do Monitor.
+   Sem a ponte de IA, funciona só no navegador: não usa serviço externo, não grava nem envia o que o visitante escreve,
+   e a base de respostas é a legislação resumida no Monitor jurídico (monitor/dados.json), lida só quando alguém pergunta.
    Regras (pedido do escritório, 16/12/2026):
    - respostas básicas, em linhas gerais, sem análise de caso nem estratégia;
    - pergunta complexa ou que pede resposta assertiva: informa que exige outorga e convida a falar com o time;
@@ -319,13 +319,13 @@
           if (etica) return respostaEtica(m, assunto, area);
           if (outorga) return respostaOutorga(m, assunto, area);
           if (r && r.cautela) {
-            p(m, 'Esse tema está no Monitor, mas pede análise cuidadosa de cada situação antes de qualquer conclusão. É informação que depende de outorga.');
+            p(m, 'Esse tema pede análise cuidadosa de cada situação antes de qualquer conclusão. É informação que depende de outorga.');
             var e1 = p(m, ''); link(e1, 'Ler o informe: ' + r.titulo, 'monitor/' + r.id + '.html');
             return convite(m, assunto, area);
           }
           if (textoIA) textoIA.split(/\n{2,}/).forEach(function (t) { if (t.trim()) p(m, t.trim()); });
           else if (!r) {
-            p(m, 'Não encontrei esse assunto entre os informes do Monitor jurídico. Questões assim dependem de análise do time, que é serviço sujeito a outorga.');
+            p(m, 'Não tenho, aqui no site, uma base legal segura para responder a essa pergunta. Questões assim dependem de análise do time, que é serviço sujeito a outorga.');
             return convite(m, assunto, area);
           }
           else {
@@ -346,6 +346,12 @@
     texto = (texto || '').trim().slice(0, PARAMETROS.maxCaracteres);
     if (!texto) return;
     if (texto === 'Falar com o time') { fala('eu', texto); abrirContato(noInforme ? 'Monitor: ' + (d.querySelector('h1') || {}).textContent : 'Contato pelo site', areaDaPagina()); return; }
+    if (texto === 'Tirar uma dúvida fiscal') {
+      fala('eu', texto); sugestoes.innerHTML = '';
+      fala('robo', function (m) { p(m, 'Escreva a sua dúvida em poucas palavras, sem dados pessoais nem detalhes do seu caso. Respondo em linhas gerais, com base na lei.'); });
+      setTimeout(function () { campo.focus({ preventScroll: true }); }, 30);
+      return;
+    }
     fala('eu', texto);
     sugestoes.innerHTML = '';
     responder(texto);
@@ -362,10 +368,10 @@
       p(m, 'Olá! Sou o assistente virtual da Fernando Pinto Advogados.');
       p(m, PARAMETROS.ia
         ? 'Respondo, em linhas gerais e com base na legislação, dúvidas jurídicas, sobretudo fiscais e societárias, e ajudo você a usar o site. Não analiso casos nem dou consultoria: para isso, o nosso time atende você.'
-        : 'Explico, em linhas gerais e com base na legislação, os temas do Monitor jurídico e ajudo você a usar o site. Não analiso casos nem dou consultoria: para isso, o nosso time atende você.');
+        : 'Respondo, em linhas gerais e com base na legislação, dúvidas jurídicas, sobretudo fiscais e societárias, e ajudo você a usar o site. Não analiso casos nem dou consultoria: para isso, o nosso time atende você.');
     });
     chips(noInforme ? ['Explique este informe', 'Como usar o site', 'Falar com o time'] :
-      ['Como usar o site', 'O que é o Monitor?', 'Falar com o time']);
+      ['Tirar uma dúvida fiscal', 'Como usar o site', 'Falar com o time']);
     carregarBase();
   }
   function abrir(pergunta) {
