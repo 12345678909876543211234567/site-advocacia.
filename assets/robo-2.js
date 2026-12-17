@@ -158,8 +158,6 @@
     '<g class="alien-corpo">' +
       '<g class="alien-perna alien-perna-e"><path d="M28 63V73"/><ellipse cx="26.6" cy="74.4" rx="3.6" ry="2"/></g>' +
       '<g class="alien-perna alien-perna-d"><path d="M36 63V73"/><ellipse cx="37.4" cy="74.4" rx="3.6" ry="2"/></g>' +
-      '<path class="alien-braco alien-braco-e" d="M23.5 52.5Q19 57 19.5 62"/><circle class="alien-mao alien-braco-e" cx="19.6" cy="62.6" r="2"/>' +
-      '<path class="alien-braco alien-braco-d" d="M40.5 52.5Q45 57 44.5 62"/><circle class="alien-mao alien-braco-d" cx="44.4" cy="62.6" r="2"/>' +
       '<path class="alien-terno" d="M23 51.5Q32 47 41 51.5L42.5 64Q32 67.5 21.5 64Z"/>' +
       '<path class="alien-camisa" d="M28 49.6L32 57.5L36 49.6Q32 48.6 28 49.6Z"/>' +
       '<path class="alien-gravata" d="M30.9 50.2H33.1L32.7 52.4H31.3Z M31.3 52.4L30.5 60.6L32 62.4L33.5 60.6L32.7 52.4Z"/>' +
@@ -172,6 +170,12 @@
         '<path class="alien-sorriso" d="M28.2 42.2Q32 45.4 35.8 42.2"/>' +
         '<ellipse class="alien-bochecha" cx="19.4" cy="40.6" rx="2.6" ry="1.5"/><ellipse class="alien-bochecha" cx="44.6" cy="40.6" rx="2.6" ry="1.5"/>' +
       '</g>' +
+      // braços por cima da cabeça, para os gestos aparecerem; em repouso ficam ao lado do terno
+      '<g class="alien-membro alien-braco-e"><path class="alien-braco" d="M23.5 52.5Q19 57 19.5 62"/><circle class="alien-mao" cx="19.6" cy="62.6" r="2"/></g>' +
+      '<g class="alien-membro alien-braco-d"><path class="alien-braco" d="M40.5 52.5Q45 57 44.5 62"/><circle class="alien-mao" cx="44.4" cy="62.6" r="2"/></g>' +
+      // gestos: mão na boca (braço direito) e coçar a cabeça (braço esquerdo)
+      '<g class="alien-gesto alien-gesto-boca"><path class="alien-braco" d="M40.5 52.5Q45.5 47.5 39 45.2Q36 44.2 33.6 44.4"/><circle class="alien-mao" cx="32.6" cy="44" r="2.3"/></g>' +
+      '<g class="alien-gesto alien-gesto-coca"><path class="alien-braco" d="M23.5 52.5Q9 49 10.2 36Q11 27.5 16.2 23.4"/><circle class="alien-mao" cx="17" cy="22.6" r="2.3"/></g>' +
     '</g></svg>';
 
   // ---------------------------------------------------------------- painel de conversa
@@ -359,6 +363,20 @@
     botao.focus({ preventScroll: true });
   }
 
+  // ---------------------------------------------------------------- vida do alienzinho: anda, põe a mão na boca, coça a cabeça
+  var ACOES = [['alien-anda', 6400], ['alien-anda', 6400], ['alien-boca', 3000], ['alien-coca', 3200]];
+  function vida(primeira) {
+    if (reduzir) return;
+    setTimeout(function () {
+      if (painel.hidden && !d.hidden && !botao.matches(':hover')) {
+        var a = ACOES[Math.floor(Math.random() * ACOES.length)];
+        if (primeira === undefined) a = ACOES[0];
+        botao.classList.add(a[0]);
+        setTimeout(function () { botao.classList.remove(a[0]); vida(false); }, a[1]);
+      } else vida(false);
+    }, primeira === undefined ? 1800 : 3500 + Math.random() * 4500);
+  }
+
   function montar() {
     d.body.insertAdjacentHTML('afterbegin', DEFS);
     d.body.appendChild(painel);
@@ -367,6 +385,7 @@
     sugestoes = painel.querySelector('.robo-sugestoes');
     campo = painel.querySelector('#robo-campo');
     botao.addEventListener('click', function () { painel.hidden ? abrir() : fechar(); });
+    vida();
     painel.querySelector('.robo-fechar').addEventListener('click', fechar);
     painel.querySelector('.robo-forma').addEventListener('submit', function (e) {
       e.preventDefault();

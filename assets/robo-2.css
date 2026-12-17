@@ -27,19 +27,37 @@
 .alien-perna path{fill:none;stroke:#111;stroke-width:3.8;stroke-linecap:round}
 .alien-perna ellipse{fill:#000}
 .alien-sombra{fill:rgba(0,0,0,.16)}
-/* passos: anda um pouco a cada 7 s, parado no resto do tempo */
-.robo-botao .alien-perna-e{transform-origin:28px 63px;animation:alien-passo 7s ease-in-out infinite}
-.robo-botao .alien-perna-d{transform-origin:36px 63px;animation:alien-passo 7s ease-in-out infinite reverse}
-.robo-botao .alien-braco-e{transform-origin:23.5px 52.5px;animation:alien-passo 7s ease-in-out infinite reverse}
-.robo-botao .alien-braco-d{transform-origin:40.5px 52.5px;animation:alien-passo 7s ease-in-out infinite}
-.robo-botao .alien-corpo{animation:alien-balanco 7s ease-in-out infinite}
-.robo-botao .alien-sombra{transform-origin:32px 78.5px;animation:alien-sombra 7s ease-in-out infinite}
+/* vida do alienzinho: o robo-2.js alterna andar, mão na boca e coçar a cabeça */
+.alien-gesto{display:none}
+.robo-botao .alien-perna-e{transform-origin:28px 63px}
+.robo-botao .alien-perna-d{transform-origin:36px 63px}
+.robo-botao .alien-braco-e,.robo-botao .alien-gesto-coca{transform-origin:23.5px 52.5px}
+.robo-botao .alien-braco-d,.robo-botao .alien-gesto-boca{transform-origin:40.5px 52.5px}
+.robo-botao .alien-sombra{transform-origin:32px 78.5px}
+.robo-botao .alien-cabeca{transform-origin:32px 50px}
+/* andando: vai pelo canto da tela e volta (o próprio botão se move, para o clique seguir o desenho) */
+.robo-botao.alien-anda{animation:alien-trajeto 6.4s ease-in-out}
+.robo-botao.alien-anda .alien-perna-e,.robo-botao:hover .alien-perna-e,.robo-botao.alien-anda .alien-braco-d,.robo-botao:hover .alien-braco-d{animation:alien-pe .56s ease-in-out infinite}
+.robo-botao.alien-anda .alien-perna-d,.robo-botao:hover .alien-perna-d,.robo-botao.alien-anda .alien-braco-e,.robo-botao:hover .alien-braco-e{animation:alien-pe .56s ease-in-out infinite reverse}
+.robo-botao.alien-anda .alien-corpo,.robo-botao:hover .alien-corpo{animation:alien-pulo .28s ease-in-out infinite}
+.robo-botao.alien-anda .alien-sombra{animation:alien-sombra .28s ease-in-out infinite}
+@keyframes alien-trajeto{0%{translate:0 0}44%,56%{translate:-84px 0}100%{translate:0 0}}
+@keyframes alien-pe{0%,100%{transform:rotate(15deg)}50%{transform:rotate(-15deg)}}
+@keyframes alien-pulo{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.6px)}}
+@keyframes alien-sombra{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.88)}}
+/* mão na boca, como quem boceja */
+.robo-botao.alien-boca .alien-braco-d,.robo-botao.alien-coca .alien-braco-e{visibility:hidden}
+.robo-botao.alien-boca .alien-gesto-boca{display:inline;animation:alien-boca 3s ease-in-out both}
+.robo-botao.alien-boca .alien-olhos{animation:alien-boceja 3s ease-in-out both}
+@keyframes alien-boca{0%{transform:rotate(-150deg) scale(.4);opacity:0}16%{transform:rotate(0) scale(1);opacity:1}28%,48%{transform:rotate(-5deg)}38%,58%,82%{transform:rotate(0)}100%{transform:rotate(-150deg) scale(.4);opacity:0}}
+@keyframes alien-boceja{0%,12%,88%,100%{transform:scaleY(1)}24%,72%{transform:scaleY(.45)}}
+/* coçando a cabeça */
+.robo-botao.alien-coca .alien-gesto-coca{display:inline;animation:alien-coca 3.2s ease-in-out both}
+.robo-botao.alien-coca .alien-cabeca{animation:alien-inclina 3.2s ease-in-out both}
+@keyframes alien-coca{0%{transform:rotate(150deg) scale(.4);opacity:0}16%{transform:rotate(0) scale(1);opacity:1}22%,32%,42%,52%,62%,72%{transform:rotate(5deg)}27%,37%,47%,57%,67%,80%{transform:rotate(-3deg)}100%{transform:rotate(150deg) scale(.4);opacity:0}}
+@keyframes alien-inclina{0%,100%{transform:rotate(0)}18%,80%{transform:rotate(-6deg)}}
 .robo-botao .alien-sinal{transform-origin:37.4px 1.6px;animation:alien-sinal 2.6s ease-in-out infinite}
 .alien-olhos{transform-origin:32px 32.5px;animation:alien-pisca 5.5s infinite}
-.robo-botao:hover .alien-perna-e,.robo-botao:hover .alien-perna-d,.robo-botao:hover .alien-braco-e,.robo-botao:hover .alien-braco-d,.robo-botao:hover .alien-corpo{animation-duration:1.75s}
-@keyframes alien-passo{0%,34%,100%{transform:rotate(0)}4%,12%,20%,28%{transform:rotate(16deg)}8%,16%,24%,32%{transform:rotate(-16deg)}}
-@keyframes alien-balanco{0%,34%,100%{transform:translateY(0)}2%,6%,10%,14%,18%,22%,26%,30%{transform:translateY(-1.6px)}4%,8%,12%,16%,20%,24%,28%,32%{transform:translateY(0)}}
-@keyframes alien-sombra{0%,34%,100%{transform:scaleX(1)}2%,6%,10%,14%,18%,22%,26%,30%{transform:scaleX(.88)}}
 @keyframes alien-sinal{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
 @keyframes alien-pisca{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
 .robo-aberto .robo-botao .alien-corpo{transform:translateY(-1px)}
@@ -116,4 +134,4 @@
 #monitor .quadro-uso-cabeca{grid-template-columns:1fr}
 @media (max-width:720px){.quadro-uso-cabeca{grid-template-columns:1fr}}
 @media print{.robo-botao,.robo-painel,.quadro-uso,.quadro-uso-secao{display:none!important}}
-@media (prefers-reduced-motion:reduce){.alien *,.robo-msg.digitando i{animation:none!important}.robo-botao,.quadro-uso-item{transition:none}}
+@media (prefers-reduced-motion:reduce){.alien *,.robo-botao,.robo-msg.digitando i{animation:none!important}.robo-botao,.quadro-uso-item{transition:none}}
