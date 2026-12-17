@@ -169,7 +169,9 @@
     return PARAMETROS.complexas.some(function (re) { return re.test(n); });
   }
 
-  // ---------------------------------------------------------------- marca do robô: robô FP IA (cabeça = robô quântico dourado, visor com rosto sorridente, "FPai" no peito)
+  // ---------------------------------------------------------------- marca do robô: FPai (só a cabeça: robô quântico dourado, visor com o rosto
+  // e a plaqueta "FPai" na base). Em 17/12/2026, a pedido do titular, saíram o corpo, os braços e as pernas (brancos, grandes demais
+  // e sem contraste com o site) e o rosto ganhou expressões: sorri, ri, pisca um olho, se espanta, espia e pensa.
   // Os gradientes ficam num SVG próprio, sempre renderizado, para servirem a todas as cópias do desenho.
   var DEFS = '<svg class="fpia-defs" aria-hidden="true" focusable="false" width="0" height="0"><defs>' +
     '<linearGradient id="fpia-placa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#effde8"/><stop offset=".38" stop-color="#b6e8a0"/><stop offset=".78" stop-color="#6fc160"/><stop offset="1" stop-color="#3aa463"/></linearGradient>' +
@@ -184,42 +186,42 @@
     '<linearGradient id="fpia-vidro-ouro-topo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d2" stop-opacity=".95"/><stop offset=".5" stop-color="#f2cf6c" stop-opacity=".8"/><stop offset="1" stop-color="#d9a640" stop-opacity=".85"/></linearGradient>' +
     '</defs></svg>';
   var MONOGRAMA = 'M0 0 L72 0 L84 12 L12 12 L12 57 L0 45 Z M24 24 L84 24 L84 60 L36 60 L36 81 L24 69 L24 48 L72 48 L72 36 L24 36 Z';
-  var MARCA = '<svg class="fpia" viewBox="0 0 64 82" aria-hidden="true" focusable="false">' +
-    '<ellipse class="fpia-sombra" cx="32" cy="78.5" rx="13" ry="2.6"/>' +
-    '<g class="fpia-corpo">' +
-      '<g class="fpia-perna fpia-perna-e"><path d="M28 63.5V73"/><ellipse cx="26.6" cy="74.4" rx="3.6" ry="2"/></g>' +
-      '<g class="fpia-perna fpia-perna-d"><path d="M36 63.5V73"/><ellipse cx="37.4" cy="74.4" rx="3.6" ry="2"/></g>' +
-      '<rect class="fpia-pescoco" x="29" y="43" width="6" height="4.5" rx="1"/>' +
-      '<path class="fpia-terno" d="M22 46.5H42Q44.5 46.5 44.5 49V61Q44.5 63.5 42 63.5H22Q19.5 63.5 19.5 61V49Q19.5 46.5 22 46.5Z"/>' +
-      '<path class="fpia-brilho-vidro" d="M21.6 49.2Q21.4 55 22.4 61.2"/>' +
-      '<rect class="fpia-tela" x="22.2" y="50" width="19.6" height="9.6" rx="2.2"/>' +
-      '<text class="fpia-ia" x="24.6" y="57.1" textLength="14.8" lengthAdjust="spacingAndGlyphs"><tspan class="fpia-ia-fp">FP</tspan>ai</text>' +
-      '<g class="fpia-cabeca">' +
-        // cabeça = robô quântico: candelabro dourado em três andares, visor de vidro com os olhos, molas de cobre e o chip de qubits
-        '<path class="fpia-antena" d="M32 2.2V-1.4"/>' +
-        '<g class="fpia-sinal"><circle class="fpia-bloch" cx="32" cy="-5" r="3.4"/><ellipse class="fpia-orbita" cx="32" cy="-5" rx="3.4" ry="1.1"/><path class="fpia-vetor" d="M32 -5L34.1 -7.4"/><circle class="fpia-qubit" cx="34.1" cy="-7.4" r=".8"/></g>' +
-        '<path class="fpia-haste" d="M12.6 6V22.5M51.4 6V22.5M19.8 25V34.6M44.2 25V34.6"/>' +
-        '<path class="fpia-ouro" d="M11 3.8V6.4A21 3 0 0 0 53 6.4V3.8Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="3.8" rx="21" ry="3"/>' +
-        '<rect class="fpia-visor" x="15.5" y="9" width="33" height="11" rx="4.2"/><path class="fpia-reflexo" d="M18.2 10.6H22.4"/>' +
-        '<g class="fpia-olhos"><circle class="fpia-halo" cx="26.4" cy="13.3" r="2.9"/><circle class="fpia-halo" cx="37.6" cy="13.3" r="2.9"/>' +
-          '<circle class="fpia-led" cx="26.4" cy="13.3" r="2"/><circle class="fpia-led" cx="37.6" cy="13.3" r="2"/>' +
-          '<circle class="fpia-brilho-olho" cx="27.1" cy="12.5" r=".6"/><circle class="fpia-brilho-olho" cx="38.3" cy="12.5" r=".6"/></g>' +
-        '<circle class="fpia-bochecha" cx="21.6" cy="16.4" r="1.6"/><circle class="fpia-bochecha" cx="42.4" cy="16.4" r="1.6"/>' +
-        '<path class="fpia-sorriso" d="M28.2 16.2Q32 19.4 35.8 16.2"/>' +
-        '<path class="fpia-brilho-vidro" d="M16.5 4.4Q24 2.6 31 2.4M19.4 22.6Q24 21.4 28.6 21.2"/>' +
-        '<path class="fpia-ouro" d="M15 22.2V24.4A17 2.5 0 0 0 49 24.4V22.2Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="22.2" rx="17" ry="2.5"/>' +
-        '<path class="fpia-mola" d="M21.5 25.2Q23.1 25.94 21.5 26.68Q19.9 27.42 21.5 28.16Q23.1 28.90 21.5 29.64Q19.9 30.38 21.5 31.12Q23.1 31.86 21.5 32.60"/><path class="fpia-mola" d="M27 25.2Q28.6 25.94 27 26.68Q25.4 27.42 27 28.16Q28.6 28.90 27 29.64Q25.4 30.38 27 31.12Q28.6 31.86 27 32.60"/><path class="fpia-mola" d="M37 25.2Q38.6 25.94 37 26.68Q35.4 27.42 37 28.16Q38.6 28.90 37 29.64Q35.4 30.38 37 31.12Q38.6 31.86 37 32.60"/><path class="fpia-mola" d="M42.5 25.2Q44.1 25.94 42.5 26.68Q40.9 27.42 42.5 28.16Q44.1 28.90 42.5 29.64Q40.9 30.38 42.5 31.12Q44.1 31.86 42.5 32.60"/>' +
-        '<path class="fpia-ouro" d="M20 33.6V35.4A12 2 0 0 0 44 35.4V33.6Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="33.6" rx="12" ry="2"/>' +
-        '<rect class="fpia-chip" x="27" y="37" width="10" height="6.2" rx="1.2"/><path class="fpia-trilha" d="M29 38.6H35M29 41.6H35M30 37.6V42.6M34 37.6V42.6"/><circle class="fpia-nucleo" cx="32" cy="40.1" r="1.3"/>' +
+  function mola(x) {   // mola de cobre entre o segundo e o terceiro andar da cabeça
+    var t = 'M' + x + ' 27.6', y = 27.6, k;
+    for (k = 0; k < 5; k++) { t += 'Q' + (x + (k % 2 ? -1.6 : 1.6)) + ' ' + (y + .74).toFixed(2) + ' ' + x + ' ' + (y + 1.48).toFixed(2); y += 1.48; }
+    return '<path class="fpia-mola" d="' + t + '"/>';
+  }
+  function olho(lado, x) {   // olho aberto (led com brilho) e olho em arco, de quem sorri; o CSS mostra um ou outro
+    return '<g class="fpia-olho fpia-olho-' + lado + '"><g class="fpia-olho-n"><circle class="fpia-halo" cx="' + x + '" cy="14" r="3"/>' +
+      '<g class="fpia-pupila"><circle class="fpia-led" cx="' + x + '" cy="14" r="2.15"/><circle class="fpia-brilho-olho" cx="' + (x + .75) + '" cy="13.15" r=".65"/></g></g>' +
+      '<path class="fpia-olho-arco" d="M' + (x - 2.6) + ' 15.3Q' + x + ' 11.3 ' + (x + 2.6) + ' 15.3"/></g>';
+  }
+  var MARCA = '<svg class="fpia" viewBox="0 -10 64 66" aria-hidden="true" focusable="false">' +
+    '<ellipse class="fpia-sombra" cx="32" cy="53" rx="11" ry="2"/>' +
+    '<g class="fpia-corpo"><g class="fpia-cabeca">' +
+      // cabeça = robô quântico: candelabro dourado em três andares, visor de vidro com o rosto, molas de cobre e a plaqueta com o nome
+      '<path class="fpia-antena" d="M32 2.2V-1.4"/>' +
+      '<g class="fpia-sinal"><circle class="fpia-bloch" cx="32" cy="-5" r="3.4"/><ellipse class="fpia-orbita" cx="32" cy="-5" rx="3.4" ry="1.1"/><path class="fpia-vetor" d="M32 -5L34.1 -7.4"/><circle class="fpia-qubit" cx="34.1" cy="-7.4" r=".8"/></g>' +
+      '<path class="fpia-haste" d="M12.6 6V24.9M51.4 6V24.9M19.8 27.4V37M44.2 27.4V37"/>' +
+      '<path class="fpia-ouro" d="M11 3.8V6.4A21 3 0 0 0 53 6.4V3.8Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="3.8" rx="21" ry="3"/>' +
+      '<rect class="fpia-visor" x="15.5" y="9" width="33" height="13.4" rx="4.6"/><path class="fpia-reflexo" d="M18.4 10.8H22.8"/>' +
+      '<g class="fpia-rosto">' +
+        '<g class="fpia-olhos">' + olho('e', 26.2) + olho('d', 37.8) + '</g>' +
+        '<circle class="fpia-bochecha" cx="20.7" cy="18" r="1.7"/><circle class="fpia-bochecha" cx="43.3" cy="18" r="1.7"/>' +
+        '<path class="fpia-boca fpia-boca-n" d="M28.4 18Q32 21 35.6 18"/>' +
+        '<path class="fpia-boca fpia-boca-feliz" d="M27 17.6Q32 22.2 37 17.6"/>' +
+        '<path class="fpia-boca-ri" d="M27.4 17.3H36.6Q36.3 21.4 32 21.4Q27.7 21.4 27.4 17.3Z"/>' +
+        '<ellipse class="fpia-boca fpia-boca-o" cx="32" cy="19.2" rx="1.5" ry="1.8"/>' +
+        '<path class="fpia-boca fpia-boca-curioso" d="M29 19.4Q32.6 20 35.8 17.9"/>' +
+        '<g class="fpia-boca-pensa"><circle cx="29.4" cy="19.2" r=".7"/><circle cx="32" cy="19.2" r=".7"/><circle cx="34.6" cy="19.2" r=".7"/></g>' +
       '</g>' +
-      // braços por cima, para os gestos aparecerem; em repouso ficam ao lado do corpo
-      '<g class="fpia-membro fpia-braco-e"><path class="fpia-braco" d="M19.5 49.5Q15.5 54.5 16 60.5"/><circle class="fpia-mao" cx="16.1" cy="61.2" r="2"/></g>' +
-      '<g class="fpia-membro fpia-braco-d"><path class="fpia-braco" d="M44.5 49.5Q48.5 54.5 48 60.5"/><circle class="fpia-mao" cx="47.9" cy="61.2" r="2"/></g>' +
-      // gestos: mão no queixo, pensando (braço direito), e coçar a cabeça (braço esquerdo)
-      '<g class="fpia-gesto fpia-gesto-pensa"><path class="fpia-braco" d="M44.5 49.5Q51.5 44 48 38.8Q46 36 43.4 35.6"/><circle class="fpia-mao" cx="42.4" cy="35.4" r="2.2"/></g>' +
-      '<g class="fpia-gesto fpia-gesto-acena"><path class="fpia-braco" d="M19.5 49.5Q11 45 10 36.5"/><circle class="fpia-mao" cx="9.8" cy="34.6" r="2.4"/></g>' +
-      '<g class="fpia-gesto fpia-gesto-coca"><path class="fpia-braco" d="M19.5 49.5Q5.5 47 6 36Q6.5 27 9.6 21.6"/><circle class="fpia-mao" cx="10.2" cy="20.6" r="2.2"/></g>' +
-    '</g></svg>';
+      '<path class="fpia-brilho-vidro" d="M16.5 4.4Q24 2.6 31 2.4M19.4 25Q24 23.8 28.6 23.6"/>' +
+      '<path class="fpia-ouro" d="M15 24.6V26.8A17 2.5 0 0 0 49 26.8V24.6Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="24.6" rx="17" ry="2.5"/>' +
+      mola(21.5) + mola(27) + mola(37) + mola(42.5) +
+      '<rect class="fpia-tela" x="21.6" y="38.4" width="20.8" height="9.4" rx="2.2"/>' +
+      '<text class="fpia-ia" x="24.3" y="45.6" textLength="15.4" lengthAdjust="spacingAndGlyphs"><tspan class="fpia-ia-fp">FP</tspan>ai</text>' +
+      '<path class="fpia-ouro" d="M20 36V37.8A12 2 0 0 0 44 37.8V36Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="36" rx="12" ry="2"/>' +
+    '</g></g></svg>';
 
   // ---------------------------------------------------------------- painel de conversa
   var botao = el('button', 'robo-botao');
@@ -299,13 +301,15 @@
   }
   function digitando(depois) {
     var t = fala('robo', function (m) { m.classList.add('digitando'); m.innerHTML = '<i></i><i></i><i></i>'; m.setAttribute('aria-label', 'Escrevendo'); });
-    setTimeout(function () { t.remove(); depois(); }, reduzir ? 150 : 650);
+    humor('pensa');
+    setTimeout(function () { t.remove(); humor('feliz', 2200); depois(); }, reduzir ? 150 : 650);
   }
   function digitandoAte(promessa) {
     return new Promise(function (ok) {
       var t = fala('robo', function (m) { m.classList.add('digitando'); m.innerHTML = '<i></i><i></i><i></i>'; m.setAttribute('aria-label', 'Escrevendo'); });
       var minimo = new Promise(function (ok2) { setTimeout(ok2, reduzir ? 150 : 650); });
-      Promise.all([promessa, minimo]).then(function (v) { t.remove(); ok(v[0]); });
+      humor('pensa');
+      Promise.all([promessa, minimo]).then(function (v) { t.remove(); humor('feliz', 2400); ok(v[0]); }, function () { humor(null); });
     });
   }
 
@@ -453,6 +457,7 @@
     painel.hidden = false;
     botao.setAttribute('aria-expanded', 'true');
     d.documentElement.classList.add('robo-aberto');
+    humor('feliz', 2400);
     iniciar();
     if (pergunta) perguntar(pergunta); else setTimeout(function () { campo.focus({ preventScroll: true }); }, 30);
   }
@@ -460,21 +465,57 @@
     painel.hidden = true;
     botao.setAttribute('aria-expanded', 'false');
     d.documentElement.classList.remove('robo-aberto');
+    humor('pisca', 1700);
     botao.focus({ preventScroll: true });
   }
 
-  // ---------------------------------------------------------------- vida do robô: anda, põe a mão no queixo, coça a cabeça
-  var ACOES = [['fpia-acena', 3000], ['fpia-anda', 6400], ['fpia-acena', 3000], ['fpia-anda', 6400], ['fpia-pensa', 3000], ['fpia-coca', 3200]];
+  // ---------------------------------------------------------------- vida do robô: expressões do rosto e um passeio pelo canto da tela.
+  // A classe fpia-h-<humor> vai no botão e no retrato do painel; o desenho de cada rosto está no robo-2.css.
+  var HUMORES = ['feliz', 'ri', 'pisca', 'uau', 'curioso', 'pensa'];
+  var tHumor = null, filaHumor = [];
+  function aplicarHumor(nome, ms) {
+    [botao, painel.querySelector('.robo-avatar')].forEach(function (a) {
+      if (!a) return;
+      HUMORES.forEach(function (h) { a.classList.remove('fpia-h-' + h); });
+      if (nome) a.classList.add('fpia-h-' + nome);
+    });
+    if (nome && ms) tHumor = setTimeout(function () {
+      var prox = filaHumor.shift();
+      if (prox) aplicarHumor(prox[0], prox[1]); else aplicarHumor(null);
+    }, ms);
+  }
+  // humor('feliz', 2200): rosto feliz por 2,2 s e volta ao sorriso de repouso; sem tempo, fica até outro humor; humor(null) volta ao repouso
+  function humor(nome, ms) { clearTimeout(tHumor); filaHumor = []; aplicarHumor(nome, ms); }
+  // humores([['uau', 1300], ['feliz', 1800]]): uma expressão depois da outra
+  function humores(lista) { clearTimeout(tHumor); filaHumor = lista.slice(1); aplicarHumor(lista[0][0], lista[0][1]); }
+  function comHumor() { return HUMORES.some(function (h) { return botao.classList.contains('fpia-h-' + h); }); }
+  var CENAS = [
+    [['feliz', 2400]], [['pisca', 1700]], [['ri', 2400]], [['uau', 1300], ['feliz', 1800]], [['curioso', 2600]],
+    [['pisca', 1700], ['feliz', 1600]], [['ri', 2000], ['feliz', 1400]], 'passeio'
+  ];
+  var ultimaCena = -1;
   function vida(primeira) {
     if (reduzir) return;
     setTimeout(function () {
-      if (painel.hidden && !d.hidden && !botao.matches(':hover')) {
-        var a = ACOES[Math.floor(Math.random() * ACOES.length)];
-        if (primeira === undefined) a = ACOES[0]; // começa acenando
-        botao.classList.add(a[0]);
-        setTimeout(function () { botao.classList.remove(a[0]); vida(false); }, a[1]);
-      } else vida(false);
-    }, primeira === undefined ? 1200 : 3000 + Math.random() * 3500);
+      var dura = 0;
+      if (painel.hidden && !d.hidden && !botao.matches(':hover') && !comHumor()) {
+        var n;
+        do { n = Math.floor(Math.random() * CENAS.length); } while (n === ultimaCena);
+        if (primeira === undefined) n = 5; // chega piscando um olho e sorrindo
+        ultimaCena = n;
+        var c = CENAS[n];
+        if (c === 'passeio') {   // desliza pelo canto da tela e volta, espiando o caminho
+          dura = 6400;
+          botao.classList.add('fpia-passeia');
+          humores([['curioso', 2900], ['feliz', 2600]]);
+          setTimeout(function () { botao.classList.remove('fpia-passeia'); }, dura);
+        } else {
+          humores(c);
+          dura = c.reduce(function (soma, x) { return soma + x[1]; }, 0);
+        }
+      }
+      setTimeout(function () { vida(false); }, dura);
+    }, primeira === undefined ? 1200 : 2600 + Math.random() * 3200);
   }
   var gancho, nGancho = Math.floor(Math.random() * GANCHOS.length);
   function ganchos() {
@@ -488,7 +529,7 @@
         gancho.appendChild(el('small', null, 'Pergunte ao FPai'));
         gancho.setAttribute('data-pergunta', g[1]);
         gancho.classList.add('ve');
-        if (!reduzir) { botao.classList.add('fpia-acena'); setTimeout(function () { botao.classList.remove('fpia-acena'); }, 3000); }
+        if (!botao.classList.contains('fpia-passeia')) humores([['uau', 1300], ['feliz', 2400]]);
         setTimeout(function () { gancho.classList.remove('ve'); }, 8000);
       }
       setTimeout(mostra, PARAMETROS.intervaloGancho);
@@ -504,6 +545,8 @@
     sugestoes = painel.querySelector('.robo-sugestoes');
     campo = painel.querySelector('#robo-campo');
     botao.addEventListener('click', function () { painel.hidden ? abrir() : fechar(); });
+    botao.addEventListener('mouseenter', function () { if (painel.hidden) humor('feliz'); });
+    botao.addEventListener('mouseleave', function () { if (painel.hidden) humor(null); });
     vida();
     ganchos();
     painel.querySelector('.robo-fechar').addEventListener('click', fechar);
@@ -613,7 +656,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia6';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia7';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }
