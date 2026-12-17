@@ -160,6 +160,9 @@
     '<radialGradient id="fpia-led" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#eafff0"/><stop offset=".45" stop-color="#7dffa6"/><stop offset="1" stop-color="#2f9e57"/></radialGradient>' +
     '<linearGradient id="fpia-ouro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a4e12"/><stop offset=".3" stop-color="#e9be55"/><stop offset=".55" stop-color="#fff1b8"/><stop offset=".8" stop-color="#c89232"/><stop offset="1" stop-color="#6b4510"/></linearGradient>' +
     '<radialGradient id="fpia-vidro" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#1d3a2a"/><stop offset="1" stop-color="#05080a"/></radialGradient>' +
+    '<linearGradient id="fpia-vidro-corpo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf7fa" stop-opacity=".85"/><stop offset=".45" stop-color="#c9d9e6" stop-opacity=".55"/><stop offset="1" stop-color="#d6cdea" stop-opacity=".7"/></linearGradient>' +
+    '<linearGradient id="fpia-vidro-placa" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a9bccb" stop-opacity=".7"/><stop offset=".35" stop-color="#e6f3f7" stop-opacity=".75"/><stop offset=".55" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".8" stop-color="#d9d0ea" stop-opacity=".7"/><stop offset="1" stop-color="#9fb2c4" stop-opacity=".7"/></linearGradient>' +
+    '<linearGradient id="fpia-vidro-topo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset=".5" stop-color="#dceef4" stop-opacity=".7"/><stop offset="1" stop-color="#e4dcf2" stop-opacity=".75"/></linearGradient>' +
     '</defs></svg>';
   var MONOGRAMA = 'M0 0 L72 0 L84 12 L12 12 L12 57 L0 45 Z M24 24 L84 24 L84 60 L36 60 L36 81 L24 69 L24 48 L72 48 L72 36 L24 36 Z';
   var MARCA = '<svg class="fpia" viewBox="0 0 64 82" aria-hidden="true" focusable="false">' +
@@ -169,6 +172,7 @@
       '<g class="fpia-perna fpia-perna-d"><path d="M36 63.5V73"/><ellipse cx="37.4" cy="74.4" rx="3.6" ry="2"/></g>' +
       '<rect class="fpia-pescoco" x="29" y="43" width="6" height="4.5" rx="1"/>' +
       '<path class="fpia-terno" d="M22 46.5H42Q44.5 46.5 44.5 49V61Q44.5 63.5 42 63.5H22Q19.5 63.5 19.5 61V49Q19.5 46.5 22 46.5Z"/>' +
+      '<path class="fpia-brilho-vidro" d="M21.6 49.2Q21.4 55 22.4 61.2"/>' +
       '<rect class="fpia-tela" x="22.2" y="50" width="19.6" height="9.6" rx="2.2"/>' +
       '<text class="fpia-ia" x="24.6" y="57.1" textLength="14.8" lengthAdjust="spacingAndGlyphs"><tspan class="fpia-ia-fp">FP</tspan>ai</text>' +
       '<g class="fpia-cabeca">' +
@@ -183,6 +187,7 @@
           '<circle class="fpia-brilho-olho" cx="27.1" cy="12.5" r=".6"/><circle class="fpia-brilho-olho" cx="38.3" cy="12.5" r=".6"/></g>' +
         '<circle class="fpia-bochecha" cx="21.6" cy="16.4" r="1.6"/><circle class="fpia-bochecha" cx="42.4" cy="16.4" r="1.6"/>' +
         '<path class="fpia-sorriso" d="M28.2 16.2Q32 19.4 35.8 16.2"/>' +
+        '<path class="fpia-brilho-vidro" d="M16.5 4.4Q24 2.6 31 2.4M19.4 22.6Q24 21.4 28.6 21.2"/>' +
         '<path class="fpia-ouro" d="M15 22.2V24.4A17 2.5 0 0 0 49 24.4V22.2Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="22.2" rx="17" ry="2.5"/>' +
         '<path class="fpia-mola" d="M21.5 25.2Q23.1 25.94 21.5 26.68Q19.9 27.42 21.5 28.16Q23.1 28.90 21.5 29.64Q19.9 30.38 21.5 31.12Q23.1 31.86 21.5 32.60"/><path class="fpia-mola" d="M27 25.2Q28.6 25.94 27 26.68Q25.4 27.42 27 28.16Q28.6 28.90 27 29.64Q25.4 30.38 27 31.12Q28.6 31.86 27 32.60"/><path class="fpia-mola" d="M37 25.2Q38.6 25.94 37 26.68Q35.4 27.42 37 28.16Q38.6 28.90 37 29.64Q35.4 30.38 37 31.12Q38.6 31.86 37 32.60"/><path class="fpia-mola" d="M42.5 25.2Q44.1 25.94 42.5 26.68Q40.9 27.42 42.5 28.16Q44.1 28.90 42.5 29.64Q40.9 30.38 42.5 31.12Q44.1 31.86 42.5 32.60"/>' +
         '<path class="fpia-ouro" d="M20 33.6V35.4A12 2 0 0 0 44 35.4V33.6Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="33.6" rx="12" ry="2"/>' +
@@ -528,7 +533,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia3';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia4';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }

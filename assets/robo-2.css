@@ -14,16 +14,16 @@
 .fpia-placa{fill:url(#fpia-placa);stroke:#2c7a3a;stroke-width:1.1;stroke-linejoin:round}
 .fpia-placa-fundo{fill:#2b6f37}
 .fpia-brilho{fill:none;stroke:#fff;stroke-width:.9;stroke-linecap:round;opacity:.7}
-.fpia-visor{fill:url(#fpia-vidro);stroke:#c89232;stroke-width:.9}
+.fpia-visor{fill:url(#fpia-vidro);fill-opacity:.92;stroke:#cdae62;stroke-width:.7}
 .fpia-reflexo{fill:none;stroke:#fff;stroke-width:.8;stroke-linecap:round;opacity:.35}
-.fpia-ouro{fill:url(#fpia-ouro);stroke:#6b4510;stroke-width:.4}
-.fpia-ouro-topo{fill:#f6d77e;stroke:#9a6a1c;stroke-width:.5}
-.fpia-haste{fill:none;stroke:#c89232;stroke-width:1.2;stroke-linecap:round}
-.fpia-mola{fill:none;stroke:#d0803e;stroke-width:.9;stroke-linecap:round}
-.fpia-chip{fill:#0b0f0c;stroke:#e9be55;stroke-width:.7}
+.fpia-ouro{fill:url(#fpia-vidro-placa);stroke:#cdae62;stroke-width:.45}
+.fpia-ouro-topo{fill:url(#fpia-vidro-topo);stroke:#cdae62;stroke-width:.55}
+.fpia-haste{fill:none;stroke:#d4b76e;stroke-width:.8;stroke-linecap:round}
+.fpia-mola{fill:none;stroke:#cdae62;stroke-width:.7;stroke-linecap:round}
+.fpia-chip{fill:url(#fpia-vidro-corpo);stroke:#cdae62;stroke-width:.6}
 .fpia-trilha{fill:none;stroke:#c89232;stroke-width:.35;opacity:.8}
 .fpia-nucleo{fill:url(#fpia-led)}
-.fpia-bloch{fill:rgba(125,255,166,.14);stroke:#e9be55;stroke-width:.6}
+.fpia-bloch{fill:url(#fpia-vidro-topo);stroke:#cdae62;stroke-width:.55}
 .fpia-orbita{fill:none;stroke:#e9be55;stroke-width:.45;stroke-dasharray:1 .7}
 .fpia-vetor{fill:none;stroke:#7dffa6;stroke-width:.6;stroke-linecap:round}
 .fpia-qubit{fill:#7dffa6}
@@ -32,16 +32,17 @@
 .fpia-sorriso{fill:none;stroke:#7dffa6;stroke-width:1.2;stroke-linecap:round}
 .fpia-halo{fill:#7dffa6;opacity:.28}
 .fpia-led{fill:url(#fpia-led)}
-.fpia-antena{fill:none;stroke:#c89232;stroke-width:1.2;stroke-linecap:round}
-.fpia-pescoco{fill:#e6eaee;stroke:#9aa4ad;stroke-width:.5}
-.fpia-terno{fill:url(#fpia-terno);stroke:#aab3bb;stroke-width:.8}
-.fpia-tela{fill:#0b0f0c;stroke:#3aa463;stroke-width:.7}
+.fpia-antena{fill:none;stroke:#d4b76e;stroke-width:.9;stroke-linecap:round}
+.fpia-pescoco{fill:url(#fpia-vidro-corpo);stroke:#cdae62;stroke-width:.5}
+.fpia-terno{fill:url(#fpia-vidro-corpo);stroke:#cdae62;stroke-width:.6}
+.fpia-brilho-vidro{fill:none;stroke:#fff;stroke-width:1;stroke-linecap:round;opacity:.85}
+.fpia-tela{fill:url(#fpia-vidro);fill-opacity:.9;stroke:#cdae62;stroke-width:.5}
 .fpia-ia{fill:#7dffa6;font:700 6.4px/1 Jost,Arial,sans-serif;letter-spacing:.2px}
 .fpia-ia-fp{fill:#f6d77e}
-.fpia-braco{fill:none;stroke:#c9d0d6;stroke-width:3.2;stroke-linecap:round}
-.fpia-mao{fill:#e9be55;stroke:#9a6a1c;stroke-width:.5}
-.fpia-perna path{fill:none;stroke:#c9d0d6;stroke-width:3.8;stroke-linecap:round}
-.fpia-perna ellipse{fill:#8f9aa4}
+.fpia-braco{fill:none;stroke:#c3d6e3;stroke-opacity:.9;stroke-width:3.2;stroke-linecap:round}
+.fpia-mao{fill:url(#fpia-vidro-topo);stroke:#cdae62;stroke-width:.5}
+.fpia-perna path{fill:none;stroke:#c3d6e3;stroke-opacity:.9;stroke-width:3.8;stroke-linecap:round}
+.fpia-perna ellipse{fill:url(#fpia-vidro-placa);stroke:#cdae62;stroke-width:.4}
 .fpia-sombra{fill:rgba(0,0,0,.16)}
 /* vida do robô: o robo-2.js alterna andar, mão no queixo e coçar a cabeça */
 .fpia-gesto{display:none}
