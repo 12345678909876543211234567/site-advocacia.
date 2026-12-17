@@ -14,8 +14,8 @@
   if (!/^pt/i.test(d.documentElement.lang || 'pt')) return; // por ora, só nas páginas em português
 
   var PARAMETROS = {
-    nome: 'Assistente FP',
-    perguntasLivres: 1,          // perguntas jurídicas respondidas antes do aviso de ética
+    nome: 'FP IA',
+    perguntasLivres: 2,          // perguntas jurídicas respondidas antes do direcionamento (aviso de ética e contato na 3ª)
     abrirContatoNoAviso: true,   // no aviso de ética, já abre a janela de contato
     esperaContato: 1400,         // ms até abrir o contato depois do aviso
     maxCaracteres: 280,
@@ -26,7 +26,7 @@
     emailFiscal: 'fiscal@fernandopintoadv.com.br',
     codigoEtica: 'https://www.oab.org.br/leisnormas/legislacao/resolucoes/02-2015',
     // IA (opcional): endereço da ponte em servidor/assistente-ia.js. Vazio = só as respostas locais.
-    // Mesmo com a IA ligada, as regras abaixo continuam: pergunta complexa = outorga; 2ª pergunta = aviso de ética.
+    // Mesmo com a IA ligada, as regras abaixo continuam: pergunta complexa = outorga; 3ª pergunta = direcionamento ao time com o aviso de ética.
     ia: '',
     // sinais de pergunta complexa, sobre caso concreto ou que pede resposta assertiva (texto já sem acentos)
     complexas: [
@@ -63,10 +63,17 @@
   function palavras(t) {
     return norm(t).split(' ').filter(function (p) { return p.length > 2 && VAZIAS.indexOf(p) < 0; });
   }
+  // Corta o texto em frases sem quebrar em abreviações comuns em textos jurídicos (art., inc., nº., p. ex.).
   function frases(t, n) {
-    var f = (t || '').match(/[^.!?]+(?:[.!?]+|$)/g) || [t];
+    var pedacos = (t || '').match(/[^.!?]+(?:[.!?]+|$)/g) || [t || ''], f = [];
+    pedacos.forEach(function (x) {
+      var ant = f[f.length - 1];
+      var junta = ant && (/(^|[\s(])(art|arts|inc|incs|al|par|n|nº|p|ex|fls|cf|v|min|rel|dec|res)\.$/i.test(ant.trim()) || !/^\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ0-9"“(]/.test(x));
+      if (junta) f[f.length - 1] += x; else f.push(x);
+    });
     return f.slice(0, n).join('').trim();
   }
+
   function emailDa(area) { return area === 'Fiscal' ? PARAMETROS.emailFiscal : PARAMETROS.emailPadrao; }
 
   // Abre a janela de contato do próprio site (mesmo caminho dos botões "Contato")
@@ -90,7 +97,7 @@
       .then(function (j) {
         base = (j.registros || []).map(function (r) {
           return {
-            id: r.id, titulo: r.titulo, resumo: r.resumo, area: r.area, orgao: r.orgao,
+            id: r.id, titulo: r.titulo, resumo: r.resumo, area: r.area, orgao: r.orgao, fundamentacao: r.fundamentacao || [],
             cautela: r.favoravel === false,
             t: palavras(r.titulo), m: palavras((r.temas || []).join(' ') + ' ' + r.area + ' ' + r.orgao), r: palavras(r.resumo)
           };
@@ -145,37 +152,38 @@
     return PARAMETROS.complexas.some(function (re) { return re.test(n); });
   }
 
-  // ---------------------------------------------------------------- marca do robô: alienzinho FP (cabeça em gota, terno preto, gravata fina verde)
+  // ---------------------------------------------------------------- marca do robô: robô FP IA (cabeça = monograma FP em 3D, visor com olhos, "IA" no peito)
   // Os gradientes ficam num SVG próprio, sempre renderizado, para servirem a todas as cópias do desenho.
-  var DEFS = '<svg class="alien-defs" aria-hidden="true" focusable="false" width="0" height="0"><defs>' +
-    '<radialGradient id="alien-pele" cx="36%" cy="30%" r="78%"><stop offset="0" stop-color="#f1fde9"/><stop offset=".42" stop-color="#bdeaa6"/><stop offset=".8" stop-color="#7cc46b"/><stop offset="1" stop-color="#4f9a4c"/></radialGradient>' +
-    '<radialGradient id="alien-olho" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#3a3f3a"/><stop offset="1" stop-color="#050605"/></radialGradient>' +
-    '<linearGradient id="alien-terno" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset=".55" stop-color="#111"/><stop offset="1" stop-color="#000"/></linearGradient>' +
-    '<linearGradient id="alien-gravata" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2f9e57"/><stop offset=".5" stop-color="#7fd89a"/><stop offset="1" stop-color="#1f7a3f"/></linearGradient>' +
+  var DEFS = '<svg class="fpia-defs" aria-hidden="true" focusable="false" width="0" height="0"><defs>' +
+    '<linearGradient id="fpia-placa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#effde8"/><stop offset=".38" stop-color="#b6e8a0"/><stop offset=".78" stop-color="#6fc160"/><stop offset="1" stop-color="#3aa463"/></linearGradient>' +
+    '<linearGradient id="fpia-terno" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset=".55" stop-color="#111"/><stop offset="1" stop-color="#000"/></linearGradient>' +
+    '<radialGradient id="fpia-led" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#eafff0"/><stop offset=".45" stop-color="#7dffa6"/><stop offset="1" stop-color="#2f9e57"/></radialGradient>' +
     '</defs></svg>';
-  var MARCA = '<svg class="alien" viewBox="0 0 64 82" aria-hidden="true" focusable="false">' +
-    '<ellipse class="alien-sombra" cx="32" cy="78.5" rx="13" ry="2.6"/>' +
-    '<g class="alien-corpo">' +
-      '<g class="alien-perna alien-perna-e"><path d="M28 63V73"/><ellipse cx="26.6" cy="74.4" rx="3.6" ry="2"/></g>' +
-      '<g class="alien-perna alien-perna-d"><path d="M36 63V73"/><ellipse cx="37.4" cy="74.4" rx="3.6" ry="2"/></g>' +
-      '<path class="alien-terno" d="M23 51.5Q32 47 41 51.5L42.5 64Q32 67.5 21.5 64Z"/>' +
-      '<path class="alien-camisa" d="M28 49.6L32 57.5L36 49.6Q32 48.6 28 49.6Z"/>' +
-      '<path class="alien-gravata" d="M30.9 50.2H33.1L32.7 52.4H31.3Z M31.3 52.4L30.5 60.6L32 62.4L33.5 60.6L32.7 52.4Z"/>' +
-      '<g class="alien-cabeca">' +
-        '<path class="alien-antena" d="M32 6.5Q33.5 2.5 36.5 1.6"/><circle class="alien-sinal" cx="37.4" cy="1.6" r="1.9"/>' +
-        '<path class="alien-pele" d="M32 5C26 13 11.5 19 11.5 32.5C11.5 44 20.5 50.5 32 50.5C43.5 50.5 52.5 44 52.5 32.5C52.5 19 38 13 32 5Z"/>' +
-        '<ellipse class="alien-brilho" cx="23" cy="22" rx="4.6" ry="2.6" transform="rotate(-35 23 22)"/>' +
-        '<g class="alien-olhos"><ellipse cx="24.6" cy="32.5" rx="5.1" ry="6.6" transform="rotate(-12 24.6 32.5)"/><ellipse cx="39.4" cy="32.5" rx="5.1" ry="6.6" transform="rotate(12 39.4 32.5)"/>' +
-          '<circle class="alien-luz" cx="23" cy="30" r="1.7"/><circle class="alien-luz" cx="37.8" cy="30" r="1.7"/></g>' +
-        '<path class="alien-sorriso" d="M28.2 42.2Q32 45.4 35.8 42.2"/>' +
-        '<ellipse class="alien-bochecha" cx="19.4" cy="40.6" rx="2.6" ry="1.5"/><ellipse class="alien-bochecha" cx="44.6" cy="40.6" rx="2.6" ry="1.5"/>' +
+  var MONOGRAMA = 'M0 0 L72 0 L84 12 L12 12 L12 57 L0 45 Z M24 24 L84 24 L84 60 L36 60 L36 81 L24 69 L24 48 L72 48 L72 36 L24 36 Z';
+  var MARCA = '<svg class="fpia" viewBox="0 0 64 82" aria-hidden="true" focusable="false">' +
+    '<ellipse class="fpia-sombra" cx="32" cy="78.5" rx="13" ry="2.6"/>' +
+    '<g class="fpia-corpo">' +
+      '<g class="fpia-perna fpia-perna-e"><path d="M28 63.5V73"/><ellipse cx="26.6" cy="74.4" rx="3.6" ry="2"/></g>' +
+      '<g class="fpia-perna fpia-perna-d"><path d="M36 63.5V73"/><ellipse cx="37.4" cy="74.4" rx="3.6" ry="2"/></g>' +
+      '<rect class="fpia-pescoco" x="24" y="43" width="6" height="4.5" rx="1"/>' +
+      '<path class="fpia-terno" d="M22 46.5H42Q44.5 46.5 44.5 49V61Q44.5 63.5 42 63.5H22Q19.5 63.5 19.5 61V49Q19.5 46.5 22 46.5Z"/>' +
+      '<rect class="fpia-tela" x="24" y="50" width="16" height="9.6" rx="2"/>' +
+      '<text class="fpia-ia" x="32" y="57.5" text-anchor="middle">IA</text>' +
+      '<g class="fpia-cabeca">' +
+        '<path class="fpia-antena" d="M41 4Q41.5 0 43.6 -1.6"/><circle class="fpia-sinal" cx="44.2" cy="-2" r="1.9"/>' +
+        '<path class="fpia-placa-fundo" transform="translate(12.2 4.6) scale(.5)" d="' + MONOGRAMA + '"/>' +
+        '<path class="fpia-placa" transform="translate(11 3.5) scale(.5)" d="' + MONOGRAMA + '"/>' +
+        '<path class="fpia-brilho" d="M12.5 4.6H45.5"/>' +
+        '<rect class="fpia-visor" x="23.4" y="21.8" width="23" height="5.4" rx="2.7"/>' +
+        '<g class="fpia-olhos"><circle class="fpia-halo" cx="30.6" cy="24.5" r="2.6"/><circle class="fpia-halo" cx="39.6" cy="24.5" r="2.6"/>' +
+          '<circle class="fpia-led" cx="30.6" cy="24.5" r="1.6"/><circle class="fpia-led" cx="39.6" cy="24.5" r="1.6"/></g>' +
       '</g>' +
-      // braços por cima da cabeça, para os gestos aparecerem; em repouso ficam ao lado do terno
-      '<g class="alien-membro alien-braco-e"><path class="alien-braco" d="M23.5 52.5Q19 57 19.5 62"/><circle class="alien-mao" cx="19.6" cy="62.6" r="2"/></g>' +
-      '<g class="alien-membro alien-braco-d"><path class="alien-braco" d="M40.5 52.5Q45 57 44.5 62"/><circle class="alien-mao" cx="44.4" cy="62.6" r="2"/></g>' +
-      // gestos: mão na boca (braço direito) e coçar a cabeça (braço esquerdo)
-      '<g class="alien-gesto alien-gesto-boca"><path class="alien-braco" d="M40.5 52.5Q45.5 47.5 39 45.2Q36 44.2 33.6 44.4"/><circle class="alien-mao" cx="32.6" cy="44" r="2.3"/></g>' +
-      '<g class="alien-gesto alien-gesto-coca"><path class="alien-braco" d="M23.5 52.5Q9 49 10.2 36Q11 27.5 16.2 23.4"/><circle class="alien-mao" cx="17" cy="22.6" r="2.3"/></g>' +
+      // braços por cima, para os gestos aparecerem; em repouso ficam ao lado do corpo
+      '<g class="fpia-membro fpia-braco-e"><path class="fpia-braco" d="M19.5 49.5Q15.5 54.5 16 60.5"/><circle class="fpia-mao" cx="16.1" cy="61.2" r="2"/></g>' +
+      '<g class="fpia-membro fpia-braco-d"><path class="fpia-braco" d="M44.5 49.5Q48.5 54.5 48 60.5"/><circle class="fpia-mao" cx="47.9" cy="61.2" r="2"/></g>' +
+      // gestos: mão no queixo, pensando (braço direito), e coçar a cabeça (braço esquerdo)
+      '<g class="fpia-gesto fpia-gesto-pensa"><path class="fpia-braco" d="M44.5 49.5Q51.5 44 48 38.8Q46 36 43.4 35.6"/><circle class="fpia-mao" cx="42.4" cy="35.4" r="2.2"/></g>' +
+      '<g class="fpia-gesto fpia-gesto-coca"><path class="fpia-braco" d="M19.5 49.5Q5.5 47 6 36Q6.5 27 9.6 21.6"/><circle class="fpia-mao" cx="10.2" cy="20.6" r="2.2"/></g>' +
     '</g></svg>';
 
   // ---------------------------------------------------------------- painel de conversa
@@ -192,7 +200,7 @@
   painel.setAttribute('aria-label', PARAMETROS.nome);
   painel.innerHTML =
     '<header class="robo-cabeca"><span class="robo-avatar">' + MARCA + '</span>' +
-    '<p><b>' + PARAMETROS.nome + '</b><span>Informações gerais, sem análise de caso</span></p>' +
+    '<p><b>' + PARAMETROS.nome + '</b><span>Fiscal e societário, com base na lei, sem análise de caso</span></p>' +
     '<button type="button" class="robo-fechar" aria-label="Fechar o assistente"></button></header>' +
     '<div class="robo-conversa" role="log" aria-live="polite"></div>' +
     '<div class="robo-sugestoes"></div>' +
@@ -200,7 +208,7 @@
     '<input id="robo-campo" type="text" maxlength="' + PARAMETROS.maxCaracteres + '" placeholder="Escreva sua pergunta" enterkeyhint="send">' +
     '<button type="submit" aria-label="Enviar"></button></form>' +
     '<p class="robo-nota">' + (PARAMETROS.ia
-      ? 'Respostas automáticas, de caráter informativo. Para responder, a pergunta é processada fora do seu navegador: não escreva dados pessoais nem detalhes do seu caso.'
+      ? 'Respostas automáticas de IA, de caráter informativo, com base na legislação. Não refletem necessariamente a posição do escritório nem substituem a análise de um advogado. A pergunta é processada fora do seu navegador: não escreva dados pessoais nem detalhes do seu caso.'
       : 'Respostas automáticas, de caráter informativo (Provimento nº&nbsp;205/2021 do CFOAB). O que você escreve fica só no seu navegador: não é gravado nem enviado.') + '</p>';
 
   var conversa, sugestoes, campo, iniciado = false;
@@ -277,10 +285,15 @@
       });
     });
   }
+  // Normas citadas na fundamentação do informe (o trecho antes dos dois-pontos), sem nada inventado.
+  function baseLegal(r) {
+    return (r.fundamentacao || []).map(function (f) { return String(f).split(/:\s/)[0].trim(); })
+      .filter(function (f) { return f && f.length < 120; }).slice(0, 3).join('; ');
+  }
   // Pergunta à IA (se ligada). Devolve o texto ou null; em qualquer falha, o site usa a resposta local.
   function perguntarIA(pergunta, r) {
     if (!PARAMETROS.ia || !w.fetch) return Promise.resolve(null);
-    var corpo = { pergunta: pergunta, informe: r ? { titulo: r.titulo, area: r.area, resumo: r.resumo } : null };
+    var corpo = { pergunta: pergunta, informe: r ? { titulo: r.titulo, area: r.area, resumo: r.resumo, fundamentacao: (r.fundamentacao || []).slice(0, 6) } : null };
     var tempo = new Promise(function (ok) { setTimeout(function () { ok(null); }, 15000); });
     var pedido = fetch(PARAMETROS.ia, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(corpo) })
       .then(function (x) { return x.ok ? x.json() : null; })
@@ -315,7 +328,11 @@
             p(m, 'Não encontrei esse assunto entre os informes do Monitor jurídico. Questões assim dependem de análise do time, que é serviço sujeito a outorga.');
             return convite(m, assunto, area);
           }
-          else p(m, 'Em linhas gerais: ' + frases(r.resumo, PARAMETROS.frasesResumo));
+          else {
+            p(m, 'Em linhas gerais: ' + frases(r.resumo, PARAMETROS.frasesResumo));
+            var lei = baseLegal(r);
+            if (lei) p(m, 'Base legal: ' + lei + '.');
+          }
           if (r && r.id !== idInforme) { var e2 = p(m, ''); link(e2, 'Ler o informe completo', 'monitor/' + r.id + '.html'); }
           p(m, r ? 'Como isso se aplica à sua empresa é análise que depende de outorga.' : 'Como isso se aplica ao seu caso é análise do time, que depende de outorga.');
           convite(m, assunto, area);
@@ -343,7 +360,9 @@
     iniciado = true;
     fala('robo', function (m) {
       p(m, 'Olá! Sou o assistente virtual da Fernando Pinto Advogados.');
-      p(m, 'Explico, em linhas gerais, os temas do Monitor jurídico e ajudo você a usar o site. Não analiso casos nem dou consultoria: para isso, o nosso time atende você.');
+      p(m, PARAMETROS.ia
+        ? 'Respondo, em linhas gerais e com base na legislação, dúvidas jurídicas, sobretudo fiscais e societárias, e ajudo você a usar o site. Não analiso casos nem dou consultoria: para isso, o nosso time atende você.'
+        : 'Explico, em linhas gerais e com base na legislação, os temas do Monitor jurídico e ajudo você a usar o site. Não analiso casos nem dou consultoria: para isso, o nosso time atende você.');
     });
     chips(noInforme ? ['Explique este informe', 'Como usar o site', 'Falar com o time'] :
       ['Como usar o site', 'O que é o Monitor?', 'Falar com o time']);
@@ -363,8 +382,8 @@
     botao.focus({ preventScroll: true });
   }
 
-  // ---------------------------------------------------------------- vida do alienzinho: anda, põe a mão na boca, coça a cabeça
-  var ACOES = [['alien-anda', 6400], ['alien-anda', 6400], ['alien-boca', 3000], ['alien-coca', 3200]];
+  // ---------------------------------------------------------------- vida do robô: anda, põe a mão no queixo, coça a cabeça
+  var ACOES = [['fpia-anda', 6400], ['fpia-anda', 6400], ['fpia-pensa', 3000], ['fpia-coca', 3200]];
   function vida(primeira) {
     if (reduzir) return;
     setTimeout(function () {
