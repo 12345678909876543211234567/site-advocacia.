@@ -163,6 +163,8 @@
     '<linearGradient id="fpia-vidro-corpo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf7fa" stop-opacity=".85"/><stop offset=".45" stop-color="#c9d9e6" stop-opacity=".55"/><stop offset="1" stop-color="#d6cdea" stop-opacity=".7"/></linearGradient>' +
     '<linearGradient id="fpia-vidro-placa" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a9bccb" stop-opacity=".7"/><stop offset=".35" stop-color="#e6f3f7" stop-opacity=".75"/><stop offset=".55" stop-color="#ffffff" stop-opacity=".95"/><stop offset=".8" stop-color="#d9d0ea" stop-opacity=".7"/><stop offset="1" stop-color="#9fb2c4" stop-opacity=".7"/></linearGradient>' +
     '<linearGradient id="fpia-vidro-topo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset=".5" stop-color="#dceef4" stop-opacity=".7"/><stop offset="1" stop-color="#e4dcf2" stop-opacity=".75"/></linearGradient>' +
+    '<linearGradient id="fpia-vidro-ouro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8741c" stop-opacity=".85"/><stop offset=".3" stop-color="#e9be55" stop-opacity=".85"/><stop offset=".55" stop-color="#fff3c4" stop-opacity=".95"/><stop offset=".8" stop-color="#d9a640" stop-opacity=".85"/><stop offset="1" stop-color="#8a5c16" stop-opacity=".85"/></linearGradient>' +
+    '<linearGradient id="fpia-vidro-ouro-topo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d2" stop-opacity=".95"/><stop offset=".5" stop-color="#f2cf6c" stop-opacity=".8"/><stop offset="1" stop-color="#d9a640" stop-opacity=".85"/></linearGradient>' +
     '</defs></svg>';
   var MONOGRAMA = 'M0 0 L72 0 L84 12 L12 12 L12 57 L0 45 Z M24 24 L84 24 L84 60 L36 60 L36 81 L24 69 L24 48 L72 48 L72 36 L24 36 Z';
   var MARCA = '<svg class="fpia" viewBox="0 0 64 82" aria-hidden="true" focusable="false">' +
@@ -533,7 +535,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia4';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia5';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }
