@@ -1,8 +1,8 @@
-/* Assistente do site (alienzinho FP) e quadros de uso do Monitor — ver assets/robo-2.js */
+/* Assistente do site (robô FP IA) e quadros de uso do Monitor — ver assets/robo-2.js */
 :root{--robo-sobe:0px;--robo-azul:#5ab6e6;--robo-verde:#3aa463;--robo-folha:var(--folha,#fbfbf9);--robo-fio:var(--fio,#d3d2ce)}
 
-/* ---------- botão flutuante: alienzinho FP andando (cabeça em gota, terno preto, gravata fina verde) */
-.alien-defs{position:absolute;width:0;height:0;overflow:hidden}
+/* ---------- botão flutuante: robô FP IA (cabeça = monograma FP em 3D, visor com olhos, "IA" no peito) */
+.fpia-defs{position:absolute;width:0;height:0;overflow:hidden}
 .robo-botao{position:fixed;z-index:60;right:clamp(12px,2vw,24px);bottom:calc(clamp(10px,1.8vw,20px) + var(--robo-sobe));
   width:52px;height:66px;padding:0;border:0;background:none;cursor:pointer;border-radius:26px;
   transition:bottom .25s ease,transform .2s ease;-webkit-tap-highlight-color:transparent}
@@ -10,39 +10,58 @@
 .robo-botao:focus-visible{outline:3px solid var(--robo-verde);outline-offset:3px}
 .robo-botao svg{width:52px;height:66px;display:block;overflow:visible;filter:drop-shadow(0 4px 5px rgba(0,40,10,.22))}
 .robo-dica{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
-.alien{overflow:visible}
-.alien-pele{fill:url(#alien-pele);stroke:#3f8a43;stroke-width:.6}
-.alien-brilho{fill:#fff;opacity:.55}
-.alien-olhos ellipse{fill:url(#alien-olho)}
-.alien-luz{fill:#fff}
-.alien-sorriso{fill:none;stroke:#244f27;stroke-width:1.5;stroke-linecap:round}
-.alien-bochecha{fill:#ff8f8f;opacity:.32}
-.alien-antena{fill:none;stroke:#5aa957;stroke-width:1.6;stroke-linecap:round}
-.alien-sinal{fill:#9ff0b6;stroke:#2f9e57;stroke-width:.6}
-.alien-terno{fill:url(#alien-terno)}
-.alien-camisa{fill:#fff}
-.alien-gravata{fill:url(#alien-gravata)}
-.alien-braco{fill:none;stroke:#111;stroke-width:3.4;stroke-linecap:round}
-.alien-mao{fill:#9fd98c}
-.alien-perna path{fill:none;stroke:#111;stroke-width:3.8;stroke-linecap:round}
-.alien-perna ellipse{fill:#000}
-.alien-sombra{fill:rgba(0,0,0,.16)}
-/* passos: anda um pouco a cada 7 s, parado no resto do tempo */
-.robo-botao .alien-perna-e{transform-origin:28px 63px;animation:alien-passo 7s ease-in-out infinite}
-.robo-botao .alien-perna-d{transform-origin:36px 63px;animation:alien-passo 7s ease-in-out infinite reverse}
-.robo-botao .alien-braco-e{transform-origin:23.5px 52.5px;animation:alien-passo 7s ease-in-out infinite reverse}
-.robo-botao .alien-braco-d{transform-origin:40.5px 52.5px;animation:alien-passo 7s ease-in-out infinite}
-.robo-botao .alien-corpo{animation:alien-balanco 7s ease-in-out infinite}
-.robo-botao .alien-sombra{transform-origin:32px 78.5px;animation:alien-sombra 7s ease-in-out infinite}
-.robo-botao .alien-sinal{transform-origin:37.4px 1.6px;animation:alien-sinal 2.6s ease-in-out infinite}
-.alien-olhos{transform-origin:32px 32.5px;animation:alien-pisca 5.5s infinite}
-.robo-botao:hover .alien-perna-e,.robo-botao:hover .alien-perna-d,.robo-botao:hover .alien-braco-e,.robo-botao:hover .alien-braco-d,.robo-botao:hover .alien-corpo{animation-duration:1.75s}
-@keyframes alien-passo{0%,34%,100%{transform:rotate(0)}4%,12%,20%,28%{transform:rotate(16deg)}8%,16%,24%,32%{transform:rotate(-16deg)}}
-@keyframes alien-balanco{0%,34%,100%{transform:translateY(0)}2%,6%,10%,14%,18%,22%,26%,30%{transform:translateY(-1.6px)}4%,8%,12%,16%,20%,24%,28%,32%{transform:translateY(0)}}
-@keyframes alien-sombra{0%,34%,100%{transform:scaleX(1)}2%,6%,10%,14%,18%,22%,26%,30%{transform:scaleX(.88)}}
-@keyframes alien-sinal{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
-@keyframes alien-pisca{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
-.robo-aberto .robo-botao .alien-corpo{transform:translateY(-1px)}
+.fpia{overflow:visible}
+.fpia-placa{fill:url(#fpia-placa);stroke:#2c7a3a;stroke-width:1.1;stroke-linejoin:round}
+.fpia-placa-fundo{fill:#2b6f37}
+.fpia-brilho{fill:none;stroke:#fff;stroke-width:.9;stroke-linecap:round;opacity:.7}
+.fpia-visor{fill:#0b0f0c;stroke:#1f5a2b;stroke-width:.5}
+.fpia-halo{fill:#7dffa6;opacity:.28}
+.fpia-led{fill:url(#fpia-led)}
+.fpia-antena{fill:none;stroke:#3aa463;stroke-width:1.6;stroke-linecap:round}
+.fpia-sinal{fill:#9ff0b6;stroke:#2f9e57;stroke-width:.6}
+.fpia-pescoco{fill:#2a2a2a}
+.fpia-terno{fill:url(#fpia-terno)}
+.fpia-tela{fill:#0b0f0c;stroke:#3aa463;stroke-width:.7}
+.fpia-ia{fill:#7dffa6;font:700 7.4px/1 Jost,Arial,sans-serif;letter-spacing:.5px}
+.fpia-braco{fill:none;stroke:#151515;stroke-width:3.2;stroke-linecap:round}
+.fpia-mao{fill:#8fd67a;stroke:#2c7a3a;stroke-width:.5}
+.fpia-perna path{fill:none;stroke:#151515;stroke-width:3.8;stroke-linecap:round}
+.fpia-perna ellipse{fill:#000}
+.fpia-sombra{fill:rgba(0,0,0,.16)}
+/* vida do robô: o robo-2.js alterna andar, mão no queixo e coçar a cabeça */
+.fpia-gesto{display:none}
+.robo-botao .fpia-perna-e{transform-origin:28px 63px}
+.robo-botao .fpia-perna-d{transform-origin:36px 63px}
+.robo-botao .fpia-braco-e,.robo-botao .fpia-gesto-coca{transform-origin:19.5px 49.5px}
+.robo-botao .fpia-braco-d,.robo-botao .fpia-gesto-pensa{transform-origin:44.5px 49.5px}
+.robo-botao .fpia-sombra{transform-origin:32px 78.5px}
+.robo-botao .fpia-cabeca{transform-origin:32px 44px}
+/* andando: vai pelo canto da tela e volta (o próprio botão se move, para o clique seguir o desenho) */
+.robo-botao.fpia-anda{animation:fpia-trajeto 6.4s ease-in-out}
+.robo-botao.fpia-anda .fpia-perna-e,.robo-botao:hover .fpia-perna-e,.robo-botao.fpia-anda .fpia-braco-d,.robo-botao:hover .fpia-braco-d{animation:fpia-pe .56s ease-in-out infinite}
+.robo-botao.fpia-anda .fpia-perna-d,.robo-botao:hover .fpia-perna-d,.robo-botao.fpia-anda .fpia-braco-e,.robo-botao:hover .fpia-braco-e{animation:fpia-pe .56s ease-in-out infinite reverse}
+.robo-botao.fpia-anda .fpia-corpo,.robo-botao:hover .fpia-corpo{animation:fpia-pulo .28s ease-in-out infinite}
+.robo-botao.fpia-anda .fpia-sombra{animation:fpia-sombra .28s ease-in-out infinite}
+@keyframes fpia-trajeto{0%{translate:0 0}44%,56%{translate:-84px 0}100%{translate:0 0}}
+@keyframes fpia-pe{0%,100%{transform:rotate(15deg)}50%{transform:rotate(-15deg)}}
+@keyframes fpia-pulo{0%,100%{transform:translateY(0)}50%{transform:translateY(-1.6px)}}
+@keyframes fpia-sombra{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.88)}}
+/* mão no queixo, pensando (os olhos se estreitam) */
+.robo-botao.fpia-pensa .fpia-braco-d,.robo-botao.fpia-coca .fpia-braco-e{visibility:hidden}
+.robo-botao.fpia-pensa .fpia-gesto-pensa{display:inline;animation:fpia-pensa 3s ease-in-out both}
+.robo-botao.fpia-pensa .fpia-olhos{animation:fpia-boceja 3s ease-in-out both}
+@keyframes fpia-pensa{0%{transform:rotate(-150deg) scale(.4);opacity:0}16%{transform:rotate(0) scale(1);opacity:1}28%,48%{transform:rotate(-5deg)}38%,58%,82%{transform:rotate(0)}100%{transform:rotate(-150deg) scale(.4);opacity:0}}
+@keyframes fpia-boceja{0%,12%,88%,100%{transform:scaleY(1)}24%,72%{transform:scaleY(.45)}}
+/* coçando a cabeça */
+.robo-botao.fpia-coca .fpia-gesto-coca{display:inline;animation:fpia-coca 3.2s ease-in-out both}
+.robo-botao.fpia-coca .fpia-cabeca{animation:fpia-inclina 3.2s ease-in-out both}
+@keyframes fpia-coca{0%{transform:rotate(150deg) scale(.4);opacity:0}16%{transform:rotate(0) scale(1);opacity:1}22%,32%,42%,52%,62%,72%{transform:rotate(5deg)}27%,37%,47%,57%,67%,80%{transform:rotate(-3deg)}100%{transform:rotate(150deg) scale(.4);opacity:0}}
+@keyframes fpia-inclina{0%,100%{transform:rotate(0)}18%,80%{transform:rotate(-6deg)}}
+.robo-botao .fpia-sinal{transform-origin:44.2px -2px;animation:fpia-sinal 2.6s ease-in-out infinite}
+.fpia-olhos{transform-origin:35px 24.5px;animation:fpia-pisca 5.5s infinite}
+@keyframes fpia-sinal{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
+@keyframes fpia-pisca{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
+.robo-aberto .robo-botao .fpia-corpo{transform:translateY(-1px)}
 
 /* ---------- painel de conversa */
 .robo-painel{position:fixed;z-index:61;right:clamp(14px,2.4vw,28px);bottom:calc(clamp(14px,2.4vw,28px) + 76px + var(--robo-sobe));
@@ -116,4 +135,4 @@
 #monitor .quadro-uso-cabeca{grid-template-columns:1fr}
 @media (max-width:720px){.quadro-uso-cabeca{grid-template-columns:1fr}}
 @media print{.robo-botao,.robo-painel,.quadro-uso,.quadro-uso-secao{display:none!important}}
-@media (prefers-reduced-motion:reduce){.alien *,.robo-msg.digitando i{animation:none!important}.robo-botao,.quadro-uso-item{transition:none}}
+@media (prefers-reduced-motion:reduce){.fpia *,.robo-botao,.robo-msg.digitando i{animation:none!important}.robo-botao,.quadro-uso-item{transition:none}}
