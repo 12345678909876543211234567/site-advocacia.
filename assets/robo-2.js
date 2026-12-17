@@ -1,6 +1,8 @@
 /* Assistente do site (robô FP IA), disponível em todas as páginas o tempo todo, e quadros de uso do Monitor.
    Sem a ponte de IA, funciona só no navegador: não usa serviço externo, não grava nem envia o que o visitante escreve,
    e a base de respostas é a legislação resumida no Monitor jurídico (monitor/dados.json), lida só quando alguém pergunta.
+   Com a ponte de IA ligada (PARAMETROS.ia), as perguntas vão à IA e, com o nome e o telefone informados pelo visitante,
+   cada pergunta e resposta é guardada na conta Cloudflare do escritório para revisão da equipe (pedido de 17/12/2026).
    Regras (pedido do escritório, 16/12/2026):
    - respostas básicas, em linhas gerais, sem análise de caso nem estratégia;
    - pergunta complexa ou que pede resposta assertiva: informa que exige outorga e convida a falar com o time;
@@ -14,12 +16,14 @@
   if (!/^pt/i.test(d.documentElement.lang || 'pt')) return; // por ora, só nas páginas em português
 
   var PARAMETROS = {
-    nome: 'FP IA',
+    nome: 'FPai',
+    pedirDados: true,            // antes da primeira resposta jurídica, pede nome e telefone e avisa sobre o sigilo e a revisão pela equipe
+    intervaloGancho: 16000,      // ms entre um balão de pergunta (gancho) e o próximo, ao lado do robô
     perguntasLivres: 2,          // perguntas jurídicas respondidas antes do direcionamento (aviso de ética e contato na 3ª)
     abrirContatoNoAviso: true,   // no aviso de ética, já abre a janela de contato
     esperaContato: 1400,         // ms até abrir o contato depois do aviso
     maxCaracteres: 280,
-    maxPalavrasBasica: 28,       // pergunta mais longa que isso é tratada como complexa
+    maxPalavrasBasica: 32,       // pergunta mais longa que isso é tratada como complexa
     pontuacaoMinima: 4,          // aderência mínima entre a pergunta e um informe do Monitor
     frasesResumo: 2,             // frases do resumo usadas na resposta básica
     emailPadrao: 'fernandopinto@fernandopintoadv.com.br',
@@ -32,11 +36,24 @@
     complexas: [
       /\b(meu|minha|meus|minhas|nosso|nossa|nossos|nossas|comigo|conosco)\b/,
       /\b(devo|deveria|devemos|posso|podemos|consigo|conseguimos|vale a pena|compensa|recomenda|aconselha|sugere|indica)\b/,
-      /\b(o que (eu |nos )?(faco|fazemos|fazer)|como (eu |nos )?(faco|fazemos|proceder)|qual a melhor|melhor caminho|estrategia|tese)\b/,
-      /\b(quanto|valor|calcul|chance|risco|ganh|perd|garant|certeza|multa|autuad|autuacao|execucao|penhora|bloqueio|intimad|citad|processo n|cnpj|cpf|parecer|minuta|peticao|recurso|defesa)\b/,
+      /\b(o que (eu |nos )?(faco|fazemos|fazer)|como (eu |nos )?(faco|fazemos|proceder)|qual a melhor|melhor caminho|estrategia)\b/,
+      // sinais de caso concreto ou de pedido de certeza; temas gerais (execução, multa, recurso, tese) ficam liberados para resposta em linhas gerais
+      /\b(quanto (eu |nos )?(vou|vamos|devo|devemos|pago|pagamos|pagaria)|calcul\w*|chances?|garant(e|ir|em|ido)|certeza|fui (autuad|intimad|citad|executad)\w*|fomos (autuad|intimad|citad|executad)\w*|processo n|cnpj|cpf|parecer|minuta|peticao)\b/,
       /\d{5,}/
     ]
   };
+
+  // ganchos: perguntas que aparecem num balão ao lado do robô; o clique abre a conversa com a pergunta
+  var GANCHOS = [
+    ['Sua empresa já sabe o que muda com a CBS e o IBS?', 'O que muda para as empresas com a CBS e o IBS da Reforma Tributária?'],
+    ['Dívida com a União? Entenda a transação tributária.', 'Como funciona a transação tributária com a PGFN?'],
+    ['Lucro Real, Presumido ou Simples: qual a diferença?', 'Qual a diferença entre Lucro Real, Lucro Presumido e Simples Nacional?'],
+    ['Créditos de PIS e Cofins: o que a empresa pode aproveitar?', 'Quais créditos de PIS e Cofins a empresa no regime não cumulativo pode aproveitar?'],
+    ['Vende ou presta serviço para o exterior?', 'Quais tributos incidem na exportação de serviços?'],
+    ['Holding familiar: para que serve?', 'O que é uma holding familiar e para que serve?'],
+    ['Investimento estrangeiro no Brasil: o que a lei exige?', 'Quais registros a lei exige para o investimento estrangeiro direto no Brasil?'],
+    ['Recebeu um auto de infração? Veja o que a lei prevê.', 'Quais são os prazos e as etapas de defesa contra um auto de infração federal?']
+  ];
 
   // ---------------------------------------------------------------- utilidades
   var src = (d.currentScript && d.currentScript.src) || '';
@@ -200,6 +217,7 @@
       '<g class="fpia-membro fpia-braco-d"><path class="fpia-braco" d="M44.5 49.5Q48.5 54.5 48 60.5"/><circle class="fpia-mao" cx="47.9" cy="61.2" r="2"/></g>' +
       // gestos: mão no queixo, pensando (braço direito), e coçar a cabeça (braço esquerdo)
       '<g class="fpia-gesto fpia-gesto-pensa"><path class="fpia-braco" d="M44.5 49.5Q51.5 44 48 38.8Q46 36 43.4 35.6"/><circle class="fpia-mao" cx="42.4" cy="35.4" r="2.2"/></g>' +
+      '<g class="fpia-gesto fpia-gesto-acena"><path class="fpia-braco" d="M19.5 49.5Q11 45 10 36.5"/><circle class="fpia-mao" cx="9.8" cy="34.6" r="2.4"/></g>' +
       '<g class="fpia-gesto fpia-gesto-coca"><path class="fpia-braco" d="M19.5 49.5Q5.5 47 6 36Q6.5 27 9.6 21.6"/><circle class="fpia-mao" cx="10.2" cy="20.6" r="2.2"/></g>' +
     '</g></svg>';
 
@@ -217,7 +235,7 @@
   painel.setAttribute('aria-label', PARAMETROS.nome);
   painel.innerHTML =
     '<header class="robo-cabeca"><span class="robo-avatar">' + MARCA + '</span>' +
-    '<p><b>' + PARAMETROS.nome + '</b><span>Fiscal e societário, com base na lei, sem análise de caso</span></p>' +
+    '<p><b>' + PARAMETROS.nome + '</b><span>Empresarial, fiscal e internacional, com base na lei</span></p>' +
     '<button type="button" class="robo-fechar" aria-label="Fechar o assistente"></button></header>' +
     '<div class="robo-conversa" role="log" aria-live="polite"></div>' +
     '<div class="robo-sugestoes"></div>' +
@@ -225,11 +243,51 @@
     '<input id="robo-campo" type="text" maxlength="' + PARAMETROS.maxCaracteres + '" placeholder="Escreva sua pergunta" enterkeyhint="send">' +
     '<button type="submit" aria-label="Enviar"></button></form>' +
     '<p class="robo-nota">' + (PARAMETROS.ia
-      ? 'Respostas automáticas de IA, de caráter informativo, com base na legislação. Não refletem necessariamente a posição do escritório nem substituem a análise de um advogado. A pergunta é processada fora do seu navegador: não escreva dados pessoais nem detalhes do seu caso.'
+      ? 'Conversa em sigilo. Respostas automáticas de IA, de caráter informativo (Provimento nº&nbsp;205/2021 do CFOAB), que não refletem necessariamente a posição do escritório. As perguntas e respostas, com seu nome e telefone, são encaminhadas aos responsáveis pelo site, que podem revisar a conversa.'
       : 'Respostas automáticas, de caráter informativo (Provimento nº&nbsp;205/2021 do CFOAB). O que você escreve fica só no seu navegador: não é gravado nem enviado.') + '</p>';
 
   var conversa, sugestoes, campo, iniciado = false;
   var juridicas = +(sessionStorage.getItem('robo-juridicas') || 0);
+  var dados = null, pendente = null;
+  try { dados = JSON.parse(sessionStorage.getItem('robo-dados') || 'null'); } catch (e) { dados = null; }
+  var sessao = sessionStorage.getItem('robo-sessao');
+  if (!sessao) { sessao = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); sessionStorage.setItem('robo-sessao', sessao); }
+
+  // registro: cada pergunta e resposta, com nome e telefone, vai para a conta Cloudflare do escritório (revisão da equipe)
+  function registrar(pergunta, resposta) {
+    if (!PARAMETROS.ia || !w.fetch || !dados) return;
+    try {
+      fetch(PARAMETROS.ia.replace(/\/?$/, '/') + 'registro', { method: 'POST', keepalive: true, headers: { 'content-type': 'application/json' },
+        body: JSON.stringify({ sessao: sessao, nome: dados.nome, telefone: dados.telefone, pagina: location.pathname, pergunta: pergunta, resposta: resposta }) })
+        .catch(function () {});
+    } catch (e) {}
+  }
+  function pedirDados() {
+    fala('robo', function (m) {
+      p(m, 'Antes de responder, quero saber com quem eu falo. Pode me dizer seu nome e telefone?');
+      p(m, 'Esta conversa é sigilosa. As perguntas e respostas serão encaminhadas aos responsáveis pelo nosso site, que poderão revisar tudo o que foi conversado e retornar a você.').className = 'robo-sigilo';
+      var f = el('form', 'robo-dados'); f.setAttribute('autocomplete', 'on'); f.noValidate = true;
+      f.innerHTML = '<label>Nome<input name="nome" type="text" autocomplete="name" maxlength="80" required></label>' +
+        '<label>Telefone ou WhatsApp<input name="telefone" type="tel" autocomplete="tel" inputmode="tel" maxlength="24" required></label>' +
+        '<p class="robo-erro" hidden></p><button type="submit">Começar a conversa</button>';
+      f.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var nome = f.nome.value.trim().replace(/\s+/g, ' '), tel = f.telefone.value.trim(), dig = tel.replace(/\D/g, '');
+        var erro = f.querySelector('.robo-erro');
+        if (nome.length < 2) { erro.textContent = 'Escreva o seu nome.'; erro.hidden = false; f.nome.focus(); return; }
+        if (dig.length < 10 || dig.length > 15) { erro.textContent = 'Confira o telefone, com DDD (ou código do país).'; erro.hidden = false; f.telefone.focus(); return; }
+        dados = { nome: nome.slice(0, 80), telefone: tel.slice(0, 24) };
+        sessionStorage.setItem('robo-dados', JSON.stringify(dados));
+        f.remove();
+        fala('robo', 'Obrigado, ' + dados.nome.split(' ')[0] + '! Vamos lá.');
+        registrar('[início da conversa]', 'Nome e telefone informados; aviso de sigilo e revisão exibido.');
+        var q = pendente; pendente = null;
+        if (q) responder(q); else setTimeout(function () { campo.focus({ preventScroll: true }); }, 30);
+      });
+      m.appendChild(f);
+      setTimeout(function () { f.nome.focus({ preventScroll: true }); }, 60);
+    });
+  }
 
   function rolar() { conversa.scrollTop = conversa.scrollHeight; }
   function fala(quem, montar) {
@@ -324,6 +382,7 @@
       var r = sobreEsteInforme(pergunta) ? (base || []).filter(function (x) { return x.id === idInforme; })[0] : melhorInforme(pergunta);
       var site = !r && sobreOSite(pergunta);
       if (site) return respostaSite(site); // perguntas sobre o uso do site não contam como pergunta jurídica
+      if (PARAMETROS.pedirDados && PARAMETROS.ia && !dados) { pendente = pergunta; return pedirDados(); }
       juridicas += 1;
       sessionStorage.setItem('robo-juridicas', juridicas);
       var assunto = r ? 'Monitor: ' + r.titulo : 'Contato pelo site';
@@ -332,7 +391,7 @@
       var usaIA = !etica && !outorga && !(r && r.cautela);
       var espera = digitandoAte(usaIA ? perguntarIA(pergunta, r) : Promise.resolve(null));
       espera.then(function (textoIA) {
-        fala('robo', function (m) {
+        var resp = fala('robo', function (m) {
           if (etica) return respostaEtica(m, assunto, area);
           if (outorga) return respostaOutorga(m, assunto, area);
           if (r && r.cautela) {
@@ -354,6 +413,7 @@
           p(m, r ? 'Como isso se aplica à sua empresa é análise que depende de outorga.' : 'Como isso se aplica ao seu caso é análise do time, que depende de outorga.');
           convite(m, assunto, area);
         });
+        registrar(pergunta, (textoIA ? '[IA] ' : '[site] ') + resp.innerText.replace(/\s+\n/g, '\n').trim());
         chips(['Como usar o site', 'Falar com o time']);
       });
     });
@@ -363,9 +423,9 @@
     texto = (texto || '').trim().slice(0, PARAMETROS.maxCaracteres);
     if (!texto) return;
     if (texto === 'Falar com o time') { fala('eu', texto); abrirContato(noInforme ? 'Monitor: ' + (d.querySelector('h1') || {}).textContent : 'Contato pelo site', areaDaPagina()); return; }
-    if (texto === 'Tirar uma dúvida fiscal') {
+    if (texto === 'Tirar uma dúvida') {
       fala('eu', texto); sugestoes.innerHTML = '';
-      fala('robo', function (m) { p(m, 'Escreva a sua dúvida em poucas palavras, sem dados pessoais nem detalhes do seu caso. Respondo em linhas gerais, com base na lei.'); });
+      fala('robo', function (m) { p(m, 'Escreva a sua dúvida em poucas palavras: direito empresarial, tributário ou internacional. Respondo em linhas gerais, com base na lei.'); });
       setTimeout(function () { campo.focus({ preventScroll: true }); }, 30);
       return;
     }
@@ -382,13 +442,11 @@
     if (iniciado) return;
     iniciado = true;
     fala('robo', function (m) {
-      p(m, 'Olá! Sou o assistente virtual da Fernando Pinto Advogados.');
-      p(m, PARAMETROS.ia
-        ? 'Respondo, em linhas gerais e com base na legislação, dúvidas jurídicas, sobretudo fiscais e societárias, e ajudo você a usar o site. Não analiso casos nem dou consultoria: para isso, o nosso time atende você.'
-        : 'Respondo, em linhas gerais e com base na legislação, dúvidas jurídicas, sobretudo fiscais e societárias, e ajudo você a usar o site. Não analiso casos nem dou consultoria: para isso, o nosso time atende você.');
+      p(m, dados ? 'Olá de novo, ' + dados.nome.split(' ')[0] + '! Sou o FPai, assistente virtual da Fernando Pinto Advogados.' : 'Olá! Sou o FPai, assistente virtual da Fernando Pinto Advogados.');
+      p(m, 'Respondo, em linhas gerais e com base na lei, dúvidas de direito empresarial, tributário e internacional, e ajudo você a usar o site. Para analisar o seu caso, o nosso time atende você.');
     });
     chips(noInforme ? ['Explique este informe', 'Como usar o site', 'Falar com o time'] :
-      ['Tirar uma dúvida fiscal', 'Como usar o site', 'Falar com o time']);
+      ['Tirar uma dúvida', 'Como usar o site', 'Falar com o time']);
     carregarBase();
   }
   function abrir(pergunta) {
@@ -406,17 +464,36 @@
   }
 
   // ---------------------------------------------------------------- vida do robô: anda, põe a mão no queixo, coça a cabeça
-  var ACOES = [['fpia-anda', 6400], ['fpia-anda', 6400], ['fpia-pensa', 3000], ['fpia-coca', 3200]];
+  var ACOES = [['fpia-acena', 3000], ['fpia-anda', 6400], ['fpia-acena', 3000], ['fpia-anda', 6400], ['fpia-pensa', 3000], ['fpia-coca', 3200]];
   function vida(primeira) {
     if (reduzir) return;
     setTimeout(function () {
       if (painel.hidden && !d.hidden && !botao.matches(':hover')) {
         var a = ACOES[Math.floor(Math.random() * ACOES.length)];
-        if (primeira === undefined) a = ACOES[0];
+        if (primeira === undefined) a = ACOES[0]; // começa acenando
         botao.classList.add(a[0]);
         setTimeout(function () { botao.classList.remove(a[0]); vida(false); }, a[1]);
       } else vida(false);
-    }, primeira === undefined ? 1800 : 3500 + Math.random() * 4500);
+    }, primeira === undefined ? 1200 : 3000 + Math.random() * 3500);
+  }
+  var gancho, nGancho = Math.floor(Math.random() * GANCHOS.length);
+  function ganchos() {
+    gancho = el('button', 'robo-gancho'); gancho.type = 'button';
+    d.body.appendChild(gancho);
+    gancho.addEventListener('click', function () { var q = gancho.getAttribute('data-pergunta'); gancho.classList.remove('ve'); abrir(q); });
+    function mostra() {
+      if (painel.hidden && !d.hidden) {
+        var g = GANCHOS[nGancho++ % GANCHOS.length];
+        gancho.textContent = g[0];
+        gancho.appendChild(el('small', null, 'Pergunte ao FPai'));
+        gancho.setAttribute('data-pergunta', g[1]);
+        gancho.classList.add('ve');
+        if (!reduzir) { botao.classList.add('fpia-acena'); setTimeout(function () { botao.classList.remove('fpia-acena'); }, 3000); }
+        setTimeout(function () { gancho.classList.remove('ve'); }, 8000);
+      }
+      setTimeout(mostra, PARAMETROS.intervaloGancho);
+    }
+    setTimeout(mostra, 4200);
   }
 
   function montar() {
@@ -428,6 +505,7 @@
     campo = painel.querySelector('#robo-campo');
     botao.addEventListener('click', function () { painel.hidden ? abrir() : fechar(); });
     vida();
+    ganchos();
     painel.querySelector('.robo-fechar').addEventListener('click', fechar);
     painel.querySelector('.robo-forma').addEventListener('submit', function (e) {
       e.preventDefault();
@@ -535,7 +613,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia5';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia6';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }
