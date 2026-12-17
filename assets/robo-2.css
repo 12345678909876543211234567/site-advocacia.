@@ -14,17 +14,28 @@
 .fpia-placa{fill:url(#fpia-placa);stroke:#2c7a3a;stroke-width:1.1;stroke-linejoin:round}
 .fpia-placa-fundo{fill:#2b6f37}
 .fpia-brilho{fill:none;stroke:#fff;stroke-width:.9;stroke-linecap:round;opacity:.7}
-.fpia-visor{fill:#0b0f0c;stroke:#1f5a2b;stroke-width:.5}
+.fpia-visor{fill:url(#fpia-vidro);stroke:#c89232;stroke-width:.9}
+.fpia-reflexo{fill:none;stroke:#fff;stroke-width:.8;stroke-linecap:round;opacity:.35}
+.fpia-ouro{fill:url(#fpia-ouro);stroke:#6b4510;stroke-width:.4}
+.fpia-ouro-topo{fill:#f6d77e;stroke:#9a6a1c;stroke-width:.5}
+.fpia-haste{fill:none;stroke:#c89232;stroke-width:1.2;stroke-linecap:round}
+.fpia-mola{fill:none;stroke:#d0803e;stroke-width:.9;stroke-linecap:round}
+.fpia-chip{fill:#0b0f0c;stroke:#e9be55;stroke-width:.7}
+.fpia-trilha{fill:none;stroke:#c89232;stroke-width:.35;opacity:.8}
+.fpia-nucleo{fill:url(#fpia-led)}
+.fpia-bloch{fill:rgba(125,255,166,.14);stroke:#e9be55;stroke-width:.6}
+.fpia-orbita{fill:none;stroke:#e9be55;stroke-width:.45;stroke-dasharray:1 .7}
+.fpia-vetor{fill:none;stroke:#7dffa6;stroke-width:.6;stroke-linecap:round}
+.fpia-qubit{fill:#7dffa6}
 .fpia-halo{fill:#7dffa6;opacity:.28}
 .fpia-led{fill:url(#fpia-led)}
-.fpia-antena{fill:none;stroke:#3aa463;stroke-width:1.6;stroke-linecap:round}
-.fpia-sinal{fill:#9ff0b6;stroke:#2f9e57;stroke-width:.6}
-.fpia-pescoco{fill:#2a2a2a}
+.fpia-antena{fill:none;stroke:#c89232;stroke-width:1.2;stroke-linecap:round}
+.fpia-pescoco{fill:#2a2a2a;stroke:#9a6a1c;stroke-width:.4}
 .fpia-terno{fill:url(#fpia-terno)}
 .fpia-tela{fill:#0b0f0c;stroke:#3aa463;stroke-width:.7}
 .fpia-ia{fill:#7dffa6;font:700 7.4px/1 Jost,Arial,sans-serif;letter-spacing:.5px}
 .fpia-braco{fill:none;stroke:#151515;stroke-width:3.2;stroke-linecap:round}
-.fpia-mao{fill:#8fd67a;stroke:#2c7a3a;stroke-width:.5}
+.fpia-mao{fill:#e9be55;stroke:#9a6a1c;stroke-width:.5}
 .fpia-perna path{fill:none;stroke:#151515;stroke-width:3.8;stroke-linecap:round}
 .fpia-perna ellipse{fill:#000}
 .fpia-sombra{fill:rgba(0,0,0,.16)}
@@ -57,8 +68,8 @@
 .robo-botao.fpia-coca .fpia-cabeca{animation:fpia-inclina 3.2s ease-in-out both}
 @keyframes fpia-coca{0%{transform:rotate(150deg) scale(.4);opacity:0}16%{transform:rotate(0) scale(1);opacity:1}22%,32%,42%,52%,62%,72%{transform:rotate(5deg)}27%,37%,47%,57%,67%,80%{transform:rotate(-3deg)}100%{transform:rotate(150deg) scale(.4);opacity:0}}
 @keyframes fpia-inclina{0%,100%{transform:rotate(0)}18%,80%{transform:rotate(-6deg)}}
-.robo-botao .fpia-sinal{transform-origin:44.2px -2px;animation:fpia-sinal 2.6s ease-in-out infinite}
-.fpia-olhos{transform-origin:35px 24.5px;animation:fpia-pisca 5.5s infinite}
+.robo-botao .fpia-sinal{transform-origin:32px -5px;animation:fpia-sinal 2.6s ease-in-out infinite}
+.fpia-olhos{transform-origin:32px 14.6px;animation:fpia-pisca 5.5s infinite}
 @keyframes fpia-sinal{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.7)}}
 @keyframes fpia-pisca{0%,93%,100%{transform:scaleY(1)}95%{transform:scaleY(.12)}}
 .robo-aberto .robo-botao .fpia-corpo{transform:translateY(-1px)}
