@@ -18,6 +18,9 @@ af48fb2	{n} registros
 266e516	{a} de {b} registros
 00de935	Continuar a faixa de novidades
 b2b674a	Fechar todos
+be233d2	Arraste ou use as setas para escolher
+71fad83	Ver em lista
+70247f0	Girar sozinho
 # ---- index.html
 1060bd8	Fernando Pinto Advogados | Advocacia empresarial estratégica B2B e B2G
 af1a875	Advocacia empresarial estratégica B2B e B2G, consultiva e contenciosa (administrativa e judicial): fiscal, societário, contratos, cível, consumo, licitações, concessões e PPPs. Atuação sem limites territoriais, no Brasil e no exterior.
@@ -69,6 +72,55 @@ a2f05ce	Contratar com o poder público
 5b92e27	Editais e propostas, concessões e PPPs, PMIs e modelagens, regulação setorial e relações governamentais.
 7f10b4e	Defender o contrato e a empresa
 2c74b7e	Impugnações e recursos em licitações, reequilíbrio econômico-financeiro, Tribunais de Contas, processos sancionadores e ações contra a administração.
+3f66c93	Role a página, arraste ou use as setas para escolher
+bf39ec8	Explore o escritório
+bf763df	Abrir
+068d39a	Item anterior
+8e0f5ed	Pausar
+e8593e3	Ver em giro
+0201a04	Próximo item
+482b986	Serviços e seções do site
+ebf05fb	B2B · Serviço
+8ac0cd9	Fiscal
+e080800	Planejamento e gestão fiscal, recuperação de tributos e créditos, transação e regularização fiscal, pareceres e contencioso administrativo e judicial.
+1db3481	Reestruturação de passivos
+4d517e4	Negociação com o Fisco e com credores, transação tributária e apoio a empresas em recuperação judicial.
+2bc6b1c	Levantamento de contingências, créditos a recuperar e revisão de cálculos, em conjunto com contabilidade e finanças.
+5819ab8	Orientação e defesa da empresa perante consumidores, Procon, Senacon, Ministério Público, agências reguladoras e Judiciário, em demandas individuais e coletivas.
+529406e	Societário
+a6010c6	Constituição e reorganização de sociedades, holdings, acordos de sócios, governança e sucessão.
+b9e2b49	Contratos
+6849d1c	Elaboração, negociação e revisão de contratos empresariais.
+b726436	Fusões e aquisições
+441bc9e	Auditoria jurídica, estruturação e documentação de operações de compra, venda e investimento.
+68f0ae4	Compliance
+d5309d1	Programas de integridade, políticas internas e adequação à legislação anticorrupção.
+6e76313	Ver na atuação
+07689ae	B2G · Serviço
+829d1d5	Licitações
+9772e53	Análise de editais, propostas, impugnações e recursos.
+c6b5448	Concessões e PPPs
+753bb1e	Estruturação e acompanhamento de concessões e parcerias público-privadas.
+378a1c2	Tribunais de Contas
+4047533	Defesas e acompanhamento de processos de controle externo.
+5dfb8a8	Eleitoral · Serviço
+bf00815	Candidaturas e campanhas
+b2f2f77	Registro de candidatura, propaganda, arrecadação e gastos de campanha, prestação de contas e contencioso na Justiça Eleitoral.
+655c2b6	Escritório
+0ad7028	Advocacia Empresarial Estratégica: conhecimento técnico, visão de negócios e tecnologia para orientar e defender empresas nas relações entre si e com o poder público.
+66696c5	Conhecer o escritório
+95a544a	Onde o escritório atua
+28707d2	Sem limites territoriais, onde estiverem os interesses dos clientes, no Brasil e no exterior, em português, espanhol e inglês.
+64cba95	Ver o mapa
+bdc1d80	Conteúdo
+981955a	Monitor jurídico
+06ad6e1	Precedentes, atos normativos e mudanças operacionais que impactam o setor empresarial e o contribuinte, com a fonte oficial e o que fazer na prática.
+65c5213	Abrir o monitor
+61956b4	Simulador da reforma tributária
+32ff688	Estimativa da CBS e do IBS sobre uma operação em 2027, com a alíquota de referência fixada pelo Senado Federal e as alíquotas de transição do IBS.
+1cf162c	Abrir o simulador
+9c1e6fb	Pelo WhatsApp ou por e-mail, com sigilo profissional desde a primeira mensagem.
+284444f	Falar com o escritório
 980ea94	Fernando Pinto Advogados pratica Advocacia Empresarial Estratégica: une conhecimento técnico, visão de negócios e tecnologia para orientar e defender empresas nas relações entre si e com o poder público.
 6ef7097	Como o escritório trabalha
 516fb54	Cada demanda começa por objetivos definidos com o cliente. A partir deles, o escritório traça a estratégia, conduz o caso de forma personalizada e presta contas em todas as etapas.
@@ -76,7 +128,6 @@ a2f05ce	Contratar com o poder público
 396fe4c	No consultivo, o trabalho é prevenir riscos e estruturar operações, contratos e decisões. No contencioso, é defender a empresa perante órgãos administrativos, tribunais administrativos e o Judiciário. As duas frentes se apoiam: o que se aprende nos litígios orienta a prevenção, e a prevenção fortalece a defesa.
 cc6f170	B2B e B2G
 89c239b	Na frente B2B, o escritório cuida das relações entre empresas e da gestão jurídica do negócio, com ênfase em fiscal, societário, contratos, cível e consumo. Na frente B2G, assessora empresas em tudo o que envolve o poder público, de licitações e contratos públicos a concessões, PPPs, regulação e controle externo.
-95a544a	Onde o escritório atua
 7c73452	Com endereços em Recife e Natal, o escritório atende sem limites territoriais, onde estiverem os interesses dos clientes, no Brasil e no exterior, em português, espanhol e inglês.
 53d17c6	Valores
 b179b88	Abrir todos
@@ -95,49 +146,29 @@ cfc6e96	Sem limites territoriais
 a297337	Advocacia empresarial estratégica B2B e B2G
 72c9fed	A atuação se organiza em três frentes, sempre nas duas dimensões: a consultiva, para prevenir e estruturar, e a contenciosa, nas esferas administrativa e judicial. Na B2B, o escritório cuida das relações entre empresas e da gestão jurídica do negócio. Na B2G, assessora empresas em tudo o que envolve o poder público. Na eleitoral, assessora candidatos, partidos e empresas no período eleitoral. Em cada área, os temas mostram situações recorrentes e caminhos possíveis.
 2a4db64	Advocacia empresarial B2B <1>Relações entre empresas</1>
-8ac0cd9	Fiscal
-e080800	Planejamento e gestão fiscal, recuperação de tributos e créditos, transação e regularização fiscal, pareceres e contencioso administrativo e judicial.
-2bc6b1c	Levantamento de contingências, créditos a recuperar e revisão de cálculos, em conjunto com contabilidade e finanças.
-1db3481	Reestruturação de passivos
-4d517e4	Negociação com o Fisco e com credores, transação tributária e apoio a empresas em recuperação judicial.
-5819ab8	Orientação e defesa da empresa perante consumidores, Procon, Senacon, Ministério Público, agências reguladoras e Judiciário, em demandas individuais e coletivas.
-529406e	Societário
-a6010c6	Constituição e reorganização de sociedades, holdings, acordos de sócios, governança e sucessão.
-b9e2b49	Contratos
-6849d1c	Elaboração, negociação e revisão de contratos empresariais.
 aff2b9e	Cível
 7b705bb	Responsabilidade civil, obrigações e litígios cíveis de interesse da empresa.
 d599d43	Imobiliário
 92c9e09	Estruturação de investimentos, garantias, locações empresariais e contratos de longa duração.
-b726436	Fusões e aquisições
-441bc9e	Auditoria jurídica, estruturação e documentação de operações de compra, venda e investimento.
 2f25f59	Contencioso estratégico
 3ff6de2	Litígios empresariais complexos nas esferas judicial e administrativa.
 085a30d	Arbitragem e solução de conflitos
 ab76220	Arbitragem, mediação e negociação.
 b923f6f	Recuperação de ativos
 17e0a64	Cobrança e recuperação de créditos, execuções e medidas patrimoniais.
-68f0ae4	Compliance
-d5309d1	Programas de integridade, políticas internas e adequação à legislação anticorrupção.
 61cf071	Trabalhista
 63ae259	Consultoria preventiva e contencioso para empregadores.
 e926ecc	Internacional
 943dec5	Apoio a empresas brasileiras no exterior e a empresas estrangeiras no Brasil.
 c32ee57	Advocacia empresarial B2G <1>Relações com o poder público</1>
-829d1d5	Licitações
-9772e53	Análise de editais, propostas, impugnações e recursos.
 96076eb	Contratos públicos
 e533825	Execução contratual, aditivos e reequilíbrio econômico-financeiro.
-c6b5448	Concessões e PPPs
-753bb1e	Estruturação e acompanhamento de concessões e parcerias público-privadas.
 3a04634	PMIs e modelagens
 bd50a26	Procedimentos de manifestação de interesse e modelagem jurídica de projetos.
 b1b86b1	Regulatório
 af35055	Atuação perante agências e órgãos reguladores.
 ea8942b	Relações governamentais
 608a528	Interlocução institucional com órgãos e entidades públicas.
-378a1c2	Tribunais de Contas
-4047533	Defesas e acompanhamento de processos de controle externo.
 26bb1fa	Administrativo sancionador
 8a391f7	Defesa em processos sancionatórios e de responsabilização.
 ae3b0cb	Contencioso público
@@ -260,7 +291,6 @@ e849a66	9 temas
 337d91c	8 temas
 377ce15	serviços
 7d60ee3	Ver todos os temas
-981955a	Monitor jurídico
 e8930e5	Precedentes, atos normativos e mudanças operacionais que impactam o setor empresarial e o contribuinte, em todas as áreas de atuação do escritório, registrados com os dispositivos legais aplicáveis, a fonte oficial e o que fazer na prática.
 6bf2378	Últimos registros do monitor
 bcba317	Lei nº 15.588/2026 cria a CIDE-Digital, fixa as alíquotas do Imposto Seletivo de 2027 e tributa em 5% os rendimentos de LCI, LCA, CRI e CRA
@@ -269,7 +299,6 @@ adad2e9	CBS e IBS em 2027: saldo definitivo de janeiro a outubro vence um mês d
 f0c92b5	14/12/2026 · RFB
 9277902	Emenda Constitucional nº 143/2026: precatórios ganham incidente de conformidade e, na União, conciliação com deságio; causas contra a União perdem o foro do DF
 c9b5e93	11/12/2026 · Congresso
-65c5213	Abrir o monitor
 5ce2178	Infraestrutura, energia, saúde, tecnologia, segurança, cidades inteligentes, urbanismo, mobilidade, portos e logística, agronegócio, desporto, imobiliário e serviços.
 c739b91	São os setores em que o escritório concentra sua atuação, tanto em operações privadas quanto em projetos com o poder público.
 e4112e6	Sem limites territoriais: o escritório atende onde estiverem os interesses dos clientes, no Brasil e no exterior.
@@ -713,7 +742,6 @@ b9ee67b	<1>Base legal:</1> Constituição Federal, art. 58, § 3º; Lei nº 1.57
 # ---- simulador.html
 c7cafcd	Simulador da reforma tributária: CBS e IBS em 2027 | Fernando Pinto Advogados
 21d98b7	Estimativa da CBS e do IBS sobre uma operação em 2027, com a alíquota de referência fixada pelo Senado Federal e as alíquotas de transição do IBS. Cálculo feito no navegador, de caráter informativo.
-61956b4	Simulador da reforma tributária
 8d5c8d1	Estimativa da CBS e do IBS sobre uma operação, com os parâmetros de 2027: a alíquota de referência da CBS fixada pelo Senado Federal e as alíquotas de transição do IBS. O cálculo é feito no próprio navegador: os valores informados não são enviados nem guardados.
 a564184	Simulação
 4cea36b	Antes de simular

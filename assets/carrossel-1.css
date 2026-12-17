@@ -1,0 +1,66 @@
+/* Giro: serviços e seções do site em carrossel 3D (prévia de 17/12/2026).
+   Sem JavaScript, com movimento reduzido ou no botão "Ver em lista", vira uma grade simples. */
+.giro{--giro-topo:0px;--giro-alto:100svh;--carW:clamp(124px,15vw,212px);--carH:clamp(92px,10.5vw,138px);position:relative;background:var(--nevoa,#eeede9);border-block:1px solid var(--fio,#d3d2ce)}
+.giro-palco{position:relative}
+.giro-chamada{font-size:14px;color:var(--grafite,#414141)}
+.giro h2{font-weight:500;font-size:clamp(28px,3.4vw,46px);line-height:1.08;letter-spacing:-.01em}
+.giro-foco{margin-top:14px;padding-top:14px;border-top:1px solid var(--fio,#d3d2ce)}
+.giro-foco .f-tipo{font-size:13px;color:var(--grafite,#414141)}
+.giro-foco .f-nome{font-weight:500;font-size:clamp(18px,1.7vw,22px);line-height:1.25;margin-top:2px}
+.giro-foco .f-texto{font-size:15px;line-height:1.5;margin-top:6px;min-height:4.5em}
+.giro-foco .f-ir{display:inline-block;margin-top:10px;font-weight:500;font-size:15px}
+.giro-ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.giro-ctrl button{font:inherit;font-size:14px;min-height:44px;min-width:44px;padding:0 14px;background:var(--papel,#fff);color:var(--tinta);border:1px solid var(--tinta);cursor:pointer}
+.giro-ctrl button:hover{background:var(--tinta);color:var(--papel,#fff)}
+.giro-ctrl .g-seta{font-size:20px;line-height:1;padding:0}
+.giro-ctrl [hidden]{display:none}
+
+.giro-cartao{position:relative;display:flex;flex-direction:column;gap:4px;height:100%;padding:14px 16px;background:var(--folha,#fbfbf9);color:var(--tinta);text-decoration:none;box-shadow:var(--relevo,0 12px 24px -12px rgba(0,0,0,.42));transition:background-color .25s,color .25s}
+.giro-cartao .c-tipo{font-size:12px;color:var(--grafite,#414141)}
+.giro-cartao b{font-weight:500;font-size:clamp(15px,1.35vw,19px);line-height:1.2}
+.giro-cartao .c-texto{font-size:15px;line-height:1.5;margin-top:4px}
+.giro-cartao .c-seta{margin-top:auto;font-size:15px}
+
+/* Grade (modo lista) */
+.giro:not(.giro-3d) .giro-palco{max-width:var(--largura,1240px);margin-inline:auto;padding:clamp(64px,8vw,120px) var(--margem,20px) clamp(48px,6.5vw,96px)}
+.giro:not(.giro-3d) .giro-centro{max-width:720px}
+.giro:not(.giro-3d) .giro-foco{display:none}
+.giro:not(.giro-3d) .giro-anel{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:16px;margin-top:32px}
+.giro:not(.giro-3d) .giro-cartao .c-seta{display:none}
+.giro:not(.giro-3d) .giro-cartao:hover{background:var(--tinta);color:var(--papel,#fff)}
+.giro:not(.giro-3d) .giro-cartao:hover .c-tipo{color:#c9c9c9}
+
+/* Carrossel 3D */
+.giro-3d{height:calc(var(--giro-alto)*2.4)}
+.giro-3d .giro-palco{position:sticky;top:var(--giro-topo);height:var(--giro-alto);overflow:hidden;touch-action:pan-y;-webkit-user-select:none;user-select:none;cursor:grab}
+.giro-3d .giro-palco.arrastando{cursor:grabbing}
+.giro-3d .giro-centro{position:absolute;left:50%;top:50%;z-index:50;width:min(440px,calc(100% - 48px));transform:translate(-50%,-50%);padding:clamp(18px,2.2vw,28px);background:var(--folha,#fbfbf9);box-shadow:var(--relevo-leve,0 18px 30px -22px rgba(0,0,0,.45));text-align:center;cursor:auto}
+.giro-3d .giro-ctrl{justify-content:center}
+.giro-3d .giro-anel{position:absolute;inset:0}
+.giro-3d .giro-anel li{position:absolute;left:50%;top:50%;width:var(--carW);height:var(--carH);margin:calc(var(--carH)/-2) 0 0 calc(var(--carW)/-2);will-change:transform,opacity}
+.giro-3d .giro-cartao .c-texto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.giro-3d .giro-cartao.na-frente{background:var(--tinta);color:var(--papel,#fff)}
+.giro-3d .giro-cartao.na-frente .c-tipo{color:#c9c9c9}
+.giro-3d .giro-cartao:focus-visible{outline-offset:4px}
+
+/* Quadro que cresce com a página (sem rolagem própria): palco solto, da altura da tela */
+.giro-3d.giro-fixo{height:auto}
+.giro-3d.giro-fixo .giro-palco{position:relative;top:auto}
+
+@media (max-width:700px){
+  .giro{--carW:122px;--carH:88px}
+  .giro-3d{height:calc(var(--giro-alto)*2.1)}
+  .giro-3d .giro-centro{width:min(330px,calc(100% - 40px));padding:16px 16px 14px}
+  .giro h2{font-size:26px}
+  .giro-chamada{font-size:13px}
+  .giro-foco{margin-top:10px;padding-top:10px}
+  .giro-foco .f-texto{font-size:14px;min-height:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .giro-ctrl{margin-top:12px;gap:6px}
+  .giro-ctrl button{padding:0 10px;font-size:13px}
+  .giro-cartao{padding:10px 12px}
+  .giro-cartao b{font-size:14px}
+  .giro-cartao .c-tipo{font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){.giro-cartao{transition:none}}
+@media print{.giro-3d{height:auto}.giro-ctrl{display:none}}
+.giro-cartao .c-acao{display:none}

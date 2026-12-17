@@ -29,6 +29,7 @@
 <script>/*anima*/document.documentElement.className+=' anima';setTimeout(function(){if(!window.FP_REV)document.documentElement.className=document.documentElement.className.replace(' anima','')},3500)</script>
 <link rel="stylesheet" href="../assets/site-29.css">
 <link rel="stylesheet" href="../assets/mapa-atuacao-3.css">
+<link rel="stylesheet" href="../assets/carrossel-1.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -159,6 +160,48 @@
         </div>
     </div>
   </section>
+
+  <!-- giro:inicio (17/12/2026) -->
+  <section class="giro" id="explorar" aria-labelledby="giro-titulo">
+    <div class="giro-palco">
+      <div class="giro-centro">
+        <p class="giro-chamada">Desplace la página, arrastre o use las flechas para elegir</p>
+        <h2 id="giro-titulo">Explore el despacho</h2>
+        <div class="giro-foco" aria-live="polite">
+          <p class="f-tipo"></p>
+          <p class="f-nome"></p>
+          <p class="f-texto"></p>
+          <a class="f-ir" href="#atuacao">Abrir</a>
+        </div>
+        <div class="giro-ctrl">
+          <button type="button" class="g-seta g-ant" aria-label="Elemento anterior" hidden>‹</button>
+          <button type="button" class="g-pausa" aria-pressed="false" hidden>Pausar</button>
+          <button type="button" class="g-lista" hidden>Ver en carrusel</button>
+          <button type="button" class="g-seta g-prox" aria-label="Elemento siguiente" hidden>›</button>
+        </div>
+      </div>
+      <ul class="giro-anel" aria-label="Servicios y secciones del sitio">
+      <li><a class="giro-cartao" href="temas.html#eixo-fiscal-creditos" draggable="false"><span class="c-tipo">B2B · Servicio</span><b>Fiscal</b><span class="c-texto">Planificación y gestión fiscal, recuperación de tributos y créditos, transacción y regularización fiscal, dictámenes y contencioso administrativo y judicial.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-fiscal-transacao" draggable="false"><span class="c-tipo">B2B · Servicio</span><b>Reestructuración de pasivos</b><span class="c-texto">Negociación con el Fisco y con acreedores, transacción tributaria y apoyo a empresas en recuperación judicial.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-auditoria" draggable="false"><span class="c-tipo">B2B · Servicio</span><b>Auditoría jurídica</b><span class="c-texto">Relevamiento de contingencias, créditos a recuperar y revisión de cálculos, junto con contabilidad y finanzas.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-consumo" draggable="false"><span class="c-tipo">B2B · Servicio</span><b>Relaciones de consumo</b><span class="c-texto">Orientación y defensa de la empresa ante consumidores, el Procon (órgano de defensa del consumidor), la Senacon (Secretaría Nacional del Consumidor), el Ministerio Público, las agencias reguladoras y el Poder Judicial, en demandas individuales y colectivas.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-societario" draggable="false"><span class="c-tipo">B2B · Servicio</span><b>Societario</b><span class="c-texto">Constitución y reorganización de sociedades, holdings, acuerdos de socios, gobernanza y sucesión.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-societario" draggable="false"><span class="c-tipo">B2B · Servicio</span><b>Contratos</b><span class="c-texto">Elaboración, negociación y revisión de contratos empresariales.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-estrategia" draggable="false"><span class="c-tipo">B2B · Servicio</span><b>Fusiones y adquisiciones</b><span class="c-texto">Auditoría jurídica, estructuración y documentación de operaciones de compra, venta e inversión.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="#atuacao" draggable="false"><span class="c-tipo">B2B · Servicio</span><b>Compliance</b><span class="c-texto">Programas de integridad, políticas internas y adecuación a la legislación anticorrupción.</span><span class="c-acao" hidden>Ver en Áreas de práctica</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-poder-publico" draggable="false"><span class="c-tipo">B2G · Servicio</span><b>Licitaciones</b><span class="c-texto">Análisis de pliegos, propuestas, impugnaciones y recursos.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-poder-publico" draggable="false"><span class="c-tipo">B2G · Servicio</span><b>Concesiones y APP</b><span class="c-texto">Estructuración y seguimiento de concesiones y asociaciones público-privadas.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-poder-publico" draggable="false"><span class="c-tipo">B2G · Servicio</span><b>Tribunales de Cuentas</b><span class="c-texto">Defensas y seguimiento de procesos de control externo.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="temas.html#eixo-eleitoral" draggable="false"><span class="c-tipo">Electoral · Servicio</span><b>Candidaturas y campañas</b><span class="c-texto">Registro de candidatura, propaganda, recaudación y gastos de campaña, rendición de cuentas y contencioso ante la Justicia Electoral.</span><span class="c-acao" hidden>Ver temas</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="#escritorio" draggable="false"><span class="c-tipo">Despacho</span><b>El despacho</b><span class="c-texto">Abogacía Empresarial Estratégica: conocimiento técnico, visión de negocio y tecnología para orientar y defender a las empresas en sus relaciones entre sí y con el poder público.</span><span class="c-acao" hidden>Conozca el despacho</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="#onde-atua" draggable="false"><span class="c-tipo">Despacho</span><b>Dónde actúa el despacho</b><span class="c-texto">Sin límites territoriales, dondequiera que estén los intereses de los clientes, en Brasil y en el exterior, en portugués, español e inglés.</span><span class="c-acao" hidden>Ver el mapa</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="monitor.html" draggable="false"><span class="c-tipo">Contenido</span><b>Monitor jurídico</b><span class="c-texto">Precedentes, actos normativos y cambios operativos que afectan al sector empresarial y al contribuyente, con la fuente oficial y qué hacer en la práctica.</span><span class="c-acao" hidden>Abrir el monitor</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao" href="simulador.html" draggable="false"><span class="c-tipo">Contenido</span><b>Simulador de la reforma tributaria</b><span class="c-texto">Estimación de la CBS y del IBS sobre una operación en 2027, con la alícuota de referencia fijada por el Senado Federal y las alícuotas de transición del IBS.</span><span class="c-acao" hidden>Abrir el simulador</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      <li><a class="giro-cartao js-contato" href="mailto:fernandopinto@fernandopintoadv.com.br?subject=Contato%20pelo%20site" draggable="false"><span class="c-tipo">Despacho</span><b>Contacto</b><span class="c-texto">Por WhatsApp o por correo electrónico, con secreto profesional desde el primer mensaje.</span><span class="c-acao" hidden>Hablar con el despacho</span><span class="c-seta" aria-hidden="true">→</span></a></li>
+      </ul>
+    </div>
+  </section>
+  <!-- giro:fim -->
 
   <section class="secao" id="escritorio">
     <div class="contido">
@@ -472,7 +515,8 @@
   <button class="elo" type="button" id="contato-fechar">Cerrar</button>
 </dialog>
 <script>/*mapa*/document.querySelectorAll('.mapa-mundo .pais').forEach(function(g){g.addEventListener('click',function(){g.focus()})})</script>
-<script>window.FP_T={"Menu": "Menú", "Fechar": "Cerrar", "Nome": "Nombre", "Empresa": "Empresa", "Telefone": "Teléfono", "Mensagem (sem documentos sigilosos neste primeiro contato)": "Mensaje (sin documentos confidenciales en este primer contacto)", "Olá. Escrevo a respeito do {tema}.": "Hola. Escribo a propósito de {tema}.", "Tema": "Tema", "Atuação": "Áreas de práctica", "{a} de {b} providências concluídas": "{a} de {b} gestiones concluidas", "{n} em andamento": "{n} en curso", "{a} de {b} documentos": "{a} de {b} documentos", "próximo prazo interno: {d}": "próximo plazo interno: {d}", "faltam {n} dias": "faltan {n} días", "falta 1 dia": "falta 1 día", "vence hoje": "vence hoy", "prazo encerrado": "plazo vencido", "1 registro": "1 registro", "{n} registros": "{n} registros", "{a} de {b} registros": "{a} de {b} registros", "Pausar a faixa de novidades": "Pausar la cinta de novedades", "Continuar a faixa de novidades": "Reanudar la cinta de novedades", "Temas": "Temas", "Abrir todos": "Abrir todos", "Fechar todos": "Cerrar todos"};</script>
+<script>window.FP_T={"Menu": "Menú", "Fechar": "Cerrar", "Nome": "Nombre", "Empresa": "Empresa", "Telefone": "Teléfono", "Mensagem (sem documentos sigilosos neste primeiro contato)": "Mensaje (sin documentos confidenciales en este primer contacto)", "Olá. Escrevo a respeito do {tema}.": "Hola. Escribo a propósito de {tema}.", "Tema": "Tema", "Atuação": "Áreas de práctica", "{a} de {b} providências concluídas": "{a} de {b} gestiones concluidas", "{n} em andamento": "{n} en curso", "{a} de {b} documentos": "{a} de {b} documentos", "próximo prazo interno: {d}": "próximo plazo interno: {d}", "faltam {n} dias": "faltan {n} días", "falta 1 dia": "falta 1 día", "vence hoje": "vence hoy", "prazo encerrado": "plazo vencido", "1 registro": "1 registro", "{n} registros": "{n} registros", "{a} de {b} registros": "{a} de {b} registros", "Pausar a faixa de novidades": "Pausar la cinta de novedades", "Continuar a faixa de novidades": "Reanudar la cinta de novedades", "Temas": "Temas", "Abrir todos": "Abrir todos", "Fechar todos": "Cerrar todos", "Arraste ou use as setas para escolher": "Arrastre o use las flechas para elegir", "Ver em lista": "Ver en lista", "Ver em giro": "Ver en carrusel", "Pausar": "Pausar", "Girar sozinho": "Girar solo"};</script>
 <script src="../assets/site-21.js" defer></script>
+<script src="../assets/carrossel-1.js" defer></script>
 </body>
 </html>

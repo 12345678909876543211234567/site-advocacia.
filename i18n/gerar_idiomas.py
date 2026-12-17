@@ -53,7 +53,8 @@ JS_TEXTOS = ['Menu', 'Fechar', 'Nome', 'Empresa', 'Telefone', 'Mensagem (sem doc
              '{a} de {b} providências concluídas', '{n} em andamento', '{a} de {b} documentos', 'próximo prazo interno: {d}',
              'faltam {n} dias', 'falta 1 dia', 'vence hoje', 'prazo encerrado', '1 registro', '{n} registros', '{a} de {b} registros',
              'Pausar a faixa de novidades', 'Continuar a faixa de novidades', 'Temas',
-             'Abrir todos', 'Fechar todos']
+             'Abrir todos', 'Fechar todos',
+             'Arraste ou use as setas para escolher', 'Ver em lista', 'Ver em giro', 'Pausar', 'Girar sozinho']   # assets/carrossel-N.js
 
 VAZIOS = {'area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'}
 EM_LINHA = {'a', 'b', 'i', 'em', 'strong', 'small', 'span', 'br', 'abbr', 'sup', 'sub', 'u', 'mark', 'time', 'wbr'}
