@@ -42,7 +42,8 @@ async function perguntarIA(env, pergunta, inf) {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
       body: JSON.stringify({ systemInstruction: { parts: [{ text: INSTRUCOES }] },
-        contents: [{ role: 'user', parts: [{ text: mensagem }] }], generationConfig: { temperature: 0.3, maxOutputTokens: 4096 } })
+        contents: [{ role: 'user', parts: [{ text: mensagem }] }], generationConfig: { temperature: 0.3, maxOutputTokens: 4096, thinkingConfig: { thinkingLevel: 'low' } } }),
+      signal: AbortSignal.timeout(40000)
     });
     if (!r.ok) throw new Error('gemini ' + r.status);
     const j = await r.json();
