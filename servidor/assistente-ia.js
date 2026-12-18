@@ -23,7 +23,7 @@ const json = (corpo, status, origem) => new Response(JSON.stringify(corpo), {
   status, headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': origem,
     'access-control-allow-methods': 'POST, OPTIONS', 'access-control-allow-headers': 'content-type', 'vary': 'origin' } });
 
-const PADRAO = { MODELO: 'gemini-4-argon', MODELO_CF: '@cf/openai/gpt-oss-120b', ORIGEM: 'https://fernandopintoadv.com.br' };
+const PADRAO = { MODELO: 'gemini-3.6-flash', MODELO_CF: '@cf/openai/gpt-oss-120b', ORIGEM: 'https://fernandopintoadv.com.br' };
 // Teste interno das perguntas (rota secreta, retirada depois do teste). Vazio = rota desligada.
 const ROTA_TESTE = '/teste-9f3c71e0b2a84d56';
 const PERGUNTAS_TESTE = 'https://raw.githubusercontent.com/12345678909876543211234567/site-advocacia./robo-fp-ia/servidor/teste/perguntas.json';
@@ -42,11 +42,11 @@ async function perguntarIA(env, pergunta, inf) {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-goog-api-key': env.GEMINI_API_KEY },
       body: JSON.stringify({ systemInstruction: { parts: [{ text: INSTRUCOES }] },
-        contents: [{ role: 'user', parts: [{ text: mensagem }] }], generationConfig: { temperature: 0.3, maxOutputTokens: 600 } })
+        contents: [{ role: 'user', parts: [{ text: mensagem }] }], generationConfig: { temperature: 0.3, maxOutputTokens: 4096 } })
     });
     if (!r.ok) throw new Error('gemini ' + r.status);
     const j = await r.json();
-    return ((((j.candidates || [])[0] || {}).content || {}).parts || []).map(p => p.text || '').join('').trim();
+    return ((((j.candidates || [])[0] || {}).content || {}).parts || []).filter(p => !p.thought).map(p => p.text || '').join('').trim();
   }
   if (!env.AI) throw new Error('sem IA');
   const r = await env.AI.run(env.MODELO_CF, {
