@@ -458,10 +458,37 @@ if tem_simulador:
         'alíquotas de transição do IBS. Cálculo feito no navegador, de caráter informativo.',
         'simulador.html', ler('simulador/conteudo.html').rstrip('\n'), cab_sim, extra_head=extra_sim))
 
+# ---------- recuperação de ativos fiscais (recuperacao.html)
+# Mesmo arranjo do simulador: conteúdo em recuperacao/conteudo.html, moldura de temas.html, estilo em
+# assets/simulador-3.css + assets/recuperacao-N.css e script em assets/recuperacao-N.js (chamado no fim do conteúdo).
+# RECUPERACAO_PUBLICO = True desde 18/12/2026 (no menu, no sitemap e nos quatro idiomas). Com False, vira página de prévia, em português (sem item no
+# sitemap, com "noindex"). Para torná-la pública: pôr True, acrescentar <a href="recuperacao.html">Recuperação fiscal</a>
+# ao menu de temas.html e de index.html, incluir 'recuperacao.html' em paginas() e na ordem dos grupos de
+# i18n/gerar_idiomas.py e traduzir as unidades novas nos quatro idiomas.
+RECUPERACAO_ATUALIZADO = '2026-12-18'
+RECUPERACAO_PUBLICO = True
+tem_recuperacao = os.path.exists(os.path.join(RAIZ, 'recuperacao', 'conteudo.html'))
+if tem_recuperacao:
+    extra_rec = '<link rel="stylesheet" href="assets/simulador-3.css">\n<link rel="stylesheet" href="assets/recuperacao-1.css">\n'
+    if RECUPERACAO_PUBLICO:
+        cab_rec = cab.replace('<a href="recuperacao.html">', '<a href="recuperacao.html" aria-current="page">')
+    else:
+        cab_rec, k = re.subn(r'href="(en|ru|es|fr)/temas\.html"', r'href="\1/"', cab)
+        assert k == 4, 'faixa de idiomas de temas.html fora do formato esperado'
+        cab_rec = cab_rec.replace('<a class="idioma-pt" href="temas.html"', '<a class="idioma-pt" href="recuperacao.html"')
+        extra_rec = '<meta name="robots" content="noindex, nofollow">\n' + extra_rec
+    gravar('recuperacao.html', pagina(
+        'Recuperação de ativos fiscais: teses e simuladores',
+        'As teses tributárias que devolvem dinheiro às empresas, com fontes oficiais e um simulador de estimativa para cada uma. '
+        'Cálculo feito no navegador, de caráter informativo.',
+        'recuperacao.html', ler('recuperacao/conteudo.html').rstrip('\n'), cab_rec, extra_head=extra_rec))
+
 # ---------- sitemap
 urls = [('', dados['atualizado']), ('temas.html', dados['atualizado']), ('monitor.html', dados['atualizado'])]
 if tem_simulador and SIMULADOR_PUBLICO:
     urls.append(('simulador.html', SIMULADOR_ATUALIZADO))
+if tem_recuperacao and RECUPERACAO_PUBLICO:
+    urls.append(('recuperacao.html', RECUPERACAO_ATUALIZADO))
 urls += [('monitor/%s.html' % r['id'], r['registro']) for r in regs]
 gravar('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join(
     '  <url><loc>%s/%s</loc><lastmod>%s</lastmod></url>' % (SITE, u, d) for u, d in urls))

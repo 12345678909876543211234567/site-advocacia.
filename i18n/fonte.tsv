@@ -47,6 +47,7 @@ d1d4745	Licitações, contratos públicos e infraestrutura
 0fbb1d6	Todas as áreas e serviços
 ec0f106	Monitor
 27df347	Simulador
+93f743a	Recuperação fiscal
 bc1412d	Setores
 56661c0	Contato
 71a9a44	Novidades do Monitor
@@ -899,6 +900,398 @@ e7f7133	Endereço da sede
 85bf824	Preencha todos os campos da procuração.
 c19220c	Montar a minuta
 ce925c0	Imprimir ou salvar em PDF
+# ---- recuperacao.html
+8dea60d	Recuperação de ativos fiscais: teses e simuladores | Fernando Pinto Advogados
+8ff5366	As teses tributárias que devolvem dinheiro às empresas, com fontes oficiais e um simulador de estimativa para cada uma. Cálculo feito no navegador, de caráter informativo.
+185cd31	Recuperação de ativos fiscais
+8250b59	as simulações desta página têm caráter meramente informativo, na forma do art. 39 do Código de Ética e Disciplina da OAB e do art. 3º, caput, do Provimento nº 205/2021 do Conselho Federal da OAB (CFOAB), e não constituem consulta, parecer ou orientação jurídica;
+febdc84	os valores são meras estimativas, calculadas a partir dos dados que eu informar e de parâmetros gerais da legislação; várias nuances do caso concreto precisam ser observadas, e não há promessa de resultado, vedada pelo art. 6º, parágrafo único, do Provimento nº 205/2021 do CFOAB;
+e367d03	os números só são apurados depois dos procedimentos próprios, inclusive a outorga de procuração, a análise de documentos e o exame de outras demandas que a empresa possua na esfera administrativa ou judicial; a estimativa é de caráter meramente preliminar, sem definição específica, que só pode ser conhecida após a apresentação de documentos e a especificação de todos os itens que venham a ser exigidos, agora ou pelos órgãos fiscais competentes;
+021f136	as informações são prestadas a mim, em caráter pessoal, com base no que eu mesmo informar, e não podem ser divulgadas a terceiros;
+ee1e1d7	a ferramenta foi desenvolvida com apoio de inteligência artificial, sob responsabilidade do escritório, e o seu uso não importa oferta de serviços nem contratação.
+0a6673c	Os simuladores dependem de JavaScript, que está desativado neste navegador. As explicações das teses continuam disponíveis abaixo.
+a75f026	Dados do responsável e da empresa
+2b8e8dc	Identificação: todos os campos são obrigatórios
+a28d4ef	CPF do responsável
+3f2fb81	Cargo ou função na empresa
+8b65ac9	Telefone com DDD
+b2360e8	Razão social da empresa
+5a56486	CNPJ da empresa
+4b6cb21	Por que pedimos estes dados: a estimativa é pessoal e só pode ser prestada a quem responde pela empresa. Os dados servem apenas para identificar quem pede, montar o relatório e falar sobre ele. Esta página não os guarda nem os envia a nenhum serviço: eles saem daqui somente por e-mail, para você, com cópia para o escritório, quando você pedir o relatório. É o mínimo necessário para essa finalidade, com base no seu consentimento e em procedimentos preliminares a pedido seu, e você pode pedir a eliminação a qualquer momento pelo e-mail fiscal@fernandopintoadv.com.br (<1>Lei Geral de Proteção de Dados, Lei nº 13.709/2018</1>, arts. 6º, III, 7º, I e V, e 18, VI). Os dados cadastrais da empresa podem ser conferidos no <2>Comprovante de Inscrição e de Situação Cadastral, na Receita Federal</2>.
+cf53597	Simples Nacional, Anexo IV
+5941016	Últimos 5 anos (60 meses)
+4a2072f	Últimos 4 anos (48 meses)
+bb3cb08	Últimos 3 anos (36 meses)
+f24f37a	Últimos 2 anos (24 meses)
+827c2e0	Último ano (12 meses)
+f96ac63	Setor da empresa
+90284d5	Nenhum dos abaixo
+38e1313	Produção rural e agroindústria
+f91210c	Saúde: clínicas, laboratórios, diagnóstico e imagem
+29f6ad6	Comércio com ICMS-ST: supermercados, autopeças, bebidas, materiais
+66c2a00	O prazo para pedir a restituição é de 5 anos (CTN, art. 168), por isso a estimativa vai até 60 meses. Os valores aparecem sem correção: a atualização pela Selic é feita pelo escritório, com calculadora própria, na análise dos documentos.
+b789885	Perfil da empresa: questionário de enquadramento
+d9216d8	Responda o que souber. Estes dados enquadram a empresa e mudam as teses que cabem e os valores estimados. Onde faltar informação, a estimativa usa os parâmetros da lei e diz isso no resultado.
+71f11fa	Comércio
+00ee09d	Indústria
+6e8298c	Serviços
+8642b44	Comércio ou indústria, e serviços
+181ebb1	Parte do faturamento vinda de serviços (%)
+0c14f4f	Pela atividade
+27f08f1	Faturamento dos últimos 12 meses (R$)
+f37eb1b	Faturamento médio por mês (R$)
+8880c1d	Calculado, se em branco
+d0a81e6	Folha de pagamento por mês (R$)
+59ce598	IRPJ recolhido por mês, se souber (R$)
+c337684	CSLL recolhida por mês, se souber (R$)
+f0df03e	PIS recolhido por mês, se souber (R$)
+2db22ad	Cofins recolhida por mês, se souber (R$)
+1151aea	ISS recolhido por mês, se souber (R$)
+0f0e79d	Alíquota do ISS no município (%)
+0fcbfc0	Entre 2 e 5
+c308d5e	Vende ou presta serviços a órgãos públicos?
+72534bb	Não
+27fc5df	Sim, a órgãos federais
+22a0d7f	Sim, a Estados ou Municípios
+67879d3	Sim, federais e locais
+c26b0f2	Tem prejuízo fiscal ou base negativa da CSLL a compensar?
+ddcf19f	Não sei
+84fb9bf	Sim
+a9757bf	Saldo de prejuízo fiscal, se souber (R$)
+89d5d74	Tem parcelamento ou transação de tributos?
+cfcdfe8	Sim, de tributos federais
+a32cfe1	Sim, de tributos estaduais ou municipais
+db36e2b	Nome ou lei do incentivo, se souber (opcional)
+d1e8869	Incentivos fiscais que a empresa tem ou teve nos últimos 5 anos
+977303e	ICMS: crédito presumido ou outorgado
+bcafc95	ICMS: redução de base ou de alíquota, isenção, diferimento ou programa estadual de desenvolvimento
+b3699ed	IRPJ: redução de 75% por projeto aprovado na Sudene ou na Sudam
+9eee727	Municipal: ISS reduzido ou isenção
+a4b881d	Municipal: IPTU, ITBI ou outro tributo do município
+05a3626	Os incentivos mudam o cálculo e abrem teses próprias. Os benefícios de ICMS, como redução de base, de alíquota, isenção e diferimento, só saem da base do IRPJ e da CSLL quando cumpridos os requisitos da lei; o crédito presumido de ICMS fica fora dessa base, segundo o STJ (<1>Tema 1182 do STJ, na jurisprudência vinculante da Receita Federal</1>). Desde 01/01/2024, a regra mudou: a empresa do lucro real habilitada apura crédito fiscal de 25% sobre as receitas de subvenção para investimento (<2>Lei nº 14.789/2023</2>, arts. 1º, 6º e 22). A redução de 75% do IRPJ na área da Sudene e da Sudam vale para projetos aprovados até 31/12/2028 e é calculada sobre o lucro da exploração (<3>Medida Provisória nº 2.199-14/2001</3>, art. 1º).
+7beb765	Ver o enquadramento
+8136518	Parâmetros da lei usados quando faltar o valor: PIS e Cofins de 1,65% e 7,6% no lucro real e de 0,65% e 3% no presumido; no presumido, IRPJ de 15% sobre 8% do faturamento de comércio e indústria ou 32% do de serviços, com adicional de 10% sobre o que passar de R$ 20.000,00 por mês (<1>Lei nº 9.249/1995</1>, arts. 3º e 15), e CSLL de 9% (<2>Lei nº 7.689/1988</2>, art. 3º, III) sobre 12% ou 32% (Lei nº 9.249/1995, art. 20); ISS de 5%, o teto legal, que o município pode reduzir até 2% (<3>Lei Complementar nº 116/2003</3>, arts. 8º, II, e 8º-A). No lucro real, o IRPJ e a CSLL dependem do lucro apurado e não são estimados.
+476f7d5	As teses
+ae6d202	ICMS fora da base do PIS e da Cofins<1>Tema 69 do STF</1>
+1966e5b	O STF decidiu que o ICMS não compõe a base de cálculo do PIS e da Cofins. O ICMS a excluir é o destacado na nota fiscal, e a decisão vale a partir de 15/03/2017, ressalvadas as ações e os pedidos administrativos apresentados até essa data. A Procuradoria-Geral da Fazenda Nacional estendeu o entendimento ao ICMS-Difal. Interessa às empresas do lucro real e do lucro presumido que ainda incluem o ICMS na base ou que pagaram assim nos últimos 5 anos.
+86b574c	<1>Base legal:</1> Tema 69 do STF (RE 574.706); Parecer SEI nº 7.698/2021/ME; Parecer SEI nº 71/2025/MF (ICMS-Difal); PIS e Cofins de 1,65% e 7,6% no regime não cumulativo (Lei nº 10.637/2002, art. 2º; Lei nº 10.833/2003, art. 2º) e de 0,65% e 3% no cumulativo (Lei nº 9.715/1998, art. 8º, I; Lei nº 9.718/1998, art. 8º).
+2889929	Receita Federal: jurisprudência vinculante sobre PIS e Cofins
+f310461	Parecer SEI nº 7.698/2021/ME
+1c7c324	ICMS destacado nas notas de venda, média mensal (R$)
+1147e56	Se não souber o ICMS: alíquota média nas vendas (%)
+cabb2ec	Ex.: 18
+e9c8b18	A empresa já exclui o ICMS da base?
+9f820a4	Sim, mas só há pouco tempo
+dd9f221	Sim, desde antes do período
+d65429c	Calcular a estimativa
+4191a01	Créditos de PIS e Cofins sobre insumos<1>Tema 779 do STJ</1>
+60d9919	No regime não cumulativo, a empresa pode tomar crédito sobre os bens e serviços essenciais ou relevantes para a sua atividade, conforme o STJ no Tema 779. Muitas empresas deixam de aproveitar créditos sobre gastos que passam nesse teste, como fretes, manutenção, embalagens, equipamentos de proteção e serviços contratados. A tese vale para o lucro real.
+4fafc39	<1>Base legal:</1> Tema 779 do STJ (REsp 1.221.170); Lei nº 10.637/2002, art. 2º; Lei nº 10.833/2003, art. 2º (alíquotas de 1,65% e 7,6%).
+0781713	PGFN: conceito de insumos e ajustes no creditamento
+afa057a	Gastos mensais com bens e serviços essenciais que hoje não geram crédito (R$)
+c16f47f	Por exemplo: fretes entre estabelecimentos, manutenção de máquinas, embalagens, equipamentos de proteção, serviços de limpeza exigidos pela atividade.
+9ab9f7a	Produtos monofásicos no Simples Nacional<1>LC nº 123/2006, art. 18, § 4º-A</1>
+12fcc4e	Na revenda de produtos sujeitos à tributação concentrada de PIS e Cofins (como medicamentos, cosméticos, autopeças, bebidas e combustíveis), esses tributos já foram pagos pelo fabricante ou importador. A empresa do Simples deve separar essa receita no PGDAS e retirar a parcela de PIS e Cofins do DAS. Quem não separou pagou a mais e pode recuperar.
+da8e0c7	<1>Base legal:</1> Lei Complementar nº 123/2006, art. 18, § 4º-A, I; Anexo I (comércio), na redação da Lei Complementar nº 155/2016, com a repartição de PIS e Cofins de 15,50% do DAS nas faixas 1 a 5 e de 34,40% na faixa 6. Os produtos de cada setor estão em leis próprias, não conferidas aqui uma a uma.
+30d171d	Lei Complementar nº 123/2006
+e435656	Lei Complementar nº 155/2016 (tabelas dos anexos)
+62bdfdf	Receita mensal com produtos monofásicos (R$)
+f724206	Receita bruta dos últimos 12 meses (R$)
+3a5af3f	Contribuições sobre a folha de pagamento<1>Tema 72 do STF; Temas 478 e 738 do STJ</1>
+219cad0	Algumas verbas pagas aos empregados não podem sofrer a contribuição previdenciária do empregador: o salário-maternidade (Tema 72 do STF), o aviso prévio indenizado (Tema 478 do STJ) e os 15 primeiros dias de afastamento antes do auxílio-doença (Tema 738 do STJ). A Receita Federal está vinculada ao Tema 72, que alcança também o RAT e as contribuições a terceiros. As férias indenizadas e o seu adicional já ficam fora da base por lei.
+a7d916d	<1>Base legal:</1> Lei nº 8.212/1991, art. 22, I e II (20% e RAT de 1%, 2% ou 3%) e art. 28, § 9º, "d"; Tema 72 do STF (RE 576.967) e Pareceres SEI nº 18.361/2020 e 19.424/2020; REsp 1.230.957/RS (Temas 478 e 738 do STJ).
+75d9fa7	<1>Posição contrária:</1> o terço de férias gozadas sofre a contribuição (Tema 985 do STF, com efeitos desde 15/09/2020), assim como o salário-paternidade (Tema 740 do STJ). A contribuição do empregado sobre o salário-maternidade não está abrangida pela tese. No Simples, a contribuição patronal está dentro do DAS, salvo no Anexo IV.
+bef3ae2	Receita Federal: jurisprudência vinculante sobre contribuições previdenciárias
+2597d98	STJ: Temas 478, 737, 738 e 740
+daae0bf	Lei nº 8.212/1991
+9ce667a	Folha de pagamento mensal (R$)
+39708e7	Total do resumo da folha, se souber (R$, opcional)
+5dcbf65	Contribuição patronal (%)
+6bb2b7f	RAT (%)
+471cd49	1% (risco leve)
+1602dab	2% (risco médio)
+775f56a	3% (risco grave)
+5f705f1	FAP (de 0,5 a 2,0)
+f346cad	Terceiros (%)
+b5efa21	Contribuição dos empregados no mês (R$, opcional)
+eb047a7	Os percentuais vêm preenchidos com os da lei (20% e RAT); terceiros vem com 5,8%, percentual frequente no comércio, mas varia conforme a atividade: confira o da empresa na guia ou no eSocial. A contribuição dos empregados entra só no relatório, para a análise; ela não compõe a estimativa.
+02204fa	Verbas pagas, média mensal
+99f4ff5	Salário-maternidade (R$)
+b4a2a71	Aviso prévio indenizado (R$)
+0d58897	15 primeiros dias antes do auxílio-doença (R$)
+845955a	Férias indenizadas e adicional em que houve recolhimento (R$)
+6e056b1	Se não souber as verbas, deixe em branco: a estimativa usa 1% da folha para o aviso prévio indenizado e 0,5% para o salário-maternidade, proporções apenas ilustrativas.
+0154ade	IRPJ e CSLL sobre a Selic recebida na restituição<1>Tema 962 do STF</1>
+7cf961c	Os juros Selic recebidos na repetição de indébito, inclusive por compensação, não sofrem IRPJ e CSLL, segundo o STF. A Receita Federal está vinculada desde 09/08/2022. Os efeitos valem a partir de 30/09/2021, salvo para as ações ajuizadas até 17/09/2021 e para os fatos anteriores a 30/09/2021 em que os tributos não foram pagos.
+eb55ac9	<1>Base legal:</1> Tema 962 do STF (RE 1.063.187); Parecer SEI nº 11.469/2022; Lei nº 10.522/2002, arts. 19, VI, "a", e 19-A.
+0bd7c87	Receita Federal: jurisprudência vinculante sobre IRPJ e CSLL
+d561dd0	Selic recebida em restituições e compensações no período, total (R$)
+66353e8	IRPJ e CSLL somados (%)
+65fedc6	34% soma 15% de IRPJ, 10% de adicional e 9% de CSLL. Se a empresa não chega ao adicional, use 24%.
+a5d944b	Multa isolada por compensação não homologada<1>Tema 736 do STF</1>
+6ebfe0f	O STF declarou inconstitucional a multa de 50% aplicada só porque a compensação pedida pela empresa não foi homologada pela Receita Federal (Lei nº 9.430/1996, art. 74, § 17). Quem pagou essa multa pode pedir a devolução.
+896bc9a	<1>Base legal:</1> Tema 736 do STF (RE 796.939) e ADI 4.905.
+f055ea3	STF: notícia do julgamento
+51b2504	Multas isoladas pagas nos últimos 5 anos, total (R$)
+ad582d6	ICMS pago a mais na substituição tributária<1>LC nº 87/1996, art. 10</1>
+949dee1	Na substituição tributária, o ICMS é recolhido antes, sobre um preço presumido. Quando a venda ao consumidor sai por preço menor, a lei assegura a restituição da diferença. As regras de pedido variam de Estado para Estado.
+98d6bd3	<1>Base legal:</1> Lei Complementar nº 87/1996, arts. 6º e 10, e a legislação de cada Estado.
+28376d6	Lei Complementar nº 87/1996
+6622c1a	ICMS-ST pago na compra das mercadorias, média mensal (R$)
+f5dbda3	Quanto, em média, o preço de venda fica abaixo do preço presumido (%)
+0184328	Ex.: 10
+267e1e4	Créditos já reconhecidos e não aproveitados<1>Habilitação e compensação</1>
+68d30cf	Muitas empresas têm decisão judicial favorável, saldos credores ou pagamentos a mais que nunca chegaram a ser compensados, e o prazo corre. Antes de qualquer tese nova, vale levantar o que a empresa já tem a receber. Os temas sobre habilitação de crédito judicial, prazo para compensar e compensação cruzada estão explicados na página de temas.
+f8b06ad	Para saber mais:
+665266f	Teses por setor
+9595029	Teses próprias de alguns ramos de atividade. Informe o setor no perfil da empresa para vê-las marcadas.
+7624b33	Contribuição rural sobre vendas a exportadoras<1>Agronegócio · Tema 674 do STF</1>
+8f8a685	O produtor rural e a agroindústria que contribuem sobre a receita da comercialização não devem essa contribuição nas vendas a empresas comerciais exportadoras (trading companies). O STF decidiu que a imunidade das receitas de exportação vale também para a exportação indireta e derrubou a regra da Receita Federal que limitava a imunidade à venda direta ao exterior. O que foi recolhido nessas vendas nos últimos 5 anos pode ser pedido de volta.
+f082388	<1>Base legal:</1> Constituição, art. 149, § 2º, I; Tema 674 do STF (RE 759.244); ADI 4.735, que declarou inconstitucional o art. 170, §§ 1º e 2º, da Instrução Normativa RFB nº 971/2009. Alíquotas: pessoa física, 1,2% mais 0,1% (Lei nº 8.212/1991, art. 25); pessoa jurídica, 1,7% mais 0,1% (Lei nº 8.870/1994, art. 25); agroindústria, 2,5% mais 0,1% (Lei nº 8.212/1991, art. 22-A).
+a92ceb7	<1>Funrural da pessoa física:</1> depois da Lei nº 10.256/2001, a contribuição do empregador rural pessoa física é constitucional, segundo o STF (RE 718.874), e a Resolução do Senado nº 15/2017 só alcança o período anterior a essa lei, segundo a Procuradoria-Geral da Fazenda Nacional. Fora a exportação indireta, não há o que recuperar por essa via nos últimos 5 anos.
+df682b5	PGFN: imunidade sobre receitas de exportação
+6c7db19	PGFN: trabalhadores do campo e agronegócio
+d9237c2	<1>Lei nº 8.212/1991</1> e <2>Lei nº 8.870/1994</2>
+87b76d4	Quem vende
+d24f5c8	Produtor rural pessoa física
+09b9053	Produtor rural pessoa jurídica
+89f97bb	Agroindústria
+1778ef0	Vendas a exportadoras, média mensal (R$)
+978a40c	Optou por contribuir sobre a folha, em vez da receita?
+461d802	Serviços hospitalares: presunção de 8% e 12%<1>Saúde · Tema 217 do STJ</1>
+143764f	No lucro presumido, clínicas, laboratórios e centros de diagnóstico e imagem que prestam serviços hospitalares ou de auxílio diagnóstico e terapia calculam o IRPJ sobre 8% da receita e a CSLL sobre 12%, e não sobre 32%. O STJ decidiu que vale a atividade efetivamente prestada, e não a estrutura do prestador, sem exigir internação. Consultas médicas simples ficam de fora. A empresa precisa ser sociedade empresária e atender às normas da Anvisa. Quem recolheu sobre 32% pode recuperar a diferença.
+7e919bc	<1>Base legal:</1> Lei nº 9.249/1995, art. 15, § 1º, III, "a", e art. 20; Tema 217 do STJ (REsp 1.116.399), que vincula a Receita Federal desde 30/08/2012. Desde 2026, a Lei Complementar nº 224/2025 acrescenta 10% aos percentuais de presunção sobre a receita que passar de R$ 5.000.000,00 por ano.
+e87c5c8	Receita Federal: perguntas e respostas sobre a Lei Complementar nº 224/2025
+9fd4b37	Receita mensal com serviços hospitalares, exames e procedimentos, sem as consultas (R$)
+e76785b	A empresa é sociedade empresária e tem licença sanitária?
+5eb9c42	ICMS-ST fora da base do PIS e da Cofins<1>Comércio · Tema 1125 do STJ</1>
+9026f73	Quem compra mercadorias com ICMS recolhido por substituição tributária, como supermercados, autopeças, distribuidoras de bebidas e lojas de materiais de construção, paga esse ICMS embutido no preço. O STJ decidiu que o ICMS-ST não compõe a base do PIS e da Cofins do revendedor. Os efeitos valem a partir de 15/03/2017, ressalvadas as ações e os pedidos apresentados até essa data. Esta tese é diferente da restituição do ICMS-ST pago a mais, que está mais acima.
+058d34c	<1>Base legal:</1> Tema 1125 do STJ (REsp 1.896.678 e REsp 1.958.265), julgado em 13/12/2023; Parecer SEI nº 4.090/2024/MF, da Procuradoria-Geral da Fazenda Nacional. Ficam de fora os produtos monofásicos e os de alíquota zero.
+591cb8d	STJ: Informativo de Jurisprudência sobre o Tema 1125
+15604cf	Parecer SEI nº 4.090/2024/MF
+80b53d3	ICMS-ST nas notas de compra das mercadorias revendidas, média mensal (R$)
+78671b9	Incentivos de ICMS fora do IRPJ e da CSLL, até 2023<1>Empresas com incentivo de ICMS · Tema 1182 do STJ</1>
+75f021f	Até 31/12/2023, os incentivos de ICMS podiam sair da base do IRPJ e da CSLL. O crédito presumido de ICMS fica fora dessa base, segundo o STJ. Os demais benefícios, como redução de base de cálculo, de alíquota, isenção e diferimento, também saem, desde que cumpridos os requisitos da lei, entre eles o registro em reserva de incentivos fiscais. Empresas do lucro real que tributaram esses valores entre 2021 e 2023 podem recuperar a diferença. A partir de 01/01/2024, vale a regra do crédito fiscal de 25% da Lei nº 14.789/2023, que exige habilitação.
+48dc2d9	<1>Base legal:</1> Tema 1182 do STJ (REsp 1.945.110 e REsp 1.987.158), que vincula a Receita Federal desde 14/08/2024; EREsp 1.517.492, sobre o crédito presumido; Lei Complementar nº 160/2017, art. 10; Lei nº 12.973/2014, art. 30, revogado a partir de 2024 pela Lei nº 14.789/2023, art. 21, IV.
+3a6a5a6	Lei nº 14.789/2023
+824a0aa	Tipo de incentivo
+9b5c861	Crédito presumido de ICMS
+462a03b	Redução de base, de alíquota, isenção ou diferimento
+f58dc33	Valor do incentivo por mês, até dezembro de 2023 (R$)
+90f78f0	A empresa já excluiu esses valores do IRPJ e da CSLL?
+c69b53a	Em parte
+b067554	Resumo e relatório
+043647c	Estimativas recuperáveis, sem análise aprofundada
+ab3fea5	Total estimado
+a0dbffb	Simule uma ou mais teses acima para ver o resumo aqui.
+eb6ced7	O relatório é enviado só por e-mail, para você, com cópia para o escritório, com os dados de identificação informados acima. Trata-se de análise prévia e mera estimativa: não é consulta formal e não substitui a outorga de procuração.
+bd69fca	Peço também a busca profunda de ações judiciais e processos administrativos em nome da empresa, pelo CNPJ informado acima.
+f623545	Autorizo o uso destes dados pelo escritório só para enviar este relatório, fazer a busca que eu pedir e falar comigo sobre eles, na forma da Lei Geral de Proteção de Dados (Lei nº 13.709/2018). Posso pedir a exclusão a qualquer momento pelo e-mail fiscal@fernandopintoadv.com.br.
+c66f048	Preencha os dados do responsável e da empresa, no início da página, e marque a autorização.
+6eb3123	Abrimos o seu programa de e-mail com o relatório, endereçado a você e com cópia para o escritório. Confira e toque em Enviar. Nada sai sem o seu envio.
+2a813bb	Preparar o e-mail com o relatório
+c7680d4	Ações e créditos que a empresa já tem
+348e80a	Antes de calcular teses novas, vale saber se a empresa já tem ações ou pedidos a seu favor. A busca automática por CNPJ não é feita nesta página: a base pública nacional de processos (DataJud, do CNJ) não informa as partes e exige credencial, e as consultas dos tribunais são feitas uma a uma. Você pode consultar diretamente:
+83a6240	TRF da 1ª Região
+835638a	TRF da 2ª Região: consultas e serviços
+79dcbf5	TRF da 3ª Região: consulta processual
+c7f9132	TRF da 4ª Região: eproc
+fd8f1fd	TRF da 5ª Região (Pernambuco e Rio Grande do Norte): consulta processual
+d6dcc81	TRF da 6ª Região: consulta processual
+c404327	A busca profunda, que inclui os tribunais, os processos administrativos na Receita Federal e a situação perante a Procuradoria-Geral da Fazenda Nacional, é feita pelo escritório a seu pedido: marque a opção no formulário do relatório acima.
+08e56b6	Esta é uma mera estimativa, feita com base nas informações que você prestou. Várias nuances precisam ser observadas no caso concreto, e os números só serão apurados depois dos procedimentos legais, inclusive a procuração, a análise dos documentos e o exame de outras demandas que a empresa possua na esfera administrativa ou judicial. A estimativa é de caráter meramente preliminar, sem definição específica, que só pode ser conhecida após a apresentação de documentos e a especificação de todos os itens que venham a ser exigidos, agora ou pelos órgãos fiscais competentes. A informação é prestada a você, em caráter pessoal, e não pode ser divulgada a terceiros. Não há promessa de resultado.
+278deb4	o nome do responsável
+60ef5a4	um CPF válido
+dadf131	o cargo ou a função
+98d53dd	um telefone com DDD
+1a7d2ed	um e-mail válido
+e732ddd	a razão social
+77450e0	um CNPJ válido
+49770e6	Antes de simular, informe {lista}.
+23f93a6	não
+3375210	a órgãos federais
+004a357	a Estados ou Municípios
+024c39c	a órgãos federais e locais
+5c1c861	de tributos federais
+f3130d0	de tributos estaduais ou municipais
+1425f9d	federais e locais
+ade73ab	crédito presumido de ICMS
+6213832	outro benefício de ICMS
+39eaf5f	redução de 75% do IRPJ (Sudene ou Sudam)
+957953c	ISS reduzido ou isento
+e030962	outro incentivo municipal
+c3bd96d	nenhum específico
+90843f7	produção rural e agroindústria
+c66c104	saúde
+15edb62	comércio com ICMS-ST
+cf1d0aa	não sabe
+813221c	sim
+0be3eb5	{v} (informado)
+08e2611	{v} (estimado pela lei: {como})
+e14636e	{v} (estimado pela lei)
+a869b7e	não estimado
+44285a9	PIS, Cofins, IRPJ e CSLL
+bdbfbad	pagos dentro do DAS do Simples Nacional
+857a2ca	{p} do faturamento, antes dos créditos
+29ee487	{p} do faturamento
+a45f096	informe o faturamento
+ea34f96	presunção sobre o faturamento
+be9156b	no lucro real, depende do lucro apurado
+b425bb4	dentro do DAS, salvo retenção pelo tomador
+021a20d	{p} sobre a parte de serviços
+e908fa6	{p} sobre a parte de serviços, teto legal
+b676059	O faturamento informado passa do limite do Simples Nacional, de R$ 4.800.000,00 por ano (Lei Complementar nº 123/2006, art. 3º, II). O regime precisa ser conferido.
+472570b	O faturamento informado passa do limite do lucro presumido, de R$ 78.000.000,00 por ano; acima dele, o lucro real é obrigatório (Lei nº 9.718/1998, arts. 13 e 14).
+c4b119d	Nos pagamentos de órgãos federais, há retenção na fonte de IRPJ, CSLL, PIS e Cofins (Lei nº 9.430/1996, art. 64). Retenções não aproveitadas podem formar saldo negativo de IRPJ e CSLL a recuperar, e o escritório confere isso nos documentos.
+478ae6a	O ISS pode ser retido pelo tomador do serviço, conforme a lei de cada município (Lei Complementar nº 116/2003, art. 6º). Retenções em duplicidade ou a maior podem ser recuperadas.
+7178b61	Com prejuízo fiscal ou base negativa da CSLL, parte do ganho nas teses de IRPJ e CSLL pode virar saldo a compensar, e não dinheiro de volta. A compensação é limitada a 30% do lucro de cada período (Lei nº 9.065/1995, arts. 15 e 16).
+6c1cac7	Saldo informado: {v}.
+3b6be0e	O prejuízo fiscal e a base negativa da CSLL só são compensados no lucro real (Lei nº 9.065/1995, arts. 15 e 16). Se a empresa já esteve no lucro real, o saldo antigo precisa ser conferido.
+3e54f54	Saber se há prejuízo fiscal ou base negativa da CSLL muda o efeito das teses de IRPJ e CSLL. O escritório confere isso na ECF da empresa.
+98fc521	Antes de restituir, a Receita Federal confere se há débitos e compensa de ofício os que não estão parcelados (Lei nº 9.430/1996, art. 73, parágrafo único). Os débitos parcelados ficam de fora, mas o crédito pode entrar na estratégia do parcelamento ou da transação.
+89d1dcc	Parcelamentos estaduais ou municipais seguem regras próprias e podem influir no uso dos créditos de ICMS ou ISS.
+f16881b	O crédito presumido de ICMS fica fora da base do IRPJ e da CSLL, segundo o STJ (EREsp 1.517.492, referido no Tema 1182). Se foi tributado entre 2021 e 2023, há tese a simular, nas teses por setor. Desde 2024, vale o crédito fiscal de 25% da Lei nº 14.789/2023, que exige habilitação.
+46a8529	O crédito presumido de ICMS reduz o ICMS efetivo; na tese do ICMS fora do PIS e da Cofins, o que se exclui é o ICMS destacado na nota, e o efeito do incentivo precisa ser conferido.
+a2763e0	Redução de base, de alíquota, isenção e diferimento de ICMS só saíam da base do IRPJ e da CSLL, até 2023, com os requisitos da lei, como a reserva de incentivos fiscais (Tema 1182 do STJ). O escritório confere a escrituração.
+3f62c90	Benefícios de ICMS mudam o ICMS destacado e, com ele, a base da tese do ICMS fora do PIS e da Cofins.
+190fd9f	A redução de 75% do IRPJ da Sudene ou da Sudam é calculada sobre o lucro da exploração (Medida Provisória nº 2.199-14/2001, art. 1º). Vale conferir se o lucro da exploração foi calculado por inteiro.
+46178aa	A redução de 75% do IRPJ da Sudene ou da Sudam é calculada sobre o lucro da exploração, próprio do lucro real (Medida Provisória nº 2.199-14/2001, art. 1º). No regime informado, o benefício precisa ser conferido.
+6af5713	Com ISS reduzido ou isento, a alíquota a considerar é a da lei do município, que deve respeitar o mínimo de 2% (Lei Complementar nº 116/2003, art. 8º-A).
+8a167bb	Incentivos municipais de IPTU, ITBI ou outros tributos são conferidos na lei do município e podem gerar restituição se foram ignorados no pagamento.
+0b655e2	Regime
+451c7bd	Setor
+c1076fe	Atividade
+39d8c81	{a}, com {p} de serviços
+e87bb9b	Faturamento de 12 meses
+305e9ba	Faturamento médio por mês
+23d309c	Folha por mês
+7d28950	{t} por mês
+b73d6ec	Teses que costumam caber neste enquadramento:
+d5c0f16	Elas aparecem marcadas na lista abaixo.
+cb3e828	Sem o faturamento, os tributos não podem ser estimados pela lei. Informe o faturamento se puder.
+119d205	Atenção.
+29fe578	No Simples Nacional, o PIS e a Cofins são pagos dentro do DAS, e esta tese segue outra lógica. Fale com o escritório para avaliar o caso.
+e384cc0	O ICMS não foi informado e foi estimado com {p} sobre a parte do faturamento com mercadorias, percentual de referência usado só para a estimativa; a alíquota do seu Estado e de cada produto pode ser outra.
+372363d	O ICMS não foi informado e foi estimado com {p} sobre a parte do faturamento com mercadorias, conforme a alíquota média informada.
+fa8679a	Informe o ICMS destacado, em reais, ou o faturamento no perfil da empresa.
+a404299	Se a empresa já exclui o ICMS desde antes do período, não há valor a recuperar por esta tese. O escritório pode conferir se a exclusão foi feita sobre o ICMS destacado, como decidiu o STF.
+b7d0078	Alíquota de PIS e Cofins considerada: {p} (regime não cumulativo).
+e0979ff	Alíquota de PIS e Cofins considerada: {p} (regime cumulativo).
+77868a6	Como a empresa passou a excluir há pouco tempo, os meses em que já excluiu devem ser descontados desta estimativa.
+c099fe3	ICMS destacado por mês
+700e541	Alíquota de PIS e Cofins
+0e31fa7	Meses
+0c0d21d	O crédito sobre insumos existe no regime não cumulativo, próprio do lucro real. No regime informado, esta tese não se aplica.
+51c1645	Informe os gastos mensais, em reais, maiores que zero.
+9b597c9	Gastos mensais sem crédito
+37de8c9	Cada gasto precisa passar no teste de essencialidade ou relevância do Tema 779 do STJ; a lista definitiva sai da análise dos documentos.
+96c4888	Produtos monofásicos são receita de revenda ou de indústria, e não do Anexo IV. Fale com o escritório se a empresa tiver as duas atividades.
+dab52ba	Esta tese é própria das empresas do Simples Nacional.
+18b27d2	Informe a receita mensal com monofásicos e a receita bruta dos últimos 12 meses, em reais.
+150f6ee	A receita bruta informada passa do limite do Simples Nacional (R$ 4.800.000,00).
+a063b6a	Receita mensal com monofásicos
+af29d08	Faixa do Anexo I
+7be53f3	Alíquota efetiva do DAS
+57ef80f	Parcela de PIS e Cofins no DAS
+526fc6d	Cálculo com o Anexo I (comércio). Na indústria (Anexo II), os percentuais são outros.
+14f24a8	A faixa considerada é a da receita atual; nos meses passados, a faixa pode ter sido outra.
+dc783b8	No Simples Nacional fora do Anexo IV, a contribuição patronal é paga dentro do DAS. A tese tem alcance limitado e depende da análise do caso.
+e3f4b9f	Informe a folha de pagamento mensal, em reais.
+c61d621	Confira os percentuais: patronal e terceiros entre 0 e 100; FAP entre 0,5 e 2,0.
+924386d	Informe as verbas em reais, sem valores negativos.
+a2c4bb8	Folha mensal
+cef83e7	Resumo da folha
+6e6a95f	Patronal + RAT ajustado pelo FAP
+040edd5	Terceiros
+53c1210	Salário-maternidade por mês
+a86cdac	Aviso prévio indenizado por mês
+714abca	15 dias antes do auxílio-doença
+c0b0b40	Férias indenizadas com recolhimento
+972204e	Contribuição dos empregados (fora da estimativa)
+16aaae2	A Receita Federal reconhece a tese do salário-maternidade também no período da prorrogação da licença (Lei nº 11.770/2008).
+19d8c4a	Terceiros entram só sobre o salário-maternidade, como reconhece a Procuradoria-Geral da Fazenda Nacional; nas demais verbas, dependem da análise.
+7ac8b29	O terço de férias gozadas não entra: o STF decidiu que ele sofre a contribuição (Tema 985).
+a165d9d	Algumas verbas não foram informadas e foram estimadas por proporções ilustrativas da folha.
+778071d	No Simples Nacional, o IRPJ e a CSLL são pagos dentro do DAS, e esta tese tem alcance limitado. Fale com o escritório para avaliar o caso.
+856cfb5	Informe a Selic recebida no período, em reais.
+57bbe44	Informe a soma de IRPJ e CSLL entre 0 e 100.
+3253514	Selic recebida no período
+c5bbcef	IRPJ e CSLL
+88acef5	Para ações ajuizadas depois de 17/09/2021, a tese vale para os fatos a partir de 30/09/2021.
+6a8fe63	Com prejuízo fiscal ou base negativa, o ganho pode virar saldo a compensar, limitado a 30% do lucro de cada período, em vez de dinheiro de volta.
+882c81c	Informe o total das multas pagas, em reais.
+52cbb64	Multas isoladas pagas
+36ccc03	Cada multa depende de conferência do processo em que foi aplicada.
+6f37ab5	Quem optou por contribuir sobre a folha não recolheu sobre a receita das vendas e, por isso, não tem o que recuperar por esta tese. O escritório pode conferir os períodos anteriores à opção.
+ddfc6f6	Informe as vendas mensais a exportadoras, em reais.
+ae2c4a8	Alíquota somada da contribuição e do RAT; o SENAR não entra nesta estimativa.
+cba629d	Na venda do produtor pessoa física, a contribuição é retida pelo comprador, e quem pode pedir a restituição precisa ser examinado caso a caso.
+0e8255d	Vendas a exportadoras por mês
+50ab930	Alíquota
+e6f17a3	A presunção de 8% e 12% é própria do lucro presumido. No regime informado, esta tese não se aplica.
+58e9c8e	A lei exige que a empresa seja sociedade empresária e atenda às normas da Anvisa. Sem esses requisitos, a tese não se aplica; o escritório pode avaliar a regularização para os próximos períodos.
+9f8c52e	Informe a receita mensal com os serviços hospitalares, em reais.
+86815af	IRPJ: 15% sobre a diferença entre 32% e 8% da receita, com o adicional de 10%; CSLL: 9% sobre a diferença entre 32% e 12%.
+4949720	O adicional foi calculado só sobre esta receita; as demais receitas da empresa podem mudar o valor.
+5ecd909	Desde 2026, os percentuais sobem 10% sobre a receita que passar de R$ 5.000.000,00 por ano (Lei Complementar nº 224/2025); a estimativa não aplica esse acréscimo.
+21ee7fb	Os requisitos de sociedade empresária e de licença sanitária precisam ser confirmados; sem eles, a tese não se aplica.
+d367563	Receita mensal elegível
+ed2764c	IRPJ a menos por mês
+d42604b	CSLL a menos por mês
+54e4c5b	Informe o ICMS-ST mensal das mercadorias revendidas, em reais.
+1db7f5a	ICMS-ST nas compras por mês
+92e5f44	Ficam de fora os produtos monofásicos e os de alíquota zero.
+14b0c89	O ICMS-ST de cada nota está no campo próprio da NF-e de entrada, e o levantamento sai da análise dos documentos.
+bc8f902	Esta tese é própria do lucro real. No presumido, os benefícios de ICMS seguem outra lógica.
+006c043	Se a empresa já excluiu esses valores, não há diferença a recuperar. O escritório pode conferir se a exclusão foi feita por inteiro e com os requisitos da lei.
+2cd54b5	O período escolhido não alcança os meses até dezembro de 2023, únicos em que esta tese se aplica. Escolha um período mais longo.
+de58456	Informe o valor mensal do incentivo, em reais.
+dd75707	IRPJ de 15%, adicional de 10% e CSLL de 9%, somando 34%, sobre os meses de 2021 a 2023 dentro do prazo de 5 anos.
+eeeadcb	O crédito presumido sai da base do IRPJ e da CSLL sem os requisitos da reserva de incentivos, segundo o STJ (EREsp 1.517.492).
+9e9e5a0	Para estes benefícios, a exclusão depende dos requisitos da lei, como o registro em reserva de incentivos fiscais (Tema 1182 do STJ).
+87c7030	Como a empresa já excluiu uma parte, o valor já excluído deve ser descontado desta estimativa.
+3489756	Com prejuízo fiscal ou base negativa, o ganho pode virar saldo a compensar, e não dinheiro de volta.
+6f42306	Incentivo por mês
+7dfc437	Meses até dezembro de 2023
+31228b8	Informe o ICMS-ST mensal, em reais, e a diferença média de preço, entre 0 e 100%.
+fefc4fd	ICMS-ST por mês
+6fda0b5	Diferença média de preço
+c859214	A restituição segue as regras do Estado de cada operação, que podem limitar o pedido ou exigir controles próprios.
+91ea02f	Preencha antes os dados do responsável e da empresa, no início da página. São obrigatórios.
+31f7190	Estimativa recuperável, sem correção e sem análise aprofundada
+906688c	Destino: {e}, com cópia para {f}.
+e0c7e12	1 tese simulada, regime: {r}, período de até {m} meses.
+5912801	{n} teses simuladas, regime: {r}, período de até {m} meses.
+17a851b	Valores sem correção pela Selic, que o escritório aplica na análise. Mera estimativa, sem análise aprofundada e sem promessa de resultado.
+e872eff	RECUPERAÇÃO DE ATIVOS FISCAIS: ANÁLISE PRÉVIA E MERA ESTIMATIVA
+062af30	Data: {d}
+618c21b	Responsável: {n} | CPF: {c} | Cargo: {g}
+b79f458	Telefone: {t} | E-mail: {e}
+81bc0a5	Empresa: {e} | CNPJ: {c}
+d2b310f	Regime: {r} | Setor: {s} | Período: até {m} meses
+cdd92da	PERFIL DA EMPRESA
+1181e58	Atividade: {a}
+355747f	{a} ({p} de serviços)
+c3844da	Faturamento de 12 meses: {a} | média mensal: {m}
+3df3c44	Faturamento de 12 meses: não informado
+8b128b4	Folha por mês: {v}
+2548035	Folha por mês: não informada
+a34f9a2	{t} por mês: {v}
+07aae01	Vende ou presta serviços a órgãos públicos: {v}
+0f8f904	Prejuízo fiscal ou base negativa: {v}
+ca5421d	Parcelamento ou transação: {v}
+0e4ee2e	Incentivos fiscais: {v}
+6fce909	nenhum informado
+567615f	PONTOS DE ENQUADRAMENTO
+c098d5c	ESTIMATIVAS POR TESE
+2fa7c40	TOTAL ESTIMADO, SEM CORREÇÃO PELA SELIC E SEM ANÁLISE APROFUNDADA: {v}
+9b83342	Busca profunda de ações e processos pedida: {v}
+01e4d06	AVISO: {a}
+ae788ae	Este relatório é análise prévia e mera estimativa: não é consulta formal e não substitui a outorga de procuração.
+cf3dede	PROTEÇÃO DE DADOS: os dados acima foram informados pelo responsável e enviados somente por este e-mail, a ele e ao escritório, apenas para esta estimativa (Lei nº 13.709/2018, arts. 6º, III, e 7º, I e V). A eliminação pode ser pedida a qualquer momento em {e}.
+891827c	Recuperação de ativos fiscais: estimativa de {e}
+9920dab	O relatório foi enviado para o seu e-mail e para o escritório.
+f933a35	Não foi possível enviar agora. Tente de novo mais tarde.
 # ---- monitor
 dfde478	Monitor jurídico | Fernando Pinto Advogados
 bf971e2	Precedentes, atos normativos e mudanças operacionais que impactam o setor empresarial e o contribuinte, nas áreas de atuação do escritório, com os dispositivos legais aplicáveis, a fonte oficial e a aplicação prática.
@@ -2133,7 +2526,6 @@ a05bfff	Atualização de 14/12/2026: Emenda Constitucional nº 143/2026
 26132a5	A Emenda Constitucional nº 143, de 11/12/2026 (DOU de 13/12/2026, edição extra), acrescentou à Constituição a vedação de compensação de débitos dos tributos do art. 195 com créditos relativos a outros tributos administrados pela Receita Federal, nos exercícios em que o Banco Central apurar crescimento interanual da dívida bruta do governo geral, em percentual do PIB. A regra produz efeito a partir da lei orçamentária de 2027 e não alcança a compensação de créditos de PIS/Pasep e de Cofins com débitos da CBS (Constituição Federal, art. 166, §§ 21, V, 23 e 25).
 be4af91	A emenda também autorizou o Executivo federal a fazer a redução prevista no art. 6º-F, alternativamente ao montante ali indicado, até o valor destinado ao resultado primário (Emenda Constitucional nº 143/2026, art. 2º, § 6º). O tema é tratado no registro deste Monitor sobre a emenda, de 11/12/2026. As seções anteriores descrevem a situação em 1º/12/2026.
 eb99625	Lei Complementar nº 200/2023
-daae0bf	Lei nº 8.212/1991
 78bc172	Parecer Normativo Cosit nº 11/2014
 5e3d91f	STF, Informativo nº 1.229 (ADIs nº 7.587 e 7.609)
 0c1f5c8	Receita Federal, perguntas e respostas sobre créditos de decisão judicial

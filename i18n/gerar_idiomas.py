@@ -313,8 +313,25 @@ def regra(fonte, c):
     return None
 
 
+def textos_script(txt):
+    """Textos marcados T('…') e F('…') no script próprio da página (assets/recuperacao-N.js); vão para window.REC_T."""
+    m = re.search(r'<script src="(assets/recuperacao-\d+\.js)"', txt)
+    if not m:
+        return []
+    js = open(os.path.join(RAIZ, m.group(1)), encoding='utf-8').read()
+    vistos = []
+    for x in re.findall(r"\b[TF]\('((?:[^'\\]|\\.)*)'", js):
+        x = re.sub(r"\\(.)", r"\1", x)
+        if x not in vistos and LETRA.search(x):
+            vistos.append(x)
+    return vistos
+
+
+CHAVES = re.compile(r'\{\w+\}')
+
+
 def paginas():
-    ps = ['index.html', 'temas.html', 'monitor.html', 'simulador.html'] + sorted('monitor/' + os.path.basename(p) for p in glob.glob(os.path.join(RAIZ, 'monitor', '*.html')))
+    ps = ['index.html', 'temas.html', 'monitor.html', 'simulador.html', 'recuperacao.html'] + sorted('monitor/' + os.path.basename(p) for p in glob.glob(os.path.join(RAIZ, 'monitor', '*.html')))
     return [p for p in ps if os.path.exists(os.path.join(RAIZ, p))]
 
 
@@ -391,12 +408,16 @@ def main():
         unidades(ler(fontes[p]), coleta(p))
     for s in JS_TEXTOS:
         catalogo.setdefault(cod(s), s); onde.setdefault(cod(s), 'javascript')
+    scripts = {p: textos_script(fontes[p]) for p in ps}
+    for p, lista in scripts.items():
+        for s in lista:
+            catalogo.setdefault(cod(s), s); onde.setdefault(cod(s), p)
     grupos = {}
     for k, pag in onde.items():
         grupos.setdefault('monitor' if pag.startswith('monitor') else pag, []).append(k)
     with open(os.path.join(RAIZ, 'i18n', 'fonte.tsv'), 'w', encoding='utf-8') as f:
         f.write('# Unidades de texto do site em português. Gerado por i18n/gerar_idiomas.py; não editar.\n')
-        for g in ('javascript', 'index.html', 'temas.html', 'simulador.html', 'monitor'):
+        for g in ('javascript', 'index.html', 'temas.html', 'simulador.html', 'recuperacao.html', 'monitor'):
             if g in grupos:
                 f.write('# ---- %s\n' % g)
                 for k in grupos[g]:
@@ -411,7 +432,7 @@ def main():
         d = carregar('comum'); d.update(carregar(c))   # comum.tsv: unidades iguais em todos os idiomas (nomes, endereços, datas)
         ok = {}
         for k, v in d.items():
-            if k in catalogo and marcas_de(v) == marcas_de(catalogo[k]):
+            if k in catalogo and marcas_de(v) == marcas_de(catalogo[k]) and sorted(CHAVES.findall(v)) == sorted(CHAVES.findall(catalogo[k])):
                 ok[k] = v
             elif k in catalogo:
                 print('  [%s] marcas diferentes em %s: %s' % (c, k, v[:60]))
@@ -457,6 +478,10 @@ def main():
             aviso = '<p class="aviso-traducao">%s <a href="%s%s">%s</a></p>' % (html.escape(nota, quote=False), '../' * prof, alvo or './', elo)
             out, k = re.subn(r'(<main id="conteudo">)', lambda m: m.group(1) + '\n' + aviso, out, count=1)
             assert k == 1, p
+            if scripts[p]:   # textos do script próprio da página
+                rt = json.dumps({x: d[cod(x)] for x in scripts[p]}, ensure_ascii=False).replace('</', '<\\/')
+                out, k = re.subn(r'(<script src="[^"]*assets/recuperacao-\d+\.js")', lambda m: '<script>window.REC_T=%s;</script>\n  %s' % (rt, m.group(1)), out, count=1)
+                assert k == 1, p
             out, k = re.subn(r'(<script src="[^"]*assets/site-\d+\.js" defer></script>)', lambda m: '<script>window.FP_T=%s;</script>\n%s' % (js, m.group(1)), out, count=1)
             assert k == 1, p
 

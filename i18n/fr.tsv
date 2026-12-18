@@ -3052,3 +3052,397 @@ c8738d2 Liste des documents fiscaux utilisés par l’entreprise, par établisse
 b7a655f Procédures internes d’annulation, de retour et de correction des factures
 df9f8da Contrats avec les fournisseurs et les clients, pour les clauses de retour et de prix
 efebc98 Contrôles de réception des marchandises et des services
+
+# ---- recuperacao.html (18/12/2026)
+8dea60d	Récupération d’actifs fiscaux : thèses et simulateurs | Fernando Pinto Advogados
+8ff5366	Les thèses fiscales qui restituent de l’argent aux entreprises, avec des sources officielles et un simulateur d’estimation pour chacune. Calcul effectué dans le navigateur, à caractère informatif.
+185cd31	Récupération d’actifs fiscaux
+8250b59	les simulations de cette page ont un caractère purement informatif, dans les termes de l’art. 39 du Code d’éthique et de discipline de l’OAB et de l’art. 3, caput, du Provimento n° 205/2021 du Conseil fédéral de l’OAB (CFOAB), et ne constituent ni consultation, ni avis, ni conseil juridique ;
+febdc84	les montants sont de simples estimations, calculées à partir des données que je fournis et de paramètres généraux de la législation ; plusieurs nuances du cas concret doivent être prises en compte, et il n’y a pas de promesse de résultat, interdite par l’art. 6, paragraphe unique, du Provimento n° 205/2021 du CFOAB ;
+e367d03	les chiffres ne sont établis qu’après les procédures appropriées, y compris l’octroi d’une procuration, l’analyse des documents et l’examen des autres litiges que l’entreprise peut avoir dans la sphère administrative ou judiciaire ; l’estimation a un caractère purement préliminaire, sans définition précise, laquelle ne peut être connue qu’après la présentation des documents et la spécification de tous les éléments qui viendraient à être exigés, dès à présent ou par les autorités fiscales compétentes ;
+021f136	les informations me sont fournies à titre personnel, sur la base de ce que je déclare moi-même, et ne peuvent pas être divulguées à des tiers ;
+ee1e1d7	l’outil a été développé avec l’appui de l’intelligence artificielle, sous la responsabilité du cabinet, et son utilisation n’emporte ni offre de services ni engagement.
+0a6673c	Les simulateurs nécessitent JavaScript, qui est désactivé dans ce navigateur. Les explications des thèses restent disponibles ci-dessous.
+a75f026	Données du responsable et de l’entreprise
+2b8e8dc	Identification : tous les champs sont obligatoires
+a28d4ef	CPF du responsable
+3f2fb81	Poste ou fonction dans l’entreprise
+8b65ac9	Téléphone avec indicatif régional (DDD)
+b2360e8	Raison sociale de l’entreprise
+5a56486	CNPJ de l’entreprise
+4b6cb21	Pourquoi nous demandons ces données : l’estimation est personnelle et ne peut être fournie qu’à la personne qui répond de l’entreprise. Les données servent uniquement à identifier le demandeur, à établir le rapport et à en parler. Cette page ne les conserve pas et ne les envoie à aucun service : elles ne sortent d’ici que par e-mail, à votre intention, avec copie au cabinet, lorsque vous demandez le rapport. C’est le minimum nécessaire à cette finalité, sur la base de votre consentement et de procédures préliminaires engagées à votre demande, et vous pouvez demander la suppression à tout moment à l’adresse fiscal@fernandopintoadv.com.br (<1>Loi générale sur la protection des données, loi n° 13.709/2018</1>, art. 6, III, 7, I et V, et 18, VI). Les données d’enregistrement de l’entreprise peuvent être vérifiées sur l’<2>attestation d’inscription et de situation cadastrale (Comprovante de Inscrição e de Situação Cadastral), auprès de la Receita Federal</2>.
+cf53597	Simples Nacional, annexe IV
+5941016	5 dernières années (60 mois)
+4a2072f	4 dernières années (48 mois)
+bb3cb08	3 dernières années (36 mois)
+f24f37a	2 dernières années (24 mois)
+827c2e0	Dernière année (12 mois)
+f96ac63	Secteur de l’entreprise
+90284d5	Aucun des suivants
+38e1313	Production rurale et agro-industrie
+f91210c	Santé : cliniques, laboratoires, diagnostic et imagerie
+29f6ad6	Commerce avec ICMS-ST : supermarchés, pièces automobiles, boissons, matériaux
+66c2a00	Le délai pour demander la restitution est de 5 ans (CTN, art. 168) ; c’est pourquoi l’estimation va jusqu’à 60 mois. Les montants apparaissent sans actualisation : l’actualisation au taux Selic est effectuée par le cabinet, avec son propre outil de calcul, lors de l’analyse des documents.
+b789885	Profil de l’entreprise : questionnaire de qualification
+d9216d8	Répondez à ce que vous savez. Ces données permettent de qualifier l’entreprise et modifient les thèses applicables et les montants estimés. Là où l’information manque, l’estimation utilise les paramètres de la loi et l’indique dans le résultat.
+71f11fa	Commerce
+00ee09d	Industrie
+6e8298c	Services
+8642b44	Commerce ou industrie, et services
+181ebb1	Part du chiffre d’affaires provenant des services (%)
+0c14f4f	Selon l’activité
+27f08f1	Chiffre d’affaires des 12 derniers mois (R$)
+f37eb1b	Chiffre d’affaires moyen par mois (R$)
+8880c1d	Calculé, si vide
+d0a81e6	Masse salariale par mois (R$)
+59ce598	IRPJ payé par mois, si vous le savez (R$)
+c337684	CSLL payée par mois, si vous le savez (R$)
+f0df03e	PIS payé par mois, si vous le savez (R$)
+2db22ad	Cofins payée par mois, si vous le savez (R$)
+1151aea	ISS payé par mois, si vous le savez (R$)
+0f0e79d	Taux de l’ISS dans la commune (%)
+0fcbfc0	Entre 2 et 5
+c308d5e	Vend-elle ou fournit-elle des services à des organismes publics ?
+72534bb	Non
+27fc5df	Oui, à des organismes fédéraux
+22a0d7f	Oui, à des États ou à des communes
+67879d3	Oui, fédéraux et locaux
+c26b0f2	A-t-elle un déficit fiscal ou une base de calcul négative de la CSLL à compenser ?
+ddcf19f	Je ne sais pas
+84fb9bf	Oui
+a9757bf	Solde de déficit fiscal, si vous le savez (R$)
+89d5d74	A-t-elle un échelonnement ou une transaction portant sur des impôts ?
+cfcdfe8	Oui, d’impôts fédéraux
+a32cfe1	Oui, d’impôts des États ou des communes
+db36e2b	Nom ou loi de l’incitation, si vous le savez (facultatif)
+d1e8869	Incitations fiscales dont l’entreprise bénéficie ou a bénéficié au cours des 5 dernières années
+977303e	ICMS : crédit présumé ou octroyé
+bcafc95	ICMS : réduction de base ou de taux, exonération, report ou programme de développement de l’État
+b3699ed	IRPJ : réduction de 75 % pour un projet approuvé par la Sudene ou la Sudam
+9eee727	Municipal : ISS réduit ou exonération
+a4b881d	Municipal : IPTU, ITBI ou autre impôt de la commune
+05a3626	Les incitations modifient le calcul et ouvrent des thèses propres. Les avantages d’ICMS, comme la réduction de base, de taux, l’exonération et le report, ne sortent de la base de l’IRPJ et de la CSLL que si les conditions de la loi sont remplies ; le crédit présumé d’ICMS reste en dehors de cette base, selon le STJ (<1>Thème 1182 du STJ, dans la jurisprudence contraignante de la Receita Federal</1>). Depuis le 01/01/2024, la règle a changé : l’entreprise relevant du bénéfice réel qui est habilitée calcule un crédit fiscal de 25 % sur les recettes de subventions pour investissement (<2>loi n° 14.789/2023</2>, art. 1er, 6 et 22). La réduction de 75 % de l’IRPJ dans la zone de la Sudene et de la Sudam vaut pour les projets approuvés jusqu’au 31/12/2028 et est calculée sur le bénéfice d’exploitation (<3>mesure provisoire (Medida Provisória) n° 2.199-14/2001</3>, art. 1er).
+7beb765	Voir la qualification
+8136518	Paramètres de la loi utilisés lorsque le montant manque : PIS et Cofins de 1,65 % et 7,6 % au bénéfice réel et de 0,65 % et 3 % au bénéfice présumé ; au bénéfice présumé, IRPJ de 15 % sur 8 % du chiffre d’affaires du commerce et de l’industrie ou 32 % de celui des services, avec une majoration de 10 % sur ce qui dépasse R$ 20.000,00 par mois (<1>loi n° 9.249/1995</1>, art. 3 et 15), et CSLL de 9 % (<2>loi n° 7.689/1988</2>, art. 3, III) sur 12 % ou 32 % (loi n° 9.249/1995, art. 20) ; ISS de 5 %, le plafond légal, que la commune peut réduire jusqu’à 2 % (<3>loi complémentaire n° 116/2003</3>, art. 8, II, et 8-A). Au bénéfice réel, l’IRPJ et la CSLL dépendent du bénéfice déterminé et ne sont pas estimés.
+476f7d5	Les thèses
+ae6d202	ICMS hors de la base du PIS et de la Cofins<1>Thème 69 du STF</1>
+1966e5b	Le STF a décidé que l’ICMS n’entre pas dans la base de calcul du PIS et de la Cofins. L’ICMS à exclure est celui mis en évidence sur la facture, et la décision vaut à compter du 15/03/2017, sous réserve des actions et des demandes administratives présentées jusqu’à cette date. La Procuradoria-Geral da Fazenda Nacional a étendu cette interprétation à l’ICMS-Difal. Cela intéresse les entreprises relevant du bénéfice réel et du bénéfice présumé qui incluent encore l’ICMS dans la base ou qui ont payé ainsi au cours des 5 dernières années.
+86b574c	<1>Base légale :</1> Thème 69 du STF (RE 574.706) ; Parecer SEI n° 7.698/2021/ME ; Parecer SEI n° 71/2025/MF (ICMS-Difal) ; PIS et Cofins de 1,65 % et 7,6 % dans le régime non cumulatif (loi n° 10.637/2002, art. 2 ; loi n° 10.833/2003, art. 2) et de 0,65 % et 3 % dans le régime cumulatif (loi n° 9.715/1998, art. 8, I ; loi n° 9.718/1998, art. 8).
+2889929	Receita Federal : jurisprudence contraignante sur le PIS et la Cofins
+f310461	Parecer SEI n° 7.698/2021/ME
+1c7c324	ICMS mis en évidence sur les factures de vente, moyenne mensuelle (R$)
+1147e56	Si vous ne connaissez pas l’ICMS : taux moyen sur les ventes (%)
+cabb2ec	Ex. : 18
+e9c8b18	L’entreprise exclut-elle déjà l’ICMS de la base ?
+9f820a4	Oui, mais seulement depuis peu
+dd9f221	Oui, depuis avant la période
+d65429c	Calculer l’estimation
+4191a01	Crédits de PIS et de Cofins sur les intrants<1>Thème 779 du STJ</1>
+60d9919	Dans le régime non cumulatif, l’entreprise peut prendre un crédit sur les biens et services essentiels ou importants pour son activité, selon le STJ dans le Thème 779. De nombreuses entreprises n’exploitent pas des crédits sur des dépenses qui satisfont à ce critère, comme les frets, l’entretien, les emballages, les équipements de protection et les services contractés. La thèse vaut pour le bénéfice réel.
+4fafc39	<1>Base légale :</1> Thème 779 du STJ (REsp 1.221.170) ; loi n° 10.637/2002, art. 2 ; loi n° 10.833/2003, art. 2 (taux de 1,65 % et 7,6 %).
+0781713	PGFN : notion d’intrants et ajustements dans la prise de crédit
+afa057a	Dépenses mensuelles en biens et services essentiels qui ne génèrent pas de crédit aujourd’hui (R$)
+c16f47f	Par exemple : frets entre établissements, entretien des machines, emballages, équipements de protection, services de nettoyage exigés par l’activité.
+9ab9f7a	Produits monophasés dans le Simples Nacional<1>LC n° 123/2006, art. 18, § 4-A</1>
+12fcc4e	Dans la revente de produits soumis à l’imposition concentrée du PIS et de la Cofins (comme les médicaments, les cosmétiques, les pièces automobiles, les boissons et les carburants), ces impôts ont déjà été payés par le fabricant ou l’importateur. L’entreprise du Simples doit isoler cette recette dans le PGDAS et retirer la part du PIS et de la Cofins du DAS. Celle qui ne l’a pas isolée a payé en trop et peut récupérer.
+da8e0c7	<1>Base légale :</1> loi complémentaire n° 123/2006, art. 18, § 4-A, I ; annexe I (commerce), dans la rédaction de la loi complémentaire n° 155/2016, avec une répartition du PIS et de la Cofins de 15,50 % du DAS dans les tranches 1 à 5 et de 34,40 % dans la tranche 6. Les produits de chaque secteur figurent dans des lois propres, qui ne sont pas vérifiées ici une à une.
+30d171d	Loi complémentaire n° 123/2006
+e435656	Loi complémentaire n° 155/2016 (tableaux des annexes)
+62bdfdf	Recettes mensuelles de produits monophasés (R$)
+f724206	Recettes brutes des 12 derniers mois (R$)
+3a5af3f	Cotisations sur la masse salariale<1>Thème 72 du STF ; Thèmes 478 et 738 du STJ</1>
+219cad0	Certaines sommes versées aux salariés ne peuvent pas supporter la cotisation de sécurité sociale de l’employeur : l’allocation de maternité (salário-maternidade) (Thème 72 du STF), l’indemnité compensatrice de préavis (Thème 478 du STJ) et les 15 premiers jours d’arrêt précédant l’indemnité maladie (auxílio-doença) (Thème 738 du STJ). La Receita Federal est liée par le Thème 72, qui couvre aussi le RAT et les contributions aux tiers. Les congés payés indemnisés et leur majoration sont déjà exclus de la base par la loi.
+a7d916d	<1>Base légale :</1> loi n° 8.212/1991, art. 22, I et II (20 % et RAT de 1 %, 2 % ou 3 %) et art. 28, § 9, « d » ; Thème 72 du STF (RE 576.967) et Pareceres SEI n° 18.361/2020 et 19.424/2020 ; REsp 1.230.957/RS (Thèmes 478 et 738 du STJ).
+75d9fa7	<1>Position contraire :</1> le tiers des congés pris (terço de férias) supporte la cotisation (Thème 985 du STF, avec effet depuis le 15/09/2020), de même que l’allocation de paternité (salário-paternidade) (Thème 740 du STJ). La cotisation du salarié sur l’allocation de maternité n’est pas couverte par la thèse. Dans le Simples, la cotisation patronale est comprise dans le DAS, sauf dans l’annexe IV.
+bef3ae2	Receita Federal : jurisprudence contraignante sur les cotisations de sécurité sociale
+2597d98	STJ : Thèmes 478, 737, 738 et 740
+daae0bf	Loi n° 8.212/1991
+9ce667a	Masse salariale mensuelle (R$)
+39708e7	Total du récapitulatif de paie, si vous le savez (R$, facultatif)
+5dcbf65	Cotisation patronale (%)
+6bb2b7f	RAT (%)
+471cd49	1 % (risque faible)
+1602dab	2 % (risque moyen)
+775f56a	3 % (risque grave)
+5f705f1	FAP (de 0,5 à 2,0)
+f346cad	Tiers (%)
+b5efa21	Cotisation des salariés sur le mois (R$, facultatif)
+eb047a7	Les pourcentages sont préremplis avec ceux de la loi (20 % et RAT) ; les tiers sont préremplis à 5,8 %, pourcentage fréquent dans le commerce, mais qui varie selon l’activité : vérifiez celui de l’entreprise sur le bordereau ou dans l’eSocial. La cotisation des salariés figure seulement dans le rapport, pour l’analyse ; elle n’entre pas dans l’estimation.
+02204fa	Sommes versées, moyenne mensuelle
+99f4ff5	Allocation de maternité (R$)
+b4a2a71	Indemnité compensatrice de préavis (R$)
+0d58897	15 premiers jours avant l’indemnité maladie (R$)
+845955a	Congés payés indemnisés et majoration ayant donné lieu à cotisation (R$)
+6e056b1	Si vous ne connaissez pas ces sommes, laissez vide : l’estimation utilise 1 % de la masse salariale pour l’indemnité compensatrice de préavis et 0,5 % pour l’allocation de maternité, proportions purement illustratives.
+0154ade	IRPJ et CSLL sur le Selic reçu lors de la restitution<1>Thème 962 du STF</1>
+7cf961c	Les intérêts au taux Selic reçus dans la répétition de l’indu, y compris par compensation, ne supportent ni l’IRPJ ni la CSLL, selon le STF. La Receita Federal y est liée depuis le 09/08/2022. Les effets valent à compter du 30/09/2021, sauf pour les actions introduites jusqu’au 17/09/2021 et pour les faits antérieurs au 30/09/2021 pour lesquels les impôts n’ont pas été payés.
+eb55ac9	<1>Base légale :</1> Thème 962 du STF (RE 1.063.187) ; Parecer SEI n° 11.469/2022 ; loi n° 10.522/2002, art. 19, VI, « a », et 19-A.
+0bd7c87	Receita Federal : jurisprudence contraignante sur l’IRPJ et la CSLL
+d561dd0	Selic reçu lors de restitutions et de compensations sur la période, total (R$)
+66353e8	IRPJ et CSLL cumulés (%)
+65fedc6	34 % correspond à 15 % d’IRPJ, 10 % de majoration et 9 % de CSLL. Si l’entreprise n’atteint pas la majoration, utilisez 24 %.
+a5d944b	Amende isolée pour compensation non homologuée<1>Thème 736 du STF</1>
+6ebfe0f	Le STF a déclaré inconstitutionnelle l’amende de 50 % appliquée au seul motif que la compensation demandée par l’entreprise n’a pas été homologuée par la Receita Federal (loi n° 9.430/1996, art. 74, § 17). Celui qui a payé cette amende peut en demander le remboursement.
+896bc9a	<1>Base légale :</1> Thème 736 du STF (RE 796.939) et ADI 4.905.
+f055ea3	STF : communiqué sur le jugement
+51b2504	Amendes isolées payées au cours des 5 dernières années, total (R$)
+ad582d6	ICMS payé en trop dans la substitution tributaire<1>LC n° 87/1996, art. 10</1>
+949dee1	Dans la substitution tributaire, l’ICMS est payé à l’avance, sur un prix présumé. Lorsque la vente au consommateur se fait à un prix inférieur, la loi garantit la restitution de la différence. Les règles de demande varient d’un État à l’autre.
+98d6bd3	<1>Base légale :</1> loi complémentaire n° 87/1996, art. 6 et 10, et la législation de chaque État.
+28376d6	Loi complémentaire n° 87/1996
+6622c1a	ICMS-ST payé lors de l’achat des marchandises, moyenne mensuelle (R$)
+f5dbda3	Écart moyen du prix de vente en dessous du prix présumé (%)
+0184328	Ex. : 10
+267e1e4	Crédits déjà reconnus et non utilisés<1>Habilitation et compensation</1>
+68d30cf	De nombreuses entreprises disposent d’une décision de justice favorable, de soldes créditeurs ou de paiements en trop qui n’ont jamais été compensés, et le délai court. Avant toute nouvelle thèse, il est utile de recenser ce que l’entreprise a déjà à recevoir. Les thèmes relatifs à l’habilitation d’un crédit judiciaire, au délai pour compenser et à la compensation croisée sont expliqués sur la page des thèmes.
+f8b06ad	Pour en savoir plus :
+665266f	Thèses par secteur
+9595029	Thèses propres à certaines branches d’activité. Indiquez le secteur dans le profil de l’entreprise pour les voir signalées.
+7624b33	Contribution rurale sur les ventes aux exportateurs<1>Agro-industrie · Thème 674 du STF</1>
+8f8a685	Le producteur rural et l’agro-industrie qui cotisent sur les recettes de commercialisation ne doivent pas cette contribution sur les ventes à des sociétés commerciales exportatrices (trading companies). Le STF a décidé que l’immunité des recettes d’exportation vaut aussi pour l’exportation indirecte et a censuré la règle de la Receita Federal qui limitait l’immunité à la vente directe à l’étranger. Ce qui a été payé sur ces ventes au cours des 5 dernières années peut faire l’objet d’une demande de restitution.
+f082388	<1>Base légale :</1> Constitution, art. 149, § 2, I ; Thème 674 du STF (RE 759.244) ; ADI 4.735, qui a déclaré inconstitutionnel l’art. 170, §§ 1 et 2, de l’Instrução Normativa RFB n° 971/2009. Taux : personne physique, 1,2 % plus 0,1 % (loi n° 8.212/1991, art. 25) ; personne morale, 1,7 % plus 0,1 % (loi n° 8.870/1994, art. 25) ; agro-industrie, 2,5 % plus 0,1 % (loi n° 8.212/1991, art. 22-A).
+a92ceb7	<1>Funrural de la personne physique :</1> après la loi n° 10.256/2001, la contribution de l’employeur rural personne physique est constitutionnelle, selon le STF (RE 718.874), et la résolution du Sénat n° 15/2017 ne couvre que la période antérieure à cette loi, selon la Procuradoria-Geral da Fazenda Nacional. Hors exportation indirecte, il n’y a rien à récupérer par cette voie au cours des 5 dernières années.
+df682b5	PGFN : immunité sur les recettes d’exportation
+6c7db19	PGFN : travailleurs ruraux et agro-industrie
+d9237c2	<1>Loi n° 8.212/1991</1> et <2>loi n° 8.870/1994</2>
+87b76d4	Qui vend
+d24f5c8	Producteur rural personne physique
+09b9053	Producteur rural personne morale
+89f97bb	Agro-industrie
+1778ef0	Ventes aux exportateurs, moyenne mensuelle (R$)
+978a40c	A-t-il opté pour cotiser sur la masse salariale plutôt que sur les recettes ?
+461d802	Services hospitaliers : présomption de 8 % et 12 %<1>Santé · Thème 217 du STJ</1>
+143764f	Au bénéfice présumé, les cliniques, les laboratoires et les centres de diagnostic et d’imagerie qui fournissent des services hospitaliers ou d’aide au diagnostic et à la thérapie calculent l’IRPJ sur 8 % des recettes et la CSLL sur 12 %, et non sur 32 %. Le STJ a décidé que ce qui compte est l’activité effectivement exercée, et non la structure du prestataire, sans exiger d’hospitalisation. Les simples consultations médicales en sont exclues. L’entreprise doit être une société commerciale (sociedade empresária) et respecter les normes de l’Anvisa. Celle qui a payé sur 32 % peut récupérer la différence.
+7e919bc	<1>Base légale :</1> loi n° 9.249/1995, art. 15, § 1, III, « a », et art. 20 ; Thème 217 du STJ (REsp 1.116.399), qui lie la Receita Federal depuis le 30/08/2012. Depuis 2026, la loi complémentaire n° 224/2025 ajoute 10 % aux pourcentages de présomption sur les recettes qui dépassent R$ 5.000.000,00 par an.
+e87c5c8	Receita Federal : questions et réponses sur la loi complémentaire n° 224/2025
+9fd4b37	Recettes mensuelles des services hospitaliers, examens et actes, hors consultations (R$)
+e76785b	L’entreprise est-elle une société commerciale (sociedade empresária) et dispose-t-elle d’une autorisation sanitaire ?
+5eb9c42	ICMS-ST hors de la base du PIS et de la Cofins<1>Commerce · Thème 1125 du STJ</1>
+9026f73	Celui qui achète des marchandises dont l’ICMS a été payé par substitution tributaire, comme les supermarchés, les magasins de pièces automobiles, les distributeurs de boissons et les magasins de matériaux de construction, paie cet ICMS inclus dans le prix. Le STJ a décidé que l’ICMS-ST n’entre pas dans la base du PIS et de la Cofins du revendeur. Les effets valent à compter du 15/03/2017, sous réserve des actions et des demandes présentées jusqu’à cette date. Cette thèse est différente de la restitution de l’ICMS-ST payé en trop, présentée plus haut.
+058d34c	<1>Base légale :</1> Thème 1125 du STJ (REsp 1.896.678 et REsp 1.958.265), jugé le 13/12/2023 ; Parecer SEI n° 4.090/2024/MF, de la Procuradoria-Geral da Fazenda Nacional. Sont exclus les produits monophasés et ceux à taux zéro.
+591cb8d	STJ : Informativo de Jurisprudência sur le Thème 1125
+15604cf	Parecer SEI n° 4.090/2024/MF
+80b53d3	ICMS-ST sur les factures d’achat des marchandises revendues, moyenne mensuelle (R$)
+78671b9	Incitations d’ICMS hors de l’IRPJ et de la CSLL, jusqu’en 2023<1>Entreprises bénéficiant d’une incitation d’ICMS · Thème 1182 du STJ</1>
+75f021f	Jusqu’au 31/12/2023, les incitations d’ICMS pouvaient sortir de la base de l’IRPJ et de la CSLL. Le crédit présumé d’ICMS reste en dehors de cette base, selon le STJ. Les autres avantages, comme la réduction de base de calcul, de taux, l’exonération et le report, en sortent aussi, à condition que les conditions de la loi soient remplies, parmi lesquelles l’inscription en réserve d’incitations fiscales. Les entreprises relevant du bénéfice réel qui ont imposé ces montants entre 2021 et 2023 peuvent récupérer la différence. À compter du 01/01/2024, s’applique la règle du crédit fiscal de 25 % de la loi n° 14.789/2023, qui exige une habilitation.
+48dc2d9	<1>Base légale :</1> Thème 1182 du STJ (REsp 1.945.110 et REsp 1.987.158), qui lie la Receita Federal depuis le 14/08/2024 ; EREsp 1.517.492, sur le crédit présumé ; loi complémentaire n° 160/2017, art. 10 ; loi n° 12.973/2014, art. 30, abrogé à compter de 2024 par la loi n° 14.789/2023, art. 21, IV.
+3a6a5a6	Loi n° 14.789/2023
+824a0aa	Type d’incitation
+9b5c861	Crédit présumé d’ICMS
+462a03b	Réduction de base, de taux, exonération ou report
+f58dc33	Montant de l’incitation par mois, jusqu’en décembre 2023 (R$)
+90f78f0	L’entreprise a-t-elle déjà exclu ces montants de l’IRPJ et de la CSLL ?
+c69b53a	En partie
+b067554	Récapitulatif et rapport
+043647c	Estimations récupérables, sans analyse approfondie
+ab3fea5	Total estimé
+a0dbffb	Simulez une ou plusieurs thèses ci-dessus pour voir le récapitulatif ici.
+eb6ced7	Le rapport est envoyé uniquement par e-mail, à votre intention, avec copie au cabinet, avec les données d’identification indiquées ci-dessus. Il s’agit d’une analyse préalable et d’une simple estimation : ce n’est pas une consultation formelle et cela ne remplace pas l’octroi d’une procuration.
+bd69fca	Je demande également la recherche approfondie des actions judiciaires et des procédures administratives au nom de l’entreprise, à partir du CNPJ indiqué ci-dessus.
+f623545	J’autorise l’utilisation de ces données par le cabinet uniquement pour envoyer ce rapport, effectuer la recherche que je demande et me contacter à leur sujet, conformément à la Loi générale sur la protection des données (loi n° 13.709/2018). Je peux demander la suppression à tout moment à l’adresse fiscal@fernandopintoadv.com.br.
+c66f048	Remplissez les données du responsable et de l’entreprise, au début de la page, et cochez l’autorisation.
+6eb3123	Nous avons ouvert votre logiciel de messagerie avec le rapport, adressé à vous et avec copie au cabinet. Vérifiez-le et touchez Envoyer. Rien ne part sans votre envoi.
+2a813bb	Préparer l’e-mail avec le rapport
+c7680d4	Actions et crédits dont l’entreprise dispose déjà
+348e80a	Avant de calculer de nouvelles thèses, il est utile de savoir si l’entreprise a déjà des actions ou des demandes en sa faveur. La recherche automatique par CNPJ n’est pas effectuée sur cette page : la base publique nationale des procédures (DataJud, du CNJ) n’indique pas les parties et exige des identifiants, et les consultations des tribunaux se font une à une. Vous pouvez consulter directement :
+83a6240	TRF de la 1re Région
+835638a	TRF de la 2e Région : consultations et services
+79dcbf5	TRF de la 3e Région : consultation des procédures
+c7f9132	TRF de la 4e Région : eproc
+fd8f1fd	TRF de la 5e Région (Pernambuco et Rio Grande do Norte) : consultation des procédures
+d6dcc81	TRF de la 6e Région : consultation des procédures
+c404327	La recherche approfondie, qui comprend les tribunaux, les procédures administratives auprès de la Receita Federal et la situation à l’égard de la Procuradoria-Geral da Fazenda Nacional, est effectuée par le cabinet à votre demande : cochez l’option dans le formulaire du rapport ci-dessus.
+08e56b6	Il s’agit d’une simple estimation, établie sur la base des informations que vous avez fournies. Plusieurs nuances doivent être prises en compte dans le cas concret, et les chiffres ne seront établis qu’après les procédures légales, y compris la procuration, l’analyse des documents et l’examen des autres litiges que l’entreprise peut avoir dans la sphère administrative ou judiciaire. L’estimation a un caractère purement préliminaire, sans définition précise, laquelle ne peut être connue qu’après la présentation des documents et la spécification de tous les éléments qui viendraient à être exigés, dès à présent ou par les autorités fiscales compétentes. L’information vous est fournie à titre personnel et ne peut pas être divulguée à des tiers. Il n’y a pas de promesse de résultat.
+278deb4	le nom du responsable
+60ef5a4	un CPF valide
+dadf131	le poste ou la fonction
+98d53dd	un téléphone avec indicatif régional (DDD)
+1a7d2ed	une adresse e-mail valide
+e732ddd	la raison sociale
+77450e0	un CNPJ valide
+49770e6	Avant de simuler, indiquez {lista}.
+23f93a6	non
+3375210	à des organismes fédéraux
+004a357	à des États ou à des communes
+024c39c	à des organismes fédéraux et locaux
+5c1c861	d’impôts fédéraux
+f3130d0	d’impôts des États ou des communes
+1425f9d	fédéraux et locaux
+ade73ab	crédit présumé d’ICMS
+6213832	autre avantage d’ICMS
+39eaf5f	réduction de 75 % de l’IRPJ (Sudene ou Sudam)
+957953c	ISS réduit ou exonéré
+e030962	autre incitation municipale
+c3bd96d	aucun en particulier
+90843f7	production rurale et agro-industrie
+c66c104	santé
+15edb62	commerce avec ICMS-ST
+cf1d0aa	ne sait pas
+813221c	oui
+0be3eb5	{v} (indiqué)
+08e2611	{v} (estimé selon la loi : {como})
+e14636e	{v} (estimé selon la loi)
+a869b7e	non estimé
+44285a9	PIS, Cofins, IRPJ et CSLL
+bdbfbad	payés dans le DAS du Simples Nacional
+857a2ca	{p} du chiffre d’affaires, avant les crédits
+29ee487	{p} du chiffre d’affaires
+a45f096	indiquez le chiffre d’affaires
+ea34f96	présomption sur le chiffre d’affaires
+be9156b	au bénéfice réel, dépend du bénéfice déterminé
+b425bb4	dans le DAS, sauf retenue par le preneur
+021a20d	{p} sur la part des services
+e908fa6	{p} sur la part des services, plafond légal
+b676059	Le chiffre d’affaires indiqué dépasse le plafond du Simples Nacional, de R$ 4.800.000,00 par an (loi complémentaire n° 123/2006, art. 3, II). Le régime doit être vérifié.
+472570b	Le chiffre d’affaires indiqué dépasse le plafond du bénéfice présumé, de R$ 78.000.000,00 par an ; au-delà, le bénéfice réel est obligatoire (loi n° 9.718/1998, art. 13 et 14).
+c4b119d	Sur les paiements des organismes fédéraux, l’IRPJ, la CSLL, le PIS et la Cofins sont retenus à la source (loi n° 9.430/1996, art. 64). Les retenues non utilisées peuvent former un solde négatif d’IRPJ et de CSLL à récupérer, ce que le cabinet vérifie dans les documents.
+478ae6a	L’ISS peut être retenu par le preneur du service, selon la loi de chaque commune (loi complémentaire n° 116/2003, art. 6). Les retenues en double ou excessives peuvent être récupérées.
+7178b61	En présence d’un déficit fiscal ou d’une base de calcul négative de la CSLL, une partie du gain sur les thèses relatives à l’IRPJ et à la CSLL peut devenir un solde à compenser, et non de l’argent restitué. La compensation est limitée à 30 % du bénéfice de chaque période (loi n° 9.065/1995, art. 15 et 16).
+6c1cac7	Solde indiqué : {v}.
+3b6be0e	Le déficit fiscal et la base de calcul négative de la CSLL ne sont compensés qu’au bénéfice réel (loi n° 9.065/1995, art. 15 et 16). Si l’entreprise a déjà relevé du bénéfice réel, l’ancien solde doit être vérifié.
+3e54f54	Savoir s’il existe un déficit fiscal ou une base de calcul négative de la CSLL modifie l’effet des thèses relatives à l’IRPJ et à la CSLL. Le cabinet le vérifie dans l’ECF de l’entreprise.
+98fc521	Avant de restituer, la Receita Federal vérifie s’il existe des dettes et compense d’office celles qui ne sont pas échelonnées (loi n° 9.430/1996, art. 73, paragraphe unique). Les dettes échelonnées sont exclues, mais le crédit peut entrer dans la stratégie de l’échelonnement ou de la transaction.
+89d1dcc	Les échelonnements des États ou des communes suivent des règles propres et peuvent influer sur l’utilisation des crédits d’ICMS ou d’ISS.
+f16881b	Le crédit présumé d’ICMS reste en dehors de la base de l’IRPJ et de la CSLL, selon le STJ (EREsp 1.517.492, cité dans le Thème 1182). S’il a été imposé entre 2021 et 2023, il y a une thèse à simuler, dans les thèses par secteur. Depuis 2024, s’applique le crédit fiscal de 25 % de la loi n° 14.789/2023, qui exige une habilitation.
+46a8529	Le crédit présumé d’ICMS réduit l’ICMS effectif ; dans la thèse de l’ICMS hors du PIS et de la Cofins, c’est l’ICMS mis en évidence sur la facture qui est exclu, et l’effet de l’incitation doit être vérifié.
+a2763e0	La réduction de base, de taux, l’exonération et le report d’ICMS ne sortaient de la base de l’IRPJ et de la CSLL, jusqu’en 2023, qu’avec les conditions de la loi, comme la réserve d’incitations fiscales (Thème 1182 du STJ). Le cabinet vérifie la comptabilité.
+3f62c90	Les avantages d’ICMS modifient l’ICMS mis en évidence et, avec lui, la base de la thèse de l’ICMS hors du PIS et de la Cofins.
+190fd9f	La réduction de 75 % de l’IRPJ de la Sudene ou de la Sudam est calculée sur le bénéfice d’exploitation (mesure provisoire (Medida Provisória) n° 2.199-14/2001, art. 1er). Il est utile de vérifier si le bénéfice d’exploitation a été calculé intégralement.
+46178aa	La réduction de 75 % de l’IRPJ de la Sudene ou de la Sudam est calculée sur le bénéfice d’exploitation, propre au bénéfice réel (mesure provisoire (Medida Provisória) n° 2.199-14/2001, art. 1er). Dans le régime indiqué, l’avantage doit être vérifié.
+6af5713	Avec un ISS réduit ou exonéré, le taux à retenir est celui de la loi de la commune, qui doit respecter le minimum de 2 % (loi complémentaire n° 116/2003, art. 8-A).
+8a167bb	Les incitations municipales d’IPTU, d’ITBI ou d’autres impôts sont vérifiées dans la loi de la commune et peuvent donner lieu à restitution si elles ont été ignorées lors du paiement.
+0b655e2	Régime
+451c7bd	Secteur
+c1076fe	Activité
+39d8c81	{a}, avec {p} de services
+e87bb9b	Chiffre d’affaires sur 12 mois
+305e9ba	Chiffre d’affaires moyen par mois
+23d309c	Masse salariale par mois
+7d28950	{t} par mois
+b73d6ec	Thèses habituellement applicables à cette qualification :
+d5c0f16	Elles apparaissent signalées dans la liste ci-dessous.
+cb3e828	Sans le chiffre d’affaires, les impôts ne peuvent pas être estimés selon la loi. Indiquez le chiffre d’affaires si possible.
+119d205	Attention.
+29fe578	Dans le Simples Nacional, le PIS et la Cofins sont payés dans le DAS, et cette thèse suit une autre logique. Contactez le cabinet pour évaluer le cas.
+e384cc0	L’ICMS n’a pas été indiqué et a été estimé à {p} sur la part du chiffre d’affaires provenant des marchandises, pourcentage de référence utilisé uniquement pour l’estimation ; le taux de votre État et de chaque produit peut être différent.
+372363d	L’ICMS n’a pas été indiqué et a été estimé à {p} sur la part du chiffre d’affaires provenant des marchandises, selon le taux moyen indiqué.
+fa8679a	Indiquez l’ICMS mis en évidence, en reais, ou le chiffre d’affaires dans le profil de l’entreprise.
+a404299	Si l’entreprise exclut déjà l’ICMS depuis avant la période, il n’y a aucun montant à récupérer au titre de cette thèse. Le cabinet peut vérifier si l’exclusion a porté sur l’ICMS mis en évidence, comme l’a décidé le STF.
+b7d0078	Taux de PIS et de Cofins retenu : {p} (régime non cumulatif).
+e0979ff	Taux de PIS et de Cofins retenu : {p} (régime cumulatif).
+77868a6	L’entreprise ayant commencé à exclure depuis peu, les mois au cours desquels elle a déjà exclu doivent être déduits de cette estimation.
+c099fe3	ICMS mis en évidence par mois
+700e541	Taux de PIS et de Cofins
+0e31fa7	Mois
+0c0d21d	Le crédit sur les intrants existe dans le régime non cumulatif, propre au bénéfice réel. Dans le régime indiqué, cette thèse ne s’applique pas.
+51c1645	Indiquez les dépenses mensuelles, en reais, supérieures à zéro.
+9b597c9	Dépenses mensuelles sans crédit
+37de8c9	Chaque dépense doit satisfaire au critère d’essentialité ou d’importance du Thème 779 du STJ ; la liste définitive résulte de l’analyse des documents.
+96c4888	Les produits monophasés relèvent des recettes de revente ou d’industrie, et non de l’annexe IV. Contactez le cabinet si l’entreprise exerce les deux activités.
+dab52ba	Cette thèse est propre aux entreprises du Simples Nacional.
+18b27d2	Indiquez les recettes mensuelles de produits monophasés et les recettes brutes des 12 derniers mois, en reais.
+150f6ee	Les recettes brutes indiquées dépassent le plafond du Simples Nacional (R$ 4.800.000,00).
+a063b6a	Recettes mensuelles de produits monophasés
+af29d08	Tranche de l’annexe I
+7be53f3	Taux effectif du DAS
+57ef80f	Part du PIS et de la Cofins dans le DAS
+526fc6d	Calcul avec l’annexe I (commerce). Dans l’industrie (annexe II), les pourcentages sont différents.
+14f24a8	La tranche retenue est celle des recettes actuelles ; au cours des mois passés, la tranche a pu être différente.
+dc783b8	Dans le Simples Nacional hors annexe IV, la cotisation patronale est payée dans le DAS. La thèse a une portée limitée et dépend de l’analyse du cas.
+e3f4b9f	Indiquez la masse salariale mensuelle, en reais.
+c61d621	Vérifiez les pourcentages : cotisation patronale et tiers entre 0 et 100 ; FAP entre 0,5 et 2,0.
+924386d	Indiquez les sommes en reais, sans valeurs négatives.
+a2c4bb8	Masse salariale mensuelle
+cef83e7	Récapitulatif de paie
+6e6a95f	Cotisation patronale + RAT ajusté par le FAP
+040edd5	Tiers
+53c1210	Allocation de maternité par mois
+a86cdac	Indemnité compensatrice de préavis par mois
+714abca	15 jours avant l’indemnité maladie
+c0b0b40	Congés payés indemnisés ayant donné lieu à cotisation
+972204e	Cotisation des salariés (hors estimation)
+16aaae2	La Receita Federal reconnaît la thèse de l’allocation de maternité également pendant la période de prolongation du congé (loi n° 11.770/2008).
+19d8c4a	Les tiers n’entrent que sur l’allocation de maternité, comme le reconnaît la Procuradoria-Geral da Fazenda Nacional ; pour les autres sommes, cela dépend de l’analyse.
+7ac8b29	Le tiers des congés pris n’entre pas en compte : le STF a décidé qu’il supporte la cotisation (Thème 985).
+a165d9d	Certaines sommes n’ont pas été indiquées et ont été estimées selon des proportions illustratives de la masse salariale.
+778071d	Dans le Simples Nacional, l’IRPJ et la CSLL sont payés dans le DAS, et cette thèse a une portée limitée. Contactez le cabinet pour évaluer le cas.
+856cfb5	Indiquez le Selic reçu sur la période, en reais.
+57bbe44	Indiquez le cumul de l’IRPJ et de la CSLL entre 0 et 100.
+3253514	Selic reçu sur la période
+c5bbcef	IRPJ et CSLL
+88acef5	Pour les actions introduites après le 17/09/2021, la thèse vaut pour les faits à compter du 30/09/2021.
+6a8fe63	En présence d’un déficit fiscal ou d’une base de calcul négative, le gain peut devenir un solde à compenser, limité à 30 % du bénéfice de chaque période, au lieu d’argent restitué.
+882c81c	Indiquez le total des amendes payées, en reais.
+52cbb64	Amendes isolées payées
+36ccc03	Chaque amende dépend d’une vérification de la procédure dans laquelle elle a été appliquée.
+6f37ab5	Celui qui a opté pour cotiser sur la masse salariale n’a pas payé sur les recettes des ventes et n’a donc rien à récupérer au titre de cette thèse. Le cabinet peut vérifier les périodes antérieures à l’option.
+ddfc6f6	Indiquez les ventes mensuelles aux exportateurs, en reais.
+ae2c4a8	Taux cumulé de la contribution et du RAT ; le SENAR n’entre pas dans cette estimation.
+cba629d	Dans la vente du producteur personne physique, la contribution est retenue par l’acheteur, et la question de savoir qui peut demander la restitution doit être examinée au cas par cas.
+0e8255d	Ventes aux exportateurs par mois
+50ab930	Taux
+e6f17a3	La présomption de 8 % et 12 % est propre au bénéfice présumé. Dans le régime indiqué, cette thèse ne s’applique pas.
+58e9c8e	La loi exige que l’entreprise soit une société commerciale (sociedade empresária) et respecte les normes de l’Anvisa. Sans ces conditions, la thèse ne s’applique pas ; le cabinet peut évaluer la régularisation pour les périodes à venir.
+9f8c52e	Indiquez les recettes mensuelles des services hospitaliers, en reais.
+86815af	IRPJ : 15 % sur la différence entre 32 % et 8 % des recettes, avec la majoration de 10 % ; CSLL : 9 % sur la différence entre 32 % et 12 %.
+4949720	La majoration a été calculée uniquement sur ces recettes ; les autres recettes de l’entreprise peuvent modifier le montant.
+5ecd909	Depuis 2026, les pourcentages augmentent de 10 % sur les recettes qui dépassent R$ 5.000.000,00 par an (loi complémentaire n° 224/2025) ; l’estimation n’applique pas cette augmentation.
+21ee7fb	Les conditions de société commerciale et d’autorisation sanitaire doivent être confirmées ; sans elles, la thèse ne s’applique pas.
+d367563	Recettes mensuelles éligibles
+ed2764c	IRPJ en moins par mois
+d42604b	CSLL en moins par mois
+54e4c5b	Indiquez l’ICMS-ST mensuel des marchandises revendues, en reais.
+1db7f5a	ICMS-ST sur les achats par mois
+92e5f44	Sont exclus les produits monophasés et ceux à taux zéro.
+14b0c89	L’ICMS-ST de chaque facture figure dans le champ prévu de la NF-e d’entrée, et le relevé résulte de l’analyse des documents.
+bc8f902	Cette thèse est propre au bénéfice réel. Au bénéfice présumé, les avantages d’ICMS suivent une autre logique.
+006c043	Si l’entreprise a déjà exclu ces montants, il n’y a pas de différence à récupérer. Le cabinet peut vérifier si l’exclusion a été faite intégralement et dans le respect des conditions de la loi.
+2cd54b5	La période choisie ne couvre pas les mois jusqu’à décembre 2023, les seuls auxquels cette thèse s’applique. Choisissez une période plus longue.
+de58456	Indiquez le montant mensuel de l’incitation, en reais.
+dd75707	IRPJ de 15 %, majoration de 10 % et CSLL de 9 %, soit 34 % au total, sur les mois de 2021 à 2023 compris dans le délai de 5 ans.
+eeeadcb	Le crédit présumé sort de la base de l’IRPJ et de la CSLL sans les conditions de la réserve d’incitations, selon le STJ (EREsp 1.517.492).
+9e9e5a0	Pour ces avantages, l’exclusion dépend des conditions de la loi, comme l’inscription en réserve d’incitations fiscales (Thème 1182 du STJ).
+87c7030	L’entreprise ayant déjà exclu une partie, le montant déjà exclu doit être déduit de cette estimation.
+3489756	En présence d’un déficit fiscal ou d’une base de calcul négative, le gain peut devenir un solde à compenser, et non de l’argent restitué.
+6f42306	Incitation par mois
+7dfc437	Mois jusqu’à décembre 2023
+31228b8	Indiquez l’ICMS-ST mensuel, en reais, et l’écart moyen de prix, entre 0 et 100 %.
+fefc4fd	ICMS-ST par mois
+6fda0b5	Écart moyen de prix
+c859214	La restitution suit les règles de l’État de chaque opération, qui peuvent limiter la demande ou exiger des contrôles propres.
+91ea02f	Remplissez d’abord les données du responsable et de l’entreprise, au début de la page. Elles sont obligatoires.
+31f7190	Estimation récupérable, sans actualisation et sans analyse approfondie
+906688c	Destinataire : {e}, avec copie à {f}.
+e0c7e12	1 thèse simulée, régime : {r}, période jusqu’à {m} mois.
+5912801	{n} thèses simulées, régime : {r}, période jusqu’à {m} mois.
+17a851b	Montants sans actualisation au taux Selic, que le cabinet applique lors de l’analyse. Simple estimation, sans analyse approfondie et sans promesse de résultat.
+e872eff	RÉCUPÉRATION D’ACTIFS FISCAUX : ANALYSE PRÉALABLE ET SIMPLE ESTIMATION
+062af30	Date : {d}
+618c21b	Responsable : {n} | CPF : {c} | Fonction : {g}
+b79f458	Téléphone : {t} | E-mail : {e}
+81bc0a5	Entreprise : {e} | CNPJ : {c}
+d2b310f	Régime : {r} | Secteur : {s} | Période : jusqu’à {m} mois
+cdd92da	PROFIL DE L’ENTREPRISE
+1181e58	Activité : {a}
+355747f	{a} ({p} de services)
+c3844da	Chiffre d’affaires sur 12 mois : {a} | moyenne mensuelle : {m}
+3df3c44	Chiffre d’affaires sur 12 mois : non indiqué
+8b128b4	Masse salariale par mois : {v}
+2548035	Masse salariale par mois : non indiquée
+a34f9a2	{t} par mois : {v}
+07aae01	Vend ou fournit des services à des organismes publics : {v}
+0f8f904	Déficit fiscal ou base de calcul négative : {v}
+ca5421d	Échelonnement ou transaction : {v}
+0e4ee2e	Incitations fiscales : {v}
+6fce909	aucune indiquée
+567615f	POINTS DE QUALIFICATION
+c098d5c	ESTIMATIONS PAR THÈSE
+2fa7c40	TOTAL ESTIMÉ, SANS ACTUALISATION AU TAUX SELIC ET SANS ANALYSE APPROFONDIE : {v}
+9b83342	Recherche approfondie d’actions et de procédures demandée : {v}
+01e4d06	AVERTISSEMENT : {a}
+ae788ae	Ce rapport est une analyse préalable et une simple estimation : ce n’est pas une consultation formelle et il ne remplace pas l’octroi d’une procuration.
+cf3dede	PROTECTION DES DONNÉES : les données ci-dessus ont été fournies par le responsable et envoyées uniquement par cet e-mail, à lui et au cabinet, aux seules fins de cette estimation (loi n° 13.709/2018, art. 6, III, et 7, I et V). La suppression peut être demandée à tout moment à l’adresse {e}.
+891827c	Récupération d’actifs fiscaux : estimation de {e}
+9920dab	Le rapport a été envoyé à votre adresse e-mail et au cabinet.
+f933a35	L’envoi n’a pas pu être effectué pour le moment. Réessayez plus tard.
+93f743a	Récupération fiscale

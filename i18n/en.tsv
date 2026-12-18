@@ -3053,3 +3053,397 @@ c8738d2 List of the tax documents used by the company, by establishment
 b7a655f Internal procedures for cancellation, return and correction of invoices
 df9f8da Contracts with suppliers and customers, as regards the return and price clauses
 efebc98 Controls on the receipt of goods and of services
+
+# ---- recuperacao.html (18/12/2026)
+8dea60d	Tax asset recovery: theses and simulators | Fernando Pinto Advogados
+8ff5366	The tax theses that return money to companies, with official sources and an estimate simulator for each one. Calculation done in the browser, for information purposes.
+185cd31	Tax asset recovery
+8250b59	the simulations on this page are purely informative in nature, as provided in art. 39 of the OAB Code of Ethics and Discipline and in art. 3, head provision, of Provision No. 205/2021 of the Federal Council of the OAB (CFOAB), and do not constitute a consultation, legal opinion or legal advice;
+febdc84	the amounts are mere estimates, calculated from the data I provide and from general parameters of the legislation; various nuances of the specific case must be taken into account, and there is no promise of results, which is prohibited by art. 6, sole paragraph, of CFOAB Provision No. 205/2021;
+e367d03	the figures are only determined after the proper procedures, including the granting of a power of attorney, the analysis of documents and the examination of other claims the company may have at administrative or judicial level; the estimate is merely preliminary in nature, without specific definition, which can only be known after the submission of documents and the specification of all the items that may be required, now or by the competent tax authorities;
+021f136	the information is provided to me, in a personal capacity, on the basis of what I myself provide, and may not be disclosed to third parties;
+ee1e1d7	the tool was developed with the support of artificial intelligence, under the firm’s responsibility, and its use does not constitute an offer of services or an engagement.
+0a6673c	The simulators require JavaScript, which is disabled in this browser. The explanations of the theses remain available below.
+a75f026	Details of the person responsible and of the company
+2b8e8dc	Identification: all fields are required
+a28d4ef	CPF of the person responsible
+3f2fb81	Position or role in the company
+8b65ac9	Phone number with area code
+b2360e8	Company’s registered name
+5a56486	Company’s CNPJ
+4b6cb21	Why we ask for these details: the estimate is personal and can only be provided to whoever answers for the company. The details serve only to identify who is asking, to prepare the report and to discuss it. This page neither stores them nor sends them to any service: they leave here only by e-mail, to you, with a copy to the firm, when you request the report. This is the minimum necessary for that purpose, based on your consent and on preliminary procedures at your request, and you may request their deletion at any time by e-mail to fiscal@fernandopintoadv.com.br (<1>General Data Protection Law, Law No. 13.709/2018</1>, arts. 6, III, 7, I and V, and 18, VI). The company’s registration details can be checked on the <2>Proof of Registration and Registration Status (Comprovante de Inscrição e de Situação Cadastral), at the Federal Revenue Service</2>.
+cf53597	Simples Nacional, Annex IV
+5941016	Last 5 years (60 months)
+4a2072f	Last 4 years (48 months)
+bb3cb08	Last 3 years (36 months)
+f24f37a	Last 2 years (24 months)
+827c2e0	Last year (12 months)
+f96ac63	Company’s sector
+90284d5	None of the below
+38e1313	Rural production and agribusiness
+f91210c	Health: clinics, laboratories, diagnostics and imaging
+29f6ad6	Trade with ICMS-ST: supermarkets, auto parts, beverages, materials
+66c2a00	The time limit for claiming a refund is 5 years (CTN, art. 168), which is why the estimate goes up to 60 months. The amounts appear without adjustment: updating by the Selic rate is done by the firm, with its own calculator, when analysing the documents.
+b789885	Company profile: classification questionnaire
+d9216d8	Answer what you know. These details classify the company and change which theses apply and the estimated amounts. Where information is missing, the estimate uses the parameters of the law and says so in the result.
+71f11fa	Trade
+00ee09d	Industry
+6e8298c	Services
+8642b44	Trade or industry, and services
+181ebb1	Share of turnover from services (%)
+0c14f4f	By activity
+27f08f1	Turnover for the last 12 months (R$)
+f37eb1b	Average monthly turnover (R$)
+8880c1d	Calculated, if left blank
+d0a81e6	Monthly payroll (R$)
+59ce598	IRPJ paid per month, if known (R$)
+c337684	CSLL paid per month, if known (R$)
+f0df03e	PIS paid per month, if known (R$)
+2db22ad	Cofins paid per month, if known (R$)
+1151aea	ISS paid per month, if known (R$)
+0f0e79d	ISS rate in the municipality (%)
+0fcbfc0	Between 2 and 5
+c308d5e	Does it sell to or provide services to public bodies?
+72534bb	No
+27fc5df	Yes, to federal bodies
+22a0d7f	Yes, to States or Municipalities
+67879d3	Yes, federal and local
+c26b0f2	Does it have tax losses or a negative CSLL calculation base to offset?
+ddcf19f	Don’t know
+84fb9bf	Yes
+a9757bf	Tax loss balance, if known (R$)
+89d5d74	Does it have a tax instalment plan or tax settlement?
+cfcdfe8	Yes, of federal taxes
+a32cfe1	Yes, of state or municipal taxes
+db36e2b	Name or law of the incentive, if known (optional)
+d1e8869	Tax incentives the company has or had in the last 5 years
+977303e	ICMS: presumed or granted credit
+bcafc95	ICMS: reduction of base or rate, exemption, deferral or state development programme
+b3699ed	IRPJ: 75% reduction for a project approved by Sudene or Sudam
+9eee727	Municipal: reduced ISS or exemption
+a4b881d	Municipal: IPTU, ITBI or another municipal tax
+05a3626	Incentives change the calculation and open up their own theses. ICMS benefits, such as reductions of base or rate, exemption and deferral, are only removed from the IRPJ and CSLL base when the requirements of the law are met; the ICMS presumed credit stays outside that base, according to the STJ (<1>STJ Theme 1182, in the Federal Revenue Service’s binding case law</1>). Since 01/01/2024 the rule has changed: a qualified company under the actual-profit regime (lucro real) calculates a tax credit of 25% on investment grant revenue (<2>Law No. 14.789/2023</2>, arts. 1, 6 and 22). The 75% IRPJ reduction in the Sudene and Sudam area applies to projects approved by 31/12/2028 and is calculated on exploration profit (lucro da exploração) (<3>Provisional Measure No. 2.199-14/2001</3>, art. 1).
+7beb765	See the classification
+8136518	Statutory parameters used when the amount is missing: PIS and Cofins of 1.65% and 7.6% under the actual-profit regime and of 0.65% and 3% under the presumed-profit regime; under the presumed-profit regime, IRPJ of 15% on 8% of turnover from trade and industry or 32% of turnover from services, with an additional 10% on the amount exceeding R$ 20.000,00 per month (<1>Law No. 9.249/1995</1>, arts. 3 and 15), and CSLL of 9% (<2>Law No. 7.689/1988</2>, art. 3, III) on 12% or 32% (Law No. 9.249/1995, art. 20); ISS of 5%, the statutory ceiling, which the municipality may reduce to as low as 2% (<3>Complementary Law No. 116/2003</3>, arts. 8, II, and 8-A). Under the actual-profit regime, IRPJ and CSLL depend on the profit determined and are not estimated.
+476f7d5	The theses
+ae6d202	ICMS excluded from the PIS and Cofins base<1>STF Theme 69</1>
+1966e5b	The STF decided that ICMS does not form part of the PIS and Cofins calculation base. The ICMS to be excluded is the amount shown on the invoice (nota fiscal), and the decision applies from 15/03/2017, except for actions and administrative claims filed up to that date. The Office of the Attorney General of the National Treasury extended the position to ICMS-Difal. It is relevant to companies under the actual-profit (lucro real) and presumed-profit (lucro presumido) regimes that still include ICMS in the base or that paid that way in the last 5 years.
+86b574c	<1>Legal basis:</1> STF Theme 69 (RE 574.706); Opinion SEI No. 7.698/2021/ME; Opinion SEI No. 71/2025/MF (ICMS-Difal); PIS and Cofins of 1.65% and 7.6% under the non-cumulative regime (Law No. 10.637/2002, art. 2; Law No. 10.833/2003, art. 2) and of 0.65% and 3% under the cumulative regime (Law No. 9.715/1998, art. 8, I; Law No. 9.718/1998, art. 8).
+2889929	Federal Revenue Service: binding case law on PIS and Cofins
+f310461	Opinion SEI No. 7.698/2021/ME
+1c7c324	ICMS shown on sales invoices, monthly average (R$)
+1147e56	If you don’t know the ICMS: average rate on sales (%)
+cabb2ec	E.g. 18
+e9c8b18	Does the company already exclude ICMS from the base?
+9f820a4	Yes, but only recently
+dd9f221	Yes, since before the period
+d65429c	Calculate the estimate
+4191a01	PIS and Cofins credits on inputs<1>STJ Theme 779</1>
+60d9919	Under the non-cumulative regime, a company may take credit on goods and services that are essential or relevant to its activity, according to the STJ in Theme 779. Many companies fail to use credits on expenses that pass this test, such as freight, maintenance, packaging, protective equipment and contracted services. The thesis applies to the actual-profit regime.
+4fafc39	<1>Legal basis:</1> STJ Theme 779 (REsp 1.221.170); Law No. 10.637/2002, art. 2; Law No. 10.833/2003, art. 2 (rates of 1.65% and 7.6%).
+0781713	PGFN: concept of inputs and adjustments to crediting
+afa057a	Monthly spending on essential goods and services that currently generate no credit (R$)
+c16f47f	For example: freight between establishments, machine maintenance, packaging, protective equipment, cleaning services required by the activity.
+9ab9f7a	Single-phase products under the Simples Nacional<1>LC No. 123/2006, art. 18, § 4-A</1>
+12fcc4e	In the resale of products subject to concentrated PIS and Cofins taxation (such as medicines, cosmetics, auto parts, beverages and fuels), those taxes have already been paid by the manufacturer or importer. A Simples company must separate that revenue in the PGDAS and remove the PIS and Cofins portion from the DAS. Those who did not separate it paid too much and may recover it.
+da8e0c7	<1>Legal basis:</1> Complementary Law No. 123/2006, art. 18, § 4-A, I; Annex I (trade), as worded by Complementary Law No. 155/2016, with the PIS and Cofins share of 15.50% of the DAS in bands 1 to 5 and of 34.40% in band 6. The products of each sector are in specific laws, not checked here one by one.
+30d171d	Complementary Law No. 123/2006
+e435656	Complementary Law No. 155/2016 (tables of the annexes)
+62bdfdf	Monthly revenue from single-phase products (R$)
+f724206	Gross revenue for the last 12 months (R$)
+3a5af3f	Contributions on payroll<1>STF Theme 72; STJ Themes 478 and 738</1>
+219cad0	Some amounts paid to employees cannot be subject to the employer’s social security contribution: maternity pay (STF Theme 72), pay in lieu of notice (STJ Theme 478) and the first 15 days of leave before sickness benefit (STJ Theme 738). The Federal Revenue Service is bound by Theme 72, which also covers the RAT and third-party contributions. Indemnified holiday pay and its additional are already excluded from the base by law.
+a7d916d	<1>Legal basis:</1> Law No. 8.212/1991, art. 22, I and II (20% and RAT of 1%, 2% or 3%) and art. 28, § 9, "d"; STF Theme 72 (RE 576.967) and Opinions SEI No. 18.361/2020 and 19.424/2020; REsp 1.230.957/RS (STJ Themes 478 and 738).
+75d9fa7	<1>Contrary position:</1> the one-third bonus on holidays taken is subject to the contribution (STF Theme 985, with effect from 15/09/2020), as is paternity pay (STJ Theme 740). The employee’s contribution on maternity pay is not covered by the thesis. Under the Simples, the employer contribution is included in the DAS, except in Annex IV.
+bef3ae2	Federal Revenue Service: binding case law on social security contributions
+2597d98	STJ: Themes 478, 737, 738 and 740
+daae0bf	Law No. 8.212/1991
+9ce667a	Monthly payroll (R$)
+39708e7	Payroll summary total, if known (R$, optional)
+5dcbf65	Employer contribution (%)
+6bb2b7f	RAT (%)
+471cd49	1% (low risk)
+1602dab	2% (medium risk)
+775f56a	3% (high risk)
+5f705f1	FAP (from 0.5 to 2.0)
+f346cad	Third parties (%)
+b5efa21	Employees’ contribution in the month (R$, optional)
+eb047a7	The percentages come filled in with those of the law (20% and RAT); third parties comes with 5.8%, a percentage common in trade, but it varies according to the activity: check the company’s rate on the payment slip or in eSocial. The employees’ contribution goes only into the report, for the analysis; it does not form part of the estimate.
+02204fa	Amounts paid, monthly average
+99f4ff5	Maternity pay (R$)
+b4a2a71	Pay in lieu of notice (R$)
+0d58897	First 15 days before sickness benefit (R$)
+845955a	Indemnified holiday pay and additional on which contributions were paid (R$)
+6e056b1	If you don’t know the amounts paid, leave them blank: the estimate uses 1% of payroll for pay in lieu of notice and 0.5% for maternity pay, proportions that are merely illustrative.
+0154ade	IRPJ and CSLL on Selic received on refunds<1>STF Theme 962</1>
+7cf961c	Selic interest received on the recovery of undue payments, including through offsetting, is not subject to IRPJ and CSLL, according to the STF. The Federal Revenue Service has been bound since 09/08/2022. The effects apply from 30/09/2021, except for actions filed up to 17/09/2021 and for events prior to 30/09/2021 in which the taxes were not paid.
+eb55ac9	<1>Legal basis:</1> STF Theme 962 (RE 1.063.187); Opinion SEI No. 11.469/2022; Law No. 10.522/2002, arts. 19, VI, "a", and 19-A.
+0bd7c87	Federal Revenue Service: binding case law on IRPJ and CSLL
+d561dd0	Selic received on refunds and offsets in the period, total (R$)
+66353e8	IRPJ and CSLL combined (%)
+65fedc6	34% is the sum of 15% IRPJ, 10% additional and 9% CSLL. If the company does not reach the additional, use 24%.
+a5d944b	Isolated fine for non-ratified offsetting<1>STF Theme 736</1>
+6ebfe0f	The STF declared unconstitutional the 50% fine imposed merely because the offsetting requested by the company was not ratified by the Federal Revenue Service (Law No. 9.430/1996, art. 74, § 17). Those who paid that fine may claim it back.
+896bc9a	<1>Legal basis:</1> STF Theme 736 (RE 796.939) and ADI 4.905.
+f055ea3	STF: news of the judgment
+51b2504	Isolated fines paid in the last 5 years, total (R$)
+ad582d6	ICMS overpaid under tax substitution<1>LC No. 87/1996, art. 10</1>
+949dee1	Under tax substitution, ICMS is paid in advance, on a presumed price. When the sale to the consumer is made at a lower price, the law guarantees a refund of the difference. The rules for the claim vary from State to State.
+98d6bd3	<1>Legal basis:</1> Complementary Law No. 87/1996, arts. 6 and 10, and the legislation of each State.
+28376d6	Complementary Law No. 87/1996
+6622c1a	ICMS-ST paid on the purchase of goods, monthly average (R$)
+f5dbda3	How much, on average, the sale price falls below the presumed price (%)
+0184328	E.g. 10
+267e1e4	Credits already recognised and not used<1>Qualification and offsetting</1>
+68d30cf	Many companies have a favourable court decision, credit balances or overpayments that were never offset, and time is running. Before any new thesis, it is worth surveying what the company already has to receive. The topics on qualification of court-recognised credit, the time limit for offsetting and cross-offsetting are explained on the topics page.
+f8b06ad	To find out more:
+665266f	Theses by sector
+9595029	Theses specific to certain lines of business. Enter the sector in the company profile to see them marked.
+7624b33	Rural contribution on sales to exporters<1>Agribusiness · STF Theme 674</1>
+8f8a685	Rural producers and agro-industries that contribute on revenue from sales do not owe that contribution on sales to commercial exporting companies (trading companies). The STF decided that the immunity of export revenue also applies to indirect exports and struck down the Federal Revenue Service rule that limited the immunity to direct sales abroad. What was paid on those sales in the last 5 years may be claimed back.
+f082388	<1>Legal basis:</1> Constitution, art. 149, § 2, I; STF Theme 674 (RE 759.244); ADI 4.735, which declared unconstitutional art. 170, §§ 1 and 2, of RFB Normative Instruction No. 971/2009. Rates: individual, 1.2% plus 0.1% (Law No. 8.212/1991, art. 25); legal entity, 1.7% plus 0.1% (Law No. 8.870/1994, art. 25); agro-industry, 2.5% plus 0.1% (Law No. 8.212/1991, art. 22-A).
+a92ceb7	<1>Funrural of individuals:</1> after Law No. 10.256/2001, the contribution of the individual rural employer is constitutional, according to the STF (RE 718.874), and Senate Resolution No. 15/2017 only reaches the period before that law, according to the Office of the Attorney General of the National Treasury. Apart from indirect exports, there is nothing to recover by this route in the last 5 years.
+df682b5	PGFN: immunity on export revenue
+6c7db19	PGFN: rural workers and agribusiness
+d9237c2	<1>Law No. 8.212/1991</1> and <2>Law No. 8.870/1994</2>
+87b76d4	Who sells
+d24f5c8	Rural producer, individual
+09b9053	Rural producer, legal entity
+89f97bb	Agro-industry
+1778ef0	Sales to exporters, monthly average (R$)
+978a40c	Did it opt to contribute on payroll instead of revenue?
+461d802	Hospital services: presumption of 8% and 12%<1>Health · STJ Theme 217</1>
+143764f	Under the presumed-profit regime, clinics, laboratories and diagnostic and imaging centres that provide hospital services or diagnostic and therapy support services calculate IRPJ on 8% of revenue and CSLL on 12%, and not on 32%. The STJ decided that what counts is the activity actually provided, and not the provider’s structure, without requiring hospitalisation. Simple medical consultations are excluded. The company must be a business company (sociedade empresária) and comply with Anvisa’s rules. Those who paid on 32% may recover the difference.
+7e919bc	<1>Legal basis:</1> Law No. 9.249/1995, art. 15, § 1, III, "a", and art. 20; STJ Theme 217 (REsp 1.116.399), which has bound the Federal Revenue Service since 30/08/2012. Since 2026, Complementary Law No. 224/2025 adds 10% to the presumption percentages on revenue exceeding R$ 5.000.000,00 per year.
+e87c5c8	Federal Revenue Service: questions and answers on Complementary Law No. 224/2025
+9fd4b37	Monthly revenue from hospital services, tests and procedures, excluding consultations (R$)
+e76785b	Is the company a business company (sociedade empresária) and does it have a health licence?
+5eb9c42	ICMS-ST excluded from the PIS and Cofins base<1>Trade · STJ Theme 1125</1>
+9026f73	Those who buy goods with ICMS paid under tax substitution, such as supermarkets, auto parts shops, beverage distributors and building materials shops, pay that ICMS built into the price. The STJ decided that ICMS-ST does not form part of the reseller’s PIS and Cofins base. The effects apply from 15/03/2017, except for actions and claims filed up to that date. This thesis is different from the refund of overpaid ICMS-ST, which appears further up.
+058d34c	<1>Legal basis:</1> STJ Theme 1125 (REsp 1.896.678 and REsp 1.958.265), decided on 13/12/2023; Opinion SEI No. 4.090/2024/MF, of the Office of the Attorney General of the National Treasury. Single-phase and zero-rated products are excluded.
+591cb8d	STJ: Case Law Bulletin (Informativo de Jurisprudência) on Theme 1125
+15604cf	Opinion SEI No. 4.090/2024/MF
+80b53d3	ICMS-ST on the purchase invoices for the goods resold, monthly average (R$)
+78671b9	ICMS incentives excluded from IRPJ and CSLL, up to 2023<1>Companies with ICMS incentives · STJ Theme 1182</1>
+75f021f	Up to 31/12/2023, ICMS incentives could be removed from the IRPJ and CSLL base. The ICMS presumed credit stays outside that base, according to the STJ. The other benefits, such as reductions of the calculation base or rate, exemption and deferral, are also removed, provided the requirements of the law are met, among them recording in a tax incentive reserve. Companies under the actual-profit regime that taxed those amounts between 2021 and 2023 may recover the difference. From 01/01/2024, the rule of the 25% tax credit of Law No. 14.789/2023 applies, which requires qualification.
+48dc2d9	<1>Legal basis:</1> STJ Theme 1182 (REsp 1.945.110 and REsp 1.987.158), which has bound the Federal Revenue Service since 14/08/2024; EREsp 1.517.492, on the presumed credit; Complementary Law No. 160/2017, art. 10; Law No. 12.973/2014, art. 30, repealed from 2024 by Law No. 14.789/2023, art. 21, IV.
+3a6a5a6	Law No. 14.789/2023
+824a0aa	Type of incentive
+9b5c861	ICMS presumed credit
+462a03b	Reduction of base or rate, exemption or deferral
+f58dc33	Amount of the incentive per month, up to December 2023 (R$)
+90f78f0	Has the company already excluded these amounts from IRPJ and CSLL?
+c69b53a	In part
+b067554	Summary and report
+043647c	Recoverable estimates, without in-depth analysis
+ab3fea5	Estimated total
+a0dbffb	Simulate one or more of the theses above to see the summary here.
+eb6ced7	The report is sent only by e-mail, to you, with a copy to the firm, with the identification details provided above. It is a preliminary analysis and a mere estimate: it is not a formal consultation and does not replace the granting of a power of attorney.
+bd69fca	I also request an in-depth search for lawsuits and administrative proceedings in the company’s name, using the CNPJ provided above.
+f623545	I authorise the firm to use these details only to send this report, carry out the search I request and contact me about them, in accordance with the General Data Protection Law (Law No. 13.709/2018). I may request deletion at any time by e-mail to fiscal@fernandopintoadv.com.br.
+c66f048	Fill in the details of the person responsible and of the company, at the top of the page, and tick the authorisation.
+6eb3123	We have opened your e-mail program with the report, addressed to you and with a copy to the firm. Check it and tap Send. Nothing goes out unless you send it.
+2a813bb	Prepare the e-mail with the report
+c7680d4	Actions and credits the company already has
+348e80a	Before calculating new theses, it is worth knowing whether the company already has actions or claims in its favour. The automatic search by CNPJ is not done on this page: the national public database of proceedings (DataJud, of the CNJ) does not show the parties and requires credentials, and the courts’ searches are done one by one. You can search directly:
+83a6240	TRF of the 1st Region
+835638a	TRF of the 2nd Region: searches and services
+79dcbf5	TRF of the 3rd Region: case search
+c7f9132	TRF of the 4th Region: eproc
+fd8f1fd	TRF of the 5th Region (Pernambuco and Rio Grande do Norte): case search
+d6dcc81	TRF of the 6th Region: case search
+c404327	The in-depth search, which includes the courts, administrative proceedings at the Federal Revenue Service and the position before the Office of the Attorney General of the National Treasury, is carried out by the firm at your request: tick the option in the report form above.
+08e56b6	This is a mere estimate, made on the basis of the information you provided. Various nuances must be taken into account in the specific case, and the figures will only be determined after the legal procedures, including the power of attorney, the analysis of the documents and the examination of other claims the company may have at administrative or judicial level. The estimate is merely preliminary in nature, without specific definition, which can only be known after the submission of documents and the specification of all the items that may be required, now or by the competent tax authorities. The information is provided to you, in a personal capacity, and may not be disclosed to third parties. There is no promise of results.
+278deb4	the name of the person responsible
+60ef5a4	a valid CPF
+dadf131	the position or role
+98d53dd	a phone number with area code
+1a7d2ed	a valid e-mail address
+e732ddd	the company’s registered name
+77450e0	a valid CNPJ
+49770e6	Before simulating, enter {lista}.
+23f93a6	no
+3375210	to federal bodies
+004a357	to States or Municipalities
+024c39c	to federal and local bodies
+5c1c861	of federal taxes
+f3130d0	of state or municipal taxes
+1425f9d	federal and local
+ade73ab	ICMS presumed credit
+6213832	another ICMS benefit
+39eaf5f	75% IRPJ reduction (Sudene or Sudam)
+957953c	reduced or exempt ISS
+e030962	another municipal incentive
+c3bd96d	none specific
+90843f7	rural production and agribusiness
+c66c104	health
+15edb62	trade with ICMS-ST
+cf1d0aa	doesn’t know
+813221c	yes
+0be3eb5	{v} (provided)
+08e2611	{v} (estimated by law: {como})
+e14636e	{v} (estimated by law)
+a869b7e	not estimated
+44285a9	PIS, Cofins, IRPJ and CSLL
+bdbfbad	paid within the Simples Nacional DAS
+857a2ca	{p} of turnover, before credits
+29ee487	{p} of turnover
+a45f096	enter the turnover
+ea34f96	presumption on turnover
+be9156b	under the actual-profit regime, depends on the profit determined
+b425bb4	within the DAS, except where withheld by the service recipient
+021a20d	{p} on the services portion
+e908fa6	{p} on the services portion, statutory ceiling
+b676059	The turnover entered exceeds the Simples Nacional limit of R$ 4.800.000,00 per year (Complementary Law No. 123/2006, art. 3, II). The regime needs to be checked.
+472570b	The turnover entered exceeds the presumed-profit limit of R$ 78.000.000,00 per year; above it, the actual-profit regime is mandatory (Law No. 9.718/1998, arts. 13 and 14).
+c4b119d	On payments from federal bodies, IRPJ, CSLL, PIS and Cofins are withheld at source (Law No. 9.430/1996, art. 64). Unused withholdings may form a negative IRPJ and CSLL balance to be recovered, and the firm checks this in the documents.
+478ae6a	ISS may be withheld by the service recipient, according to each municipality’s law (Complementary Law No. 116/2003, art. 6). Duplicate or excess withholdings may be recovered.
+7178b61	With tax losses or a negative CSLL base, part of the gain from the IRPJ and CSLL theses may become a balance to offset, and not money back. Offsetting is limited to 30% of the profit of each period (Law No. 9.065/1995, arts. 15 and 16).
+6c1cac7	Balance entered: {v}.
+3b6be0e	Tax losses and a negative CSLL base are only offset under the actual-profit regime (Law No. 9.065/1995, arts. 15 and 16). If the company has been under the actual-profit regime before, the old balance needs to be checked.
+3e54f54	Knowing whether there are tax losses or a negative CSLL base changes the effect of the IRPJ and CSLL theses. The firm checks this in the company’s ECF.
+98fc521	Before refunding, the Federal Revenue Service checks whether there are debts and offsets ex officio those not in an instalment plan (Law No. 9.430/1996, art. 73, sole paragraph). Debts in instalment plans are left out, but the credit may form part of the strategy for the instalment plan or the settlement.
+89d1dcc	State or municipal instalment plans follow their own rules and may affect the use of ICMS or ISS credits.
+f16881b	The ICMS presumed credit stays outside the IRPJ and CSLL base, according to the STJ (EREsp 1.517.492, referred to in Theme 1182). If it was taxed between 2021 and 2023, there is a thesis to simulate, in the theses by sector. Since 2024, the 25% tax credit of Law No. 14.789/2023 applies, which requires qualification.
+46a8529	The ICMS presumed credit reduces the effective ICMS; in the thesis of ICMS excluded from PIS and Cofins, what is excluded is the ICMS shown on the invoice, and the effect of the incentive needs to be checked.
+a2763e0	Reductions of ICMS base or rate, exemption and deferral were only removed from the IRPJ and CSLL base, up to 2023, with the requirements of the law, such as the tax incentive reserve (STJ Theme 1182). The firm checks the bookkeeping.
+3f62c90	ICMS benefits change the ICMS shown on the invoice and, with it, the base of the thesis of ICMS excluded from PIS and Cofins.
+190fd9f	The 75% IRPJ reduction of Sudene or Sudam is calculated on exploration profit (Provisional Measure No. 2.199-14/2001, art. 1). It is worth checking whether exploration profit was calculated in full.
+46178aa	The 75% IRPJ reduction of Sudene or Sudam is calculated on exploration profit, which is specific to the actual-profit regime (Provisional Measure No. 2.199-14/2001, art. 1). Under the regime entered, the benefit needs to be checked.
+6af5713	With reduced or exempt ISS, the rate to consider is that of the municipality’s law, which must respect the minimum of 2% (Complementary Law No. 116/2003, art. 8-A).
+8a167bb	Municipal incentives on IPTU, ITBI or other taxes are checked in the municipality’s law and may give rise to a refund if they were ignored in the payment.
+0b655e2	Regime
+451c7bd	Sector
+c1076fe	Activity
+39d8c81	{a}, with {p} services
+e87bb9b	12-month turnover
+305e9ba	Average monthly turnover
+23d309c	Monthly payroll
+7d28950	{t} per month
+b73d6ec	Theses that usually apply to this classification:
+d5c0f16	They appear marked in the list below.
+cb3e828	Without the turnover, taxes cannot be estimated by law. Enter the turnover if you can.
+119d205	Attention.
+29fe578	Under the Simples Nacional, PIS and Cofins are paid within the DAS, and this thesis follows a different logic. Talk to the firm to assess the case.
+e384cc0	The ICMS was not entered and was estimated at {p} on the portion of turnover from goods, a reference percentage used only for the estimate; the rate in your State and for each product may be different.
+372363d	The ICMS was not entered and was estimated at {p} on the portion of turnover from goods, according to the average rate entered.
+fa8679a	Enter the ICMS shown on invoices, in reais, or the turnover in the company profile.
+a404299	If the company has been excluding ICMS since before the period, there is no amount to recover under this thesis. The firm can check whether the exclusion was made on the ICMS shown on the invoice, as decided by the STF.
+b7d0078	PIS and Cofins rate considered: {p} (non-cumulative regime).
+e0979ff	PIS and Cofins rate considered: {p} (cumulative regime).
+77868a6	As the company began excluding only recently, the months in which it has already excluded must be deducted from this estimate.
+c099fe3	ICMS shown per month
+700e541	PIS and Cofins rate
+0e31fa7	Months
+0c0d21d	Credit on inputs exists under the non-cumulative regime, specific to the actual-profit regime. Under the regime entered, this thesis does not apply.
+51c1645	Enter the monthly spending, in reais, greater than zero.
+9b597c9	Monthly spending without credit
+37de8c9	Each expense must pass the essentiality or relevance test of STJ Theme 779; the final list comes from the analysis of the documents.
+96c4888	Single-phase products are resale or industry revenue, not Annex IV revenue. Talk to the firm if the company has both activities.
+dab52ba	This thesis is specific to Simples Nacional companies.
+18b27d2	Enter the monthly revenue from single-phase products and the gross revenue for the last 12 months, in reais.
+150f6ee	The gross revenue entered exceeds the Simples Nacional limit (R$ 4.800.000,00).
+a063b6a	Monthly revenue from single-phase products
+af29d08	Annex I band
+7be53f3	Effective DAS rate
+57ef80f	PIS and Cofins share of the DAS
+526fc6d	Calculation with Annex I (trade). In industry (Annex II), the percentages are different.
+14f24a8	The band considered is that of current revenue; in past months, the band may have been different.
+dc783b8	Under the Simples Nacional outside Annex IV, the employer contribution is paid within the DAS. The thesis has limited scope and depends on the analysis of the case.
+e3f4b9f	Enter the monthly payroll, in reais.
+c61d621	Check the percentages: employer and third parties between 0 and 100; FAP between 0.5 and 2.0.
+924386d	Enter the amounts paid in reais, without negative values.
+a2c4bb8	Monthly payroll
+cef83e7	Payroll summary
+6e6a95f	Employer + RAT adjusted by FAP
+040edd5	Third parties
+53c1210	Maternity pay per month
+a86cdac	Pay in lieu of notice per month
+714abca	15 days before sickness benefit
+c0b0b40	Indemnified holiday pay with contributions paid
+972204e	Employees’ contribution (outside the estimate)
+16aaae2	The Federal Revenue Service also recognises the maternity pay thesis for the period of extended leave (Law No. 11.770/2008).
+19d8c4a	Third-party contributions are included only on maternity pay, as recognised by the Office of the Attorney General of the National Treasury; for the other amounts, they depend on the analysis.
+7ac8b29	The one-third bonus on holidays taken is not included: the STF decided that it is subject to the contribution (Theme 985).
+a165d9d	Some amounts paid were not entered and were estimated using illustrative proportions of the payroll.
+778071d	Under the Simples Nacional, IRPJ and CSLL are paid within the DAS, and this thesis has limited scope. Talk to the firm to assess the case.
+856cfb5	Enter the Selic received in the period, in reais.
+57bbe44	Enter the sum of IRPJ and CSLL between 0 and 100.
+3253514	Selic received in the period
+c5bbcef	IRPJ and CSLL
+88acef5	For actions filed after 17/09/2021, the thesis applies to events from 30/09/2021.
+6a8fe63	With tax losses or a negative base, the gain may become a balance to offset, limited to 30% of the profit of each period, instead of money back.
+882c81c	Enter the total of the fines paid, in reais.
+52cbb64	Isolated fines paid
+36ccc03	Each fine depends on a check of the proceeding in which it was imposed.
+6f37ab5	Those who opted to contribute on payroll did not pay on sales revenue and therefore have nothing to recover under this thesis. The firm can check the periods before the option.
+ddfc6f6	Enter the monthly sales to exporters, in reais.
+ae2c4a8	Combined rate of the contribution and the RAT; SENAR is not included in this estimate.
+cba629d	On sales by an individual producer, the contribution is withheld by the buyer, and who may claim the refund needs to be examined case by case.
+0e8255d	Sales to exporters per month
+50ab930	Rate
+e6f17a3	The presumption of 8% and 12% is specific to the presumed-profit regime. Under the regime entered, this thesis does not apply.
+58e9c8e	The law requires the company to be a business company (sociedade empresária) and to comply with Anvisa’s rules. Without these requirements, the thesis does not apply; the firm can assess regularisation for future periods.
+9f8c52e	Enter the monthly revenue from hospital services, in reais.
+86815af	IRPJ: 15% on the difference between 32% and 8% of revenue, with the 10% additional; CSLL: 9% on the difference between 32% and 12%.
+4949720	The additional was calculated only on this revenue; the company’s other revenue may change the amount.
+5ecd909	Since 2026, the percentages rise by 10% on revenue exceeding R$ 5.000.000,00 per year (Complementary Law No. 224/2025); the estimate does not apply this increase.
+21ee7fb	The requirements of being a business company and holding a health licence need to be confirmed; without them, the thesis does not apply.
+d367563	Eligible monthly revenue
+ed2764c	Less IRPJ per month
+d42604b	Less CSLL per month
+54e4c5b	Enter the monthly ICMS-ST on the goods resold, in reais.
+1db7f5a	ICMS-ST on purchases per month
+92e5f44	Single-phase and zero-rated products are excluded.
+14b0c89	The ICMS-ST of each invoice is in the specific field of the incoming NF-e, and the survey comes from the analysis of the documents.
+bc8f902	This thesis is specific to the actual-profit regime. Under the presumed-profit regime, ICMS benefits follow a different logic.
+006c043	If the company has already excluded these amounts, there is no difference to recover. The firm can check whether the exclusion was made in full and with the requirements of the law.
+2cd54b5	The period chosen does not reach the months up to December 2023, the only ones to which this thesis applies. Choose a longer period.
+de58456	Enter the monthly amount of the incentive, in reais.
+dd75707	IRPJ of 15%, additional of 10% and CSLL of 9%, totalling 34%, on the months from 2021 to 2023 within the 5-year time limit.
+eeeadcb	The presumed credit is removed from the IRPJ and CSLL base without the incentive reserve requirements, according to the STJ (EREsp 1.517.492).
+9e9e5a0	For these benefits, exclusion depends on the requirements of the law, such as recording in a tax incentive reserve (STJ Theme 1182).
+87c7030	As the company has already excluded part, the amount already excluded must be deducted from this estimate.
+3489756	With tax losses or a negative base, the gain may become a balance to offset, and not money back.
+6f42306	Incentive per month
+7dfc437	Months up to December 2023
+31228b8	Enter the monthly ICMS-ST, in reais, and the average price difference, between 0 and 100%.
+fefc4fd	ICMS-ST per month
+6fda0b5	Average price difference
+c859214	The refund follows the rules of the State of each transaction, which may limit the claim or require specific controls.
+91ea02f	First fill in the details of the person responsible and of the company, at the top of the page. They are required.
+31f7190	Recoverable estimate, without adjustment and without in-depth analysis
+906688c	Recipient: {e}, with a copy to {f}.
+e0c7e12	1 thesis simulated, regime: {r}, period of up to {m} months.
+5912801	{n} theses simulated, regime: {r}, period of up to {m} months.
+17a851b	Amounts without adjustment by the Selic rate, which the firm applies in the analysis. Mere estimate, without in-depth analysis and without promise of results.
+e872eff	TAX ASSET RECOVERY: PRELIMINARY ANALYSIS AND MERE ESTIMATE
+062af30	Date: {d}
+618c21b	Person responsible: {n} | CPF: {c} | Position: {g}
+b79f458	Phone: {t} | E-mail: {e}
+81bc0a5	Company: {e} | CNPJ: {c}
+d2b310f	Regime: {r} | Sector: {s} | Period: up to {m} months
+cdd92da	COMPANY PROFILE
+1181e58	Activity: {a}
+355747f	{a} ({p} services)
+c3844da	12-month turnover: {a} | monthly average: {m}
+3df3c44	12-month turnover: not provided
+8b128b4	Monthly payroll: {v}
+2548035	Monthly payroll: not provided
+a34f9a2	{t} per month: {v}
+07aae01	Sells to or provides services to public bodies: {v}
+0f8f904	Tax losses or negative base: {v}
+ca5421d	Instalment plan or settlement: {v}
+0e4ee2e	Tax incentives: {v}
+6fce909	none provided
+567615f	CLASSIFICATION POINTS
+c098d5c	ESTIMATES BY THESIS
+2fa7c40	ESTIMATED TOTAL, WITHOUT ADJUSTMENT BY THE SELIC RATE AND WITHOUT IN-DEPTH ANALYSIS: {v}
+9b83342	In-depth search for actions and proceedings requested: {v}
+01e4d06	NOTICE: {a}
+ae788ae	This report is a preliminary analysis and a mere estimate: it is not a formal consultation and does not replace the granting of a power of attorney.
+cf3dede	DATA PROTECTION: the details above were provided by the person responsible and sent only by this e-mail, to them and to the firm, solely for this estimate (Law No. 13.709/2018, arts. 6, III, and 7, I and V). Deletion may be requested at any time at {e}.
+891827c	Tax asset recovery: estimate for {e}
+9920dab	The report has been sent to your e-mail and to the firm.
+f933a35	Could not send right now. Try again later.
+93f743a	Tax recovery
