@@ -175,7 +175,7 @@ ea8942b	Relações governamentais
 ae3b0cb	Contencioso público
 d2042f4	Ações judiciais que envolvem a administração pública.
 7d84843	Assessoria a candidatos, partidos, federações e coligações, e a empresas e entidades alcançadas pelas regras do período eleitoral: registro de candidatura, propaganda, arrecadação e gastos de campanha, prestação de contas e contencioso na Justiça Eleitoral.
-2e7a7dc	Mapa-múndi com sinais em Amazonas, Pará, Maranhão, Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Bahia, Distrito Federal, Minas Gerais, Espírito Santo, Rio de Janeiro, São Paulo, Paraná, Santa Catarina, Rio Grande do Sul; e em Lisboa, Roma, Ancara, Damasco, Abu Dhabi, Nova Délhi, Moscou, São Petersburgo, Buenos Aires, Cidade do México e Orlando
+80999f5	Mapa-múndi com sinais em Amazonas, Pará, Maranhão, Ceará, Rio Grande do Norte, Paraíba, Pernambuco, Bahia, Distrito Federal, Goiás, Minas Gerais, Espírito Santo, Rio de Janeiro, São Paulo, Paraná, Santa Catarina, Rio Grande do Sul; e em Lisboa, Roma, Ancara, Damasco, Abu Dhabi, Nova Délhi, Moscou, São Petersburgo, Buenos Aires, Cidade do México e Orlando
 81a6ff1	Amazonas (AM)
 432e040	Pará (PA)
 fd2408c	Maranhão (MA)
@@ -185,6 +185,7 @@ fd2408c	Maranhão (MA)
 1c8bbf1	Pernambuco (PE)
 700fd4f	Bahia (BA)
 e9a7767	Distrito Federal (DF)
+4828427	Goiás (GO)
 9c79a90	Minas Gerais (MG)
 c10a77c	Espírito Santo (ES)
 e8dd72d	Rio de Janeiro (RJ)
@@ -204,17 +205,18 @@ f29b116	Turquia
 07eeba4	Damasco: Síria
 e29a57f	Damasco
 a77ed16	Síria
-03c267b	Abu Dhabi: Emirados Árabes Unidos
+64c4f4c	Abu Dhabi: Emirados Árabes Unidos · Tecnologia
 7ce4be2	Abu Dhabi
-a0fa7ce	Emirados Árabes Unidos
+77b671a	Emirados Árabes Unidos · Tecnologia
 bf83858	Nova Délhi: Índia
 585072e	Nova Délhi
 8625bec	Índia
 c77d206	Moscou: Rússia · Mandato de Representação de Empresas
 d665203	Moscou
 41b2bd2	Rússia · Mandato de Representação de Empresas
-b38cd02	São Petersburgo: Rússia · Mandato de Representação de Empresas
+73df8dd	São Petersburgo: Rússia · Bancário
 092617c	São Petersburgo
+5fe4103	Rússia · Bancário
 f591401	Buenos Aires: Argentina
 713a626	Buenos Aires
 354bf98	Argentina
@@ -243,6 +245,8 @@ e152611	Pernambuco
 eb28d7e	BA
 eaa40e2	Distrito Federal
 333132b	DF
+8c00de9	Goiás
+f63f96e	GO
 862e4be	Minas Gerais
 bd62be7	MG
 2662f48	Espírito Santo
@@ -269,6 +273,155 @@ c982e00	São Petersburgo, Rússia
 a348cc7	Buenos Aires, Argentina
 d06c037	Cidade do México, México
 f686c7e	Orlando, Estados Unidos
+f7d2d08	Cidades e setores
+c0c71cd	Passe o cursor ou toque numa cidade para ver os setores em que o escritório atua.
+cbe9ea6	Mapa do Norte e do Nordeste com as cidades de atuação do escritório e os setores em cada uma
+f9970a4	Belém (PA): Bancário
+af9f3f8	Belém (PA)
+d08d75c	Bancário
+a546515	Açailândia (MA): Transporte
+3e7d2fa	Açailândia (MA)
+62220c7	Transporte
+3316c60	Petrolina (PE): Agro
+db0876e	Petrolina (PE)
+eb9eee0	Agro
+06bccdf	Trindade (PE): Indústria
+5133460	Trindade (PE)
+00ee09d	Indústria
+501f7f3	Ipubi (PE): Indústria
+aa3fa0b	Ipubi (PE)
+85da17b	Ouricuri (PE): Indústria
+2de54a3	Ouricuri (PE)
+50a537a	Fortaleza (CE): Bancário
+478acec	Fortaleza (CE)
+5ebe2ee	Salvador (BA): Construção e engenharia
+9df5256	Salvador (BA)
+27b5be6	Construção e engenharia
+8c4a661	Paulo Afonso (BA): Veículos
+0f5b28a	Paulo Afonso (BA)
+e81f6c9	Veículos
+c7af815	Caraúbas (RN): Varejo e atacado
+aaa4fad	Caraúbas (RN)
+e9d82b4	Varejo e atacado
+2048dc1	Upanema (RN): Agro
+3bb66d1	Upanema (RN)
+4840e94	Currais Novos (RN): Indústria
+3632853	Currais Novos (RN)
+505ef85	Garanhuns (PE): Combustíveis
+d6464ae	Garanhuns (PE)
+b147110	Combustíveis
+c5f1c9c	Campina Grande (PB): Comunicação
+e966f38	Campina Grande (PB)
+9ff61d9	Comunicação
+75f8097	Taipu (RN): Agro
+e54cda9	Taipu (RN)
+4d67c1e	Gravatá (PE): Indústria
+d76f2c8	Gravatá (PE)
+75cdb13	Monte Alegre (RN): Indústria
+e0b2d87	Monte Alegre (RN)
+efe987c	Timbaúba (PE): Varejo e atacado
+d36651f	Timbaúba (PE)
+395fcba	Carpina (PE): Varejo e atacado
+184d97d	Carpina (PE)
+74e2c39	São José de Mipibu (RN): Indústria
+234bda4	São José de Mipibu (RN)
+6e9e47b	Ipojuca (PE): Ensino, entidades e associações
+cdae6f8	Ipojuca (PE)
+3ab6d11	Ensino, entidades e associações
+996eec5	Goiana (PE): Ensino, entidades e associações
+132b7a0	Goiana (PE)
+9c2f3c6	Santa Rita (PB): Agro
+36df2fc	Santa Rita (PB)
+e35e50c	Jaboatão dos Guararapes (PE): Indústria
+a5ff811	Jaboatão dos Guararapes (PE)
+28ed71e	Araripina (PE): Indústria, Veículos
+f039a90	Araripina (PE)
+1869791	Indústria · Veículos
+cb410bd	São Gonçalo do Amarante (RN): Comunicação, Indústria
+265f72e	São Gonçalo do Amarante (RN)
+5756456	Comunicação · Indústria
+92ef445	Vitória de Santo Antão (PE): Ensino, entidades e associações, Indústria
+ea20eec	Vitória de Santo Antão (PE)
+c593378	Parnamirim (RN): Construção e engenharia, Indústria
+15911a5	Parnamirim (RN)
+a600da0	Cabo de Santo Agostinho (PE): Ensino, entidades e associações, Indústria
+9ffeadf	Cabo de Santo Agostinho (PE)
+714aa6a	Abreu e Lima (PE): Ensino, entidades e associações, Indústria
+5e6bc8f	Abreu e Lima (PE)
+6c7b79a	João Pessoa (PB): Comunicação, Segurança e vigilância
+22d8545	João Pessoa (PB)
+70e44e3	Segurança e vigilância
+48db8e4	Paulista (PE): Ensino, entidades e associações, Indústria, Saúde
+727ce61	Paulista (PE)
+62b6bac	Indústria · Saúde
+fd2ce87	Olinda (PE): Segurança e vigilância, Serviços, Varejo e atacado
+4397cd8	Olinda (PE)
+7eca959	Segurança e vigilância · Serviços
+506d38b	Mossoró (RN): Construção e engenharia, Imobiliário, Indústria, Varejo e atacado
+fedefe0	Mossoró (RN)
+47f942d	Imobiliário · Indústria
+c2f500a	Caruaru (PE): Construção e engenharia, Ensino, entidades e associações, Indústria, Saúde, Serviços, Veículos
+f540b69	Caruaru (PE)
+8ae366a	Indústria · Saúde · Serviços
+4b65a2c	Recife (PE): Agro, Comunicação, Construção e engenharia, Restaurantes, Saúde, Serviços, Varejo e atacado
+95d8217	Recife (PE)
+44e9fd6	Agro · Comunicação
+60bd5e4	Restaurantes · Saúde · Serviços
+0c67e10	Natal (RN): Combustíveis, Comunicação, Construção e engenharia, Ensino, entidades e associações, Farmácia, Indústria, Restaurantes, Saúde, Segurança e vigilância, Serviços, Transporte, Varejo e atacado, Veículos
+cfe72cb	Natal (RN)
+63507ad	Combustíveis · Comunicação
+55275f4	Farmácia · Indústria
+07633bf	Restaurantes · Saúde
+9e120b3	Transporte · Varejo e atacado
+36458aa	Ver a lista de cidades e setores
+6c23af2	Manaus
+d674617	Paulo Afonso
+f8f4353	Salvador
+ef1acb3	Fortaleza
+380589b	Anápolis
+ae4abc6	Açailândia
+b35f1c5	Belém
+e226052	Campina Grande
+f4107f4	João Pessoa
+4f5bcb8	Comunicação · Segurança e vigilância
+7723982	Santa Rita
+d55c149	Abreu e Lima
+a799288	Ensino, entidades e associações · Indústria
+da94989	Araripina
+f3289e1	Cabo de Santo Agostinho
+b4026b9	Carpina
+50dd072	Caruaru
+d15a30a	Construção e engenharia · Ensino, entidades e associações · Indústria · Saúde · Serviços · Veículos
+29d2a06	Garanhuns
+4daadd9	Goiana
+742bdc3	Gravatá
+2f4b307	Ipojuca
+0bd4547	Ipubi
+acdc98a	Jaboatão dos Guararapes
+c813c59	Olinda
+dfc37cc	Segurança e vigilância · Serviços · Varejo e atacado
+c643f4c	Ouricuri
+fd5a4ef	Paulista
+f3dfd5f	Ensino, entidades e associações · Indústria · Saúde
+5377b66	Petrolina
+62bac2a	Recife
+2e19eca	Agro · Comunicação · Construção e engenharia · Restaurantes · Saúde · Serviços · Varejo e atacado
+e9394f4	Timbaúba
+7422e5f	Trindade
+8a09b9e	Vitória de Santo Antão
+df8e4c7	Caraúbas
+14a707d	Currais Novos
+dde1b58	Monte Alegre
+810683c	Mossoró
+d003c85	Construção e engenharia · Imobiliário · Indústria · Varejo e atacado
+e21a148	Natal
+8985ed6	Combustíveis · Comunicação · Construção e engenharia · Ensino, entidades e associações · Farmácia · Indústria · Restaurantes · Saúde · Segurança e vigilância · Serviços · Transporte · Varejo e atacado · Veículos
+7a41f45	Parnamirim
+fb275a5	Construção e engenharia · Indústria
+c1e2f29	São Gonçalo do Amarante
+50d6586	São José de Mipibu
+de7aac5	Taipu
+e923ae5	Upanema
 f58bf8c	Os dados dos nossos clientes são protegidos em conformidade com o <1>art. 42, IV, do Código de Ética e Disciplina da OAB (Resolução CFOAB nº 02/2015)</1>.
 0223ee1	Temas por área
 4a722cd	Em cada área de atuação, os temas mostram situações recorrentes na vida das empresas e caminhos jurídicos possíveis para tratá-las. São 69 temas.
@@ -927,7 +1080,6 @@ f91210c	Saúde: clínicas, laboratórios, diagnóstico e imagem
 b789885	Perfil da empresa: questionário de enquadramento
 d9216d8	Responda o que souber. Estes dados enquadram a empresa e mudam as teses que cabem e os valores estimados. Onde faltar informação, a estimativa usa os parâmetros da lei e diz isso no resultado.
 71f11fa	Comércio
-00ee09d	Indústria
 6e8298c	Serviços
 8642b44	Comércio ou indústria, e serviços
 181ebb1	Parte do faturamento vinda de serviços (%)

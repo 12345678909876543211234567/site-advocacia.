@@ -1,0 +1,105 @@
+/* Onde o escritório atua (16/12/2026, v3: capitais e cores das bandeiras): mapas ilustrativos cravados no papel.
+   Brasil com os estados em siglas; mundo com os países que pulsam, esmaecem e voltam. Sem alfinetes. */
+.atuacao-mapa>.contido{display:block}
+.mapa-svg text{font-family:var(--fonte)}
+.mapa-br .mapa-svg{overflow:hidden}
+.mapas{display:grid;gap:clamp(18px,2.4vw,30px);margin-top:clamp(22px,2.8vw,36px)}
+@media (min-width:1000px){.mapas{grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);align-items:stretch}}
+.mapa-folha{position:relative;display:flex;flex-direction:column;justify-content:center;margin:0;padding:clamp(16px,2.2vw,30px);
+  background:linear-gradient(160deg,#fdfdfb 0%,var(--folha) 46%,#f1f0ec 100%);box-shadow:var(--relevo-leve)}
+.mapa-folha figcaption{order:-1;margin-bottom:clamp(8px,1.2vw,14px);font-size:13px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--grafite)}
+.mapa-svg{display:block;width:100%;height:auto;overflow:visible;font-family:var(--fonte)}
+
+/* Brasil */
+.mapa-br .vizinho{fill:rgba(0,0,0,.035)}
+.mapa-br .terra-br .uf{fill:#e7e5e0;stroke:#fbfbf9;stroke-width:1.2;stroke-linejoin:round}
+.mapa-br .uf-ativa{fill:#232323;stroke:#5a5a58;stroke-width:.8;stroke-linejoin:round;transition:fill .3s ease}
+.mapa-br .uf-ativa:hover{fill:#000}
+.mapa-br .sigla{fill:#f3f2ee;font-weight:500;letter-spacing:.08em;text-anchor:middle;pointer-events:none}
+.mapa-br .sigla.fora{fill:var(--tinta);text-anchor:start}
+.mapa-br .sigla.fora.esq{text-anchor:end}
+.mapa-br .fio{fill:none;stroke:var(--tinta);stroke-width:.8}
+.mapa-br .fio-ponto{fill:var(--tinta)}
+
+/* Mundo */
+.mapa-mundo .terra{fill:#e6e4df;stroke:#fbfbf9;stroke-width:.55;stroke-linejoin:round}
+.mapa-mundo .terra.brasil{fill:#232323;stroke:none}
+.mapa-mundo .pais{cursor:default;outline:none}
+.mapa-mundo .pais-forma{fill:#232323;fill-opacity:.25;animation:pais-pulsa 6s ease-in-out infinite;animation-delay:calc(var(--i) * -.85s)}
+.mapa-mundo .alvo{fill:transparent}
+.mapa-mundo .halo{transform-box:fill-box;transform-origin:center;opacity:0;animation:pais-halo 6s ease-in-out infinite;animation-delay:calc(var(--i) * -.85s)}
+.mapa-mundo .onda{fill:none;stroke-width:1.6;transform-box:fill-box;transform-origin:center;opacity:0;animation:pais-onda 3s cubic-bezier(.2,.6,.35,1) infinite;animation-delay:calc(var(--i) * -.43s)}
+.mapa-mundo .sinal{fill:var(--c1,var(--tinta));stroke:#fbfbf9;stroke-width:1.8;transition:transform .25s ease;transform-box:fill-box;transform-origin:center;
+  animation:sinal-cor 9s ease-in-out infinite;animation-delay:calc(var(--i) * -.7s)}
+.mapa-mundo .rotulo{opacity:0;pointer-events:none;transition:opacity .25s ease;filter:drop-shadow(0 8px 12px rgba(0,0,0,.22))}
+.mapa-mundo .rotulo rect{fill:var(--folha)}
+.mapa-mundo .rotulo text{font-size:18px;font-weight:500;letter-spacing:.02em;fill:var(--tinta)}
+.mapa-mundo .rotulo .nota{font-size:15px;font-weight:400;letter-spacing:.01em;fill:var(--grafite)}
+.mapa-mundo .pais:hover .pais-forma,.mapa-mundo .pais:focus .pais-forma{animation-play-state:paused;fill-opacity:1}
+.mapa-mundo .pais:hover .rotulo,.mapa-mundo .pais:focus .rotulo{opacity:1}
+.mapa-mundo .pais:hover .sinal,.mapa-mundo .pais:focus .sinal{transform:scale(1.35);animation-play-state:paused;opacity:1}
+.mapa-mundo .pais:focus-visible .sinal{stroke:var(--tinta);stroke-width:2.4}
+@keyframes pais-pulsa{0%,100%{fill-opacity:.2}50%{fill-opacity:.95}}
+@keyframes pais-halo{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:1;transform:scale(1.5)}}
+@keyframes pais-onda{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(4.4)}}
+/* o pontinho passa pelas cores da bandeira, esmaecendo entre uma e outra */
+@keyframes sinal-cor{0%,100%{fill:var(--c1);opacity:1}17%{opacity:.4}33%{fill:var(--c2);opacity:1}50%{opacity:.4}67%{fill:var(--c3);opacity:1}83%{opacity:.4}}
+.mapa-paises{list-style:none;display:flex;flex-wrap:wrap;gap:4px 0;margin:clamp(10px,1.4vw,16px) 0 0;padding:0;font-size:14px;line-height:1.4;color:var(--grafite)}
+.mapa-paises li:not(:last-child)::after{content:"·";margin:0 .6em;color:var(--cinza)}
+
+.mapa-etica{max-width:52em;margin-top:clamp(20px,2.4vw,30px);font-size:15px;line-height:1.55;color:var(--grafite)}
+.mapa-etica a{color:var(--tinta);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+
+@media (prefers-reduced-motion:reduce){
+  .mapa-mundo .pais-forma{animation:none;fill-opacity:.7}
+  .mapa-mundo .halo,.mapa-mundo .onda{animation:none;display:none}
+  .mapa-mundo .sinal{animation:none}
+}
+@media (forced-colors:active){
+  .mapa-svg [filter]{filter:none}
+  .mapa-br .uf-ativa,.mapa-mundo .pais-forma,.mapa-mundo .terra.brasil{fill:CanvasText}
+  .mapa-br .sigla{fill:Canvas}
+  .mapa-mundo .sinal{fill:CanvasText;animation:none}
+}
+@media print{
+  .mapa-folha{box-shadow:none;background:none}
+  .mapa-mundo .pais-forma{animation:none;fill-opacity:.8}
+  .mapa-mundo .halo,.mapa-mundo .onda{display:none}
+}
+
+/* mapa único (16/12, 18h40): mundo com sinais também nos estados do Brasil */
+.mapa-legenda{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;margin-top:clamp(12px,1.6vw,20px);align-items:baseline}
+.mapa-legenda p{margin:0;font-size:12px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--grafite)}
+.mapa-legenda .mapa-paises{margin:0}
+.mapa-legenda abbr{text-decoration:none}
+.mapa-mundo .uf .pais-forma{stroke:#5a5a58;stroke-width:.3}
+.mapa-mundo .pais:hover,.mapa-mundo .pais:focus{position:relative}
+
+/* Cidades e setores (19/12/2026): só cidade, estado e setores, sem nomes nem quantidades */
+.mapa-cidades{margin-top:clamp(28px,3.4vw,44px)}
+.mapa-cid-titulo{font-size:13px;font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--grafite)}
+.mapa-cid-dica{margin-top:6px;font-size:15px;line-height:1.5;color:var(--grafite)}
+.mapa-ne{margin-top:clamp(12px,1.6vw,18px)}
+.mapa-ne .terra{fill:#e9e7e2;stroke:#fbfbf9;stroke-width:.8;stroke-linejoin:round}
+.mapa-ne .terra.ativa{fill:#d9d7d1}
+.mapa-ne .cidade{cursor:default;outline:none}
+.mapa-ne .alvo{fill:transparent}
+.mapa-ne .ponto{fill:var(--c1);stroke:#fbfbf9;stroke-width:1.6;transform-box:fill-box;transform-origin:center;transition:transform .25s ease;
+  animation:sinal-cor 9s ease-in-out infinite;animation-delay:calc(var(--i) * -.37s)}
+.mapa-ne .rotulo{opacity:0;pointer-events:none;transition:opacity .25s ease;filter:drop-shadow(0 8px 12px rgba(0,0,0,.22))}
+.mapa-ne .rotulo rect{fill:var(--folha)}
+.mapa-ne .rotulo text{font-size:18px;font-weight:500;letter-spacing:.02em;fill:var(--tinta)}
+.mapa-ne .rotulo .nota{font-size:14px;font-weight:400;letter-spacing:.01em;fill:var(--grafite)}
+.mapa-ne .cidade:hover .rotulo,.mapa-ne .cidade:focus .rotulo{opacity:1}
+.mapa-ne .cidade:hover .ponto,.mapa-ne .cidade:focus .ponto{transform:scale(1.6);animation-play-state:paused;opacity:1}
+.mapa-ne .cidade:focus-visible .ponto{stroke:var(--tinta)}
+.lista-cidades{list-style:none;margin:clamp(14px,1.8vw,22px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px 28px;font-size:15px;line-height:1.45}
+.lista-cidades li{border-top:1px solid rgba(0,0,0,.12);padding-top:8px}
+.lista-cidades b{font-weight:500;color:var(--tinta)}
+.lista-cidades abbr{text-decoration:none;font-size:13px;letter-spacing:.08em;color:var(--grafite)}
+.lista-cidades span{display:block;color:var(--grafite);font-size:14px}
+@media (prefers-reduced-motion:reduce){.mapa-ne .ponto{animation:none}}
+@media (forced-colors:active){.mapa-ne .ponto{fill:CanvasText;animation:none}}
+.mapa-ne .mapa-svg{max-width:860px;margin:0 auto}
+.lista-det{margin-top:clamp(12px,1.6vw,18px)}
+.lista-det summary{cursor:pointer;font-size:15px;font-weight:500;color:var(--tinta);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;padding:8px 0}
