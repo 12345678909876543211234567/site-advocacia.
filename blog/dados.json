@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16",
+ "atualizado": "2026-12-21",
  "apresentacao": "Artigos de Fernando Pinto de Araújo Neto, advogado e fundador do escritório, e o registro do que a imprensa publicou sobre a sua atuação, no Brasil e no exterior.",
  "autor": {
   "nome": "Fernando Pinto de Araújo Neto",
@@ -8,7 +8,23 @@
   "telefone": "+5584975007007",
   "telefone_exibido": "(84) 97500-7007"
  },
- "artigos": [],
+ "artigos": [
+  {
+   "id": "recuperacao-de-tributos-e-folha-nao-e-simples",
+   "data": "2026-12-21",
+   "titulo": "Recuperação de tributos e revisão da folha: não é simples",
+   "resumo": "Ofertas nas redes sociais tratam a recuperação de tributos e a reparametrização da folha como algo rápido e garantido. Não é, e os riscos podem ser graves.",
+   "paragrafos": [
+    "Há anos oriento os clientes do escritório sobre um cuidado que só cresce: ofertas, muitas delas nas redes sociais, que apresentam a recuperação de tributos ou a reparametrização da folha de pagamento como algo simples, rápido e garantido. Este texto formaliza essa orientação.",
+    "Identificar a tese, examinar o direito ao crédito e orientar a forma de recuperá-lo são atividades de consultoria e assessoria jurídicas, privativas da advocacia (Lei nº 8.906/1994, art. 1º, II). A OAB tem tratado a oferta desses serviços por quem não é inscrito como exercício ilegal da advocacia e captação irregular de clientela.",
+    "A folha de pagamento não é fonte automática de crédito. A não incidência da contribuição previdenciária depende da natureza de cada verba, examinada rubrica a rubrica, e há verbas em que os tribunais superiores confirmaram a contribuição, como o terço constitucional de férias gozadas (Tema 985 do STF, com efeitos desde 15/09/2020) e o salário-paternidade (Tema 740 do STJ).",
+    "A compensação também tem requisitos. Só se compensa crédito próprio, de tributo administrado pela Receita Federal; crédito de terceiros, título público e crédito de decisão judicial ainda não transitada em julgado tornam a compensação não declarada (Lei nº 9.430/1996, art. 74, § 12, II).",
+    "Os riscos ficam com a empresa e podem ser irreparáveis. A compensação indevida volta como cobrança, com acréscimos; havendo fraude, a multa qualificada é de 100%, e de 150% na reincidência (Lei nº 9.430/1996, art. 44, § 1º, VI e VII); e a declaração falsa às autoridades fazendárias pode configurar crime contra a ordem tributária, com pena de reclusão de 2 a 5 anos (Lei nº 8.137/1990, art. 1º, I). A Receita Federal tem deflagrado operações contra consultorias que transmitiram compensações com créditos inexistentes em nome dos clientes, e muitas empresas só descobrem o problema na inscrição em dívida ativa.",
+    "Crédito ainda não reconhecido não pode sustentar a operação. Folha, fornecedores, tributos correntes e planejamento de caixa não devem depender de valores que a Receita ainda pode rever e cobrar.",
+    "Se você suspeita de que alguma empresa oferece serviços privativos da advocacia ou soluções sem base legal, apure, consulte e denuncie: a Ouvidoria da Receita Federal recebe denúncias, e a Coordenação Nacional de Fiscalização da OAB recebe denúncias de exercício ilegal da advocacia. A inscrição de advogados e sociedades pode ser conferida no Cadastro Nacional da OAB. E quem já transmitiu compensações duvidosas ainda pode se autorregularizar, cancelando as declarações e pagando os débitos; nesse caso, segundo a Receita Federal, não há multa de ofício nem responsabilização penal."
+   ]
+  }
+ ],
  "na_imprensa_intro": [
   "Em setembro de 2026, Fernando Pinto acompanhou em Moscou as eleições para a Duma de Estado, a câmara baixa do parlamento russo, como observador internacional. Agências e jornais da Rússia e do Brasil publicaram as suas impressões.",
   "Em 2020, quando foi pré-candidato do Novo à Prefeitura do Natal, deu entrevistas e foi tema de reportagens do portal Agora RN sobre gestão pública, advocacia e a eleição municipal.",
