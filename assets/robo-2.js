@@ -163,6 +163,24 @@
     for (var i = 0; i < SITE.length; i++) if (SITE[i].chaves.test(n)) return SITE[i];
     return null;
   }
+  // Folha de pagamento e recuperação de créditos (pedido do escritório, 21/12/2026): toda resposta sobre esses temas
+  // termina com uma observação de cautela, discreta e variada, e o link para a advertência da página de recuperação.
+  var TEMA_FOLHA = /\b(folha|folhas de pagamento|contribu\w* previdenciari\w*|inss|previdenciari\w*|verbas? (indenizatori|trabalhist|salaria)\w*|terco de ferias|aviso previo|salario.maternidade|rat|fap|contribuic\w* (a|para|de) terceiros|desoneracao|recupera\w* (de )?(credito|tributo|ativo|imposto)\w*|credito\w* (tributari|fiscal|fiscais|previdenciari)\w*|compensac\w*|restitui\w*|per.?dcomp|dcomp|indebito)\b/;
+  var CAUTELAS = [
+    'Um cuidado: propostas de “revisão da folha” com ganho garantido costumam ignorar que cada verba tem tratamento próprio, e há verbas em que os tribunais confirmaram a contribuição. Vale saber quem assina a tese.',
+    'Antes de usar qualquer crédito, confirme que ele é da própria empresa e já está reconhecido: compensação indevida volta depois como cobrança, com acréscimos e, havendo falsidade, multa de ofício.',
+    'A Receita Federal tem alertado para ofertas de créditos e compensações “milagrosas”. Analisar o direito ao crédito é consultoria jurídica, atividade privativa de advogado (Lei nº 8.906/1994, art. 1º, II).',
+    'Crédito ainda não reconhecido não deve sustentar o caixa: enquanto a compensação não é homologada, o valor pode ser revisto e cobrado. Desconfie de pressa e de percentuais fixados de antemão.',
+    'Só se compensa crédito próprio; crédito de terceiros, título público ou decisão judicial sem trânsito em julgado tornam a compensação não declarada (Lei nº 9.430/1996, art. 74, § 12). Prudência com atalhos.'
+  ];
+  var cautelaVez = Math.floor(Math.random() * CAUTELAS.length);
+  function temaFolha(pergunta) { return TEMA_FOLHA.test(norm(pergunta)); }
+  function cautelaFolha(m, comFrase) {
+    if (comFrase) { p(m, CAUTELAS[cautelaVez % CAUTELAS.length]); cautelaVez += 1; }
+    var e = p(m, ''); e.className = 'robo-cautela';
+    link(e, 'Ver a advertência do escritório sobre ofertas de recuperação de créditos', 'recuperacao.html#cautela');
+  }
+
   function complexa(pergunta) {
     var n = norm(pergunta);
     if (palavras(pergunta).length > PARAMETROS.maxPalavrasBasica) return true;
@@ -396,16 +414,19 @@
       var espera = digitandoAte(usaIA ? perguntarIA(pergunta, r) : Promise.resolve(null));
       espera.then(function (textoIA) {
         var resp = fala('robo', function (m) {
-          if (etica) return respostaEtica(m, assunto, area);
-          if (outorga) return respostaOutorga(m, assunto, area);
+          var folha = temaFolha(pergunta);
+          if (etica) { respostaEtica(m, assunto, area); if (folha) cautelaFolha(m, true); return; }
+          if (outorga) { respostaOutorga(m, assunto, area); if (folha) cautelaFolha(m, true); return; }
           if (r && r.cautela) {
             p(m, 'Esse tema pede análise cuidadosa de cada situação antes de qualquer conclusão. É informação que depende de outorga.');
             var e1 = p(m, ''); link(e1, 'Ler o informe: ' + r.titulo, 'monitor/' + r.id + '.html');
+            if (folha) cautelaFolha(m, true);
             return convite(m, assunto, area);
           }
           if (textoIA) textoIA.split(/\n{2,}/).forEach(function (t) { if (t.trim()) p(m, t.trim()); });
           else if (!r) {
             p(m, 'Não tenho, aqui no site, uma base legal segura para responder a essa pergunta. Questões assim dependem de análise do time, que é serviço sujeito a outorga.');
+            if (folha) cautelaFolha(m, true);
             return convite(m, assunto, area);
           }
           else {
@@ -414,6 +435,7 @@
             if (lei) p(m, 'Base legal: ' + lei + '.');
           }
           if (r && r.id !== idInforme) { var e2 = p(m, ''); link(e2, 'Ler o informe completo', 'monitor/' + r.id + '.html'); }
+          if (folha) cautelaFolha(m, !textoIA);
           p(m, r ? 'Como isso se aplica à sua empresa é análise que depende de outorga.' : 'Como isso se aplica ao seu caso é análise do time, que depende de outorga.');
           convite(m, assunto, area);
         });

@@ -469,7 +469,7 @@ RECUPERACAO_ATUALIZADO = '2026-12-18'
 RECUPERACAO_PUBLICO = True
 tem_recuperacao = os.path.exists(os.path.join(RAIZ, 'recuperacao', 'conteudo.html'))
 if tem_recuperacao:
-    extra_rec = '<link rel="stylesheet" href="assets/simulador-3.css">\n<link rel="stylesheet" href="assets/recuperacao-1.css">\n'
+    extra_rec = '<link rel="stylesheet" href="assets/simulador-3.css">\n<link rel="stylesheet" href="assets/recuperacao-2.css">\n'
     if RECUPERACAO_PUBLICO:
         cab_rec = cab.replace('<a href="recuperacao.html">', '<a href="recuperacao.html" aria-current="page">')
     else:

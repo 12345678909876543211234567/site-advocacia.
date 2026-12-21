@@ -1051,6 +1051,25 @@ ce925c0	Imprimir ou salvar em PDF
 8dea60d	Recuperação de ativos fiscais: teses e simuladores | Fernando Pinto Advogados
 8ff5366	As teses tributárias que devolvem dinheiro às empresas, com fontes oficiais e um simulador de estimativa para cada uma. Cálculo feito no navegador, de caráter informativo.
 185cd31	Recuperação de ativos fiscais
+ad7dd3e	Advertência: ofertas de recuperação de créditos e de revisão da folha
+de7084a	Têm se multiplicado ofertas de “recuperação de ativos fiscais”, “recuperação de tributos” e “revisão da folha de pagamento” feitas por empresas que não são sociedades de advocacia. Muitas apresentam como produto pronto aquilo que depende de análise jurídica individual, e a Receita Federal tem deflagrado operações contra consultorias que transmitiram, em nome dos clientes, compensações com créditos inexistentes.
+4785888	<1>Atividade privativa da advocacia.</1> Identificar teses, examinar o direito ao crédito e orientar a forma de recuperá-lo são atividades de consultoria e assessoria jurídicas, privativas de advogado (Lei nº 8.906/1994, art. 1º, II). São nulos os atos privativos praticados por quem não é inscrito na OAB (art. 4º), e é vedada a divulgação de advocacia em conjunto com outra atividade (art. 1º, § 3º).
+c4829cc	<1>A folha não é fonte automática de crédito.</1> A não incidência da contribuição previdenciária depende da natureza de cada verba, examinada rubrica a rubrica e à luz da jurisprudência vinculante. Em algumas verbas os tribunais superiores confirmaram a incidência, como o terço constitucional de férias gozadas (Tema 985 do STF, com efeitos desde 15/09/2020) e o salário-paternidade (Tema 740 do STJ). Promessa de “revisão integral da folha” com ganho percentual fixado de antemão não tem base técnica.
+c332083	<1>A compensação tem requisitos legais.</1> Só se compensa crédito próprio, apurado pelo contribuinte, de tributo administrado pela Receita Federal. Crédito de terceiros, título público e crédito de decisão judicial ainda não transitada em julgado tornam a compensação “não declarada” (Lei nº 9.430/1996, art. 74, caput e § 12, II, “a”, “c” e “d”).
+c05c92e	<1>Os riscos ficam com a empresa.</1> A compensação indevida leva à cobrança do débito com os acréscimos legais e, se houver falsidade na declaração, à multa de ofício de 100%, que pode chegar a 150% na reincidência (Lei nº 9.430/1996, art. 44, § 1º, VI e VII; Tema 863 do STF), além de possível responsabilização penal, conforme nota de esclarecimento da Receita Federal de 2026. Não raro, a empresa só percebe o problema quando o débito é inscrito em dívida ativa.
+7deac85	<1>Crédito “rápido” não pode sustentar a operação.</1> Enquanto a compensação não estiver definitivamente homologada, o valor pode ser revisto e cobrado. Folha, fornecedores, tributos correntes e planejamento de caixa não devem depender de créditos ainda não reconhecidos.
+b972ff6	Antes de contratar
+e15a3a5	Confira se quem oferece é advogado inscrito ou sociedade de advocacia registrada, no <1>Cadastro Nacional da OAB</1>.
+6f52cbc	Peça a tese por escrito, verba a verba, com a base legal e a posição contrária.
+0d112fd	Desconfie de créditos de terceiros, títulos públicos antigos, “cessão” de créditos judiciais e cobrança de percentual elevado sobre o tributo “economizado” já na transmissão das compensações.
+6698f8c	Não entregue certificado digital nem procuração eletrônica ampla no e-CAC a quem você não identificou.
+3a93a30	Se a empresa já transmitiu compensações duvidosas, ainda pode se autorregularizar, cancelando as declarações e pagando os débitos; nesse caso, segundo a Receita Federal, não há multa de ofício nem responsabilização penal.
+e62fdfa	Advertência de caráter informativo (Provimento nº 205/2021 do CFOAB, art. 3º), que não se refere a nenhuma empresa em particular.
+9c73ca6	Receita Federal: nota de esclarecimento sobre créditos de terceiros (2026)
+f4974b4	Receita Federal: Cartilha de Combate às Fraudes Fiscais e Tributárias
+27a24eb	Receita Federal: não caia em fraudes tributárias
+c29b646	Receita Federal: Ouvidoria, para denúncias
+fe0a5e0	Lei nº 8.906/1994 (Estatuto da Advocacia)
 8250b59	as simulações desta página têm caráter meramente informativo, na forma do art. 39 do Código de Ética e Disciplina da OAB e do art. 3º, caput, do Provimento nº 205/2021 do Conselho Federal da OAB (CFOAB), e não constituem consulta, parecer ou orientação jurídica;
 febdc84	os valores são meras estimativas, calculadas a partir dos dados que eu informar e de parâmetros gerais da legislação; várias nuances do caso concreto precisam ser observadas, e não há promessa de resultado, vedada pelo art. 6º, parágrafo único, do Provimento nº 205/2021 do CFOAB;
 e367d03	os números só são apurados depois dos procedimentos próprios, inclusive a outorga de procuração, a análise de documentos e o exame de outras demandas que a empresa possua na esfera administrativa ou judicial; a estimativa é de caráter meramente preliminar, sem definição específica, que só pode ser conhecida após a apresentação de documentos e a especificação de todos os itens que venham a ser exigidos, agora ou pelos órgãos fiscais competentes;
@@ -1147,6 +1166,7 @@ f724206	Receita bruta dos últimos 12 meses (R$)
 219cad0	Algumas verbas pagas aos empregados não podem sofrer a contribuição previdenciária do empregador: o salário-maternidade (Tema 72 do STF), o aviso prévio indenizado (Tema 478 do STJ) e os 15 primeiros dias de afastamento antes do auxílio-doença (Tema 738 do STJ). A Receita Federal está vinculada ao Tema 72, que alcança também o RAT e as contribuições a terceiros. As férias indenizadas e o seu adicional já ficam fora da base por lei.
 a7d916d	<1>Base legal:</1> Lei nº 8.212/1991, art. 22, I e II (20% e RAT de 1%, 2% ou 3%) e art. 28, § 9º, "d"; Tema 72 do STF (RE 576.967) e Pareceres SEI nº 18.361/2020 e 19.424/2020; REsp 1.230.957/RS (Temas 478 e 738 do STJ).
 75d9fa7	<1>Posição contrária:</1> o terço de férias gozadas sofre a contribuição (Tema 985 do STF, com efeitos desde 15/09/2020), assim como o salário-paternidade (Tema 740 do STJ). A contribuição do empregado sobre o salário-maternidade não está abrangida pela tese. No Simples, a contribuição patronal está dentro do DAS, salvo no Anexo IV.
+c152144	<1>Cautela:</1> desconfie de promessas de “revisão integral da folha” com ganho garantido. Veja a <2>advertência do escritório</2>.
 bef3ae2	Receita Federal: jurisprudência vinculante sobre contribuições previdenciárias
 2597d98	STJ: Temas 478, 737, 738 e 740
 daae0bf	Lei nº 8.212/1991

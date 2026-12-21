@@ -3789,3 +3789,23 @@ ab56c19 CBS and IBS implementation schedule
 b76c67d Contracts with a pass-through or tax rebalancing clause
 39919f8 Tracking of PIS/Pasep and Cofins credits on 31/12/2026
 166583b Copy of the joint statement of 19/12/2026
+ad7dd3e Warning: offers of tax credit recovery and payroll review
+de7084a Offers of “tax asset recovery”, “tax recovery” and “payroll review” made by companies that are not law firms have been multiplying. Many present as a ready-made product something that depends on individual legal analysis, and the Federal Revenue Service has launched operations against consultancies that filed, in their clients’ names, offsets based on non-existent credits.
+4785888 <1>An activity reserved to lawyers.</1> Identifying legal theses, examining the right to a credit and advising on how to recover it are legal consulting and advisory activities, reserved to lawyers (Law No. 8.906/1994, art. 1, II). Acts reserved to lawyers performed by anyone not enrolled with the Brazilian Bar Association (OAB) are null (art. 4), and advertising legal practice together with another activity is prohibited (art. 1, § 3).
+c4829cc <1>Payroll is not an automatic source of credit.</1> Whether the social security contribution applies depends on the nature of each payment, examined item by item and in light of binding case law. For some payments the higher courts have confirmed that the contribution applies, such as the constitutional one-third bonus on vacations taken (STF Theme 985, effective from 09/15/2020) and paternity pay (STJ Theme 740). A promise of a “full payroll review” with a percentage gain set in advance has no technical basis.
+c332083 <1>Offsetting has legal requirements.</1> Only the taxpayer’s own credit, calculated by the taxpayer, relating to a tax administered by the Federal Revenue Service, can be offset. Third-party credits, public bonds and credits from a court decision that is not yet final make the offset “deemed not declared” (Law No. 9.430/1996, art. 74, caput and § 12, II, “a”, “c” and “d”).
+c05c92e <1>The risks stay with the company.</1> An improper offset leads to collection of the debt with legal charges and, if the declaration is false, to an ex officio penalty of 100%, which may reach 150% for repeat offenses (Law No. 9.430/1996, art. 44, § 1, VI and VII; STF Theme 863), as well as possible criminal liability, according to a 2026 clarification note from the Federal Revenue Service. Often the company only notices the problem when the debt is entered in the federal debt roll.
+7deac85 <1>“Fast” credit cannot sustain the operation.</1> Until the offset is definitively ratified, the amount may be reviewed and collected. Payroll, suppliers, current taxes and cash planning should not depend on credits not yet recognized.
+b972ff6 Before hiring
+e15a3a5 Check whether whoever makes the offer is an enrolled lawyer or a registered law firm, in the <1>OAB National Register</1>.
+6f52cbc Ask for the thesis in writing, payment by payment, with the legal basis and the opposing position.
+0d112fd Be wary of third-party credits, old public bonds, “assignment” of court credits and a high percentage charged on the tax “saved” as soon as the offsets are filed.
+6698f8c Do not hand over a digital certificate or a broad electronic power of attorney in e-CAC to anyone you have not identified.
+3a93a30 If the company has already filed questionable offsets, it can still regularize voluntarily by cancelling the declarations and paying the debts; in that case, according to the Federal Revenue Service, there is no ex officio penalty or criminal liability.
+e62fdfa Warning of an informative nature (CFOAB Provision No. 205/2021, art. 3), which does not refer to any particular company.
+9c73ca6 Federal Revenue Service: clarification note on third-party credits (2026)
+f4974b4 Federal Revenue Service: Guide to Combating Tax Fraud
+27a24eb Federal Revenue Service: don’t fall for tax fraud
+c29b646 Federal Revenue Service: Ombudsman, for reports
+fe0a5e0 Law No. 8.906/1994 (Statute of the Legal Profession)
+c152144 <1>Caution:</1> be wary of promises of a “full payroll review” with a guaranteed gain. See the <2>firm’s warning</2>.
