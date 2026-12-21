@@ -200,3 +200,5 @@
 @media (max-width:720px){.quadro-uso-cabeca{grid-template-columns:1fr}}
 @media print{.robo-botao,.robo-gancho,.robo-painel,.quadro-uso,.quadro-uso-secao{display:none!important}}
 @media (prefers-reduced-motion:reduce){.fpia *,.robo-botao svg,.robo-botao::before,.robo-botao,.robo-msg.digitando i{animation:none!important}.robo-botao,.quadro-uso-item{transition:none}}
+.robo-alerta{margin-top:10px;padding:8px 0 2px 10px;border-left:2px solid #000;font-size:.94em}
+.robo-alerta p+ul{margin-top:6px}

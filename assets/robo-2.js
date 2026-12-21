@@ -163,6 +163,25 @@
     for (var i = 0; i < SITE.length; i++) if (SITE[i].chaves.test(n)) return SITE[i];
     return null;
   }
+  // Folha de pagamento e recuperação de tributos (pedido do escritório, 21/12/2026): toda resposta sobre esses temas
+  // termina com o alerta abaixo, no bate-papo, sobre ofertas que tratam o assunto como simples (sem página fixa no site).
+  var TEMA_FOLHA = /\b(folha|folhas de pagamento|reparametriza\w*|contribu\w* previdenciari\w*|inss|previdenciari\w*|verbas? (indenizatori|trabalhist|salaria)\w*|terco de ferias|aviso previo|salario.maternidade|rat|fap|contribuic\w* (a|para|de) terceiros|desoneracao|recupera\w* (de )?(credito|tributo|ativo|imposto)\w*|credito\w* (tributari|fiscal|fiscais|previdenciari)\w*|compensac\w*|restitui\w*|per.?dcomp|dcomp|indebito)\b/;
+  var CANAIS = [
+    ['Ouvidoria da Receita Federal', 'https://www.gov.br/receitafederal/pt-br/canais_atendimento/ouvidoria'],
+    ['Fiscalização da OAB (exercício ilegal da advocacia)', 'https://fiscalizacao.oab.org.br/home/denuncie'],
+    ['Cadastro Nacional da OAB', 'https://consulta.oab.org.br/']
+  ];
+  function temaFolha(pergunta) { return TEMA_FOLHA.test(norm(pergunta)); }
+  function alertaFolha(m) {
+    var a = el('div', 'robo-alerta');
+    p(a, 'Aproveitando a sua consulta, um alerta: cuidado com o que é oferecido nas redes sociais como se a recuperação de tributos ou a reparametrização da folha fosse algo simples. Não é, e os riscos podem ser irreparáveis, da multa qualificada de 100% a 150% (Lei nº 9.430/1996, art. 44, § 1º) a processo por crime contra a ordem tributária (Lei nº 8.137/1990, art. 1º).');
+    p(a, 'Se suspeitar que alguma empresa oferece serviços privativos da advocacia ou soluções sem base legal, apure, consulte e denuncie:');
+    var ul = el('ul');
+    CANAIS.forEach(function (c) { var li = el('li'); var x = link(li, c[0], c[1]); x.target = '_blank'; x.rel = 'noopener'; ul.appendChild(li); });
+    a.appendChild(ul);
+    m.appendChild(a);
+  }
+
   function complexa(pergunta) {
     var n = norm(pergunta);
     if (palavras(pergunta).length > PARAMETROS.maxPalavrasBasica) return true;
@@ -396,16 +415,19 @@
       var espera = digitandoAte(usaIA ? perguntarIA(pergunta, r) : Promise.resolve(null));
       espera.then(function (textoIA) {
         var resp = fala('robo', function (m) {
-          if (etica) return respostaEtica(m, assunto, area);
-          if (outorga) return respostaOutorga(m, assunto, area);
+          var folha = temaFolha(pergunta);
+          if (etica) { respostaEtica(m, assunto, area); if (folha) alertaFolha(m); return; }
+          if (outorga) { respostaOutorga(m, assunto, area); if (folha) alertaFolha(m); return; }
           if (r && r.cautela) {
             p(m, 'Esse tema pede análise cuidadosa de cada situação antes de qualquer conclusão. É informação que depende de outorga.');
             var e1 = p(m, ''); link(e1, 'Ler o informe: ' + r.titulo, 'monitor/' + r.id + '.html');
+            if (folha) alertaFolha(m);
             return convite(m, assunto, area);
           }
           if (textoIA) textoIA.split(/\n{2,}/).forEach(function (t) { if (t.trim()) p(m, t.trim()); });
           else if (!r) {
             p(m, 'Não tenho, aqui no site, uma base legal segura para responder a essa pergunta. Questões assim dependem de análise do time, que é serviço sujeito a outorga.');
+            if (folha) alertaFolha(m);
             return convite(m, assunto, area);
           }
           else {
@@ -415,6 +437,7 @@
           }
           if (r && r.id !== idInforme) { var e2 = p(m, ''); link(e2, 'Ler o informe completo', 'monitor/' + r.id + '.html'); }
           p(m, r ? 'Como isso se aplica à sua empresa é análise que depende de outorga.' : 'Como isso se aplica ao seu caso é análise do time, que depende de outorga.');
+          if (folha) alertaFolha(m);
           convite(m, assunto, area);
         });
         registrar(pergunta, (textoIA ? '[IA] ' : '[site] ') + resp.innerText.replace(/\s+\n/g, '\n').trim());
@@ -656,7 +679,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia7';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia8';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }
