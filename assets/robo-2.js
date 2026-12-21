@@ -52,8 +52,13 @@
     ['Vende ou presta serviço para o exterior?', 'Quais tributos incidem na exportação de serviços?'],
     ['Holding familiar: para que serve?', 'O que é uma holding familiar e para que serve?'],
     ['Investimento estrangeiro no Brasil: o que a lei exige?', 'Quais registros a lei exige para o investimento estrangeiro direto no Brasil?'],
-    ['Recebeu um auto de infração? Veja o que a lei prevê.', 'Quais são os prazos e as etapas de defesa contra um auto de infração federal?']
-  ];
+    ['Recebeu um auto de infração? Veja o que a lei prevê.', 'Quais são os prazos e as etapas de defesa contra um auto de infração federal?'],
+    ['Verbas da folha: quais têm contribuição?', 'Quais verbas da folha de pagamento têm ou não contribuição previdenciária patronal?'],
+    ['Crédito de ação judicial: como compensar?', 'Como funciona a compensação de crédito de ação judicial transitada em julgado?'],
+    ['Terço de férias: o que o STF decidiu?', 'O que o STF decidiu sobre a contribuição no terço de férias (Tema 985)?'],
+    ['Dívida ativa da União: Edital PGFN 6/2026.', 'Como funciona a transação do Edital 6/2026 da PGFN?', '2027-01-29T22:00:00Z'],
+    ['Licitação: prazos de impugnação e recurso.', 'Quais os prazos para impugnar o edital e recorrer na licitação pela Lei 14.133?']
+  ].filter(function (g) { return !g[2] || Date.parse(g[2]) > Date.now(); });
 
   // ---------------------------------------------------------------- utilidades
   var src = (d.currentScript && d.currentScript.src) || '';
@@ -105,8 +110,53 @@
   }
 
   // ---------------------------------------------------------------- base do Monitor
-  var base = null, carregando = null;
+  var base = null, carregando = null, fichas = null;
+  // Fichas conferidas em fonte oficial (assets/robo-base-1.json, rodadas de melhoria de 21/12/2026): respostas detalhadas,
+  // com as nuances, prazos e fontes, usadas antes do Monitor. Ficha com data "ate" sai do ar sozinha depois dessa data.
+  function carregarFichas() {
+    if (fichas) return Promise.resolve(fichas);
+    return fetch(raiz + 'assets/robo-base-1.json?v=1', { cache: 'no-cache' })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var agora = Date.now();
+        j.fichas = (j.fichas || []).filter(function (f) { return !f.ate || Date.parse(f.ate) > agora; }).map(function (f) {
+          f.re = (f.chaves || []).map(function (x) { return new RegExp(x); });
+          f.rePeso = (f.peso || []).map(function (x) { return new RegExp(x); });
+          return f;
+        });
+        (j.verbas || []).forEach(function (v) { v.re = v.chaves.map(function (x) { return new RegExp(x); }); });
+        fichas = j;
+        return fichas;
+      })
+      .catch(function () { fichas = { fichas: [], verbas: [] }; return fichas; });
+  }
+  function acharFicha(pergunta) {
+    if (!fichas) return null;
+    var n = norm(pergunta), melhor = null, nota = 0;
+    fichas.fichas.forEach(function (f) {
+      var s = f.re.filter(function (re) { return re.test(n); }).length;
+      if (!s) return;
+      s += 2 * f.rePeso.filter(function (re) { return re.test(n); }).length;
+      if (s > nota) { nota = s; melhor = f; }
+    });
+    // uma verba específica da folha leva à ficha das verbas, salvo se outra ficha tiver aderência maior
+    var vs = verbasDa(pergunta);
+    if (vs.length && vs.length < fichas.verbas.length && (!melhor || nota < 3 || melhor.id === 'exclusao-base')) {
+      var fv = fichas.fichas.filter(function (f) { return f.id === 'verbas-da-folha'; })[0];
+      if (fv && !(melhor && melhor.id === 'tema-985-terco-de-ferias')) return fv;
+    }
+    return melhor;
+  }
+  function verbasDa(pergunta) {
+    if (!fichas) return [];
+    var n = norm(pergunta);
+    return fichas.verbas.filter(function (v) { return v.re.some(function (re) { return re.test(n); }); });
+  }
+  function temaCompensacao(pergunta) {
+    return /\b(compens\w*|per ?dcomp|dcomp|restitui\w*|ressarci\w*|habilita\w* de credito|credito\w* (tributari|fiscal|fiscais|judicia|de pis|de cofins|previdenciari)\w*)\b/.test(norm(pergunta));
+  }
   function carregarBase() {
+    carregarFichas();
     if (base) return Promise.resolve(base);
     if (carregando) return carregando;
     carregando = fetch(raiz + 'monitor/dados.json', { cache: 'no-cache' })
@@ -400,33 +450,95 @@
     return Promise.race([pedido, tempo]);
   }
 
+  function avisoConformidade(m) {
+    if (!fichas || !fichas.avisoConformidade) return;
+    var e = p(m, fichas.avisoConformidade + ' ');
+    e.className = 'robo-conformidade';
+    var a = link(e, 'Ver a orientação da Receita', fichas.linkConformidade[1]); a.target = '_blank'; a.rel = 'noopener';
+  }
+  function respostaFicha(m, f, pergunta) {
+    var vs = f.verbas ? verbasDa(pergunta) : [], todas = !vs.length || vs.length >= (fichas.verbas || []).length;
+    if (f.verbas && !todas) p(m, vs.length > 1 ? 'Situação das verbas que você citou:' : 'Situação da verba que você citou:');
+    else (f.resumo || []).forEach(function (t) { p(m, t); });
+    if (f.verbas) {
+      var lista = todas ? fichas.verbas : vs;
+      var grupos = todas ? ['ni', 'mod', 'inc', 'disc'] : [null];
+      grupos.forEach(function (g) {
+        var itens = lista.filter(function (v) { return g === null || v.situacao === g; });
+        if (!itens.length) return;
+        var caixa = m;
+        if (todas) { caixa = el('details', 'robo-secao'); caixa.appendChild(el('summary', null, fichas.situacoes[g] + ' (' + itens.length + ')')); m.appendChild(caixa); }
+        var ul = el('ul', 'robo-verbas');
+        itens.forEach(function (v) {
+          var li = el('li');
+          li.appendChild(el('span', 'robo-situacao s-' + v.situacao, fichas.situacoes[v.situacao]));
+          li.appendChild(el('b', null, ' ' + v.nome + ': '));
+          li.appendChild(d.createTextNode(v.texto));
+          ul.appendChild(li);
+        });
+        caixa.appendChild(ul);
+      });
+      if (!todas) {
+        p(m, 'Regra geral: ' + f.resumo[0]);
+        p(m, 'Pergunte por "verbas da folha" para ver a lista completa.').className = 'robo-dica-texto';
+      }
+    }
+    (f.secoes || []).forEach(function (s) {
+      var det = el('details', 'robo-secao');
+      det.appendChild(el('summary', null, s.t));
+      var ul = el('ul');
+      s.itens.forEach(function (i) { ul.appendChild(el('li', null, i)); });
+      det.appendChild(ul);
+      m.appendChild(det);
+    });
+    if (f.fontes && f.fontes.length) {
+      var det2 = el('details', 'robo-secao robo-fontes');
+      det2.appendChild(el('summary', null, 'Fontes oficiais'));
+      var ul2 = el('ul');
+      f.fontes.forEach(function (x) { var li = el('li'); var a = link(li, x[0], x[1]); a.target = '_blank'; a.rel = 'noopener'; ul2.appendChild(li); });
+      det2.appendChild(ul2);
+      m.appendChild(det2);
+    }
+    p(m, 'Conferido em ' + fichas.conferido + ', em fontes oficiais. Informação geral, sem promessa de resultado.').className = 'robo-conferido';
+  }
   function responder(pergunta) {
-    carregarBase().then(function () {
-      var r = sobreEsteInforme(pergunta) ? (base || []).filter(function (x) { return x.id === idInforme; })[0] : melhorInforme(pergunta);
-      var site = !r && sobreOSite(pergunta);
+    Promise.all([carregarBase(), carregarFichas()]).then(function () {
+      var fic = sobreEsteInforme(pergunta) ? null : acharFicha(pergunta);
+      var r = fic ? null : (sobreEsteInforme(pergunta) ? (base || []).filter(function (x) { return x.id === idInforme; })[0] : melhorInforme(pergunta));
+      var site = !r && !fic && sobreOSite(pergunta);
       if (site) return respostaSite(site); // perguntas sobre o uso do site não contam como pergunta jurídica
       if (PARAMETROS.pedirDados && PARAMETROS.ia && !dados) { pendente = pergunta; return pedirDados(); }
       juridicas += 1;
       sessionStorage.setItem('robo-juridicas', juridicas);
-      var assunto = r ? 'Monitor: ' + r.titulo : 'Contato pelo site';
-      var area = r ? r.area : '';
+      var assunto = fic ? 'Assistente: ' + fic.titulo : (r ? 'Monitor: ' + r.titulo : 'Contato pelo site');
+      var area = fic ? (fic.folha || fic.compensacao || /pgfn|985/.test(fic.id) ? 'Fiscal' : '') : (r ? r.area : '');
       var etica = juridicas > PARAMETROS.perguntasLivres, outorga = !etica && complexa(pergunta);
-      var usaIA = !etica && !outorga && !(r && r.cautela);
+      var usaIA = !etica && !outorga && !fic && !(r && r.cautela);
       var espera = digitandoAte(usaIA ? perguntarIA(pergunta, r) : Promise.resolve(null));
       espera.then(function (textoIA) {
         var resp = fala('robo', function (m) {
-          var folha = temaFolha(pergunta);
+          var folha = temaFolha(pergunta) || !!(fic && fic.folha);
+          var comp = temaCompensacao(pergunta) || !!(fic && fic.compensacao);
           if (etica) { respostaEtica(m, assunto, area); if (folha) alertaFolha(m); return; }
-          if (outorga) { respostaOutorga(m, assunto, area); if (folha) alertaFolha(m); return; }
+          if (outorga) { respostaOutorga(m, assunto, area); if (comp) avisoConformidade(m); if (folha) alertaFolha(m); return; }
+          if (fic) {
+            respostaFicha(m, fic, pergunta);
+            p(m, 'Como isso se aplica à sua empresa é análise do time, que depende de outorga.');
+            if (comp) avisoConformidade(m);
+            if (folha) alertaFolha(m);
+            return convite(m, assunto, area);
+          }
           if (r && r.cautela) {
             p(m, 'Esse tema pede análise cuidadosa de cada situação antes de qualquer conclusão. É informação que depende de outorga.');
             var e1 = p(m, ''); link(e1, 'Ler o informe: ' + r.titulo, 'monitor/' + r.id + '.html');
+            if (comp) avisoConformidade(m);
             if (folha) alertaFolha(m);
             return convite(m, assunto, area);
           }
           if (textoIA) textoIA.split(/\n{2,}/).forEach(function (t) { if (t.trim()) p(m, t.trim()); });
           else if (!r) {
             p(m, 'Não tenho, aqui no site, uma base legal segura para responder a essa pergunta. Questões assim dependem de análise do time, que é serviço sujeito a outorga.');
+            if (comp) avisoConformidade(m);
             if (folha) alertaFolha(m);
             return convite(m, assunto, area);
           }
@@ -437,6 +549,7 @@
           }
           if (r && r.id !== idInforme) { var e2 = p(m, ''); link(e2, 'Ler o informe completo', 'monitor/' + r.id + '.html'); }
           p(m, r ? 'Como isso se aplica à sua empresa é análise que depende de outorga.' : 'Como isso se aplica ao seu caso é análise do time, que depende de outorga.');
+          if (comp) avisoConformidade(m);
           if (folha) alertaFolha(m);
           convite(m, assunto, area);
         });
@@ -679,7 +792,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia8';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia9';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }

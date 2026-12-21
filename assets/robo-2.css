@@ -202,3 +202,19 @@
 @media (prefers-reduced-motion:reduce){.fpia *,.robo-botao svg,.robo-botao::before,.robo-botao,.robo-msg.digitando i{animation:none!important}.robo-botao,.quadro-uso-item{transition:none}}
 .robo-alerta{margin-top:10px;padding:8px 0 2px 10px;border-left:2px solid #000;font-size:.94em}
 .robo-alerta p+ul{margin-top:6px}
+/* respostas detalhadas (fichas conferidas, 21/12/2026): seções que abrem com um toque, situação de cada verba, fontes */
+.robo-msg details.robo-secao{margin-top:8px;border-top:1px solid var(--robo-fio);padding-top:6px}
+.robo-msg details.robo-secao>summary{cursor:pointer;font-weight:600;list-style:none;display:flex;align-items:center;gap:6px}
+.robo-msg details.robo-secao>summary::-webkit-details-marker{display:none}
+.robo-msg details.robo-secao>summary::before{content:"+";display:inline-block;width:1em;text-align:center;font-weight:400}
+.robo-msg details.robo-secao[open]>summary::before{content:"\2212"}
+.robo-msg details.robo-secao>ul{margin-top:6px}
+.robo-msg details.robo-secao li+li,.robo-verbas li+li{margin-top:5px}
+.robo-verbas{list-style:none;padding-left:0!important;margin-top:6px!important}
+.robo-situacao{display:inline-block;font-size:.78em;line-height:1;padding:3px 6px;margin-right:2px;border:1px solid #000;white-space:nowrap;vertical-align:1px}
+.robo-situacao.s-ni{background:#e3f3e0;border-color:#3aa463}
+.robo-situacao.s-inc{background:#f3f2ef;border-color:#8b8a88}
+.robo-situacao.s-mod{background:#fff6d6;border-color:#c89232}
+.robo-situacao.s-disc{background:#e6f1f8;border-color:#5ab6e6}
+.robo-msg p.robo-conferido,.robo-msg p.robo-dica-texto{font-size:.85em;color:#6b6a68}
+.robo-msg p.robo-conformidade{margin-top:10px;padding:6px 0 2px 10px;border-left:2px solid #c89232;font-size:.94em}

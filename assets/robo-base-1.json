@@ -1,0 +1,1039 @@
+{
+ "versao": "2026-12-21",
+ "conferido": "21/12/2026",
+ "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
+ "linkConformidade": [
+  "Receita Federal: operação de conformidade em PER/DCOMP (março/2026)",
+  "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/conformidade-tributaria/marco-2026-operacao-de-conformidade-em-perdcomp"
+ ],
+ "situacoes": {
+  "ni": "Não incide",
+  "inc": "Incide",
+  "mod": "Modulado",
+  "disc": "Em discussão"
+ },
+ "fichas": [
+  {
+   "id": "edital-pgfn-6-2026",
+   "ate": "2027-01-29T22:00:00Z",
+   "chaves": [
+    "\\btransac",
+    "\\bedital\\b",
+    "\\bpgfn\\b",
+    "divida ativa",
+    "\\bregularize\\b",
+    "negociar (a )?divida",
+    "\\binscrit\\w* em divida"
+   ],
+   "peso": [
+    "edital (n )?6",
+    "transacao (tributaria|por adesao)"
+   ],
+   "titulo": "Transação na PGFN: Edital nº 6/2026",
+   "resumo": [
+    "O Edital PGDAU nº 6/2026 da PGFN, prorrogado pelo Edital nº 10/2026, permite negociar dívidas inscritas em dívida ativa da União por adesão até as 19h (horário de Brasília) de 29 de janeiro de 2027, com base na Lei nº 13.988/2020.",
+    "A adesão é feita no Regularize, em Negociar Dívida > Acesso ao Sistema de Negociações, opção Adesão > Simular/Negociar. As condições dependem da modalidade e do perfil do devedor."
+   ],
+   "secoes": [
+    {
+     "t": "Conforme a capacidade de pagamento",
+     "itens": [
+      "Dívida inscrita até 03/07/2026, com total consolidado de até R$ 45 milhões.",
+      "Entrada de 6% da dívida, sem desconto, em até 6 parcelas (12 para pessoa física, MEI, microempresa e EPP).",
+      "Desconto de até 100% dos juros, da multa e do encargo legal, limitado a 65% do total da dívida (70% para pessoa física, MEI, microempresa, EPP e outros previstos).",
+      "Até 114 parcelas mensais para a maioria dos contribuintes e até 133 para pessoa física, MEI, microempresa e EPP; débitos previdenciários ficam limitados a 60 meses.",
+      "Parcela mínima de R$ 100 (R$ 25 para MEI)."
+     ]
+    },
+    {
+     "t": "Dívidas de difícil recuperação ou irrecuperáveis",
+     "itens": [
+      "Mesmo corte de data e de valor (inscrição até 03/07/2026 e até R$ 45 milhões).",
+      "Entrada de 5% em até 12 vezes, dispensada no pagamento à vista.",
+      "Desconto de até 65% (70% para pessoa física, MEI, microempresa e EPP) e até 108 parcelas (133 para os mesmos); previdenciário limitado a 60 meses."
+     ]
+    },
+    {
+     "t": "Pequeno valor",
+     "itens": [
+      "Para pessoa física, MEI, microempresa e EPP, com inscrição até 01/10/2025 e dívida de até 60 salários mínimos.",
+      "À vista, sem entrada, com 50% de desconto; ou entrada de 5% em 5 vezes e saldo em 7 meses (50%), 12 meses (45%), 30 meses (40%) ou 55 meses (30%)."
+     ]
+    },
+    {
+     "t": "Antes de aderir",
+     "itens": [
+      "O edital também tem modalidade para inscrições garantidas por seguro garantia ou carta fiança.",
+      "A escolha entre as modalidades, e entre transação e outras saídas (como a discussão do débito), depende da análise da dívida e da capacidade de pagamento de cada empresa."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "PGFN: Edital nº 6/2026, transação por adesão",
+     "https://www.gov.br/pgfn/pt-br/servicos/orientacoes-contribuintes/acordo-de-transacao/edital-no-6-2026"
+    ]
+   ]
+  },
+  {
+   "id": "tema-985-terco-de-ferias",
+   "chaves": [
+    "terco (constitucional )?de ferias",
+    "tema 985",
+    "adicional de ferias",
+    "\\bterco\\b"
+   ],
+   "peso": [
+    "terco (constitucional )?de ferias",
+    "tema 985"
+   ],
+   "titulo": "Terço de férias: STF Tema 985",
+   "resumo": [
+    "O STF fixou, no Tema 985 (RE 1.072.485), que \"é legítima a incidência de contribuição social sobre o valor satisfeito a título de terço constitucional de férias\". O contribuinte perdeu.",
+    "Nos embargos, julgados em 12/06/2024, o STF modulou os efeitos: a decisão vale a partir de 15/09/2020, data da publicação da ata do mérito, \"ressalvadas as contribuições já pagas e não impugnadas judicialmente até essa mesma data, que não serão devolvidas pela União\"."
+   ],
+   "secoes": [
+    {
+     "t": "Como a PGFN aplica a modulação (Parecer SEI nº 4366/2025)",
+     "itens": [
+      "Fatos geradores a partir de 15/09/2020: a contribuição é devida e será cobrada, de todas as empresas.",
+      "Fatos geradores até 14/09/2020 sem recolhimento: ficam resguardados de cobrança retroativa, inclusive para quem nunca ajuizou ação.",
+      "Restituição ou compensação: só para quem pagou e impugnou judicialmente até 15/09/2020. Pedido administrativo não basta, nem ação ajuizada depois dessa data.",
+      "Quem pagou e não impugnou não recebe de volta.",
+      "O parecer estende esse entendimento às contribuições a terceiros e ao PIS-folha."
+     ]
+    },
+    {
+     "t": "O que não muda",
+     "itens": [
+      "A modulação não alcança a contribuição do empregado (Parecer SEI nº 784/2026).",
+      "O terço de férias indenizadas continua fora da base (Lei nº 8.212/1991, art. 28, § 9º, \"d\")."
+     ]
+    },
+    {
+     "t": "O efeito prático",
+     "itens": [
+      "Empresas que discutiram e não pagaram, ou que pagaram e discutiram a tempo, ficaram em situação diferente das que pagaram sem discutir. É um exemplo de como a modulação produz efeitos distintos entre concorrentes.",
+      "Se há direito à devolução depende da data e do conteúdo da ação de cada empresa: é análise caso a caso, sem promessa de resultado."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Parecer SEI nº 4366/2025 (PGFN), Tema 985",
+     "https://www.gov.br/pgfn/pt-br/assuntos/representacao-judicial/temas-com-dispensa-de-contestar-e-recorrer/parecer-sei-no-4366-2025-redlit.pdf"
+    ],
+    [
+     "Parecer SEI nº 784/2026 (PGFN), Tema 985 e empregado",
+     "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/decisoes-vinculantes-do-stf-e-do-stj-repercussao-geral-e-recursos-repetitivos/arquivos-e-imagens/parecer-sei-no-784-2026-pgfn.pdf"
+    ],
+    [
+     "Receita Federal: jurisprudência vinculante, contribuições previdenciárias",
+     "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/jurisprudencia-vinculante/contribuicoes-previdenciarias"
+    ]
+   ],
+   "folha": true
+  },
+  {
+   "id": "credito-judicial",
+   "chaves": [
+    "credito\\w* (judicia|de acao|de decisao|de processo|reconhecido)",
+    "transit\\w* em julgado",
+    "\\bhabilit",
+    "decisao judicial",
+    "\\bprecatori",
+    "74 a\\b",
+    "10 milhoes",
+    "acao judicial",
+    "sentenca"
+   ],
+   "peso": [
+    "credito\\w* judicia",
+    "\\bhabilit",
+    "transit\\w* em julgado"
+   ],
+   "titulo": "Crédito de ação judicial: habilitação, prazos e limites",
+   "resumo": [
+    "Crédito reconhecido em ação transitada em julgado só pode ser compensado depois de habilitado na Receita Federal. O deferimento da habilitação não reconhece o crédito nem homologa as compensações (IN RFB nº 2.055/2021, arts. 102 a 106).",
+    "Na via administrativa, o crédito judicial é usado só em compensação. Receber em dinheiro exige o precatório: o STF fixou que não cabe restituição administrativa de indébito reconhecido na via judicial (Tema 1.262, vinculante para a Receita desde 20/02/2026)."
+   ],
+   "secoes": [
+    {
+     "t": "Com ou sem habilitação",
+     "itens": [
+      "Sem habilitação, não há como declarar a compensação: o PER/DCOMP Web pede o número do processo de habilitação.",
+      "O pedido é feito no e-CAC, em Legislação e Processo > Requerimentos Web > Habilitação de Crédito Judicial, com certidão de inteiro teor do processo, a decisão que homologou a desistência da execução do título (ou a declaração de inexecução com certidão), procuração e atos societários.",
+      "Antes do trânsito em julgado, a compensação com o tributo discutido é vedada (CTN, art. 170-A)."
+     ]
+    },
+    {
+     "t": "Prazo de 5 anos",
+     "itens": [
+      "A primeira declaração de compensação deve ser apresentada em até 5 anos do trânsito em julgado ou da homologação da desistência da execução (Lei nº 9.430/1996, art. 74-A, § 2º; IN RFB nº 2.055/2021, art. 106).",
+      "O prazo fica suspenso do protocolo da habilitação até a ciência do deferimento.",
+      "Para créditos de R$ 10 milhões ou mais, o prazo vale só para a primeira declaração, que deve demonstrar o crédito inteiro."
+     ]
+    },
+    {
+     "t": "Limite mensal para créditos de R$ 10 milhões ou mais",
+     "itens": [
+      "A compensação observa um limite mensal fixado pelo Ministro da Fazenda, graduado pelo valor do crédito, nunca inferior a 1/60 do total atualizado na primeira declaração (Lei nº 9.430/1996, art. 74-A; Portaria Normativa MF nº 14/2024).",
+      "Exemplo da própria Receita: crédito de R$ 240 milhões, prazo mínimo de 30 meses, até R$ 8 milhões por mês."
+     ]
+    },
+    {
+     "t": "Depois da declaração",
+     "itens": [
+      "A Receita tem 5 anos, contados da entrega, para homologar a compensação (Lei nº 9.430/1996, art. 74, § 5º).",
+      "Compensação não homologada volta como cobrança do débito, com acréscimos."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Receita Federal: crédito de ação judicial, conceito e prazos",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/creditos/ajud/conceito%20e%20prazos"
+    ],
+    [
+     "Receita Federal: habilitação de crédito judicial",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/creditos/ajud/habilitacao"
+    ],
+    [
+     "Manual PER/DCOMP Web: crédito oriundo de ação judicial",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/per_dcomp-web_-credito-oriundo-de-acao-judicial.pdf"
+    ],
+    [
+     "Receita Federal: perguntas e respostas sobre crédito de decisão judicial",
+     "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/perguntas-e-respostas/utilizacao-de-creditos/utilizacao-de-creditos-decorrentes-de-decisao-judicial.pdf"
+    ],
+    [
+     "Lei nº 14.873/2024 (art. 74-A da Lei nº 9.430/1996)",
+     "https://planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14873.htm"
+    ],
+    [
+     "Receita Federal: jurisprudência vinculante, normas gerais",
+     "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/jurisprudencia-vinculante/normas-gerais-de-direito-tributario"
+    ]
+   ],
+   "compensacao": true
+  },
+  {
+   "id": "modulacao-competitividade",
+   "chaves": [
+    "\\bmodula",
+    "nao (ajuizou|ajuizaram|entrou|entraram|ingressou|ingressaram)",
+    "sem acao",
+    "concorren",
+    "competitiv",
+    "prejuizo",
+    "quem (ja )?(tem|tinha) acao"
+   ],
+   "peso": [
+    "\\bmodula",
+    "competitiv"
+   ],
+   "titulo": "Modulação de efeitos e quem não entrou com ação",
+   "resumo": [
+    "A modulação é a decisão do tribunal que fixa a partir de quando vale a tese, para preservar a segurança jurídica ou o interesse social (Lei nº 9.868/1999, art. 27; CPC, art. 927, § 3º).",
+    "Em matéria tributária, as datas de corte costumam ressalvar quem já tinha ação. Quem não ajuizou fica, em regra, sem o passado e com a tese só para o futuro, enquanto o concorrente que litigou recupera o que pagou."
+   ],
+   "secoes": [
+    {
+     "t": "Exemplos",
+     "itens": [
+      "Tema 69 do STF (ICMS na base do PIS/Cofins): efeitos a partir de 15/03/2017, ressalvadas as ações judiciais e administrativas protocoladas até a sessão de 13/05/2021 (Parecer SEI nº 7698/2021).",
+      "Tema 985 do STF (terço de férias): o contribuinte perdeu, e a modulação protegeu quem não pagou ou discutiu até 15/09/2020.",
+      "Tema 1.079 do STJ (teto de 20 salários mínimos para Sesi, Senai, Sesc e Senac): o teto ficou só para quem tinha ação ou pedido e decisão favorável; no Tema 1.390, sobre as demais contribuições, não houve modulação."
+     ]
+    },
+    {
+     "t": "O que observar",
+     "itens": [
+      "A data de corte varia de caso a caso: início do julgamento, sessão, publicação da ata ou exercício seguinte.",
+      "O STJ decidiu que a modulação não se rediscute em embargos de divergência: é faculdade do órgão que julgou o repetitivo (Corte Especial, junho/2026).",
+      "Avaliar se vale discutir uma tese ainda pendente é análise de risco caso a caso, sem promessa de resultado."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Parecer SEI nº 7698/2021 (PGFN), Tema 69",
+     "https://www.gov.br/pgfn/pt-br/assuntos/representacao-judicial/lista-dispensa-contestar-recorrer/parecer-sei-no-7698-pgfn-me.pdf/@@download/file"
+    ],
+    [
+     "Parecer SEI nº 4366/2025 (PGFN), Tema 985",
+     "https://www.gov.br/pgfn/pt-br/assuntos/representacao-judicial/temas-com-dispensa-de-contestar-e-recorrer/parecer-sei-no-4366-2025-redlit.pdf"
+    ],
+    [
+     "STJ: Tema 1.390, teto de 20 salários mínimos (23/02/2026)",
+     "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23022026-Repetitivo-afasta-teto-de-20-salarios-minimos-para-base-de-calculo-das-contribuicoes-parafiscais.aspx"
+    ],
+    [
+     "STJ: modulação não se rediscute em embargos de divergência (18/06/2026)",
+     "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18062026-Corte-Especial-embargos-de-divergencia-nao-servem-para-rediscutir-modulacao-de-efeitos-em-recurso-repetitivo.aspx"
+    ]
+   ]
+  },
+  {
+   "id": "prescricao-decadencia",
+   "chaves": [
+    "\\bprescri",
+    "\\bdecaden",
+    "prazo (para|de) (recuperar|restituir|compensar|pedir|reaver|cobrar)",
+    "(5|cinco) anos",
+    "quanto tempo",
+    "retroativ",
+    "quantos anos"
+   ],
+   "peso": [
+    "\\bprescri",
+    "\\bdecaden"
+   ],
+   "titulo": "Prescrição e decadência em créditos tributários",
+   "resumo": [
+    "O contribuinte tem 5 anos, contados do pagamento, para pedir a restituição ou compensar o que pagou indevidamente (CTN, arts. 165, I, e 168, I; Lei Complementar nº 118/2005, art. 3º). No STF, Tema 4, esse prazo vale para as ações ajuizadas a partir de 09/06/2005.",
+    "Na prática, o pedido ou a ação define até onde se recua: entram os pagamentos dos 5 anos anteriores."
+   ],
+   "secoes": [
+    {
+     "t": "Prazos do contribuinte",
+     "itens": [
+      "Pagamento indevido ou a maior: 5 anos da extinção do crédito, isto é, do pagamento (CTN, art. 168, I).",
+      "Crédito de ação judicial: 5 anos do trânsito em julgado ou da homologação da desistência da execução para a primeira compensação, com suspensão durante a habilitação (Lei nº 9.430/1996, art. 74-A, § 2º).",
+      "Saldos de PIS/Cofins da não cumulatividade: continuam válidos com a reforma, mantida a fluência do prazo para uso (Lei Complementar nº 214/2025, art. 378)."
+     ]
+    },
+    {
+     "t": "Prazos do Fisco",
+     "itens": [
+      "Homologar a compensação declarada: 5 anos da entrega da declaração (Lei nº 9.430/1996, art. 74, § 5º).",
+      "Lançar tributo sujeito a homologação: 5 anos do fato gerador; passado o prazo, considera-se homologado, salvo dolo, fraude ou simulação (CTN, art. 150, § 4º).",
+      "Nos demais casos: 5 anos do primeiro dia do exercício seguinte àquele em que o lançamento poderia ter sido feito (CTN, art. 173, I).",
+      "Cobrar o crédito constituído: 5 anos da constituição definitiva (CTN, art. 174)."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Código Tributário Nacional",
+     "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+    ],
+    [
+     "Lei Complementar nº 118/2005",
+     "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp118.htm"
+    ],
+    [
+     "Lei nº 9.430/1996, compilada",
+     "https://www.planalto.gov.br/ccivil_03/leis/L9430compilada.htm"
+    ],
+    [
+     "Receita Federal: crédito de ação judicial, conceito e prazos",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/creditos/ajud/conceito%20e%20prazos"
+    ]
+   ]
+  },
+  {
+   "id": "exclusao-base",
+   "chaves": [
+    "\\bexclu",
+    "retirar da base",
+    "tirar da base",
+    "base de calculo",
+    "reparametriz",
+    "por conta propria",
+    "sem (acao|processo|liminar)",
+    "administrativamente",
+    "\\bliminar\\b",
+    "mandado de seguranca",
+    "\\btese\\b"
+   ],
+   "peso": [
+    "\\bexclu",
+    "reparametriz",
+    "por conta propria"
+   ],
+   "titulo": "Exclusão da base e reparametrização: como se opera",
+   "resumo": [
+    "Excluir uma parcela da base é ajustar a própria apuração da empresa: escrituração, eSocial, DCTFWeb e demais declarações. Se dá para fazer isso sem ação depende de a tese vincular a Receita Federal.",
+    "A Receita não constitui crédito sobre tema decidido pelo STF em repercussão geral, pelo STJ em repetitivo ou com dispensa da PGFN, e adota esse entendimento inclusive na revisão de ofício e na repetição administrativa (Lei nº 10.522/2002, arts. 19 e 19-A)."
+   ],
+   "secoes": [
+    {
+     "t": "Tese que vincula a Receita",
+     "itens": [
+      "A empresa pode aplicar a exclusão na apuração, respeitando o alcance e as datas fixadas no precedente e na manifestação da PGFN, inclusive a modulação.",
+      "O passado é recuperado na via administrativa, por PER/DCOMP, dentro de 5 anos do pagamento (CTN, art. 168, I). Exemplo: no Tema 69, a PGFN orienta excluir o ICMS destacado nas notas, com efeitos após 15/03/2017 (Parecer SEI nº 7698/2021)."
+     ]
+    },
+    {
+     "t": "Tese sem precedente vinculante",
+     "itens": [
+      "Excluir por conta própria tende a gerar lançamento de ofício, com multa de 75% sobre o valor não recolhido, além de juros (Lei nº 9.430/1996, art. 44, I).",
+      "O caminho usual é a ação judicial, em regra o mandado de segurança, com pedido de liminar. O crédito do passado só se compensa depois do trânsito em julgado e da habilitação (CTN, art. 170-A)."
+     ]
+    },
+    {
+     "t": "Na folha: reparametrização no eSocial",
+     "itens": [
+      "A incidência de cada verba fica na rubrica do evento S-1010. Para mudar a incidência a partir de uma data, reenvia-se o S-1010 da rubrica com nova validade; o grupo de alteração serve só para corrigir erro.",
+      "Incidência suspensa por decisão judicial usa os códigos próprios, ligados ao processo informado no S-1070. Parametrização errada gera débito indevido ou a menor na DCTFWeb (MOS S-1.3, consolidado até a NO 13/2026).",
+      "Cada verba tem tratamento próprio: há verbas com não incidência pacificada e outras em que os tribunais confirmaram a contribuição. Pergunte por uma verba específica para ver a situação."
+     ]
+    },
+    {
+     "t": "Quem pode fazer",
+     "itens": [
+      "Identificar a tese, examinar o direito ao crédito e orientar a forma de recuperá-lo é consultoria jurídica, privativa da advocacia (Lei nº 8.906/1994, art. 1º, II)."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Lei nº 10.522/2002 (arts. 19 e 19-A)",
+     "https://www.planalto.gov.br/ccivil_03/leis/2002/l10522.htm"
+    ],
+    [
+     "Parecer SEI nº 7698/2021 (PGFN), Tema 69",
+     "https://www.gov.br/pgfn/pt-br/assuntos/representacao-judicial/lista-dispensa-contestar-recorrer/parecer-sei-no-7698-pgfn-me.pdf/@@download/file"
+    ],
+    [
+     "Lei nº 9.430/1996, compilada",
+     "https://www.planalto.gov.br/ccivil_03/leis/L9430compilada.htm"
+    ],
+    [
+     "eSocial: Manual de Orientação (MOS S-1.3, até a NO 13/2026)",
+     "https://www.gov.br/esocial/pt-br/documentacao-tecnica/manuais/mos-s-1-3-consolidada-ate-a-no-s-1-3-13-2026.pdf"
+    ]
+   ],
+   "folha": true
+  },
+  {
+   "id": "compensacao",
+   "chaves": [
+    "\\bcompens",
+    "per ?dcomp",
+    "\\bdcomp\\b",
+    "\\brestitui",
+    "\\bressarci",
+    "credito\\w* (tributari|fiscal|fiscais|de pis|de cofins|previdenciari)",
+    "recupera\\w* (de )?(credito|tributo|imposto)",
+    "\\bpuc\\b",
+    "saldo\\w* credor"
+   ],
+   "peso": [
+    "\\bcompens",
+    "per ?dcomp",
+    "\\bdcomp\\b"
+   ],
+   "titulo": "Compensação federal: vias, regras, mudanças e riscos",
+   "resumo": [
+    "A compensação federal usa crédito próprio do contribuinte, declarado em PER/DCOMP, e extingue o débito sob condição de homologação pela Receita em até 5 anos (Lei nº 9.430/1996, art. 74)."
+   ],
+   "secoes": [
+    {
+     "t": "Vias",
+     "itens": [
+      "Crédito administrativo (pagamento indevido, saldo negativo, ressarcimento): pedido de restituição ou ressarcimento, ou declaração de compensação, no PER/DCOMP Web, dentro de 5 anos (CTN, art. 168, I).",
+      "Crédito de ação judicial: habilitação prévia e depois só compensação; dinheiro, só por precatório (STF, Tema 1.262).",
+      "Contribuições previdenciárias: a empresa que usa o eSocial compensa com outros tributos federais, vedado cruzar períodos anteriores ao eSocial (Lei nº 11.457/2007, art. 26-A). Segundo a Receita, créditos e débitos de contribuições a terceiros (Sesi, Senai, Sesc, Senar, Sest, Senat e outras) podem ser compensados normalmente."
+     ]
+    },
+    {
+     "t": "O que não se compensa",
+     "itens": [
+      "Entre outros, crédito de terceiros, título público, crédito de decisão judicial sem trânsito em julgado e tributo não administrado pela Receita: a compensação é considerada não declarada (Lei nº 9.430/1996, art. 74, § 12, II).",
+      "Desde a Lei nº 15.265/2025, também crédito baseado em documento de arrecadação inexistente (alínea \"g\") e crédito de PIS/Cofins não cumulativo sem relação com as atividades da empresa (alínea \"h\")."
+     ]
+    },
+    {
+     "t": "O que mudou em 2026",
+     "itens": [
+      "Tema 1.262 do STF vinculante desde 20/02/2026: crédito judicial não se restitui em dinheiro na via administrativa.",
+      "Operação de conformidade em PER/DCOMP (março/2026): créditos conferidos com a atividade e a escrituração; prazo para retificar ou cancelar até 30/04/2026 e, depois, indeferimento sumário.",
+      "Operação Caixa Rápido (15/04/2026): 2.959 empresas e cerca de 55 mil pedidos de crédito de PIS/Cofins sob análise.",
+      "IN RFB nº 2.355/2026: criou o Pedido de Utilização de Créditos (PUC), no PER/DCOMP, para os saldos de PIS/Cofins existentes em 31/12/2026."
+     ]
+    },
+    {
+     "t": "O que vai mudar com a reforma tributária",
+     "itens": [
+      "Os saldos credores de PIS/Cofins continuam válidos: podem ser compensados com a CBS ou ressarcidos e compensados com outros tributos federais, mantida a fluência do prazo para uso (Lei Complementar nº 214/2025, art. 378).",
+      "O PUC não cria crédito novo nem reinicia prazos."
+     ]
+    },
+    {
+     "t": "Riscos",
+     "itens": [
+      "Compensação não homologada: cobrança do débito com acréscimos.",
+      "A multa isolada de 50% pela mera não homologação (art. 74, § 17) foi declarada inconstitucional pelo STF (Tema 736).",
+      "Lançamento de ofício: multa de 75%, que passa a 100% nos casos de sonegação, fraude ou conluio e a 150% na reincidência (Lei nº 9.430/1996, art. 44, I e § 1º, VI e VII).",
+      "Declaração falsa às autoridades fazendárias pode configurar crime contra a ordem tributária (Lei nº 8.137/1990, art. 1º, I)."
+     ]
+    },
+    {
+     "t": "Manuais oficiais",
+     "itens": [
+      "A Receita mantém os manuais do PER/DCOMP Web, inclusive o de crédito oriundo de ação judicial (versão de 17/12/2026); os links estão nas fontes abaixo."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Orientações iniciais do e-CAC e do PER/DCOMP Web",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/orientacoes-iniciais-portal-e-cac-e-per_dcomp_web.pdf"
+    ],
+    [
+     "Manual PER/DCOMP Web: crédito oriundo de ação judicial",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/per_dcomp-web_-credito-oriundo-de-acao-judicial.pdf"
+    ],
+    [
+     "Receita Federal: manuais e roteiros de restituição e compensação",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/roteiros"
+    ],
+    [
+     "Receita Federal: perguntas e respostas sobre compensação",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/perguntas-e-respostas"
+    ],
+    [
+     "Receita Federal: operação de conformidade em PER/DCOMP (março/2026)",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/conformidade-tributaria/marco-2026-operacao-de-conformidade-em-perdcomp"
+    ],
+    [
+     "Ministério da Fazenda: Operação Caixa Rápido (15/04/2026)",
+     "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/abril/operacao-caixa-rapido-receita-federal-orienta-contribuintes-sobre-uso-indevido-de-creditos-de-pis-pasep-e-cofins"
+    ],
+    [
+     "Ministério da Fazenda: saldos de PIS/Cofins e a CBS (14/12/2026)",
+     "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/receita-federal-regulamenta-a-utilizacao-de-saldos-credores-da-nao-cumulatividade-de-pis-pasep-e-de-cofins-para-compensacao-com-a-cbs"
+    ],
+    [
+     "Lei nº 9.430/1996, compilada",
+     "https://www.planalto.gov.br/ccivil_03/leis/L9430compilada.htm"
+    ],
+    [
+     "Lei nº 11.457/2007 (art. 26-A)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11457.htm"
+    ]
+   ],
+   "compensacao": true
+  },
+  {
+   "id": "verbas-da-folha",
+   "chaves": [
+    "\\bfolha",
+    "\\bverbas?\\b",
+    "\\brubricas?\\b",
+    "contribuic\\w* previdenciari",
+    "\\binss\\b",
+    "patronal",
+    "desconto\\w* (sobre|da|na) folha",
+    "encargos? (da|sobre a) folha"
+   ],
+   "peso": [
+    "\\bverbas?\\b",
+    "\\bfolha"
+   ],
+   "titulo": "Verbas da folha: o que tem ou não contribuição patronal",
+   "resumo": [
+    "A contribuição patronal incide sobre a remuneração (Lei nº 8.212/1991, art. 22) e sobre os ganhos habituais do empregado (STF, Tema 20). O art. 28, § 9º, da mesma lei lista as parcelas que não integram a base, e os tribunais decidiram outras, verba a verba.",
+    "Abaixo, a situação de cada verba, conferida em 21/12/2026 nas páginas oficiais da Receita Federal, da PGFN e do STJ."
+   ],
+   "verbas": "todas",
+   "fontes": [
+    [
+     "Receita Federal: jurisprudência vinculante, contribuições previdenciárias",
+     "https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/legislacao/jurisprudencia-vinculante/contribuicoes-previdenciarias"
+    ],
+    [
+     "PGFN: temas da contribuição patronal",
+     "https://www.gov.br/pgfn/pt-br/cidadania-tributaria/por-assunto/tributacao-sobre-a-folhas-de-salarios-e-outras/contribuicoes-previdenciarias-1/patronal-ou-dos-empregadores"
+    ],
+    [
+     "Lei nº 8.212/1991, compilada (art. 28, § 9º)",
+     "https://www.planalto.gov.br/ccivil_03/leis/l8212compilado.htm"
+    ],
+    [
+     "STJ: Tema 1.390, teto de 20 salários mínimos (23/02/2026)",
+     "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23022026-Repetitivo-afasta-teto-de-20-salarios-minimos-para-base-de-calculo-das-contribuicoes-parafiscais.aspx"
+    ]
+   ],
+   "folha": true
+  },
+  {
+   "id": "licitacao-impugnacao-recurso",
+   "chaves": [
+    "\\blicita",
+    "\\bpregao\\b",
+    "\\bedital\\b",
+    "\\bimpugna",
+    "\\bcertame",
+    "\\bhabilitacao\\b",
+    "\\binabilita",
+    "14 133",
+    "contrarraz",
+    "intencao de recorrer"
+   ],
+   "peso": [
+    "\\blicita",
+    "\\bpregao\\b",
+    "\\bcertame",
+    "14 133",
+    "intencao de recorrer"
+   ],
+   "titulo": "Licitações: impugnação do edital e recursos (Lei nº 14.133/2021)",
+   "resumo": [
+    "Qualquer pessoa pode impugnar o edital ou pedir esclarecimento até 3 dias úteis antes da abertura do certame, e a resposta sai no sítio oficial em até 3 dias úteis, limitada ao último dia útil antes da abertura (Lei nº 14.133/2021, art. 164).",
+    "Contra o julgamento das propostas e a habilitação ou inabilitação, a intenção de recorrer é manifestada imediatamente, sob pena de preclusão, e o recurso é apresentado em 3 dias úteis (art. 165)."
+   ],
+   "secoes": [
+    {
+     "t": "Recurso",
+     "itens": [
+      "Cabe recurso em 3 dias úteis, da intimação ou da lavratura da ata, contra pré-qualificação ou registro cadastral, julgamento das propostas, habilitação ou inabilitação, anulação ou revogação da licitação e extinção unilateral do contrato (art. 165, I).",
+      "No julgamento e na habilitação, o prazo das razões começa na ata de habilitação ou inabilitação (ou na ata de julgamento, se houver inversão de fases), e os recursos são apreciados em fase única (art. 165, § 1º).",
+      "As contrarrazões têm o mesmo prazo, contado da intimação pessoal ou da divulgação do recurso, com vista dos autos (art. 165, §§ 4º e 5º)."
+     ]
+    },
+    {
+     "t": "Decisão e efeitos",
+     "itens": [
+      "A autoridade pode reconsiderar em 3 dias úteis; se não reconsiderar, encaminha à autoridade superior, que decide em até 10 dias úteis do recebimento dos autos (art. 165, § 2º).",
+      "O recurso e o pedido de reconsideração têm efeito suspensivo até a decisão final (art. 168).",
+      "Contra ato que não admite recurso hierárquico, cabe pedido de reconsideração em 3 dias úteis (art. 165, II)."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "TCU, Licitações e Contratos: impugnação e esclarecimento",
+     "https://licitacoesecontratos.tcu.gov.br/5-1-1-impugnacao-e-pedidos-de-esclarecimento/"
+    ],
+    [
+     "TCU, Licitações e Contratos: recurso e pedido de reconsideração",
+     "https://licitacoesecontratos.tcu.gov.br/5-6-recurso-e-pedido-de-reconsideracao/"
+    ]
+   ]
+  },
+  {
+   "id": "licitacao-valores-2026",
+   "chaves": [
+    "\\bdispensa\\b",
+    "valor\\w* (da|de) dispensa",
+    "limite\\w* (da|de) dispensa",
+    "contratacao direta",
+    "12 807",
+    "75 (i|ii)\\b"
+   ],
+   "peso": [
+    "\\bdispensa\\b",
+    "contratacao direta",
+    "12 807"
+   ],
+   "titulo": "Dispensa de licitação por valor em 2026",
+   "resumo": [
+    "Desde 1º de janeiro de 2026, os limites da dispensa por valor da Lei nº 14.133/2021, atualizados pelo Decreto nº 12.807/2025, são: R$ 130.984,20 para obras, serviços de engenharia e manutenção de veículos (art. 75, I) e R$ 65.492,11 para outros serviços e compras (art. 75, II).",
+    "O decreto também atualizou o valor do art. 75, § 7º, para R$ 10.478,74."
+   ],
+   "secoes": [
+    {
+     "t": "Cuidados",
+     "itens": [
+      "Os valores são atualizados todo ano por decreto: confira sempre o ato vigente na data da contratação.",
+      "A dispensa por valor não afasta a instrução do processo de contratação direta e os demais requisitos da lei; o enquadramento de cada caso é análise jurídica."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Decreto nº 12.807/2025 (valores da Lei nº 14.133/2021 em 2026)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12807.htm"
+    ]
+   ]
+  },
+  {
+   "id": "processo-administrativo-federal",
+   "chaves": [
+    "processo administrativo",
+    "recurso administrativo",
+    "9 784",
+    "reconsidera",
+    "efeito suspensivo",
+    "decisao administrativa",
+    "instancias? administrativ"
+   ],
+   "peso": [
+    "9 784",
+    "recurso administrativo",
+    "processo administrativo"
+   ],
+   "titulo": "Recurso no processo administrativo federal (Lei nº 9.784/1999)",
+   "resumo": [
+    "Quando não há lei específica, das decisões administrativas cabe recurso, por razões de legalidade e de mérito, em 10 dias da ciência ou da divulgação oficial da decisão (Lei nº 9.784/1999, arts. 56 e 59).",
+    "O recurso vai à autoridade que decidiu, que pode reconsiderar em 5 dias; se não reconsiderar, encaminha à autoridade superior (art. 56, § 1º)."
+   ],
+   "secoes": [
+    {
+     "t": "Prazos e instâncias",
+     "itens": [
+      "A decisão do recurso sai em até 30 dias do recebimento dos autos, prorrogáveis por igual período com justificativa explícita (art. 59, §§ 1º e 2º).",
+      "O recurso tramita por no máximo três instâncias administrativas, salvo lei diversa (art. 57), e independe de caução, salvo exigência legal (art. 56, § 2º)."
+     ]
+    },
+    {
+     "t": "Efeito suspensivo",
+     "itens": [
+      "Salvo disposição legal em contrário, o recurso não tem efeito suspensivo (art. 61).",
+      "Havendo justo receio de prejuízo de difícil ou incerta reparação, a autoridade pode dar efeito suspensivo, de ofício ou a pedido (art. 61, parágrafo único).",
+      "Leis específicas, como a de licitações e a do processo fiscal, têm prazos e efeitos próprios."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Lei nº 9.784/1999",
+     "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    ]
+   ]
+  },
+  {
+   "id": "auto-infracao-trabalhista",
+   "chaves": [
+    "auto de infracao trabalhista",
+    "fiscal(izacao)? do trabalho",
+    "auditor\\w* fiscal do trabalho",
+    "\\becpmr\\b",
+    "\\bmte\\b",
+    "ministerio do trabalho",
+    "multa trabalhista",
+    "auto de infracao.*(trabalh|empregad|fgts)",
+    "(trabalh|fgts).*auto de infracao",
+    "notificacao de debito de fgts"
+   ],
+   "peso": [
+    "\\becpmr\\b",
+    "auto de infracao trabalhista",
+    "fiscal(izacao)? do trabalho"
+   ],
+   "titulo": "Auto de infração trabalhista: defesa e recurso",
+   "resumo": [
+    "A defesa contra auto de infração da fiscalização do trabalho é protocolada no sistema eCPMR, em até 10 dias consecutivos da ciência oficial do auto (na ciência por edital, considera-se a ciência 10 dias após a publicação).",
+    "Para protocolar, o eCPMR pede o número do auto, o CNPJ ou CPF e o código de acesso que consta do próprio auto; o serviço também pode ser acessado com a conta gov.br e é gratuito."
+   ],
+   "secoes": [
+    {
+     "t": "Depois da decisão",
+     "itens": [
+      "Se o auto for julgado procedente, cabe recurso em 10 dias consecutivos da ciência da decisão, também pelo eCPMR. Recurso fora do prazo não é conhecido.",
+      "Segundo o Ministério do Trabalho, quem paga a multa no prazo tem redução de 50%. Pagar ou recorrer é decisão que depende da análise do auto.",
+      "O STF declarou inconstitucional exigir depósito ou arrolamento prévio para admitir recurso administrativo (Súmula Vinculante 21)."
+     ]
+    },
+    {
+     "t": "Protocolo",
+     "itens": [
+      "O eCPMR recebe protocolos de segunda a sexta, das 8h às 18h (horário de Brasília), com até 15 arquivos, 4 MB por arquivo e 20 MB no total.",
+      "O valor da multa e as chances de cancelamento dependem do auto e das provas: não há estimativa sem análise do caso."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Sistema eCPMR (defesa e recurso de auto de infração trabalhista)",
+     "https://eprocesso.sit.trabalho.gov.br/"
+    ],
+    [
+     "eCPMR: como protocolar a defesa",
+     "https://eprocesso.sit.trabalho.gov.br/Instrucoes/ComoProtocolar/Defesa"
+    ],
+    [
+     "eCPMR: como protocolar o recurso",
+     "https://eprocesso.sit.trabalho.gov.br/Instrucoes/ComoProtocolar/Recurso"
+    ],
+    [
+     "MTE: multas e recursos",
+     "https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/itens-para-verificar/uncategorised/multas-e-recursos"
+    ],
+    [
+     "gov.br: apresentar defesa contra auto de infração",
+     "https://www.gov.br/pt-br/servicos/apresentar-defesa-contra-auto-de-infracao-e-notificacao-de-debito-de-fgts"
+    ]
+   ]
+  }
+ ],
+ "verbas": [
+  {
+   "nome": "Aviso prévio indenizado",
+   "situacao": "ni",
+   "chaves": [
+    "aviso previo"
+   ],
+   "texto": "Não incide (STJ, Tema 478; REsp 1.230.957). O 13º proporcional ao aviso indenizado incide (STJ, Tema 1.170), com recurso pendente no STF."
+  },
+  {
+   "nome": "Primeiros 15 dias de afastamento por doença",
+   "situacao": "ni",
+   "chaves": [
+    "(15|quinze) (primeiros )?dias",
+    "auxilio doenca",
+    "afastamento"
+   ],
+   "texto": "Não incide (STJ, Tema 738; STF, Tema 482; Súmula CARF 219). A dispensa da PGFN alcança também o RAT e terceiros."
+  },
+  {
+   "nome": "Salário-maternidade",
+   "situacao": "ni",
+   "chaves": [
+    "maternidade",
+    "licenca gestante"
+   ],
+   "texto": "Não incide a contribuição patronal (STF, Tema 72, RE 576.967), com extensão pela PGFN ao RAT, a terceiros e à prorrogação da Empresa Cidadã. A cota do empregado continua sendo cobrada (STF, Tema 1.274, pendente)."
+  },
+  {
+   "nome": "Férias indenizadas e o terço respectivo",
+   "situacao": "ni",
+   "chaves": [
+    "ferias indenizad",
+    "ferias vencidas",
+    "ferias (nao gozadas|pagas na rescisao)"
+   ],
+   "texto": "Não incidem (Lei nº 8.212/1991, art. 28, § 9º, \"d\"; STJ, Tema 737)."
+  },
+  {
+   "nome": "Abono de férias (arts. 143 e 144 da CLT)",
+   "situacao": "ni",
+   "chaves": [
+    "abono (de ferias|pecuniario)",
+    "vender (as )?ferias"
+   ],
+   "texto": "Não incide (Lei nº 8.212/1991, art. 28, § 9º, \"e\", 6)."
+  },
+  {
+   "nome": "Vale-transporte",
+   "situacao": "ni",
+   "chaves": [
+    "vale transporte",
+    "\\bvt\\b"
+   ],
+   "texto": "Não incide, mesmo pago em dinheiro (art. 28, § 9º, \"f\"; STF, RE 478.410; Súmula CARF 89)."
+  },
+  {
+   "nome": "Alimentação in natura ou tíquete",
+   "situacao": "ni",
+   "chaves": [
+    "aliment",
+    "refeic",
+    "ticket",
+    "tiquete",
+    "\\bvr\\b",
+    "\\bva\\b",
+    "\\bpat\\b"
+   ],
+   "texto": "Não incide, com ou sem PAT (art. 28, § 9º, \"c\"; Súmula CARF 213). Paga em dinheiro, incide (STJ, Tema 1.164; Súmula CARF 205)."
+  },
+  {
+   "nome": "Participação nos lucros ou resultados (PLR)",
+   "situacao": "ni",
+   "chaves": [
+    "\\bplr\\b",
+    "participacao nos lucros",
+    "participacao (nos|em) resultados"
+   ],
+   "texto": "Não incide quando paga de acordo com a Lei nº 10.101/2000 (art. 28, § 9º, \"j\"). Fora da lei, incide; paga a diretor não empregado, incide (Súmula CARF 195)."
+  },
+  {
+   "nome": "Assistência médica e odontológica",
+   "situacao": "ni",
+   "chaves": [
+    "plano de saude",
+    "assistencia medica",
+    "odontolog",
+    "convenio medico"
+   ],
+   "texto": "Não incide a assistência prestada por serviço próprio ou conveniado (art. 28, § 9º, \"q\"). Os descontos do empregado não reduzem a base patronal (STJ, Tema 1.174)."
+  },
+  {
+   "nome": "Educação básica (plano educacional ou bolsa)",
+   "situacao": "ni",
+   "chaves": [
+    "educac",
+    "bolsa de estudo",
+    "escola",
+    "curso"
+   ],
+   "texto": "Não incide, nas condições da lei (art. 28, § 9º, \"t\")."
+  },
+  {
+   "nome": "Diárias para viagens",
+   "situacao": "ni",
+   "chaves": [
+    "diarias?"
+   ],
+   "texto": "Não incidem (art. 28, § 9º, \"h\")."
+  },
+  {
+   "nome": "Prêmios e abonos",
+   "situacao": "ni",
+   "chaves": [
+    "\\bpremi",
+    "\\babonos?\\b",
+    "gratificac"
+   ],
+   "texto": "Prêmios e abonos estão fora da base (art. 28, § 9º, \"z\"), mas a caracterização exige análise: verba habitual com natureza de salário incide (STF, Tema 20). Abono único previsto em convenção coletiva tem dispensa da PGFN."
+  },
+  {
+   "nome": "Ganhos eventuais",
+   "situacao": "ni",
+   "chaves": [
+    "ganhos? eventua"
+   ],
+   "texto": "Não incidem os ganhos eventuais e os abonos expressamente desvinculados do salário (art. 28, § 9º, \"e\", 7)."
+  },
+  {
+   "nome": "Folgas não gozadas indenizadas",
+   "situacao": "ni",
+   "chaves": [
+    "folgas?"
+   ],
+   "texto": "Não incide, com dispensa da PGFN (Parecer SEI nº 916/2026)."
+  },
+  {
+   "nome": "Auxílio-natalidade e auxílio-funeral",
+   "situacao": "ni",
+   "chaves": [
+    "natalidade",
+    "funeral"
+   ],
+   "texto": "Não incidem (Parecer SEI nº 4294/2024)."
+  },
+  {
+   "nome": "Terço de férias gozadas",
+   "situacao": "mod",
+   "chaves": [
+    "terco"
+   ],
+   "texto": "Incide (STF, Tema 985), com modulação a partir de 15/09/2020: até 14/09/2020, sem recolhimento, não se cobra; devolução só para quem pagou e discutiu judicialmente até essa data (Parecer SEI nº 4366/2025)."
+  },
+  {
+   "nome": "Horas extras e adicional",
+   "situacao": "inc",
+   "chaves": [
+    "horas? extras?",
+    "sobrejornada"
+   ],
+   "texto": "Incide (STJ, Tema 687)."
+  },
+  {
+   "nome": "Adicional noturno",
+   "situacao": "inc",
+   "chaves": [
+    "noturno"
+   ],
+   "texto": "Incide (STJ, Tema 688)."
+  },
+  {
+   "nome": "Adicional de periculosidade",
+   "situacao": "inc",
+   "chaves": [
+    "periculosidade"
+   ],
+   "texto": "Incide (STJ, Tema 689)."
+  },
+  {
+   "nome": "Adicional de insalubridade",
+   "situacao": "inc",
+   "chaves": [
+    "insalubridade"
+   ],
+   "texto": "Incide (STJ, Tema 1.252, julgado em 2024 sem modulação)."
+  },
+  {
+   "nome": "Salário-paternidade",
+   "situacao": "inc",
+   "chaves": [
+    "paternidade"
+   ],
+   "texto": "Incide (STJ, Tema 740)."
+  },
+  {
+   "nome": "Férias gozadas",
+   "situacao": "inc",
+   "chaves": [
+    "ferias gozadas",
+    "\\bferias\\b"
+   ],
+   "texto": "A remuneração das férias gozadas tem natureza salarial e integra a base; o terço respectivo segue o Tema 985."
+  },
+  {
+   "nome": "Descontos do empregado (VT, VR, plano de saúde)",
+   "situacao": "disc",
+   "chaves": [
+    "desconto\\w* do empregado",
+    "coparticipac",
+    "cota do empregado",
+    "parte do empregado"
+   ],
+   "texto": "Não reduzem a base da contribuição patronal, do RAT e de terceiros (STJ, Tema 1.174). Há recursos pendentes no STF."
+  },
+  {
+   "nome": "Remuneração do aprendiz",
+   "situacao": "inc",
+   "chaves": [
+    "aprendiz"
+   ],
+   "texto": "Incide (STJ, Tema 1.342)."
+  },
+  {
+   "nome": "Afastamento de gestante na pandemia",
+   "situacao": "inc",
+   "chaves": [
+    "gestante",
+    "pandemia",
+    "covid"
+   ],
+   "texto": "É remuneração e integra a base (STJ, Tema 1.290)."
+  },
+  {
+   "nome": "RAT/SAT e FAP",
+   "situacao": "inc",
+   "chaves": [
+    "\\brat\\b",
+    "\\bsat\\b",
+    "\\bfap\\b",
+    "acidente de trabalho"
+   ],
+   "texto": "O STF julgou constitucional a fixação do FAP por decreto (Tema 554, RE 677.725, 2021)."
+  },
+  {
+   "nome": "Terceiros: Sesi, Senai, Sesc e Senac",
+   "situacao": "mod",
+   "chaves": [
+    "terceiros",
+    "sistema s",
+    "\\bsesi\\b",
+    "\\bsenai\\b",
+    "\\bsesc\\b",
+    "\\bsenac\\b",
+    "(20|vinte) salarios",
+    "teto"
+   ],
+   "texto": "Incidem sobre a folha inteira, sem o teto de 20 salários mínimos (STJ, Tema 1.079, 2024). A modulação manteve o teto, até a publicação do acórdão, só para quem tinha ação ou pedido e decisão favorável antes do julgamento."
+  },
+  {
+   "nome": "Terceiros: Incra, salário-educação, Sebrae e outras",
+   "situacao": "inc",
+   "chaves": [
+    "terceiros",
+    "\\bincra\\b",
+    "salario educacao",
+    "\\bsebrae\\b",
+    "\\bsenar\\b",
+    "\\bsest\\b",
+    "\\bsenat\\b",
+    "sescoop",
+    "(20|vinte) salarios",
+    "teto"
+   ],
+   "texto": "Incidem sobre a folha inteira, sem o teto de 20 salários mínimos (STJ, Tema 1.390, acórdão de 19/02/2026), sem modulação."
+  }
+ ]
+}
