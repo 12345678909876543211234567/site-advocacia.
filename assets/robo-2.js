@@ -174,7 +174,7 @@
   function temaFolha(pergunta) { return TEMA_FOLHA.test(norm(pergunta)); }
   function alertaFolha(m) {
     var a = el('div', 'robo-alerta');
-    p(a, 'Aproveitando a sua consulta, um alerta: cuidado com o que é oferecido nas redes sociais como se a recuperação de tributos ou a reparametrização da folha fosse algo simples. Não é, e os riscos podem ser irreparáveis, da multa qualificada de 100% a 150% (Lei nº 9.430/1996, art. 44, § 1º) a processo por crime contra a ordem tributária (Lei nº 8.137/1990, art. 1º).');
+    p(a, 'O escritório já orienta seus clientes sobre esse risco há anos. Aproveitando a sua consulta: cuidado com o que é oferecido nas redes sociais como se a recuperação de tributos ou a reparametrização da folha fosse algo simples. Não é, e os riscos podem ser irreparáveis, da multa qualificada de 100% a 150% (Lei nº 9.430/1996, art. 44, § 1º) a processo por crime contra a ordem tributária (Lei nº 8.137/1990, art. 1º).');
     p(a, 'Se suspeitar que alguma empresa oferece serviços privativos da advocacia ou soluções sem base legal, apure, consulte e denuncie:');
     var ul = el('ul');
     CANAIS.forEach(function (c) { var li = el('li'); var x = link(li, c[0], c[1]); x.target = '_blank'; x.rel = 'noopener'; ul.appendChild(li); });
