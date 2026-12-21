@@ -1,6 +1,267 @@
 {
-  "atualizado": "2026-12-18",
+  "atualizado": "2026-12-21",
   "registros": [
+    {
+      "id": "2026-12-19-agu-proposta-acordo-testes-cbs-ibs-marco-2027",
+      "data": "2026-12-19",
+      "registro": "2026-12-21",
+      "area": "Fiscal",
+      "orgao": "AGU",
+      "tipo": "Orientação operacional",
+      "temas": ["IBS/CBS", "PIS/Cofins", "Imposto Seletivo"],
+      "impacto": "Alto",
+      "favoravel": true,
+      "titulo": "Reforma tributária: Fazenda, AGU e Comitê Gestor do IBS propõem ao STF levar o período de testes até 1º/03/2027; até a homologação, vale 1º/01/2027",
+      "resumo": "Em nota conjunta de 19/12/2026, o Ministério da Fazenda, a Advocacia-Geral da União e o Comitê Gestor do IBS informaram que acolheram pedido das confederações nacionais dos setores econômicos e vão propor ao Supremo Tribunal Federal um acordo judicial nos processos que questionam o início da reforma tributária do consumo em 1º/01/2027. Se o STF acolher o acordo, o período de testes será prorrogado até 1º/03/2027, data em que começará plenamente a cobrança da CBS, do IBS e do Imposto Seletivo; os testes permanecerão em janeiro e fevereiro de 2027, e o PIS, a Cofins, o IPI e o IOF sobre seguros seguirão em vigor até 28/02/2027. A nota é expressa em dois pontos: enquanto o STF não aprovar o acordo, permanece valendo o calendário de 1º/01/2027, e as empresas precisam continuar se preparando para essa data; e o acordo não suspende a exigibilidade de tributos. A nota não traz o texto do acordo nem os números dos processos, e não diz como a prorrogação se ajusta aos atos já editados para 2027. Por ora, a empresa precisa trabalhar com os dois calendários.",
+      "precedentes": ["Nota conjunta do Ministério da Fazenda, da AGU e do Comitê Gestor do IBS, de 19/12/2026", "ADCT, arts. 125, 126 e 126-A"],
+      "alerta": {"texto": "CBS, IBS e Imposto Seletivo: a prorrogação do período de testes até 1º/03/2027 é proposta de acordo e depende de homologação do STF. Até a decisão, vale o início em 1º/01/2027.", "prazo": "2027-01-01"},
+      "antes": "Pelo art. 126 do ADCT, a partir de 2027 é cobrada a CBS (inciso I) e ficam extintas, desde que instituída a CBS, a Cofins e a contribuição para o PIS/Pasep (inciso II); o IPI tem as alíquotas reduzidas a zero, exceto para os produtos com industrialização incentivada na Zona Franca de Manaus e para os produtos prejudiciais à saúde ou ao meio ambiente alcançados pelo Imposto Seletivo (inciso III, na redação da Emenda Constitucional nº 143/2026). O Imposto Seletivo passa a ser cobrado a partir do início dos efeitos de suas alíquotas (art. 126-A), fixadas pela Lei nº 15.588/2026 para 02/02/2027. O ano de 2026 foi o de teste, com a CBS a 0,9% e o IBS a 0,1%, compensáveis com a Cofins e o PIS/Pasep (art. 125). Os atos de execução foram editados para esse calendário: regulamento da CBS (Decreto nº 12.955/2026, alterado pelo Decreto nº 13.194/2026), programa de conformidade de 2027 (Ato Conjunto RFB/CGIBS nº 9/2026), documentos fiscais (Ato Conjunto RFB/CGIBS nº 12/2026), prazos de pagamento de janeiro a outubro de 2027 (Ato Conjunto RFB/CGIBS nº 15/2026) e uso dos créditos de PIS/Pasep e Cofins contra a CBS (IN RFB nº 2.355/2026), todos objeto de registros anteriores deste Monitor. Segundo títulos de notícias do STF, confederações haviam pedido o adiamento ao tribunal, e o relator havia rejeitado o pedido.",
+      "agora": "A nota conjunta de 19/12/2026 informa que a Fazenda, a AGU e o Comitê Gestor do IBS acolheram o pedido das confederações nacionais representativas de todos os setores econômicos para propor ao STF um acordo judicial nos processos que questionam o início da reforma em 1º/01/2027. Pelo que a nota descreve: (1) acolhido o acordo pelo STF, o período de testes é prorrogado até 1º/03/2027, quando começa plenamente a cobrança da CBS, do IBS e do Imposto Seletivo; (2) havendo a homologação, os testes permanecem em janeiro e fevereiro de 2027, e PIS, Cofins, IPI e IOF sobre seguros seguem em vigor até 28/02/2027; (3) o acordo não suspende a exigibilidade de tributos; (4) a prorrogação serve para que as empresas se adaptem às novas normas e concluam os ajustes de seus sistemas; (5) o acordo reitera a posição já adotada pelo Fisco de priorizar, em 2027, a orientação e a regularização de inconsistências; (6) até que o STF aprove o acordo, permanece valendo o calendário de 1º/01/2027, e as empresas precisam continuar se preparando para essa data. A nota não informa os números dos processos, o relator, a data de protocolo nem o texto do acordo; não menciona lei, medida provisória ou ato conjunto; e não trata de obrigações acessórias, documentos fiscais, alíquotas de janeiro e fevereiro, prazos de pagamento já fixados para 2027 nem do uso dos créditos de PIS/Pasep e Cofins. Até 21/12/2026, não foi localizada decisão do STF sobre a proposta.",
+      "aplicar": [
+        "Manter o cronograma de entrada em produção para 1º/01/2027: enquanto não houver homologação, a CBS é cobrada a partir de 2027 (ADCT, art. 126, I), e a própria nota manda continuar a preparação.",
+        "Preparar o cenário alternativo: sistemas, cadastros e rotinas de apuração do PIS/Pasep, da Cofins e do IPI devem continuar aptos a funcionar em janeiro e fevereiro de 2027, sem desativação em 31/12/2026.",
+        "Simular preços, tabelas e cláusulas de repasse de tributos dos contratos com vigência a partir de janeiro de 2027 nas duas hipóteses: tributos atuais até 28/02/2027 ou CBS e IBS desde 1º/01/2027.",
+        "Não alterar, por causa da nota, a emissão dos documentos fiscais com os campos da CBS e do IBS: a nota fala em continuidade dos testes e não dispensa obrigações.",
+        "Acompanhar a decisão do STF e os atos que a Receita Federal e o Comitê Gestor do IBS editarem em seguida, e só então ajustar o calendário de pagamentos e de uso de créditos de 2027.",
+        "Registrar internamente a data e o conteúdo da nota e as decisões de parametrização tomadas com base nela."
+      ],
+      "fundamentacao": [
+        "Nota conjunta do Ministério da Fazenda, da Advocacia-Geral da União e do Comitê Gestor do IBS, de 19/12/2026: proposta de acordo judicial ao STF nos processos que questionam o início da reforma em 1º/01/2027; prorrogação do período de testes até 1º/03/2027; manutenção de PIS, Cofins, IPI e IOF sobre seguros até 28/02/2027; ausência de suspensão da exigibilidade de tributos; prioridade, em 2027, à orientação e à regularização de inconsistências; calendário de 1º/01/2027 mantido até a aprovação do acordo pelo STF.",
+        "ADCT, art. 125 (Emenda Constitucional nº 132/2023): em 2026, CBS à alíquota de 0,9% e IBS à alíquota estadual de 0,1%, com compensação dos valores recolhidos com as contribuições do art. 195, I, \"b\", e IV, e com a contribuição para o PIS/Pasep.",
+        "ADCT, art. 126, I a III (Emendas Constitucionais nº 132/2023 e nº 143/2026): a partir de 2027, cobrança da CBS; extinção das contribuições do art. 195, I, \"b\", e IV, e da contribuição para o PIS/Pasep, desde que instituída a CBS; alíquotas do IPI reduzidas a zero, com as exceções da Zona Franca de Manaus e dos produtos alcançados pelo Imposto Seletivo.",
+        "ADCT, art. 126-A (Emenda Constitucional nº 143/2026): cobrança do Imposto Seletivo a partir do início dos efeitos de suas alíquotas e cessação do IPI sobre os produtos por ele alcançados.",
+        "Ato Conjunto RFB/CGIBS nº 9/2026 (programa de conformidade de 2027) e Ato Conjunto RFB/CGIBS nº 15/2026 (prazos de pagamento de janeiro a outubro de 2027), conforme registros anteriores deste Monitor: atos editados para o calendário de 1º/01/2027, que a nota não menciona."
+      ],
+      "analise": [
+        "A nota muda o cenário provável, não o direito vigente. É a declaração de três órgãos de que proporão um acordo; o efeito jurídico depende de o STF acolhê-lo, e a própria nota diz que, até lá, vale 1º/01/2027. Por isso o registro vem classificado como orientação operacional: a providência imediata não é adiar a preparação, mas deixar a empresa pronta para as duas hipóteses.",
+        "Há pontos que a nota não resolve e que pesam na parametrização. As datas de 2027 estão no art. 126 do ADCT; a nota não explica com que fundamento o PIS, a Cofins e o IPI seguiriam em vigor por dois meses além do previsto, e é possível que a solução venha acompanhada de outro instrumento, o que a nota não diz. Também não se sabe se, em janeiro e fevereiro, a CBS e o IBS seguiriam as alíquotas de teste de 2026, com compensação (art. 125), nem o que acontece com os prazos de pagamento do Ato Conjunto RFB/CGIBS nº 15/2026, fixados para períodos de apuração a partir de janeiro, com o uso dos créditos de PIS/Pasep e Cofins contra a CBS, que parte do saldo de 31/12/2026 (IN RFB nº 2.355/2026), e com as alíquotas do Imposto Seletivo, previstas em lei para 02/02/2027. Esses pontos dependem do texto do acordo e dos atos que vierem.",
+        "Para a maioria das empresas, a homologação significaria dois meses a mais de teste, com a carga atual. Para quem se organizou para a carga nova desde janeiro, por exemplo com contratos reajustados para essa data, o efeito pode ser o inverso. A afirmação de que o acordo não suspende a exigibilidade de tributos indica que não haverá período sem tributo: valem os atuais ou os novos. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Tratar a prorrogação como certa e interromper a preparação: sem homologação, a CBS é exigível desde janeiro de 2027, com multa e juros de mora sobre o que não for pago no vencimento (Lei Complementar nº 214/2025, art. 29, conforme registro anterior deste Monitor).",
+        "Desativar em 31/12/2026 as rotinas de PIS/Pasep, Cofins e IPI e não conseguir apurá-los em janeiro e fevereiro, se o acordo for homologado.",
+        "Preços, documentos fiscais e contratos de janeiro e fevereiro formados com a carga errada, em qualquer dos dois cenários.",
+        "Texto do acordo desconhecido: alíquotas e compensação nos dois meses, obrigações acessórias, prazos de pagamento e uso de créditos podem mudar.",
+        "Decisão do STF em data próxima da virada do ano, com pouco tempo para ajustar sistemas.",
+        "A nota não explica o fundamento da manutenção dos tributos atuais além de 31/12/2026, o que pode gerar novas discussões."
+      ],
+      "oportunidades": [
+        "Dois meses adicionais de teste para corrigir cadastros, documentos fiscais e apuração antes da cobrança plena.",
+        "Reiteração de que, em 2027, o Fisco priorizará a orientação e a regularização de inconsistências.",
+        "Tempo para renegociar contratos de longo prazo e cláusulas de repasse com a data definitiva conhecida."
+      ],
+      "estrategia_principal": "Manter 1º/01/2027 como data de trabalho e deixar pronto o plano de contingência para 1º/03/2027, com sistemas capazes de apurar os tributos atuais em janeiro e fevereiro, até a decisão do STF.",
+      "estrategias_subsidiarias": [
+        "Se o STF homologar o acordo, refazer o calendário de 2027 a partir do texto homologado e dos atos da Receita Federal e do Comitê Gestor do IBS, e não apenas da nota.",
+        "Se a homologação não sair até 31/12/2026, iniciar a apuração e o pagamento da CBS conforme os atos em vigor e guardar a documentação para eventual ajuste posterior.",
+        "Se houver contratos com cláusula de repasse ou de reequilíbrio ligada ao início da CBS e do IBS, comunicar à contraparte que a data está pendente de decisão."
+      ],
+      "recomendacoes": [
+        "Reunir as áreas fiscal, de tecnologia e comercial ainda em dezembro para definir os dois cenários.",
+        "Acompanhar as páginas do STF, do Ministério da Fazenda, da Receita Federal e do Comitê Gestor do IBS.",
+        "Não informar a clientes e fornecedores a data de 1º/03/2027 como definitiva."
+      ],
+      "rj": "Para a empresa em recuperação judicial, a data de início da cobrança da CBS e do IBS altera a projeção de caixa dos primeiros meses de 2027 e o momento de uso dos créditos de PIS/Pasep e Cofins. Convém trabalhar com os dois cenários nas projeções do plano, sem assumir a prorrogação.",
+      "links": [
+        {"rotulo": "Ministério da Fazenda, nota conjunta de 19/12/2026 (Fazenda, AGU e Comitê Gestor do IBS)", "url": "https://www.gov.br/fazenda/pt-br/canais_atendimento/imprensa/notas-conjuntas/fazenda-agu-e-o-comite-gestor-do-ibs-acolhem-pedidos-de-setores-economicos-para-propor-ao-STF-prorrogacao-inicio-da-reforma-tributaria"},
+        {"rotulo": "Comitê Gestor do IBS, comunicado de 19/12/2026 sobre o acordo", "url": "https://cgibs.gov.br/mni"},
+        {"rotulo": "Constituição Federal", "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"}
+      ],
+      "providencias": [
+        "Manter a preparação para 1º/01/2027",
+        "Preservar as rotinas de PIS/Pasep, Cofins e IPI em janeiro e fevereiro",
+        "Simular preços e contratos nos dois cenários",
+        "Acompanhar a decisão do STF"
+      ],
+      "documentos": [
+        "Cronograma de implantação da CBS e do IBS",
+        "Parametrização fiscal e tabelas de preços",
+        "Contratos com cláusula de repasse ou de reequilíbrio tributário",
+        "Controle dos créditos de PIS/Pasep e Cofins em 31/12/2026",
+        "Cópia da nota conjunta de 19/12/2026"
+      ],
+      "conferencia": "Nota conjunta do Ministério da Fazenda, da Advocacia-Geral da União e do Comitê Gestor do IBS lida em 21/12/2026 na página do Ministério da Fazenda (gov.br; publicada em 19/12/2026, às 16h03, e atualizada às 16h11) e no comunicado do Comitê Gestor do IBS da mesma data (cgibs.gov.br), por paráfrase e por lista de 13 afirmações. A nota não tem número e não traz o texto do acordo, os processos, o relator nem a data de protocolo. Até 21/12/2026 não foi localizada decisão do STF sobre a proposta; as páginas de notícias do STF não abriram, e a informação de que confederações pediram o adiamento e de que o relator rejeitou o pedido vem apenas dos títulos dessas notícias, vistos em busca. ADCT, arts. 125, 126 e 126-A, lidos no Planalto em 21/12/2026. A data de 02/02/2027 para as alíquotas do Imposto Seletivo, a multa e os juros do art. 29 da Lei Complementar nº 214/2025 e os atos de 2026 mencionados são citados como constam de registros anteriores deste Monitor. As dúvidas sobre alíquotas, prazos e créditos em janeiro e fevereiro de 2027 são leitura do escritório."
+    },
+    {
+      "id": "2026-12-18-congresso-lc-242-fomento-cultural-reciclagem",
+      "data": "2026-12-18",
+      "registro": "2026-12-21",
+      "area": "Fiscal",
+      "orgao": "Congresso",
+      "tipo": "Ato normativo",
+      "temas": ["Incentivos fiscais", "IBS/CBS", "IRPJ/CSLL", "Créditos tributários"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "Lei Complementar nº 242/2026: fomento cultural fora da base do IRPJ e do Simples, incentivos preservados e mais crédito de IBS e CBS na reciclagem",
+      "resumo": "A Lei Complementar nº 242, de 18/12/2026 (DOU de 18/12/2026, edição extra), reúne medidas tributárias de alcance setorial, quase todas com efeitos a partir de 1º/01/2027 (art. 8º). Três interessam diretamente às empresas. Primeiro, os recursos de fomento recebidos por agentes culturais, por proponentes de projetos culturais aprovados no Pronac e por proponentes de projetos audiovisuais aprovados pela Ancine deixam de integrar a receita bruta do Simples Nacional e a base de cálculo do IRPF, do IRPJ, inclusive no lucro presumido, e da CSLL; em contrapartida, os gastos custeados com esses recursos são indedutíveis (art. 2º). Segundo, a redução de incentivos do art. 4º da Lei Complementar nº 224/2025 deixa de alcançar as deduções de incentivo à cultura e ao audiovisual e os incentivos ao esporte da Lei Complementar nº 222/2025 (art. 7º). Terceiro, na reforma do consumo, sobe o crédito presumido de IBS e de CBS de quem compra resíduos sólidos de coletores incentivados (CBS de 7% para 9,5%; IBS de 13% para 17% a partir de 2033), e o recolhimento dos dois tributos nas operações desses coletores passa a ser diferido (art. 3º, que altera o art. 170 e inclui o art. 170-A na Lei Complementar nº 214/2025). A lei também trata do transporte aéreo de passageiros, das Parcerias para o Desenvolvimento Produtivo no SUS e da Copa do Mundo Feminina de 2027.",
+      "precedentes": ["Lei Complementar nº 242/2026", "Lei Complementar nº 214/2025, arts. 170 e 170-A", "Lei Complementar nº 224/2025, art. 4º", "Lei Complementar nº 222/2025"],
+      "alerta": null,
+      "antes": "Os arts. 1º e 2º da Lei Complementar nº 242/2026 criam regras próprias, sem alterar dispositivo de lei anterior; este registro não examinou o tratamento que a Receita Federal dava aos recursos de fomento recebidos por quem executa projeto cultural ou audiovisual. Quanto aos incentivos, o art. 4º da Lei Complementar nº 224/2025 reduz os incentivos e benefícios federais de natureza tributária relativos, entre outros tributos, ao IRPJ e à CSLL (§ 1º); nos benefícios que consistem em redução de tributo devido, o aproveitamento fica limitado a 80% do valor previsto (§ 4º, V, na redação da Lei Complementar nº 239/2026; antes, 90%). As exceções do § 8º não mencionavam de forma expressa as deduções de incentivo à cultura, ao audiovisual e ao esporte, e a aplicação da redução a elas dependia de interpretação, em especial do inciso VII, que ressalva os benefícios cuja lei concessiva fixe teto quantitativo global para a concessão, condicionados a habilitação ou autorização administrativa prévia. Na Lei Complementar nº 214/2025, o crédito presumido de quem compra resíduos sólidos de coletores incentivados era de 7% para a CBS e, para o IBS, de 1,3% em 2029, 2,6% em 2030, 3,9% em 2031, 5,2% em 2032 e 13% a partir de 2033 (art. 170, § 2º), sem regra de diferimento; a redução de 40% das alíquotas do IBS e da CBS no transporte aéreo regional (art. 287) não tinha parágrafos; o transporte aéreo regional era definido pelos voos com origem ou destino na Amazônia Legal e nas categorias de cidades do IBGE ali indicadas (art. 284, § 1º, VIII), sem menção ao Nordeste; e o art. 283 vedava o crédito do adquirente de serviços de hotelaria sem a exceção das empresas aéreas.",
+      "agora": "A Lei Complementar nº 242/2026 tem oito artigos. Fomento cultural (art. 2º): não integram a receita bruta do Simples Nacional (Lei Complementar nº 123/2006, arts. 3º, 18 e 18-A) nem a base de cálculo do IRPF, do IRPJ, inclusive no lucro presumido, e da CSLL os recursos recebidos (I) por agentes culturais, qualquer que seja a natureza jurídica, pelos instrumentos de fomento do art. 4º, I, da Lei nº 14.903/2024; (II) por proponentes de projetos culturais aprovados no Pronac, vindos do Fundo Nacional da Cultura, a título não reembolsável, ou de doações e patrocínios dos arts. 18 e 26 da Lei nº 8.313/1991; e (III) por proponentes de projetos audiovisuais aprovados pela Ancine, vindos dos mecanismos dos arts. 1º, 1º-A, 3º e 3º-A da Lei nº 8.685/1993 e dos arts. 39, X, e 43 da Medida Provisória nº 2.228-1/2001, ou do Fundo Setorial do Audiovisual (Lei nº 11.437/2006). A regra alcança os rendimentos de aplicações financeiras desses recursos, desde que mantidos na conta específica vinculada ao instrumento ou ao projeto e destinados integralmente à execução (§ 1º). Os gastos custeados com esses recursos são indedutíveis no lucro real, na base de cálculo da CSLL e no IRPF (§ 2º), e a exclusão não vale para a parcela que remunera serviços ou atividades pessoais do próprio agente ou proponente, inclusive dirigentes e sócios, que segue a tributação regular (§ 3º). Incentivos preservados (art. 7º): o art. 4º da Lei Complementar nº 224/2025 não se aplica às deduções dos arts. 18 e 26 da Lei nº 8.313/1991, aos arts. 1º, 1º-A, 3º e 3º-A da Lei nº 8.685/1993 nem aos incentivos e benefícios tributários da Lei Complementar nº 222/2025, que trata dos incentivos fiscais ao esporte. Reciclagem (art. 3º): o crédito presumido do art. 170, § 2º, da Lei Complementar nº 214/2025 passa a ser de 9,5% para a CBS, a partir de 2027, e, para o IBS, de 1,7% em 2029, 3,4% em 2030, 5,1% em 2031, 6,8% em 2032 e 17% a partir de 2033, calculado sobre o valor da aquisição registrado em documento admitido pela administração tributária e utilizável apenas para deduzir o IBS e a CBS devidos; o novo art. 170-A difere o recolhimento do IBS e da CBS na venda de resíduos sólidos a contribuinte do regime regular e nos serviços de coleta, triagem, transporte e logística reversa, quando a operação é realizada por coletor incentivado (caput e § 1º), inclusive sociedades cooperativas (§ 7º). Os valores diferidos são registrados em campos próprios do documento fiscal (§ 2º); o diferimento se encerra nas hipóteses do § 3º, por exemplo quando a operação seguinte é isenta, não tributada, com suspensão ou alíquota zero, ou ocorre sem documento fiscal; nas do inciso I, o fornecedor fica dispensado do recolhimento, e o adquirente recolhe os valores diferidos por ajuste na apuração (§ 4º), salvo quando puder apropriar créditos nos termos dos arts. 47 a 56 (§ 5º). Transporte aéreo (art. 3º): a alíquota do IBS e da CBS no transporte aéreo regular de passageiros é a vigente na data da confirmação da emissão do bilhete, ainda que o pagamento seja antecipado (art. 10-A); na ida e volta internacional vendida em conjunto, a base de cálculo é a metade do valor cobrado (art. 12, § 8º); o transporte aéreo regional passa a ser o da empresa cuja oferta com origem ou destino na Amazônia Legal, no Nordeste ou nas categorias de cidades do IBGE seja parcela predominante da capacidade doméstica, conforme critérios do Ministério de Portos e Aeroportos (art. 284, § 1º, VIII); a redução de alíquotas do art. 287 vale para toda a malha doméstica da empresa enquadrada, com vedação de crédito ao adquirente do transporte de passageiros sujeito à redução (§§ 1º e 2º); e a vedação de crédito do art. 283 não se aplica à hotelaria que a empresa aérea adquire, por obrigação da legislação específica, para acomodar tripulantes e passageiros (parágrafo único). A lei ainda prevê que podem ser deduzidas do IRPJ e da CSLL as receitas não operacionais decorrentes do reconhecimento contábil de investimentos feitos pelo parceiro privado, como contrapartida, em contrato de Parceria para o Desenvolvimento Produtivo no SUS (art. 1º) e disciplina a CBS das entidades da Copa do Mundo Feminina de 2027 (art. 5º). Os arts. 4º e 6º entraram em vigor na publicação; os demais valem a partir de 1º/01/2027 (art. 8º). O art. 6º declara as medidas compensadas pelos efeitos da Lei Complementar nº 239/2026 e da Lei nº 15.588/2026, objeto de registros anteriores deste Monitor.",
+      "aplicar": [
+        "Agentes culturais e proponentes de projetos culturais e audiovisuais: a partir de 1º/01/2027, registrar em separado os recursos de fomento, que não integram a receita bruta do Simples Nacional nem a base de cálculo do IRPF, do IRPJ e da CSLL (Lei Complementar nº 242/2026, art. 2º, caput), e manter os gastos correspondentes fora das despesas dedutíveis (§ 2º).",
+        "Manter os recursos e as aplicações financeiras na conta específica vinculada ao instrumento ou ao projeto e destiná-los integralmente à execução, condição para excluir os rendimentos (art. 2º, § 1º).",
+        "Tributar normalmente a parcela que remunera serviços ou atividades pessoais do agente ou proponente, de dirigentes e de sócios (art. 2º, § 3º).",
+        "Pessoas jurídicas patrocinadoras e doadoras: a partir de 1º/01/2027, calcular as deduções de incentivo à cultura, ao audiovisual e ao esporte sem a redução do art. 4º da Lei Complementar nº 224/2025 (Lei Complementar nº 242/2026, arts. 7º e 8º), observados os limites de cada lei de incentivo.",
+        "Empresas do regime regular que compram resíduos sólidos de coletores incentivados: projetar o crédito presumido de 9,5% da CBS a partir de 2027 e os percentuais do IBS de 2029 em diante (Lei Complementar nº 214/2025, art. 170, § 2º), conferindo as exclusões do § 3º.",
+        "Nas operações de coletores incentivados, registrar os valores diferidos nos campos próprios do documento fiscal (art. 170-A, § 2º) e identificar as situações em que o adquirente recolhe o valor diferido (§§ 3º a 5º).",
+        "Empresas aéreas e agências de viagem: aplicar a alíquota vigente na data da confirmação da emissão do bilhete e as regras de remarcação e de valores adicionais (art. 10-A); quem compra passagem em voo com alíquota reduzida não apropria crédito (art. 287, § 2º).",
+        "Empresas com contrato de Parceria para o Desenvolvimento Produtivo: avaliar com a contabilidade a dedução do art. 1º, a partir de 1º/01/2027."
+      ],
+      "fundamentacao": [
+        "Lei Complementar nº 242/2026, art. 1º: podem ser deduzidas do IRPJ e da CSLL as receitas não operacionais decorrentes do reconhecimento contábil de investimentos feitos pelo parceiro privado, como contrapartida, em contrato de Parceria para o Desenvolvimento Produtivo (PDP).",
+        "Lei Complementar nº 242/2026, art. 2º, caput e incisos I a III: os recursos de fomento recebidos por agentes culturais (Lei nº 14.903/2024, art. 4º, I), por proponentes de projetos aprovados no Pronac (Fundo Nacional da Cultura e Lei nº 8.313/1991, arts. 18 e 26) e por proponentes de projetos audiovisuais aprovados pela Ancine (Lei nº 8.685/1993, arts. 1º, 1º-A, 3º e 3º-A; Medida Provisória nº 2.228-1/2001, arts. 39, X, e 43; Lei nº 11.437/2006) não integram a receita bruta do Simples Nacional nem a base de cálculo do IRPF, do IRPJ, inclusive no lucro presumido, e da CSLL.",
+        "Lei Complementar nº 242/2026, art. 2º, §§ 1º a 3º: extensão aos rendimentos de aplicações financeiras mantidas na conta específica vinculada e destinadas integralmente à execução; indedutibilidade dos gastos custeados com os recursos; tributação regular da remuneração pessoal do agente ou proponente, inclusive dirigentes e sócios.",
+        "Lei Complementar nº 242/2026, art. 3º: inclui os arts. 10-A e 170-A e altera os arts. 12, 80, 170, 283, 284 e 287 da Lei Complementar nº 214/2025.",
+        "Lei Complementar nº 214/2025, art. 170, caput e §§ 1º a 4º: crédito presumido de IBS e de CBS do contribuinte do regime regular nas aquisições de resíduos sólidos de coletores incentivados (pessoa física que coleta ou tria, associação ou cooperativa) para destinação final ambientalmente adequada; percentuais do § 2º na redação da Lei Complementar nº 242/2026 (CBS de 9,5% a partir de 2027; IBS de 1,7% em 2029 a 17% a partir de 2033); aquisições sem crédito (§ 3º).",
+        "Lei Complementar nº 214/2025, art. 170-A, caput e §§ 1º a 7º (incluído pela Lei Complementar nº 242/2026): diferimento do recolhimento do IBS e da CBS nas operações de coletores incentivados com resíduos sólidos; registro no documento fiscal; encerramento do diferimento; recolhimento pelo adquirente por ajuste na apuração, dispensado quando houver direito a crédito; aplicação às sociedades cooperativas.",
+        "Lei Complementar nº 214/2025, arts. 10-A, 12, § 8º, 283, parágrafo único, 284, § 1º, VIII, e §§ 2º, 3º e 5º, e 287, §§ 1º e 2º (redação da Lei Complementar nº 242/2026): alíquota do transporte aéreo regular de passageiros pela data da confirmação da emissão do bilhete; base de cálculo da ida e volta internacional; hotelaria de tripulantes e passageiros; definição de transporte aéreo regional e relação das empresas por ato conjunto do Comitê Gestor do IBS e da Receita Federal; redução de alíquotas em toda a malha doméstica e vedação de crédito ao adquirente.",
+        "Lei Complementar nº 242/2026, art. 7º: o art. 4º da Lei Complementar nº 224/2025 não se aplica às deduções dos arts. 18 e 26 da Lei nº 8.313/1991, aos arts. 1º, 1º-A, 3º e 3º-A da Lei nº 8.685/1993 nem aos incentivos e benefícios tributários da Lei Complementar nº 222/2025.",
+        "Lei Complementar nº 224/2025, art. 4º, §§ 1º, 2º, 4º, V, e 8º, VII: redução dos incentivos e benefícios federais relativos, entre outros, ao IRPJ e à CSLL; aproveitamento de 80% nas reduções de tributo devido (redação da Lei Complementar nº 239/2026); ressalva dos benefícios com teto quantitativo global para a concessão e habilitação ou autorização administrativa prévia.",
+        "Lei Complementar nº 222/2025: condições e limites dos incentivos fiscais ao esporte, com dedução do imposto de renda por pessoas físicas e por pessoas jurídicas tributadas pelo lucro real.",
+        "Lei Complementar nº 242/2026, arts. 5º, 6º e 8º: CBS das entidades da Copa do Mundo Feminina de 2027; compensação das medidas pelos efeitos da Lei Complementar nº 239/2026 e da Lei nº 15.588/2026; vigência dos arts. 4º e 6º na publicação e dos demais dispositivos a partir de 1º/01/2027."
+      ],
+      "analise": [
+        "O art. 2º dá previsão legal expressa ao tratamento dos recursos de fomento: o dinheiro que o proponente recebe para custear o projeto não entra na receita bruta do Simples Nacional nem na base do imposto de renda e da CSLL. A lei equilibra a regra com a indedutibilidade dos gastos (§ 2º) e com a tributação da remuneração pessoal (§ 3º): o efeito é neutralizar a passagem dos recursos pelo executor, e não criar despesa dedutível sem receita correspondente. O texto menciona o Simples Nacional, o IRPF, o IRPJ e a CSLL; não menciona PIS/Pasep, Cofins, CBS, IBS nem tributos municipais. Para esses, a exclusão não decorre do art. 2º, e o tratamento depende da legislação de cada um.",
+        "O art. 7º define, de 2027 em diante, que a redução do art. 4º da Lei Complementar nº 224/2025 não alcança as deduções de incentivo à cultura e ao audiovisual nem os incentivos ao esporte. Para 2026 a lei nova não dispõe, porque só produz efeitos em 1º/01/2027 e não se declara interpretativa. É possível sustentar, em tese, que esses incentivos já estavam ressalvados pelo inciso VII do § 8º, quando a lei de incentivo fixa teto global e exige aprovação prévia do projeto; a tese, porém, não está no texto, e a Receita Federal pode entender que a redução se aplicou em 2026. A pessoa jurídica que patrocinou ou doou em 2026 deve documentar o critério que adotou.",
+        "Na reforma do consumo, a lei aumenta o crédito presumido de quem compra resíduos de coletores incentivados e difere o tributo nas operações desses coletores, o que reduz o custo tributário da cadeia de reciclagem. A CBS de 9,5% vale desde 2027; os percentuais do IBS só começam em 2029. O art. 1º fala em deduzir receitas \"do IRPJ e da CSLL\", sem dizer se a dedução se faz na base de cálculo: a forma de aplicar depende de regulamentação ou de orientação da Receita Federal. O art. 6º vincula o custo das medidas aos efeitos da Lei Complementar nº 239/2026 e da Lei nº 15.588/2026. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "O art. 2º não menciona PIS/Pasep, Cofins, CBS, IBS nem tributos municipais: a exclusão não se estende a eles por esse dispositivo.",
+        "Gastos custeados com os recursos excluídos são indedutíveis (art. 2º, § 2º): deduzi-los pode gerar glosa; é preciso controle separado por projeto.",
+        "Rendimentos de aplicações fora da conta específica vinculada, ou não destinados integralmente à execução, ficam tributados (art. 2º, § 1º).",
+        "Efeitos só a partir de 1º/01/2027 (art. 8º): a lei não trata dos períodos anteriores; para 2026, a aplicação da redução do art. 4º da Lei Complementar nº 224/2025 às deduções de incentivo continua a depender de interpretação.",
+        "Crédito presumido e diferimento na reciclagem dependem de documento fiscal admitido pela administração tributária e do regulamento; não há crédito presumido nas aquisições do art. 170, § 3º, como pneus, pilhas e baterias, eletroeletrônicos domésticos e sucata de cobre.",
+        "Transporte aéreo regional: o adquirente de passagem com alíquota reduzida não apropria crédito (art. 287, § 2º), e o enquadramento das empresas depende de ato conjunto do Comitê Gestor do IBS e da Receita Federal (art. 284, § 3º).",
+        "Art. 1º: a forma da dedução das receitas ligadas às Parcerias para o Desenvolvimento Produtivo não está detalhada no texto."
+      ],
+      "oportunidades": [
+        "Regra expressa para produtores culturais e audiovisuais, inclusive optantes do Simples Nacional e do lucro presumido, sobre os recursos de fomento.",
+        "Patrocínio e doação incentivados à cultura, ao audiovisual e ao esporte sem a redução do art. 4º da Lei Complementar nº 224/2025, a partir de 2027.",
+        "Crédito presumido maior para a empresa que usa material reciclado e diferimento do tributo para cooperativas e demais coletores incentivados.",
+        "Nordeste incluído na definição de transporte aéreo regional, com redução de alíquotas do IBS e da CBS em toda a malha doméstica da empresa enquadrada.",
+        "Dedução, no IRPJ e na CSLL, das receitas não operacionais ligadas a investimentos do parceiro privado em Parcerias para o Desenvolvimento Produtivo."
+      ],
+      "estrategia_principal": "Identificar, antes do fechamento de 2026, quais medidas alcançam a empresa (recebimento de fomento, patrocínio incentivado, compra de resíduos sólidos, transporte aéreo, Parceria para o Desenvolvimento Produtivo) e ajustar plano de contas, parametrização fiscal e projeções para 1º/01/2027.",
+      "estrategias_subsidiarias": [
+        "Se a empresa recebe fomento e é optante do Simples Nacional, refazer a projeção da receita bruta de 2027 sem esses recursos.",
+        "Se patrocina ou doa a projetos culturais, audiovisuais ou esportivos, recalcular as deduções de 2027 sem a redução e documentar o critério adotado em 2026.",
+        "Se compra resíduos sólidos de coletores incentivados, rever preços e contratos de fornecimento com o crédito presumido novo e o diferimento.",
+        "Se o enquadramento em alguma das regras for duvidoso, avaliar a consulta formal à Receita Federal antes de aplicar o benefício."
+      ],
+      "recomendacoes": [
+        "Criar contas contábeis e centros de custo próprios para cada instrumento de fomento ou projeto.",
+        "Conferir a redação final dos arts. 170, 170-A, 283, 284 e 287 da Lei Complementar nº 214/2025 quando o texto compilado for atualizado.",
+        "Acompanhar a regulamentação do crédito presumido, do diferimento e da relação das empresas de transporte aéreo regional.",
+        "Guardar a memória de cálculo das deduções de incentivo de 2026 e de 2027."
+      ],
+      "links": [
+        {"rotulo": "Lei Complementar nº 242/2026", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm"},
+        {"rotulo": "Lei Complementar nº 214/2025 (texto compilado)", "url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/leis/lcp/lcp214compilado.htm"},
+        {"rotulo": "Lei Complementar nº 224/2025", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp224.htm"},
+        {"rotulo": "Lei Complementar nº 222/2025", "url": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp222.htm"}
+      ],
+      "providencias": [
+        "Mapear as medidas que alcançam a empresa",
+        "Separar na contabilidade os recursos de fomento",
+        "Recalcular as deduções de incentivo de 2027",
+        "Projetar o crédito presumido na compra de resíduos",
+        "Ajustar a parametrização fiscal para 1º/01/2027"
+      ],
+      "documentos": [
+        "Instrumentos de fomento cultural e prestações de contas",
+        "Extratos da conta específica vinculada ao projeto",
+        "Projetos aprovados e recibos de patrocínio ou doação",
+        "Documentos fiscais das compras de resíduos sólidos",
+        "Contratos de Parceria para o Desenvolvimento Produtivo"
+      ],
+      "conferencia": "Texto da Lei Complementar nº 242, de 18/12/2026, lido em 21/12/2026 no Planalto (planalto.gov.br), por índice, por paráfrase de cada artigo e por duas listas de afirmações (33 itens), que corrigiram três pontos: o art. 1º fala em deduzir \"do IRPJ e da CSLL\", sem mencionar a base de cálculo; o diferimento do art. 170-A vale para a operação do coletor incentivado; e o § 7º desse artigo menciona sociedades cooperativas. O quadro de leis complementares e a resenha diária do Planalto confirmam número, data e publicação no DOU de 18/12/2026, edição extra, que não foi aberto; a página da lei não traz mensagem de veto. Lidos na mesma data: Lei Complementar nº 214/2025, arts. 170, 283, 284 e 287, no texto compilado do Portal da Legislação da Presidência da República, que ainda mostrava a redação anterior; Lei Complementar nº 224/2025, art. 4º, e Lei Complementar nº 222/2025, no Planalto. Não foram lidas nesta ronda as Leis nº 8.313/1991, nº 8.685/1993, nº 11.437/2006 e nº 14.903/2024, a Medida Provisória nº 2.228-1/2001 e a Lei Complementar nº 123/2006, citadas como constam da lei nova, nem os arts. 47 a 57, 80 e 271 da Lei Complementar nº 214/2025; a página do Planalto apresenta falhas de formatação nas alterações dos arts. 12 e 80. A Lei Complementar nº 239/2026 e a Lei nº 15.588/2026 são citadas como constam de registros anteriores deste Monitor. A leitura sobre 2026 e sobre o inciso VII do § 8º do art. 4º da Lei Complementar nº 224/2025 é do escritório."
+    },
+    {
+      "id": "2026-12-15-cnj-resolucao-715-prazos-recuperacao-judicial-recesso",
+      "data": "2026-12-15",
+      "registro": "2026-12-21",
+      "area": "Estratégia empresarial",
+      "orgao": "CNJ",
+      "tipo": "Ato normativo",
+      "temas": ["Recuperação judicial", "Falência", "Prazos processuais"],
+      "impacto": "Médio",
+      "favoravel": true,
+      "titulo": "Recesso forense: CNJ suspende prazos processuais em recuperação judicial e falência; prazos materiais da Lei nº 11.101/2005 seguem em dias corridos",
+      "resumo": "A Resolução CNJ nº 715, de 15/12/2026, publicada no Diário da Justiça eletrônico do CNJ de 17/12/2026, em edição extra, altera a Resolução CNJ nº 244/2016 para prever que a suspensão dos prazos processuais do art. 220 do Código de Processo Civil, de 20 de dezembro a 20 de janeiro, se aplica aos processos de recuperação judicial e de falência, ressalvados os prazos de natureza material previstos na Lei nº 11.101/2005. Segundo o Conselho Federal da OAB, autor do pedido, a medida foi aprovada por unanimidade pelo Plenário do CNJ em 15/12/2026 e inclui parágrafo no art. 3º da Resolução nº 244/2016: ficam suspensos os prazos de recursos, contestações e manifestações em geral, e continuam a correr, em dias corridos, prazos como o de apresentação do plano de recuperação e o de habilitação ou divergência de créditos. A norma uniformiza um ponto em que, segundo a OAB, havia divergência entre magistrados. A dificuldade prática passa a ser classificar cada prazo como processual ou material: a ementa não traz essa lista, e o texto integral da resolução não pôde ser lido nesta ronda.",
+      "precedentes": ["Resolução CNJ nº 715/2026", "Resolução CNJ nº 244/2016", "Código de Processo Civil, art. 220", "Lei nº 11.101/2005, art. 189, § 1º, I"],
+      "alerta": {"texto": "Recuperação judicial e falência: de 20/12 a 20/01 ficam suspensos apenas os prazos processuais; os prazos de natureza material da Lei nº 11.101/2005 continuam a correr em dias corridos (Resolução CNJ nº 715/2026).", "prazo": "2027-01-20"},
+      "antes": "O art. 220 do Código de Processo Civil suspende o curso do prazo processual nos dias compreendidos entre 20 de dezembro e 20 de janeiro, inclusive, e veda audiências e sessões de julgamento no período (§ 2º). A Lei nº 11.101/2005 manda aplicar o Código de Processo Civil aos seus procedimentos, no que couber e desde que não seja incompatível com os seus princípios (art. 189, caput), e determina que todos os prazos nela previstos ou que dela decorram sejam contados em dias corridos (art. 189, § 1º, I, incluído pela Lei nº 14.112/2020). A combinação das duas regras deixava dúvida sobre a suspensão de fim de ano nos processos de recuperação judicial e de falência; segundo a OAB, havia divergência entre magistrados.",
+      "agora": "Com a Resolução CNJ nº 715/2026, a suspensão dos prazos processuais do art. 220 do Código de Processo Civil aplica-se aos processos de recuperação judicial e de falência, ressalvados os prazos de natureza material previstos na Lei nº 11.101/2005 (ementa da resolução, conforme o Clipping de Legislação do Superior Tribunal de Justiça). Segundo a OAB, o art. 3º da Resolução CNJ nº 244/2016 recebeu parágrafo pelo qual a suspensão prevista no caput se aplica aos prazos de natureza processual nos feitos de recuperação judicial e de falência, e não aos prazos de natureza material da Lei nº 11.101/2005, que continuam a correr em dias corridos; a decisão foi tomada no Pedido de Providências 0000151-82.2026.2.00.0000, relator o conselheiro Ulisses Rabaneda, na 20ª Sessão Ordinária do Plenário, com parecer favorável do Fórum Nacional de Recuperação Empresarial e Falências (Fonaref). Ainda segundo a OAB, ficam suspensos, de 20 de dezembro a 20 de janeiro, prazos como os de recursos, contestações e manifestações em geral, e continuam a correr os de apresentação do plano de recuperação e de habilitação ou divergência de créditos. A resolução foi publicada em edição extra três dias antes do início do período de 2026/2027. O texto integral, a cláusula de vigência e eventual relação de prazos não foram lidos.",
+      "aplicar": [
+        "Levantar, em cada processo de recuperação judicial ou de falência, os prazos em curso em 20/12 e classificá-los: os de natureza processual ficam suspensos de 20 de dezembro a 20 de janeiro, inclusive (Código de Processo Civil, art. 220; Resolução CNJ nº 715/2026).",
+        "Contar sem suspensão, em dias corridos, os prazos que a OAB aponta como materiais: os 60 dias para apresentar o plano de recuperação, cuja falta leva à convolação em falência (Lei nº 11.101/2005, art. 53), e os 15 dias para habilitações e divergências perante o administrador judicial (art. 7º, § 1º).",
+        "Tratar também como materiais, por cautela, os prazos que a lei não liga a ato de resposta das partes, como os 180 dias de suspensão das execuções (art. 6º, § 4º) e os 150 dias para a assembleia geral de credores (art. 56, § 1º).",
+        "Nos prazos de classificação duvidosa, como os 10 dias da impugnação à relação de credores (art. 8º) e os 30 dias da objeção ao plano (art. 55), adotar a contagem sem suspensão até que o juízo decida.",
+        "Havendo dúvida relevante, pedir ao juízo da recuperação ou da falência que esclareça a natureza do prazo antes do vencimento contado sem suspensão.",
+        "Conferir os atos do tribunal local sobre recesso e plantão; no período não há audiências nem sessões de julgamento (Código de Processo Civil, art. 220, § 2º)."
+      ],
+      "fundamentacao": [
+        "Resolução CNJ nº 715, de 15/12/2026 (Diário da Justiça eletrônico do CNJ de 17/12/2026, edição extra): altera a Resolução CNJ nº 244/2016 para prever que a suspensão dos prazos processuais do art. 220 do Código de Processo Civil se aplica aos processos de recuperação judicial e de falência, ressalvados os prazos de natureza material previstos na Lei nº 11.101/2005 (ementa).",
+        "Código de Processo Civil, art. 220, caput e §§ 1º e 2º: suspensão do curso do prazo processual entre 20 de dezembro e 20 de janeiro, inclusive; juízes, membros do Ministério Público, da Defensoria Pública e da Advocacia Pública e auxiliares da Justiça continuam a exercer suas atribuições, ressalvadas as férias individuais e os feriados; não se realizam audiências nem sessões de julgamento.",
+        "Código de Processo Civil, art. 219, caput e parágrafo único: contagem em dias úteis dos prazos processuais fixados em dias.",
+        "Lei nº 11.101/2005, art. 189, caput e § 1º, I e II (redação e inclusão da Lei nº 14.112/2020): aplicação do Código de Processo Civil no que couber e desde que não seja incompatível com os princípios da lei; contagem em dias corridos de todos os prazos nela previstos ou que dela decorram; agravo de instrumento contra as decisões, salvo disposição diversa.",
+        "Lei nº 11.101/2005, art. 53, caput: plano de recuperação apresentado em 60 dias, improrrogáveis, contados da publicação da decisão que defere o processamento, sob pena de convolação em falência.",
+        "Lei nº 11.101/2005, art. 7º, § 1º, e art. 8º: 15 dias, contados da publicação do edital, para habilitações e divergências perante o administrador judicial; 10 dias, contados da publicação da relação de credores, para a impugnação.",
+        "Lei nº 11.101/2005, art. 6º, § 4º, art. 55 e art. 56, § 1º: suspensão das execuções por 180 dias, contados do deferimento do processamento, prorrogável uma única vez; 30 dias para a objeção ao plano; assembleia geral de credores em até 150 dias do deferimento do processamento."
+      ],
+      "analise": [
+        "A resolução dá resposta uniforme a uma dúvida que a reforma de 2020 da Lei nº 11.101/2005 acentuou: se todos os prazos da lei correm em dias corridos (art. 189, § 1º, I), a suspensão de 20 de dezembro a 20 de janeiro os alcança? O CNJ separa duas coisas. A forma de contar, em dias corridos, continua a ser a da lei especial; a suspensão de fim de ano, regra geral do processo civil, vale para os prazos processuais também nesses feitos. Para a empresa em recuperação, para os credores e para os advogados, o efeito imediato é não ter de recorrer, contestar ou se manifestar no período.",
+        "A ressalva é o ponto sensível. Prazo material, na leitura do escritório, é o que a Lei nº 11.101/2005 fixa para o exercício de um direito ou para a duração de um efeito, fora da lógica de resposta a um ato do processo: os 60 dias do plano, cuja perda leva à falência (art. 53), os 15 dias de habilitação ou divergência perante o administrador judicial (art. 7º, § 1º) e o período de suspensão das execuções (art. 6º, § 4º). Há prazos em zona cinzenta, como a impugnação à relação de credores (art. 8º) e a objeção ao plano (art. 55), que se exercem em juízo, mas decorrem diretamente da lei especial. É possível sustentar que são processuais, por se tratar de atos postulatórios dirigidos ao juiz; como a ementa não os classifica e o texto integral não foi lido, a cautela é contá-los sem suspensão, salvo decisão do juízo.",
+        "A resolução é ato administrativo de uniformização e não altera a lei. O juízo da causa continua a decidir a natureza de cada prazo, e os tribunais podem ter atos próprios sobre o recesso. Este registro não examinou decisões do Superior Tribunal de Justiça sobre a contagem dos prazos da Lei nº 11.101/2005. A análise de cada caso define a estratégia."
+      ],
+      "riscos": [
+        "Perder prazo material por supor que todos os prazos do processo estão suspensos: o plano de recuperação não apresentado em 60 dias leva à convolação em falência (Lei nº 11.101/2005, art. 53).",
+        "Classificação incerta de prazos como o da impugnação à relação de credores (art. 8º) e o da objeção ao plano (art. 55).",
+        "Texto integral e cláusula de vigência da resolução não lidos: a aplicação ao recesso em curso deve ser confirmada no ato ou em decisão do juízo.",
+        "Juízes e auxiliares da Justiça continuam a exercer suas atribuições no período (Código de Processo Civil, art. 220, § 1º): decisões podem ser proferidas durante a suspensão.",
+        "Pagamentos e demais obrigações previstos no plano de recuperação ou em contratos não são prazos processuais e não se suspendem.",
+        "Entendimento diverso do juízo da causa sobre a natureza de determinado prazo."
+      ],
+      "oportunidades": [
+        "Critério único, em todo o País, para o recesso nos processos de recuperação judicial e de falência.",
+        "Período sem prazos processuais para a empresa em recuperação organizar o plano, a negociação com credores e a assembleia.",
+        "Devedores e credores podem concentrar o esforço do período nos prazos materiais.",
+        "Menos incidentes sobre tempestividade de recursos e manifestações apresentados depois de 20 de janeiro."
+      ],
+      "estrategia_principal": "Fazer, na entrada do recesso, o inventário dos prazos em curso em cada processo de recuperação judicial ou de falência, classificá-los como processuais ou materiais e cumprir sem suspensão os materiais e os de natureza duvidosa.",
+      "estrategias_subsidiarias": [
+        "Se a natureza do prazo for discutível, peticionar ao juízo e pedir o esclarecimento antes do vencimento contado sem suspensão.",
+        "Se o juízo já tiver decidido a contagem de modo diverso, seguir a decisão do processo e registrar o fundamento.",
+        "Se houver assembleia geral de credores ou ato do administrador judicial marcado para o período, confirmar a data com o administrador judicial."
+      ],
+      "recomendacoes": [
+        "Registrar em cada processo a classificação adotada para cada prazo e o seu fundamento.",
+        "Conferir o texto integral da Resolução CNJ nº 715/2026 e os atos do tribunal local sobre o recesso.",
+        "Avisar as áreas internas e os credores de que pagamentos e obrigações do plano não se suspendem.",
+        "Manter o controle de habilitações e divergências como se não houvesse recesso."
+      ],
+      "links": [
+        {"rotulo": "Superior Tribunal de Justiça, Clipping de Legislação de dezembro de 2026 (ementa e publicação da Resolução CNJ nº 715/2026)", "url": "https://stj.jus.br/webstj/Institucional/Biblioteca/Clipping/2ImprimirTodos.asp?data=11%2F12%2F2026"},
+        {"rotulo": "Conselho Federal da OAB, notícia de 16/12/2026 sobre a decisão do CNJ", "url": "https://www.oab.org.br/noticia/64980/a-pedido-da-oab-cnj-aprova-suspensao-de-prazos-processuais-em-recuperacao-judicial-e-falencia-durante-recesso-forense"},
+        {"rotulo": "Código de Processo Civil (Lei nº 13.105/2015)", "url": "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"},
+        {"rotulo": "Lei nº 11.101/2005 (texto compilado)", "url": "https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101compilado.htm"}
+      ],
+      "providencias": [
+        "Levantar os prazos em curso em 20/12",
+        "Classificar os prazos em processuais e materiais",
+        "Cumprir sem suspensão os prazos materiais e os duvidosos",
+        "Conferir os atos do tribunal local sobre o recesso"
+      ],
+      "documentos": [
+        "Decisão que deferiu o processamento e respectivas publicações",
+        "Editais e relação de credores",
+        "Plano de recuperação e cronograma de pagamentos",
+        "Controle de prazos de cada processo",
+        "Atos do tribunal sobre recesso e plantão"
+      ],
+      "conferencia": "Número, data, ementa e publicação da Resolução CNJ nº 715/2026 (Diário da Justiça eletrônico do CNJ de 17/12/2026, edição extra) lidos em 21/12/2026 no Clipping de Legislação do Superior Tribunal de Justiça (stj.jus.br); a ementa foi conferida pelas palavras iniciais, intermediárias e finais. O texto integral da resolução não foi lido: o portal e a base de atos do CNJ (cnj.jus.br e atos.cnj.jus.br) deram erro, e o arquivo indicado no Clipping não abriu. Vêm apenas da notícia do Conselho Federal da OAB de 16/12/2026, conferida por lista de dez afirmações, e estão ditos assim no registro: o Pedido de Providências 0000151-82.2026.2.00.0000, o relator, a unanimidade, a 20ª Sessão Ordinária, o parágrafo incluído no art. 3º da Resolução CNJ nº 244/2016 (a notícia não informa o número do parágrafo nem o da resolução alteradora), o parecer do Fonaref, a divergência entre magistrados e os exemplos de prazos materiais e processuais. A Resolução CNJ nº 244/2016 não foi lida. Código de Processo Civil, arts. 219 e 220, lidos no Portal da Legislação da Presidência da República, e Lei nº 11.101/2005, arts. 6º, § 4º, 7º, § 1º, 8º, 53, 55, 56, § 1º, e 189, lidos no Planalto, em 21/12/2026. A classificação dos prazos fora dos exemplos da OAB é leitura do escritório. Não foram examinadas decisões do Superior Tribunal de Justiça sobre a contagem desses prazos."
+    },
     {
       "id": "2026-12-09-rfb-ato-conjunto-12-documentos-fiscais",
       "data": "2026-12-09",
