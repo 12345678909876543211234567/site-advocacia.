@@ -1,0 +1,16 @@
+/* Apresentação institucional (apresentacao/index.html). Carregado só nessa página; usa as variáveis de site-NN.css. */
+.apr-bloco{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.apr-capa{display:block;border:1px solid var(--fio);box-shadow:0 10px 30px rgba(0,0,0,.08);transition:transform .2s ease}
+.apr-capa:hover{transform:translateY(-3px)}
+.apr-capa img{display:block;width:100%;height:auto}
+.apr-texto{max-width:36em;display:grid;gap:16px}
+.apr-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:6px}
+.apr-acoes .botao{margin-top:0}
+.apr-arquivo{font-size:15px;color:#555}
+.apr-sumario{list-style:none;margin:0;padding:0;columns:2 18em;column-gap:clamp(24px,4vw,56px);max-width:52em}
+.apr-sumario li{break-inside:avoid;display:flex;gap:14px;padding:9px 0;border-bottom:1px solid var(--fio);font-size:17px;line-height:1.35}
+.apr-sumario li::before{content:attr(data-p);flex:none;width:2.2em;font-weight:600;font-variant-numeric:tabular-nums}
+.apr-partes h3{font-size:15px;font-weight:600;letter-spacing:.02em;margin:0 0 6px}
+.apr-partes h3:not(:first-child){margin-top:28px}
+@media (max-width:700px){.apr-bloco{grid-template-columns:1fr}.apr-capa{max-width:280px}}
+@media (prefers-reduced-motion:reduce){.apr-capa{transition:none}.apr-capa:hover{transform:none}}

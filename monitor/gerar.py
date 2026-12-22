@@ -126,7 +126,7 @@ assert cab_monitor.count('aria-current="page"') == 1, 'o item Monitor do menu n�
 
 def sub(trecho):
     """Ajusta os caminhos para as páginas que ficam na pasta monitor/."""
-    for a in ('index.html', 'temas.html', 'monitor.html', 'simulador.html', 'assets/'):
+    for a in ('index.html', 'temas.html', 'monitor.html', 'simulador.html', 'recuperacao.html', 'assets/'):
         trecho = trecho.replace('href="' + a, 'href="../' + a).replace('src="' + a, 'src="../' + a)
     return trecho
 
@@ -483,12 +483,28 @@ if tem_recuperacao:
         'Cálculo feito no navegador, de caráter informativo.',
         'recuperacao.html', ler('recuperacao/conteudo.html').rstrip('\n'), cab_rec, extra_head=extra_rec))
 
+# ---------- apresentação institucional (apresentacao/index.html)
+# Endereço impresso no QR da capa da apresentação em PDF: https://fernandopintoadv.com.br/apresentacao/ (não mudar).
+# Conteúdo em apresentacao/conteudo.html (caminhos já com ../), moldura de temas.html; estilo em assets/apresentacao-N.css;
+# o PDF e a imagem da capa ficam em assets/. Fora do menu; entra no sitemap e nos quatro idiomas.
+APRESENTACAO_ATUALIZADO = '2026-12-21'
+tem_apresentacao = os.path.exists(os.path.join(RAIZ, 'apresentacao', 'conteudo.html'))
+if tem_apresentacao:
+    gravar('apresentacao/index.html', pagina(
+        'Apresentação institucional',
+        'Apresentação institucional de Fernando Pinto Advogados em PDF, para baixar: o escritório, valores, atuação B2B e B2G, '
+        'temas, recuperação de ativos fiscais, simulador, Monitor jurídico, setores e contato.',
+        'apresentacao/', ler('apresentacao/conteudo.html').rstrip('\n'), cab, nivel=1,
+        extra_head='<link rel="stylesheet" href="../assets/apresentacao-1.css">\n'))
+
 # ---------- sitemap
 urls = [('', dados['atualizado']), ('temas.html', dados['atualizado']), ('monitor.html', dados['atualizado'])]
 if tem_simulador and SIMULADOR_PUBLICO:
     urls.append(('simulador.html', SIMULADOR_ATUALIZADO))
 if tem_recuperacao and RECUPERACAO_PUBLICO:
     urls.append(('recuperacao.html', RECUPERACAO_ATUALIZADO))
+if tem_apresentacao:
+    urls.append(('apresentacao/', APRESENTACAO_ATUALIZADO))
 urls += [('monitor/%s.html' % r['id'], r['registro']) for r in regs]
 gravar('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join(
     '  <url><loc>%s/%s</loc><lastmod>%s</lastmod></url>' % (SITE, u, d) for u, d in urls))

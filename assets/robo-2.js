@@ -253,6 +253,12 @@
     '<linearGradient id="fpia-vidro-topo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset=".5" stop-color="#dceef4" stop-opacity=".7"/><stop offset="1" stop-color="#e4dcf2" stop-opacity=".75"/></linearGradient>' +
     '<linearGradient id="fpia-vidro-ouro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a8741c" stop-opacity=".85"/><stop offset=".3" stop-color="#e9be55" stop-opacity=".85"/><stop offset=".55" stop-color="#fff3c4" stop-opacity=".95"/><stop offset=".8" stop-color="#d9a640" stop-opacity=".85"/><stop offset="1" stop-color="#8a5c16" stop-opacity=".85"/></linearGradient>' +
     '<linearGradient id="fpia-vidro-ouro-topo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6d2" stop-opacity=".95"/><stop offset=".5" stop-color="#f2cf6c" stop-opacity=".8"/><stop offset="1" stop-color="#d9a640" stop-opacity=".85"/></linearGradient>' +
+    '<radialGradient id="fpia-qb-esfera" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#f1eeff"/><stop offset=".28" stop-color="#a99cff"/><stop offset=".62" stop-color="#5b49d6"/><stop offset="1" stop-color="#1b1548"/></radialGradient>' +
+    '<radialGradient id="fpia-qb-nucleo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>' +
+    '<radialGradient id="fpia-qb-rubi" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#ffe3e6"/><stop offset=".28" stop-color="#ff6b7d"/><stop offset=".62" stop-color="#a3243a"/><stop offset="1" stop-color="#3a0a16"/></radialGradient>' +
+    '<radialGradient id="fpia-qb-prata" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset=".28" stop-color="#c9cfd8"/><stop offset=".62" stop-color="#6c7583"/><stop offset="1" stop-color="#232830"/></radialGradient>' +
+    '<radialGradient id="fpia-qb-ouro" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#fff4cf"/><stop offset=".28" stop-color="#f0c95a"/><stop offset=".62" stop-color="#a47a1c"/><stop offset="1" stop-color="#3d2a06"/></radialGradient>' +
+    '<clipPath id="fpia-qb-corte"><circle cx="32" cy="16" r="15.6"/></clipPath>' +
     '</defs></svg>';
   var MONOGRAMA = 'M0 0 L72 0 L84 12 L12 12 L12 57 L0 45 Z M24 24 L84 24 L84 60 L36 60 L36 81 L24 69 L24 48 L72 48 L72 36 L24 36 Z';
   function mola(x) {   // mola de cobre entre o segundo e o terceiro andar da cabeça
@@ -262,34 +268,47 @@
   }
   function olho(lado, x) {   // olho aberto (led com brilho) e olho em arco, de quem sorri; o CSS mostra um ou outro
     return '<g class="fpia-olho fpia-olho-' + lado + '"><g class="fpia-olho-n"><circle class="fpia-halo" cx="' + x + '" cy="14" r="3"/>' +
-      '<g class="fpia-pupila"><circle class="fpia-led" cx="' + x + '" cy="14" r="2.15"/><circle class="fpia-brilho-olho" cx="' + (x + .75) + '" cy="13.15" r=".65"/></g></g>' +
+      '<g class="fpia-pupila"><ellipse class="fpia-led" cx="' + x + '" cy="14.2" rx="2.3" ry="1.4"/><circle class="fpia-brilho-olho" cx="' + x + '" cy="14.2" r=".72"/></g></g>' +
       '<path class="fpia-olho-arco" d="M' + (x - 2.6) + ' 15.3Q' + x + ' 11.3 ' + (x + 2.6) + ' 15.3"/></g>';
   }
-  var MARCA = '<svg class="fpia" viewBox="0 -10 64 66" aria-hidden="true" focusable="false">' +
-    '<ellipse class="fpia-sombra" cx="32" cy="53" rx="11" ry="2"/>' +
+  function anel(n, rx, ry) {   // anel de órbita em duas metades: a de trás passa por baixo da esfera, a da frente por cima
+    var tras = 'M' + (32 - rx) + ' 16A' + rx + ' ' + ry + ' 0 0 1 ' + (32 + rx) + ' 16';
+    var frente = 'M' + (32 - rx) + ' 16A' + rx + ' ' + ry + ' 0 0 0 ' + (32 + rx) + ' 16';
+    return ['<g class="fpia-anel fpia-anel-' + n + '"><path class="fpia-orbita-tras" d="' + tras + '"/></g>',
+            '<g class="fpia-anel fpia-anel-' + n + '"><path class="fpia-orbita-frente" d="' + frente + '"/>' +
+            '<circle class="fpia-eletron" r="1.15"><animateMotion dur="' + (n === 1 ? '3.2s' : '4.6s') + '" repeatCount="indefinite" path="' + frente + '" keyPoints="0;1;1" keyTimes="0;.55;1" calcMode="linear"/>' +
+            '<animate attributeName="opacity" dur="' + (n === 1 ? '3.2s' : '4.6s') + '" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.08;.47;.55;1"/></circle></g>'];
+  }
+  var A1 = anel(1, 25, 6.4), A2 = anel(2, 22, 4.6);
+  // 22/12/2026: o robô passa a ser um qubit em 3D (esfera de Bloch azul-violeta, a cor do íon preso iluminado por laser),
+  // com dois anéis de órbita girando, meridianos que dão a ideia de rotação, rosto com as mesmas expressões e a gota verde de conversa no polo norte
+  var MARCA = '<svg class="fpia fpia-qubit-3d" viewBox="2 -12 60 60" aria-hidden="true" focusable="false">' +
+    '<ellipse class="fpia-sombra" cx="32" cy="43" rx="10" ry="1.8"/>' +
     '<g class="fpia-corpo"><g class="fpia-cabeca">' +
-      // cabeça = robô quântico: candelabro dourado em três andares, visor de vidro com o rosto, molas de cobre e a plaqueta com o nome
-      '<path class="fpia-antena" d="M32 2.2V-1.4"/>' +
-      '<g class="fpia-sinal"><circle class="fpia-bloch" cx="32" cy="-5" r="3.4"/><ellipse class="fpia-orbita" cx="32" cy="-5" rx="3.4" ry="1.1"/><path class="fpia-vetor" d="M32 -5L34.1 -7.4"/><circle class="fpia-qubit" cx="34.1" cy="-7.4" r=".8"/></g>' +
-      '<path class="fpia-haste" d="M12.6 6V24.9M51.4 6V24.9M19.8 27.4V37M44.2 27.4V37"/>' +
-      '<path class="fpia-ouro" d="M11 3.8V6.4A21 3 0 0 0 53 6.4V3.8Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="3.8" rx="21" ry="3"/>' +
-      '<rect class="fpia-visor" x="15.5" y="9" width="33" height="13.4" rx="4.6"/><path class="fpia-reflexo" d="M18.4 10.8H22.8"/>' +
+      A1[0] + A2[0] +
+      '<circle class="fpia-esfera" cx="32" cy="16" r="16"/>' +
+      '<circle class="fpia-cor fpia-cor-rubi" cx="32" cy="16" r="16"/><circle class="fpia-cor fpia-cor-prata" cx="32" cy="16" r="16"/><circle class="fpia-cor fpia-cor-ouro" cx="32" cy="16" r="16"/>' +
+      '<g clip-path="url(#fpia-qb-corte)">' +
+        '<ellipse class="fpia-equador" cx="32" cy="16" rx="16" ry="4.4"/>' +
+        '<g class="fpia-meridiano fpia-meridiano-1"><ellipse cx="32" cy="16" rx="16" ry="16"/></g>' +
+        '<g class="fpia-meridiano fpia-meridiano-2"><ellipse cx="32" cy="16" rx="16" ry="16"/></g>' +
+        '<circle class="fpia-nucleo" cx="32" cy="16" r="9"/>' +
+      '</g>' +
+      '<ellipse class="fpia-reflexo-qb" cx="25.4" cy="6.6" rx="5.2" ry="2.4" transform="rotate(-28 25.4 6.6)"/>' +
+      '<path class="fpia-antena" d="M32 0V-1.6"/>' +
+      '<g class="fpia-sinal"><path class="fpia-onda fpia-onda-1" d="M28.1 -7.4Q26.6 -4.7 28.1 -2M35.9 -7.4Q37.4 -4.7 35.9 -2"/><path class="fpia-onda fpia-onda-2" d="M26 -8.9Q23.6 -4.7 26 -0.5M38 -8.9Q40.4 -4.7 38 -0.5"/>' +
+        '<path class="fpia-gota" d="M32 -9.6C33.8 -7 34.9 -5.4 34.9 -4A2.9 2.9 0 0 1 29.1 -4C29.1 -5.4 30.2 -7 32 -9.6Z"/><path class="fpia-gota-brilho" d="M30.6 -4.9Q30.7 -6.1 31.5 -7.2"/></g>' +
       '<g class="fpia-rosto">' +
         '<g class="fpia-olhos">' + olho('e', 26.2) + olho('d', 37.8) + '</g>' +
-        '<circle class="fpia-bochecha" cx="20.7" cy="18" r="1.7"/><circle class="fpia-bochecha" cx="43.3" cy="18" r="1.7"/>' +
-        '<path class="fpia-boca fpia-boca-n" d="M28.4 18Q32 21 35.6 18"/>' +
+        '<circle class="fpia-bochecha" cx="21.6" cy="18.4" r="1.6"/><circle class="fpia-bochecha" cx="42.4" cy="18.4" r="1.6"/>' +
+        '<path class="fpia-boca fpia-boca-n" d="M28.9 18.7Q32 20.1 35.1 18.7"/>' +
         '<path class="fpia-boca fpia-boca-feliz" d="M27 17.6Q32 22.2 37 17.6"/>' +
         '<path class="fpia-boca-ri" d="M27.4 17.3H36.6Q36.3 21.4 32 21.4Q27.7 21.4 27.4 17.3Z"/>' +
         '<ellipse class="fpia-boca fpia-boca-o" cx="32" cy="19.2" rx="1.5" ry="1.8"/>' +
         '<path class="fpia-boca fpia-boca-curioso" d="M29 19.4Q32.6 20 35.8 17.9"/>' +
         '<g class="fpia-boca-pensa"><circle cx="29.4" cy="19.2" r=".7"/><circle cx="32" cy="19.2" r=".7"/><circle cx="34.6" cy="19.2" r=".7"/></g>' +
       '</g>' +
-      '<path class="fpia-brilho-vidro" d="M16.5 4.4Q24 2.6 31 2.4M19.4 25Q24 23.8 28.6 23.6"/>' +
-      '<path class="fpia-ouro" d="M15 24.6V26.8A17 2.5 0 0 0 49 26.8V24.6Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="24.6" rx="17" ry="2.5"/>' +
-      mola(21.5) + mola(27) + mola(37) + mola(42.5) +
-      '<rect class="fpia-tela" x="21.6" y="38.4" width="20.8" height="9.4" rx="2.2"/>' +
-      '<text class="fpia-ia" x="24.3" y="45.6" textLength="15.4" lengthAdjust="spacingAndGlyphs"><tspan class="fpia-ia-fp">FP</tspan>ai</text>' +
-      '<path class="fpia-ouro" d="M20 36V37.8A12 2 0 0 0 44 37.8V36Z"/><ellipse class="fpia-ouro-topo" cx="32" cy="36" rx="12" ry="2"/>' +
+      A1[1] + A2[1] +
     '</g></g></svg>';
 
   // ---------------------------------------------------------------- painel de conversa
@@ -792,7 +811,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia9';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia10';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }

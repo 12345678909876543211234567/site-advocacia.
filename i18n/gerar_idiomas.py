@@ -330,8 +330,15 @@ def textos_script(txt):
 CHAVES = re.compile(r'\{\w+\}')
 
 
+def endereco(rel):
+    """Endereço público da página: '' para a inicial; 'pasta/' para pasta/index.html; o próprio caminho nas demais."""
+    if rel == 'index.html':
+        return ''
+    return rel[:-len('index.html')] if rel.endswith('/index.html') else rel
+
+
 def paginas():
-    ps = ['index.html', 'temas.html', 'monitor.html', 'simulador.html', 'recuperacao.html'] + sorted('monitor/' + os.path.basename(p) for p in glob.glob(os.path.join(RAIZ, 'monitor', '*.html')))
+    ps = ['index.html', 'temas.html', 'monitor.html', 'simulador.html', 'recuperacao.html', 'apresentacao/index.html'] + sorted('monitor/' + os.path.basename(p) for p in glob.glob(os.path.join(RAIZ, 'monitor', '*.html')))
     return [p for p in ps if os.path.exists(os.path.join(RAIZ, p))]
 
 
@@ -351,7 +358,7 @@ def faixa(rel, lang, prontos):
     """Faixa de idiomas da página `rel` (caminho em português), na versão `lang` ('pt' ou idioma)."""
     prof = rel.count('/') + (0 if lang == 'pt' else 1)
     base = '../' * prof
-    alvo = '' if rel == 'index.html' else rel
+    alvo = endereco(rel)
     rotulo = 'Idiomas' if lang == 'pt' else [i[3] for i in IDIOMAS if i[0] == lang][0]
     l = ['<!-- idiomas:inicio -->', '  <div class="idiomas-faixa">',
          '    <nav class="idiomas" aria-label="%s" translate="no">' % rotulo,
@@ -374,7 +381,7 @@ def por_faixa(txt, nova):
 
 def alternativas(rel, prontos):
     """Links hreflang da página `rel` (iguais em todas as versões dela)."""
-    alvo = '' if rel == 'index.html' else rel
+    alvo = endereco(rel)
     l = ['<!-- hreflang:inicio -->', '<link rel="alternate" hreflang="pt-BR" href="%s%s">' % (ORIGEM, alvo)]
     l += ['<link rel="alternate" hreflang="%s" href="%s%s/%s">' % (c, ORIGEM, c, alvo) for c, *_ in IDIOMAS if c in prontos]
     return '\n'.join(l + ['<link rel="alternate" hreflang="x-default" href="%s%s">' % (ORIGEM, alvo), '<!-- hreflang:fim -->'])
@@ -417,7 +424,7 @@ def main():
         grupos.setdefault('monitor' if pag.startswith('monitor') else pag, []).append(k)
     with open(os.path.join(RAIZ, 'i18n', 'fonte.tsv'), 'w', encoding='utf-8') as f:
         f.write('# Unidades de texto do site em português. Gerado por i18n/gerar_idiomas.py; não editar.\n')
-        for g in ('javascript', 'index.html', 'temas.html', 'simulador.html', 'recuperacao.html', 'monitor'):
+        for g in ('javascript', 'index.html', 'temas.html', 'simulador.html', 'recuperacao.html', 'apresentacao/index.html', 'monitor'):
             if g in grupos:
                 f.write('# ---- %s\n' % g)
                 for k in grupos[g]:
@@ -468,7 +475,7 @@ def main():
             unidades(arv, lambda tipo, fonte, marcas: d.get(cod(fonte)) if fonte and LETRA.search(fonte) else None)
             out = escrever(arv)
             prof = p.count('/') + 1
-            alvo = '' if p == 'index.html' else p
+            alvo = endereco(p)
             out = re.sub(r'<html lang="[^"]*"', '<html lang="%s"' % c, out, count=1)
             out = re.sub(r'((?:href|src)=")((?:\.\./)*assets/)', r'\1../\2', out)
             out = out.replace('href="%s%s"' % (ORIGEM, alvo), 'href="%s%s/%s"' % (ORIGEM, c, alvo), 1)                      # canonical
