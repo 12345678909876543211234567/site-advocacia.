@@ -258,7 +258,10 @@
     '<radialGradient id="fpia-qb-rubi" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#ffe3e6"/><stop offset=".28" stop-color="#ff6b7d"/><stop offset=".62" stop-color="#a3243a"/><stop offset="1" stop-color="#3a0a16"/></radialGradient>' +
     '<radialGradient id="fpia-qb-prata" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#ffffff"/><stop offset=".28" stop-color="#c9cfd8"/><stop offset=".62" stop-color="#6c7583"/><stop offset="1" stop-color="#232830"/></radialGradient>' +
     '<radialGradient id="fpia-qb-ouro" cx="38%" cy="30%" r="75%"><stop offset="0" stop-color="#fff4cf"/><stop offset=".28" stop-color="#f0c95a"/><stop offset=".62" stop-color="#a47a1c"/><stop offset="1" stop-color="#3d2a06"/></radialGradient>' +
-    '<clipPath id="fpia-qb-corte"><circle cx="32" cy="16" r="15.6"/></clipPath>' +
+    '<linearGradient id="fpia-perola-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#eef0f5"/><stop offset=".75" stop-color="#e2dcef"/><stop offset="1" stop-color="#c9d2de"/></linearGradient>' +
+    '<linearGradient id="fpia-deco-ouro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5f17"/><stop offset=".35" stop-color="#e2bd5e"/><stop offset=".55" stop-color="#fff0bf"/><stop offset=".8" stop-color="#c9963a"/><stop offset="1" stop-color="#7a5212"/></linearGradient>' +
+    '<radialGradient id="fpia-visor-g" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#1f2d4a"/><stop offset="1" stop-color="#070b16"/></radialGradient>' +
+    '<clipPath id="fpia-qb-corte"><circle cx="32" cy="13.6" r="11.5"/></clipPath>' +
     '</defs></svg>';
   var MONOGRAMA = 'M0 0 L72 0 L84 12 L12 12 L12 57 L0 45 Z M24 24 L84 24 L84 60 L36 60 L36 81 L24 69 L24 48 L72 48 L72 36 L24 36 Z';
   function mola(x) {   // mola de cobre entre o segundo e o terceiro andar da cabeça
@@ -268,47 +271,60 @@
   }
   function olho(lado, x) {   // olho aberto (led com brilho) e olho em arco, de quem sorri; o CSS mostra um ou outro
     return '<g class="fpia-olho fpia-olho-' + lado + '"><g class="fpia-olho-n"><circle class="fpia-halo" cx="' + x + '" cy="14" r="3"/>' +
-      '<g class="fpia-pupila"><ellipse class="fpia-led" cx="' + x + '" cy="14.2" rx="2.3" ry="1.4"/><circle class="fpia-brilho-olho" cx="' + x + '" cy="14.2" r=".72"/></g></g>' +
+      '<g class="fpia-pupila"><ellipse class="fpia-led" cx="' + x + '" cy="14" rx="2.5" ry=".5"/><circle class="fpia-brilho-olho" cx="' + x + '" cy="14.2" r=".5"/></g></g>' +
       '<path class="fpia-olho-arco" d="M' + (x - 2.6) + ' 15.3Q' + x + ' 11.3 ' + (x + 2.6) + ' 15.3"/></g>';
   }
-  function anel(n, rx, ry) {   // anel de órbita em duas metades: a de trás passa por baixo da esfera, a da frente por cima
-    var tras = 'M' + (32 - rx) + ' 16A' + rx + ' ' + ry + ' 0 0 1 ' + (32 + rx) + ' 16';
-    var frente = 'M' + (32 - rx) + ' 16A' + rx + ' ' + ry + ' 0 0 0 ' + (32 + rx) + ' 16';
+  // 22/12/2026: robô em linha art déco, a partir da referência que Fernando mandou: cabeça perolada com visor,
+  // coroa de halos dourados com um cristal, corpo em andares (o "lustre" que resfria o computador quântico), poucos fios de cobre,
+  // cristais pendentes e três anéis de órbita coloridos com cubinhos de cristal. Rosto com as mesmas classes de expressão.
+  function orbita(n, rx, ry, dur) {   // metade de trás (passa atrás do corpo) e metade da frente, com um cubo de cristal correndo
+    var tras = 'M' + (32 - rx) + ' 31A' + rx + ' ' + ry + ' 0 0 1 ' + (32 + rx) + ' 31';
+    var frente = 'M' + (32 - rx) + ' 31A' + rx + ' ' + ry + ' 0 0 0 ' + (32 + rx) + ' 31';
     return ['<g class="fpia-anel fpia-anel-' + n + '"><path class="fpia-orbita-tras" d="' + tras + '"/></g>',
             '<g class="fpia-anel fpia-anel-' + n + '"><path class="fpia-orbita-frente" d="' + frente + '"/>' +
-            '<circle class="fpia-eletron" r="1.15"><animateMotion dur="' + (n === 1 ? '3.2s' : '4.6s') + '" repeatCount="indefinite" path="' + frente + '" keyPoints="0;1;1" keyTimes="0;.55;1" calcMode="linear"/>' +
-            '<animate attributeName="opacity" dur="' + (n === 1 ? '3.2s' : '4.6s') + '" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.08;.47;.55;1"/></circle></g>'];
+            '<rect class="fpia-cubo" x="-1" y="-1" width="2" height="2" transform="rotate(45)"><animateMotion dur="' + dur + '" repeatCount="indefinite" path="' + frente + '" keyPoints="0;1;1" keyTimes="0;.55;1" calcMode="linear"/>' +
+            '<animate attributeName="opacity" dur="' + dur + '" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.08;.47;.55;1"/></rect></g>'];
   }
-  var A1 = anel(1, 25, 6.4), A2 = anel(2, 22, 4.6);
-  // 22/12/2026: o robô passa a ser um qubit em 3D (esfera de Bloch azul-violeta, a cor do íon preso iluminado por laser),
-  // com dois anéis de órbita girando, meridianos que dão a ideia de rotação, rosto com as mesmas expressões e a gota verde de conversa no polo norte
-  var MARCA = '<svg class="fpia fpia-qubit-3d" viewBox="2 -12 60 60" aria-hidden="true" focusable="false">' +
-    '<ellipse class="fpia-sombra" cx="32" cy="43" rx="10" ry="1.8"/>' +
+  var O1 = orbita(1, 28, 7.5, '5s'), O2 = orbita(2, 25, 6, '6.6s'), O3 = orbita(3, 21, 3.6, '8s');
+  var MARCA = '<svg class="fpia fpia-deco" viewBox="0 -13 64 70" aria-hidden="true" focusable="false">' +
+    '<ellipse class="fpia-sombra" cx="32" cy="55" rx="10" ry="1.6"/>' +
     '<g class="fpia-corpo"><g class="fpia-cabeca">' +
-      A1[0] + A2[0] +
-      '<circle class="fpia-esfera" cx="32" cy="16" r="16"/>' +
-      '<circle class="fpia-cor fpia-cor-rubi" cx="32" cy="16" r="16"/><circle class="fpia-cor fpia-cor-prata" cx="32" cy="16" r="16"/><circle class="fpia-cor fpia-cor-ouro" cx="32" cy="16" r="16"/>' +
+      O1[0] + O2[0] + O3[0] +
+      // coroa: haste com cristal e dois halos dourados
+      '<path class="fpia-haste-deco" d="M32 -9.6V1.6"/>' +
+      '<g class="fpia-coroa"><ellipse class="fpia-halo-deco" cx="32" cy="-3.2" rx="7" ry="1.3"/><ellipse class="fpia-halo-deco" cx="32" cy="0" rx="10.5" ry="1.9"/></g>' +
+      '<path class="fpia-cristal" d="M32 -12.6L33.5 -10.4L32 -8.2L30.5 -10.4Z"/>' +
+      // cabeça perolada com visor
+      // cabeça = o próprio qubit: esfera de Bloch prateada, com equador, meridianos girando e reflexo
+      '<circle class="fpia-esfera" cx="32" cy="13.6" r="11.8"/>' +
       '<g clip-path="url(#fpia-qb-corte)">' +
-        '<ellipse class="fpia-equador" cx="32" cy="16" rx="16" ry="4.4"/>' +
-        '<g class="fpia-meridiano fpia-meridiano-1"><ellipse cx="32" cy="16" rx="16" ry="16"/></g>' +
-        '<g class="fpia-meridiano fpia-meridiano-2"><ellipse cx="32" cy="16" rx="16" ry="16"/></g>' +
-        '<circle class="fpia-nucleo" cx="32" cy="16" r="9"/>' +
+        '<ellipse class="fpia-equador" cx="32" cy="13.6" rx="11.8" ry="3.2"/>' +
+        '<g class="fpia-meridiano fpia-meridiano-1"><ellipse cx="32" cy="13.6" rx="11.8" ry="11.8"/></g>' +
+        '<g class="fpia-meridiano fpia-meridiano-2"><ellipse cx="32" cy="13.6" rx="11.8" ry="11.8"/></g>' +
       '</g>' +
-      '<ellipse class="fpia-reflexo-qb" cx="25.4" cy="6.6" rx="5.2" ry="2.4" transform="rotate(-28 25.4 6.6)"/>' +
-      '<path class="fpia-antena" d="M32 0V-1.6"/>' +
-      '<g class="fpia-sinal"><path class="fpia-onda fpia-onda-1" d="M28.1 -7.4Q26.6 -4.7 28.1 -2M35.9 -7.4Q37.4 -4.7 35.9 -2"/><path class="fpia-onda fpia-onda-2" d="M26 -8.9Q23.6 -4.7 26 -0.5M38 -8.9Q40.4 -4.7 38 -0.5"/>' +
-        '<path class="fpia-gota" d="M32 -9.6C33.8 -7 34.9 -5.4 34.9 -4A2.9 2.9 0 0 1 29.1 -4C29.1 -5.4 30.2 -7 32 -9.6Z"/><path class="fpia-gota-brilho" d="M30.6 -4.9Q30.7 -6.1 31.5 -7.2"/></g>' +
+      '<ellipse class="fpia-reflexo-qb" cx="26.8" cy="6.4" rx="3.8" ry="1.7" transform="rotate(-28 26.8 6.4)"/>' +
       '<g class="fpia-rosto">' +
         '<g class="fpia-olhos">' + olho('e', 26.2) + olho('d', 37.8) + '</g>' +
         '<circle class="fpia-bochecha" cx="21.6" cy="18.4" r="1.6"/><circle class="fpia-bochecha" cx="42.4" cy="18.4" r="1.6"/>' +
-        '<path class="fpia-boca fpia-boca-n" d="M28.9 18.7Q32 20.1 35.1 18.7"/>' +
+        '<path class="fpia-boca fpia-boca-n" d="M29.2 19.3H34.8"/>' +
         '<path class="fpia-boca fpia-boca-feliz" d="M27 17.6Q32 22.2 37 17.6"/>' +
         '<path class="fpia-boca-ri" d="M27.4 17.3H36.6Q36.3 21.4 32 21.4Q27.7 21.4 27.4 17.3Z"/>' +
         '<ellipse class="fpia-boca fpia-boca-o" cx="32" cy="19.2" rx="1.5" ry="1.8"/>' +
         '<path class="fpia-boca fpia-boca-curioso" d="M29 19.4Q32.6 20 35.8 17.9"/>' +
         '<g class="fpia-boca-pensa"><circle cx="29.4" cy="19.2" r=".7"/><circle cx="32" cy="19.2" r=".7"/><circle cx="34.6" cy="19.2" r=".7"/></g>' +
       '</g>' +
-      A1[1] + A2[1] +
+      // pescoço e corpo em andares, em degraus art déco
+      '<path class="fpia-ouro-deco" d="M28.4 25.2H35.6L36.6 27.4H27.4Z"/>' +
+      '<path class="fpia-fio" d="M24 29.6C24 33 21 33.4 21 36.6M29 29.8V36.4M35 29.8V36.4M40 29.6C40 33 43 33.4 43 36.6M26.4 38.6C26.4 41 28.6 41.4 28.6 43.6M37.6 38.6C37.6 41 35.4 41.4 35.4 43.6"/>' +
+      '<ellipse class="fpia-andar" cx="32" cy="28.4" rx="12.6" ry="2"/>' +
+      '<path class="fpia-perola-andar" d="M15.6 37.6Q16 35.4 32 35.4Q48 35.4 48.4 37.6Q48 39.8 32 39.8Q16 39.8 15.6 37.6Z"/>' +
+      '<ellipse class="fpia-andar" cx="32" cy="36.6" rx="16.6" ry="2.1"/>' +
+      '<ellipse class="fpia-andar" cx="32" cy="44" rx="9.2" ry="1.6"/>' +
+      '<path class="fpia-ouro-deco" d="M27.6 44.8V47.2M32 44.8V48.2M36.4 44.8V47.2"/>' +
+      '<path class="fpia-cristal fpia-pingente" d="M27.6 47.2L28.6 49.2L27.6 51.6L26.6 49.2Z"/>' +
+      '<path class="fpia-cristal fpia-pingente" d="M32 48.2L33.1 50.4L32 53L30.9 50.4Z"/>' +
+      '<path class="fpia-cristal fpia-pingente" d="M36.4 47.2L37.4 49.2L36.4 51.6L35.4 49.2Z"/>' +
+      O1[1] + O2[1] + O3[1] +
     '</g></g></svg>';
 
   // ---------------------------------------------------------------- painel de conversa
@@ -811,7 +827,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia10';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia11';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }
