@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-23",
+ "versao": "2026-12-23b",
  "conferido": "21/12/2026",
  "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
  "linkConformidade": [
@@ -940,6 +940,163 @@
     [
      "ANS: relatório da Consulta Pública 145 (reajuste de coletivos)",
      "https://www.gov.br/ans/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/CP_145__RAIR__Reajuste_Planos_Coletivos__31156884.pdf"
+    ]
+   ]
+  },
+  {
+   "id": "ibs-processo-administrativo",
+   "conferido": "23/12/2026",
+   "chaves": [
+    "\\bibs\\b",
+    "comite gestor",
+    "\\bcgibs\\b",
+    "227",
+    "imposto sobre bens e servicos",
+    "(impugna\\w*|recurso voluntario|defesa|auto de infracao|lancamento).*\\bibs\\b",
+    "\\bibs\\b.*(impugna\\w*|recurso|defesa|autuac\\w*|lancamento)"
+   ],
+   "peso": [
+    "\\bibs\\b.*(impugna|recurso|defesa|prazo|autuac|lancamento)",
+    "(impugna|recurso|defesa|prazo|autuac|lancamento).*\\bibs\\b",
+    "227",
+    "comite gestor"
+   ],
+   "titulo": "IBS: impugnação e recurso no processo administrativo (LC nº 227/2026)",
+   "resumo": [
+    "No processo administrativo do IBS, a impugnação contra o lançamento de ofício deve ser apresentada em 20 dias da intimação (Lei Complementar nº 227/2026, art. 67, § 1º). Os recursos, inclusive o recurso voluntário contra decisão de primeira instância contrária ao contribuinte, também têm prazo de 20 dias, salvo disposição expressa em contrário (arts. 75, § 1º, e 78).",
+    "Esses prazos contam somente os dias úteis, excluído o dia do começo e incluído o do vencimento (art. 62).",
+    "Atenção: a impugnação e o recurso apresentados fora do prazo não suspendem a exigibilidade do crédito, e a cobrança pode seguir (art. 68, § 2º)."
+   ],
+   "secoes": [
+    {
+     "t": "Cuidado com o prazo",
+     "itens": [
+      "A impugnação ou o recurso intempestivo, apresentado por quem não tem legitimidade ou inepto será indeferido, mas a autoridade não pode recusar o protocolo (art. 68)."
+     ]
+    },
+    {
+     "t": "Recurso voluntário",
+     "itens": [
+      "O recurso voluntário admitido devolve ao colegiado de segunda instância toda a matéria nele tratada (art. 78, § 1º).",
+      "Recorrer de só uma parte da decisão implica reconhecer a parte não recorrida (art. 78, § 2º)."
+     ]
+    },
+    {
+     "t": "Alcance",
+     "itens": [
+      "Essas regras são do Título II da LC nº 227/2026, que trata do processo administrativo tributário do IBS. A CBS, de competência da União, não está nesse título.",
+      "A contagem do prazo e a estratégia de defesa em cada autuação dependem da análise do caso."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Lei Complementar nº 227/2026 (processo administrativo do IBS)",
+     "https://planalto.gov.br/ccivil_03/leis/lcp/Lcp227.htm"
+    ]
+   ]
+  },
+  {
+   "id": "juros-correcao-contratos",
+   "conferido": "23/12/2026",
+   "chaves": [
+    "\\bjuros\\b",
+    "correcao monetaria",
+    "atualizacao monetaria",
+    "taxa legal",
+    "\\bselic\\b",
+    "\\bipca\\b",
+    "14 905",
+    "\\b389\\b",
+    "\\b406\\b",
+    "inadimpl",
+    "mora\\b"
+   ],
+   "peso": [
+    "taxa legal",
+    "14 905",
+    "\\bjuros\\b.*(contrat|legal|mora|divida|civil)",
+    "correcao monetaria"
+   ],
+   "titulo": "Juros e correção monetária em contratos e dívidas civis",
+   "resumo": [
+    "Quando o índice de correção não foi combinado nem está em lei específica, aplica-se o IPCA (Código Civil, art. 389, parágrafo único, na redação da Lei nº 14.905/2024).",
+    "Quando os juros não foram combinados, foram combinados sem taxa ou decorrem da lei, vale a taxa legal: a Selic, deduzido o IPCA (art. 406, caput e § 1º). Se o resultado for negativo, considera-se zero no período (art. 406, § 3º)."
+   ],
+   "secoes": [
+    {
+     "t": "Detalhes",
+     "itens": [
+      "A metodologia de cálculo da taxa legal é definida pelo Conselho Monetário Nacional e divulgada pelo Banco Central (art. 406, § 2º).",
+      "A Lei nº 14.905/2024 foi publicada em 1º/07/2024. O § 2º do art. 406 vale desde a publicação, e as demais mudanças desde 60 dias depois (art. 5º).",
+      "Não cumprida a obrigação, o devedor responde por perdas e danos, juros, atualização monetária e honorários de advogado (art. 389)."
+     ]
+    },
+    {
+     "t": "Na prática",
+     "itens": [
+      "Se o contrato prevê índice e taxa, em regra valem os combinados, nos limites da lei. Contratos bancários, tributos e relações de consumo podem ter regras próprias.",
+      "Rever o cálculo de uma dívida ou de uma condenação é análise do caso, sem promessa de resultado."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Lei nº 14.905/2024 (arts. 389 e 406 do Código Civil)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14905.htm"
+    ]
+   ]
+  },
+  {
+   "id": "consulta-publica-agencias",
+   "conferido": "23/12/2026",
+   "chaves": [
+    "consulta publica",
+    "audiencia publica",
+    "agencias? regulador",
+    "\\baneel\\b",
+    "\\banatel\\b",
+    "\\bantt\\b",
+    "\\bantaq\\b",
+    "\\banvisa\\b",
+    "\\bans\\b.*(consulta|norma)",
+    "\\banp\\b",
+    "\\banac\\b",
+    "impacto regulatorio",
+    "\\bair\\b",
+    "13 848"
+   ],
+   "peso": [
+    "consulta publica",
+    "impacto regulatorio",
+    "13 848",
+    "agencias? regulador"
+   ],
+   "titulo": "Consulta pública nas agências reguladoras (Lei nº 13.848/2019)",
+   "resumo": [
+    "As minutas e propostas de atos normativos de interesse geral das agências reguladoras passam por consulta pública antes da decisão da diretoria (Lei nº 13.848/2019, art. 9º). A consulta dura no mínimo 45 dias, ressalvados prazo diferente em lei específica, acordo ou tratado e caso excepcional de urgência e relevância, motivado (art. 9º, § 2º).",
+    "No início da consulta, a agência deve disponibilizar o relatório de Análise de Impacto Regulatório (AIR), os estudos, os dados e o material técnico que fundamentam a proposta, salvo os sigilosos (art. 9º, § 3º)."
+   ],
+   "secoes": [
+    {
+     "t": "Análise de Impacto Regulatório",
+     "itens": [
+      "As alterações de atos normativos de interesse geral devem ser precedidas de AIR, nos termos do regulamento (art. 6º).",
+      "A manifestação da diretoria sobre a AIR integra, com o relatório, a documentação disponibilizada para a consulta ou audiência pública (art. 6º, § 4º)."
+     ]
+    },
+    {
+     "t": "Como a empresa participa",
+     "itens": [
+      "Ler a AIR e os estudos permite contribuir com dados e apontar impactos não considerados. As contribuições recebidas são divulgadas pela agência após o fim da consulta, e o regimento de cada agência disciplina o procedimento (art. 9º).",
+      "Preparar a contribuição técnica e jurídica é trabalho do time, sem promessa de resultado."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Lei nº 13.848/2019 (agências reguladoras)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm"
     ]
    ]
   }
