@@ -338,7 +338,7 @@ def endereco(rel):
 
 
 def paginas():
-    ps = ['index.html', 'temas.html', 'monitor.html', 'simulador.html', 'recuperacao.html', 'apresentacao/index.html'] + sorted('monitor/' + os.path.basename(p) for p in glob.glob(os.path.join(RAIZ, 'monitor', '*.html')))
+    ps = ['index.html', 'temas.html', 'monitor.html', 'simulador.html', 'recuperacao.html', 'apresentacao/index.html', 'blog.html'] + sorted('blog/' + os.path.basename(p) for p in glob.glob(os.path.join(RAIZ, 'blog', '*.html'))) + sorted('monitor/' + os.path.basename(p) for p in glob.glob(os.path.join(RAIZ, 'monitor', '*.html')))
     return [p for p in ps if os.path.exists(os.path.join(RAIZ, p))]
 
 
@@ -421,10 +421,10 @@ def main():
             catalogo.setdefault(cod(s), s); onde.setdefault(cod(s), p)
     grupos = {}
     for k, pag in onde.items():
-        grupos.setdefault('monitor' if pag.startswith('monitor') else pag, []).append(k)
+        grupos.setdefault('monitor' if pag.startswith('monitor') else 'blog.html' if pag.startswith('blog/') else pag, []).append(k)
     with open(os.path.join(RAIZ, 'i18n', 'fonte.tsv'), 'w', encoding='utf-8') as f:
         f.write('# Unidades de texto do site em português. Gerado por i18n/gerar_idiomas.py; não editar.\n')
-        for g in ('javascript', 'index.html', 'temas.html', 'simulador.html', 'recuperacao.html', 'apresentacao/index.html', 'monitor'):
+        for g in ('javascript', 'index.html', 'temas.html', 'simulador.html', 'recuperacao.html', 'apresentacao/index.html', 'blog.html', 'monitor'):
             if g in grupos:
                 f.write('# ---- %s\n' % g)
                 for k in grupos[g]:

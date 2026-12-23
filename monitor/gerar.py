@@ -126,7 +126,7 @@ assert cab_monitor.count('aria-current="page"') == 1, 'o item Monitor do menu n�
 
 def sub(trecho):
     """Ajusta os caminhos para as páginas que ficam na pasta monitor/."""
-    for a in ('index.html', 'temas.html', 'monitor.html', 'simulador.html', 'recuperacao.html', 'assets/'):
+    for a in ('index.html', 'temas.html', 'monitor.html', 'simulador.html', 'recuperacao.html', 'blog.html', 'assets/'):
         trecho = trecho.replace('href="' + a, 'href="../' + a).replace('src="' + a, 'src="../' + a)
     return trecho
 
@@ -496,6 +496,126 @@ if tem_apresentacao:
         'temas, recuperação de ativos fiscais, simulador, Monitor jurídico, setores e contato.',
         'apresentacao/', ler('apresentacao/conteudo.html').rstrip('\n'), cab, nivel=1,
         extra_head='<link rel="stylesheet" href="../assets/apresentacao-1.css">\n'))
+# ---------- blog (blog.html e blog/<id>.html)
+# Artigos de Fernando Pinto de Araújo Neto e publicações da imprensa sobre ele, a partir de blog/dados.json (ver
+# blog/LEIA-ME.md). A moldura é a de temas.html, como no Monitor; o estilo próprio está em assets/blog-N.css.
+IDIOMAS_PUB = {'pt': 'Em português', 'ru': 'Em russo', 'en': 'Em inglês', 'es': 'Em espanhol', 'fr': 'Em francês'}
+tem_blog = os.path.exists(os.path.join(RAIZ, 'blog', 'dados.json'))
+artigos = []
+if tem_blog:
+    blog = json.loads(ler('blog/dados.json'))
+    artigos = sorted(blog['artigos'], key=lambda a: a['data'], reverse=True)
+    imprensa = sorted(blog['na_imprensa'], key=lambda p: p['data'], reverse=True)
+    for a in artigos:
+        assert re.fullmatch(r'[a-z0-9-]+', a['id']) and a['titulo'] and a['resumo'] and a['paragrafos'], a.get('id')
+    for p in imprensa:
+        assert p['url'].startswith('https://') and p['idioma'] in IDIOMAS_PUB, p['id']
+        assert not p['print'] or os.path.exists(os.path.join(RAIZ, p['print'])), p['id']
+    extra_blog = '<link rel="stylesheet" href="assets/blog-2.css">\n'
+    cab_blog = cab.replace('<a href="blog.html">Blog</a>', '<a href="blog.html" aria-current="page">Blog</a>')
+    assert cab_blog.count('aria-current="page"') == 1, 'o item Blog do menu não foi encontrado em temas.html'
+
+    def item_imprensa(p):
+        if p['print']:
+            from PIL import Image  # largura e altura do print, para a página não saltar ao carregar
+            lg, al = Image.open(os.path.join(RAIZ, p['print'])).size
+            imagem = ('<img src="%s" width="%d" height="%d" loading="lazy" alt="Reprodução da página publicada por %s">'
+                      % (p['print'], lg, al, e(p['veiculo'])))
+            classe = 'np-print'
+        else:
+            imagem = '<span translate="no">%s</span>' % e(p['veiculo'])
+            classe = 'np-print np-sem-print'
+        return '''        <article class="np-item">
+          <a class="{c}" href="{u}" target="_blank" rel="noopener">{img}</a>
+          <div class="np-texto">
+            <p class="np-veiculo" translate="no">{v}</p>
+            <p class="np-meta"><time datetime="{d}">{dx}</time></p>
+            <p class="np-idioma">{i}</p>
+            <h3 lang="{l}" translate="no">{t}</h3>
+            <p>{r}</p>
+            <p class="np-link"><a href="{u}" target="_blank" rel="noopener">Ler a publicação original</a></p>
+          </div>
+        </article>'''.format(c=classe, u=html.escape(p['url'], quote=True), img=imagem, v=e(p['veiculo']), d=p['data'],
+                             dx=extenso(p['data']), i=IDIOMAS_PUB[p['idioma']], l='pt-BR' if p['idioma'] == 'pt' else p['idioma'],
+                             t=e(p['titulo']), r=e(p['resumo']))
+
+    if artigos:
+        lista_artigos = '        <div class="blog-artigos">\n%s\n        </div>' % '\n'.join(
+            '          <a href="blog/%s.html"><b>%s</b><span>%s</span><span>%s</span></a>' % (
+                a['id'], e(a['titulo']), extenso(a['data']), e(a['resumo'])) for a in artigos)
+    else:
+        lista_artigos = '        <p class="blog-vazio">Os artigos assinados por Fernando Pinto de Araújo Neto serão publicados aqui.</p>'
+    au = blog['autor']
+    assert re.fullmatch(r'\+\d{12,13}', au['telefone']), 'telefone do autor fora do formato +55DDDNÚMERO'
+    assert not au['foto'] or os.path.exists(os.path.join(RAIZ, au['foto'])), 'foto do autor não encontrada'
+    if au['foto']:
+        foto_autor = '<img class="blog-autor-foto" src="%s" width="160" height="160" alt="Fernando Pinto de Araújo Neto">' % au['foto']
+    else:  # sem foto ainda: iniciais no lugar
+        foto_autor = '<span class="blog-autor-foto blog-autor-iniciais" aria-hidden="true" translate="no">FP</span>'
+    cartao_autor = '''      <aside class="blog-autor" aria-label="Contato com Fernando Pinto">
+        {f}
+        <div>
+          <p class="blog-autor-nome" translate="no">{n}</p>
+          <p class="blog-autor-cargo">{c}</p>
+          <a class="blog-autor-fone" href="tel:{t}">Ligar para Fernando Pinto: <span translate="no">{tx}</span></a>
+        </div>
+      </aside>'''.format(f=foto_autor, n=e(au['nome']), c=e(au['cargo']), t=au['telefone'], tx=e(au['telefone_exibido']))
+    corpo_blog = '''  <section class="interna blog-topo">
+    <div class="contido">
+      <div class="blog-cabeca">
+        <h1>Blog</h1>
+        <p class="resumo">{ap}</p>
+      </div>
+{autor}
+    </div>
+  </section>
+
+  <section class="secao" id="artigos">
+    <div class="contido">
+      <h2>Artigos</h2>
+      <div>
+{artigos}
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" id="na-imprensa">
+    <div class="contido">
+      <h2>Na imprensa</h2>
+      <div>
+{intro}
+        <div class="np-lista">
+{itens}
+        </div>
+      </div>
+    </div>
+  </section>'''.format(ap=e(blog['apresentacao']), autor=cartao_autor, artigos=lista_artigos,
+                       intro='\n'.join('        <p>%s</p>' % e(t) for t in blog['na_imprensa_intro']),
+                       itens='\n'.join(item_imprensa(p) for p in imprensa))
+    gravar('blog.html', pagina('Blog: artigos e publicações de Fernando Pinto', blog['apresentacao'], 'blog.html',
+                               corpo_blog, cab_blog, extra_head=extra_blog))
+    for a in artigos:
+        corpo_a = '''  <article class="blog-artigo">
+  <section class="interna">
+    <div class="contido">
+      <p class="blog-data"><time datetime="{d}">{dx}</time></p>
+      <h1>{t}</h1>
+      <p class="resumo">{r}</p>
+    </div>
+  </section>
+  <section class="secao">
+    <div class="contido">
+      <h2>Fernando Pinto de Araújo Neto</h2>
+      <div>
+{ps}
+        <p class="np-link"><a href="../blog.html">Voltar ao blog</a></p>
+      </div>
+    </div>
+  </section>
+  </article>'''.format(d=a['data'], dx=extenso(a['data']), t=e(a['titulo']), r=e(a['resumo']),
+                     ps='\n'.join('        <p>%s</p>' % e(x) for x in a['paragrafos']))
+        gravar('blog/%s.html' % a['id'], pagina(a['titulo'], a['resumo'], 'blog/%s.html' % a['id'], corpo_a, cab_blog,
+                                                 nivel=1, extra_head=sub(extra_blog), tipo='article'))
 
 # ---------- sitemap
 urls = [('', dados['atualizado']), ('temas.html', dados['atualizado']), ('monitor.html', dados['atualizado'])]
@@ -505,6 +625,9 @@ if tem_recuperacao and RECUPERACAO_PUBLICO:
     urls.append(('recuperacao.html', RECUPERACAO_ATUALIZADO))
 if tem_apresentacao:
     urls.append(('apresentacao/', APRESENTACAO_ATUALIZADO))
+if tem_blog:
+    urls.append(('blog.html', blog['atualizado']))
+    urls += [('blog/%s.html' % a['id'], a['data']) for a in artigos]
 urls += [('monitor/%s.html' % r['id'], r['registro']) for r in regs]
 gravar('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join(
     '  <url><loc>%s/%s</loc><lastmod>%s</lastmod></url>' % (SITE, u, d) for u, d in urls))
