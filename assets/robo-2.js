@@ -534,7 +534,7 @@
       det2.appendChild(ul2);
       m.appendChild(det2);
     }
-    p(m, 'Conferido em ' + fichas.conferido + ', em fontes oficiais. Informação geral, sem promessa de resultado.').className = 'robo-conferido';
+    p(m, 'Conferido em ' + (f.conferido || fichas.conferido) + ', em fontes oficiais. Informação geral, sem promessa de resultado.').className = 'robo-conferido';
   }
   function responder(pergunta) {
     Promise.all([carregarBase(), carregarFichas()]).then(function () {

@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-21",
+ "versao": "2026-12-23",
  "conferido": "21/12/2026",
  "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
  "linkConformidade": [
@@ -756,6 +756,190 @@
     [
      "gov.br: apresentar defesa contra auto de infração",
      "https://www.gov.br/pt-br/servicos/apresentar-defesa-contra-auto-de-infracao-e-notificacao-de-debito-de-fgts"
+    ]
+   ]
+  },
+  {
+   "id": "procon-processo-sancionador",
+   "conferido": "23/12/2026",
+   "chaves": [
+    "\\bprocon",
+    "\\bsenacon\\b",
+    "processo (administrativo )?sancionador",
+    "2 181",
+    "consumidor gov",
+    "(multa|defesa|recurso|autuac\\w*|auto de infracao|notificac\\w*) (do|no|ao|pelo) (procon|orgao de defesa do consumidor)",
+    "defesa do consumidor",
+    "\\batenuant",
+    "\\bagravant"
+   ],
+   "peso": [
+    "\\bprocon",
+    "2 181",
+    "\\bsenacon\\b"
+   ],
+   "titulo": "Procon: defesa, recurso e dosimetria da multa (Decreto nº 2.181/1997)",
+   "resumo": [
+    "No processo sancionador dos órgãos de defesa do consumidor, a empresa tem 20 dias, contados do recebimento da notificação, para apresentar defesa (Decreto nº 2.181/1997, art. 42, na redação do Decreto nº 10.887/2021). O comparecimento espontâneo supre a falta ou a nulidade da notificação (art. 42, § 3º).",
+    "Da decisão que aplica a sanção cabe recurso em 10 dias da intimação, ao superior hierárquico. Em regra o recurso não tem efeito suspensivo, mas, quando a decisão aplica multa, ele é recebido com efeito suspensivo (art. 49 e § 1º)."
+   ],
+   "secoes": [
+    {
+     "t": "Atenuantes (art. 25)",
+     "itens": [
+      "A ação do infrator não ter sido fundamental para o fato.",
+      "Ser o infrator primário.",
+      "Ter adotado providências para minimizar ou reparar de imediato os efeitos do ato.",
+      "A confissão do infrator (incluída pelo Decreto nº 10.887/2021).",
+      "A participação regular em projetos e ações de capacitação dos órgãos do Sistema Nacional de Defesa do Consumidor (incluída pelo mesmo decreto).",
+      "Ter o fornecedor aderido à plataforma Consumidor.gov.br (incluída pelo mesmo decreto)."
+     ]
+    },
+    {
+     "t": "Agravantes (art. 26)",
+     "itens": [
+      "Reincidência; vantagem indevida; dano à saúde ou à segurança; deixar, sabendo do dano, de minimizá-lo; dolo; dano coletivo ou repetitivo; vítimas menores, idosas ou com deficiência; dissimular a ilicitude; aproveitar crise econômica, vulnerabilidade ou calamidade.",
+      "O rol de atenuantes e agravantes é taxativo e não pode ser ampliado por ato dos órgãos (art. 26-A)."
+     ]
+    },
+    {
+     "t": "Como a multa é medida (art. 28)",
+     "itens": [
+      "Gravidade da prática, extensão do dano, vantagem auferida, condição econômica do infrator e proporcionalidade entre a falta e a sanção, observados o art. 24 do decreto e o art. 57 do Código de Defesa do Consumidor.",
+      "A defesa costuma discutir a própria infração e, subsidiariamente, a dosimetria. O enquadramento do caso concreto e a estratégia dependem da análise dos autos."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Decreto nº 2.181/1997, compilado",
+     "https://www.planalto.gov.br/ccivil_03/decreto/d2181.htm"
+    ]
+   ]
+  },
+  {
+   "id": "societario-limitada",
+   "conferido": "23/12/2026",
+   "chaves": [
+    "\\bsocios?\\b",
+    "exclu\\w* (de )?socio",
+    "excluir (o |um )?socio",
+    "\\bdestitu",
+    "\\badministrador",
+    "\\bltda\\b",
+    "\\blimitada\\b",
+    "reuniao (de socios|digital|virtual|a distancia)",
+    "assembleia",
+    "\\bquotas?\\b",
+    "contrato social",
+    "voto a distancia",
+    "1 085",
+    "1 063",
+    "1 080"
+   ],
+   "peso": [
+    "exclu\\w* (de )?socio",
+    "excluir (o |um )?socio",
+    "\\bdestitu",
+    "voto a distancia",
+    "reuniao (digital|virtual|a distancia)"
+   ],
+   "titulo": "Sociedade limitada: exclusão de sócio, destituição de administrador e reunião digital",
+   "resumo": [
+    "Na sociedade limitada, ressalvado o caso em que haja apenas dois sócios, a exclusão extrajudicial de um sócio só pode ser decidida em reunião ou assembleia convocada para esse fim, com o acusado ciente a tempo de comparecer e se defender (Código Civil, art. 1.085, parágrafo único, na redação da Lei nº 13.792/2019).",
+    "O sócio nomeado administrador no contrato social só é destituído pela aprovação de titulares de mais da metade do capital social, salvo disposição contratual diversa (art. 1.063, § 1º, na redação da mesma lei)."
+   ],
+   "secoes": [
+    {
+     "t": "Administrador não sócio",
+     "itens": [
+      "A designação depende da aprovação de, no mínimo, 2/3 dos sócios enquanto o capital não estiver integralizado, e de titulares de mais da metade do capital depois da integralização (art. 1.061, na redação da Lei nº 14.451/2022).",
+      "A Lei nº 14.451/2022 também reduziu outros quóruns de deliberação da limitada para a maioria do capital social: o contrato social e a matéria definem qual quórum se aplica."
+     ]
+    },
+    {
+     "t": "Reunião e voto a distância",
+     "itens": [
+      "O sócio pode participar e votar a distância em reunião ou assembleia, nos termos do regulamento do órgão competente do Poder Executivo federal (art. 1.080-A, incluído pela Lei nº 14.030/2020).",
+      "A reunião ou assembleia pode ser totalmente digital, respeitados os direitos de participação e manifestação dos sócios e os demais requisitos regulamentares (art. 1.080-A, parágrafo único)."
+     ]
+    },
+    {
+     "t": "Cuidados",
+     "itens": [
+      "A exclusão extrajudicial exige também os requisitos do caput do art. 1.085 e do contrato social; a exclusão judicial segue outra regra. Convocação, ata e alteração contratual mal feitas abrem espaço para anulação.",
+      "Cada caso depende do contrato social e dos fatos: é análise do time, sem promessa de resultado."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Lei nº 13.792/2019 (arts. 1.063 e 1.085 do Código Civil)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13792.htm"
+    ],
+    [
+     "Lei nº 14.451/2022 (quóruns da sociedade limitada)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/l14451.htm"
+    ],
+    [
+     "Lei nº 14.030/2020 (art. 1.080-A do Código Civil)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14030.htm"
+    ]
+   ]
+  },
+  {
+   "id": "reajuste-plano-coletivo",
+   "conferido": "23/12/2026",
+   "chaves": [
+    "\\breajuste",
+    "plano\\w* de saude",
+    "plano\\w* coletiv",
+    "\\bans\\b",
+    "saude suplementar",
+    "sinistralidade",
+    "pool de risco",
+    "agrupamento",
+    "operadora\\w*",
+    "administradora\\w* de beneficios"
+   ],
+   "peso": [
+    "reajuste.*(plano|coletiv|saude)",
+    "(plano|coletiv|saude).*reajuste",
+    "saude suplementar",
+    "sinistralidade"
+   ],
+   "titulo": "Reajuste de planos de saúde: individuais e coletivos",
+   "resumo": [
+    "A ANS fixa um teto só para os planos individuais e familiares regulamentados (contratados a partir de 01/01/1999 ou adaptados): 5,11%, anunciado em 29/05/2026 e aplicado no aniversário do contrato.",
+    "Nos planos coletivos não há teto da ANS: os parâmetros do reajuste estão nas cláusulas do contrato. Os contratos com menos de 30 vidas seguem o agrupamento previsto na regulação da ANS (RN nº 565/2022, segundo o relatório da Consulta Pública 145)."
+   ],
+   "secoes": [
+    {
+     "t": "O que a ANS está revendo",
+     "itens": [
+      "A Agenda Regulatória 2026–2028 da ANS inclui concluir o projeto de aprimoramento das regras de reajuste coletivo, \"de forma a reduzir a assimetria de informação\", com previsão para o 4º trimestre de 2026.",
+      "A proposta debatida na Consulta Pública 145 (dezembro de 2024) previa, entre outros pontos, ampliar o agrupamento de contratos. Até a publicação de norma nova, valem as regras atuais: nenhuma mudança deve ser tratada como certa antes de publicada."
+     ]
+    },
+    {
+     "t": "Na prática",
+     "itens": [
+      "Contestar ou justificar um reajuste coletivo depende do contrato, da memória de cálculo e das informações prestadas ao contratante. É análise do caso, sem promessa de resultado."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "ANS: teto de 5,11% para planos individuais (29/05/2026)",
+     "https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-define-teto-de-5-11-para-reajuste-de-planos-de-saude-individuais-familiares"
+    ],
+    [
+     "ANS: Agenda Regulatória 2026–2028",
+     "https://www.gov.br/ans/pt-br/acesso-a-informacao/participacao-da-sociedade/agenda-regulatoria/Agenda_Regulatria_20262028_B.pdf"
+    ],
+    [
+     "ANS: relatório da Consulta Pública 145 (reajuste de coletivos)",
+     "https://www.gov.br/ans/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/CP_145__RAIR__Reajuste_Planos_Coletivos__31156884.pdf"
     ]
    ]
   }
