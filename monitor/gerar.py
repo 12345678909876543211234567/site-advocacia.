@@ -546,7 +546,7 @@ if tem_blog:
     else:
         lista_artigos = '        <p class="blog-vazio">Os artigos assinados por Fernando Pinto de Araújo Neto serão publicados aqui.</p>'
     au = blog['autor']
-    assert re.fullmatch(r'\+\d{12,13}', au['telefone']), 'telefone do autor fora do formato +55DDDNÚMERO'
+    assert re.fullmatch(r'\d{12,13}', au['whatsapp']), 'WhatsApp do autor fora do formato 55DDDNÚMERO (só dígitos)'
     assert not au['foto'] or os.path.exists(os.path.join(RAIZ, au['foto'])), 'foto do autor não encontrada'
     if au['foto']:
         foto_autor = '<img class="blog-autor-foto" src="%s" width="160" height="160" alt="Fernando Pinto de Araújo Neto">' % au['foto']
@@ -557,9 +557,9 @@ if tem_blog:
         <div>
           <p class="blog-autor-nome" translate="no">{n}</p>
           <p class="blog-autor-cargo">{c}</p>
-          <a class="blog-autor-fone" href="tel:{t}">Ligar para Fernando Pinto: <span translate="no">{tx}</span></a>
+          <a class="blog-autor-fone" href="https://wa.me/{w}" target="_blank" rel="noopener">Falar com Fernando Pinto pelo WhatsApp</a>
         </div>
-      </aside>'''.format(f=foto_autor, n=e(au['nome']), c=e(au['cargo']), t=au['telefone'], tx=e(au['telefone_exibido']))
+      </aside>'''.format(f=foto_autor, n=e(au['nome']), c=e(au['cargo']), w=au['whatsapp'])
     corpo_blog = '''  <section class="interna blog-topo">
     <div class="contido">
       <div class="blog-cabeca">
