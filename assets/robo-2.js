@@ -261,6 +261,8 @@
     '<linearGradient id="fpia-perola-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".45" stop-color="#eef0f5"/><stop offset=".75" stop-color="#e2dcef"/><stop offset="1" stop-color="#c9d2de"/></linearGradient>' +
     '<linearGradient id="fpia-deco-ouro" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8a5f17"/><stop offset=".35" stop-color="#e2bd5e"/><stop offset=".55" stop-color="#fff0bf"/><stop offset=".8" stop-color="#c9963a"/><stop offset="1" stop-color="#7a5212"/></linearGradient>' +
     '<radialGradient id="fpia-visor-g" cx="40%" cy="30%" r="80%"><stop offset="0" stop-color="#1f2d4a"/><stop offset="1" stop-color="#070b16"/></radialGradient>' +
+    '<linearGradient id="fpia-aco" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa1ab"/><stop offset=".22" stop-color="#e9ebee"/><stop offset=".5" stop-color="#c4c9d0"/><stop offset=".78" stop-color="#eef0f2"/><stop offset="1" stop-color="#8f96a0"/></linearGradient>' +
+    '<linearGradient id="fpia-aco-v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3f4f6"/><stop offset=".55" stop-color="#d3d7dd"/><stop offset="1" stop-color="#a9afb8"/></linearGradient>' +
     '<clipPath id="fpia-qb-corte"><circle cx="32" cy="13.6" r="11.5"/></clipPath>' +
     '</defs></svg>';
   var MONOGRAMA = 'M0 0 L72 0 L84 12 L12 12 L12 57 L0 45 Z M24 24 L84 24 L84 60 L36 60 L36 81 L24 69 L24 48 L72 48 L72 36 L24 36 Z';
@@ -271,60 +273,32 @@
   }
   function olho(lado, x) {   // olho aberto (led com brilho) e olho em arco, de quem sorri; o CSS mostra um ou outro
     return '<g class="fpia-olho fpia-olho-' + lado + '"><g class="fpia-olho-n"><circle class="fpia-halo" cx="' + x + '" cy="14" r="3"/>' +
-      '<g class="fpia-pupila"><ellipse class="fpia-led" cx="' + x + '" cy="14" rx="2.5" ry=".5"/><circle class="fpia-brilho-olho" cx="' + x + '" cy="14.2" r=".5"/></g></g>' +
+      '<g class="fpia-pupila"><ellipse class="fpia-led" cx="' + x + '" cy="14" rx="2.7" ry=".6"/><circle class="fpia-brilho-olho" cx="' + x + '" cy="14.2" r=".5"/></g></g>' +
       '<path class="fpia-olho-arco" d="M' + (x - 2.6) + ' 15.3Q' + x + ' 11.3 ' + (x + 2.6) + ' 15.3"/></g>';
   }
-  // 22/12/2026: robô em linha art déco, a partir da referência que Fernando mandou: cabeça perolada com visor,
-  // coroa de halos dourados com um cristal, corpo em andares (o "lustre" que resfria o computador quântico), poucos fios de cobre,
-  // cristais pendentes e três anéis de órbita coloridos com cubinhos de cristal. Rosto com as mesmas classes de expressão.
-  function orbita(n, rx, ry, dur) {   // metade de trás (passa atrás do corpo) e metade da frente, com um cubo de cristal correndo
-    var tras = 'M' + (32 - rx) + ' 31A' + rx + ' ' + ry + ' 0 0 1 ' + (32 + rx) + ' 31';
-    var frente = 'M' + (32 - rx) + ' 31A' + rx + ' ' + ry + ' 0 0 0 ' + (32 + rx) + ' 31';
-    return ['<g class="fpia-anel fpia-anel-' + n + '"><path class="fpia-orbita-tras" d="' + tras + '"/></g>',
-            '<g class="fpia-anel fpia-anel-' + n + '"><path class="fpia-orbita-frente" d="' + frente + '"/>' +
-            '<rect class="fpia-cubo" x="-1" y="-1" width="2" height="2" transform="rotate(45)"><animateMotion dur="' + dur + '" repeatCount="indefinite" path="' + frente + '" keyPoints="0;1;1" keyTimes="0;.55;1" calcMode="linear"/>' +
-            '<animate attributeName="opacity" dur="' + dur + '" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.08;.47;.55;1"/></rect></g>'];
+  // 23/12/2026: o robô é a própria imagem que Fernando fez no GPT (assets/robo-fpai-1.webp), um pouco menor.
+  // Por cima dela, só o que se mexe: o brilho dos olhos, as pálpebras que piscam e fecham em sorriso,
+  // e a boca, que sorri, ri, se abre de espanto, entorta de curiosidade e se fecha pensando (classes fpia-h-*).
+  function olhoFoto(lado, cx) {
+    var m = lado === 'e' ? 1 : -1, x0 = cx - 60 * m, x1 = cx + 62 * m;
+    return '<g class="fpia-g-olho fpia-g-olho-' + lado + '">' +
+      '<g class="fpia-g-pupila"><circle class="fpia-g-brilho" cx="' + cx + '" cy="580" r="30"/></g>' +
+      '<path class="fpia-g-palpebra" d="M' + x0 + ' 570Q' + cx + ' 545 ' + x1 + ' 578L' + x1 + ' 591Q' + cx + ' 606 ' + x0 + ' 575Z"/>' +
+      '<path class="fpia-g-sorriso-olho" d="M' + x0 + ' 592Q' + cx + ' 581 ' + x1 + ' 595L' + x1 + ' 606Q' + cx + ' 612 ' + x0 + ' 606Z"/>' +
+      '</g>';
   }
-  var O1 = orbita(1, 28, 7.5, '5s'), O2 = orbita(2, 25, 6, '6.6s'), O3 = orbita(3, 21, 3.6, '8s');
-  var MARCA = '<svg class="fpia fpia-deco" viewBox="0 -13 64 70" aria-hidden="true" focusable="false">' +
-    '<ellipse class="fpia-sombra" cx="32" cy="55" rx="10" ry="1.6"/>' +
+  var MARCA = '<svg class="fpia fpia-foto" viewBox="0 0 1254 1254" aria-hidden="true" focusable="false">' +
+    '<defs><radialGradient id="fpia-g-luz"><stop offset="0" stop-color="#fff6d8" stop-opacity=".95"/><stop offset=".45" stop-color="#f3cf7a" stop-opacity=".55"/><stop offset="1" stop-color="#f3cf7a" stop-opacity="0"/></radialGradient>' +
+    '<linearGradient id="fpia-g-pele" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6d0c7"/><stop offset=".55" stop-color="#bdb6ab"/><stop offset="1" stop-color="#9f988d"/></linearGradient></defs>' +
     '<g class="fpia-corpo"><g class="fpia-cabeca">' +
-      O1[0] + O2[0] + O3[0] +
-      // coroa: haste com cristal e dois halos dourados
-      '<path class="fpia-haste-deco" d="M32 -9.6V1.6"/>' +
-      '<g class="fpia-coroa"><ellipse class="fpia-halo-deco" cx="32" cy="-3.2" rx="7" ry="1.3"/><ellipse class="fpia-halo-deco" cx="32" cy="0" rx="10.5" ry="1.9"/></g>' +
-      '<path class="fpia-cristal" d="M32 -12.6L33.5 -10.4L32 -8.2L30.5 -10.4Z"/>' +
-      // cabeça perolada com visor
-      // cabeça = o próprio qubit: esfera de Bloch prateada, com equador, meridianos girando e reflexo
-      '<circle class="fpia-esfera" cx="32" cy="13.6" r="11.8"/>' +
-      '<g clip-path="url(#fpia-qb-corte)">' +
-        '<ellipse class="fpia-equador" cx="32" cy="13.6" rx="11.8" ry="3.2"/>' +
-        '<g class="fpia-meridiano fpia-meridiano-1"><ellipse cx="32" cy="13.6" rx="11.8" ry="11.8"/></g>' +
-        '<g class="fpia-meridiano fpia-meridiano-2"><ellipse cx="32" cy="13.6" rx="11.8" ry="11.8"/></g>' +
+      '<image class="fpia-g-imagem" href="' + raiz + 'assets/robo-fpai-1.webp" x="0" y="0" width="1254" height="1254"/>' +
+      '<g class="fpia-g-rosto">' + olhoFoto('e', 497) + olhoFoto('d', 760) +
+        '<path class="fpia-g-boca fpia-g-boca-feliz" d="M552 830Q540 826 533 812M708 826Q720 821 727 807M560 834Q630 852 700 830"/>' +
+        '<path class="fpia-g-boca-aberta fpia-g-boca-ri" d="M566 829Q630 884 696 827Q630 846 566 829Z"/>' +
+        '<ellipse class="fpia-g-boca-aberta fpia-g-boca-o" cx="630" cy="836" rx="24" ry="20"/>' +
+        '<path class="fpia-g-boca fpia-g-boca-curioso" d="M708 826Q718 820 724 808M566 836Q640 842 704 826"/>' +
+        '<path class="fpia-g-boca fpia-g-boca-pensa" d="M598 834Q630 828 662 834"/>' +
       '</g>' +
-      '<ellipse class="fpia-reflexo-qb" cx="26.8" cy="6.4" rx="3.8" ry="1.7" transform="rotate(-28 26.8 6.4)"/>' +
-      '<g class="fpia-rosto">' +
-        '<g class="fpia-olhos">' + olho('e', 26.2) + olho('d', 37.8) + '</g>' +
-        '<circle class="fpia-bochecha" cx="21.6" cy="18.4" r="1.6"/><circle class="fpia-bochecha" cx="42.4" cy="18.4" r="1.6"/>' +
-        '<path class="fpia-boca fpia-boca-n" d="M29.2 19.3H34.8"/>' +
-        '<path class="fpia-boca fpia-boca-feliz" d="M27 17.6Q32 22.2 37 17.6"/>' +
-        '<path class="fpia-boca-ri" d="M27.4 17.3H36.6Q36.3 21.4 32 21.4Q27.7 21.4 27.4 17.3Z"/>' +
-        '<ellipse class="fpia-boca fpia-boca-o" cx="32" cy="19.2" rx="1.5" ry="1.8"/>' +
-        '<path class="fpia-boca fpia-boca-curioso" d="M29 19.4Q32.6 20 35.8 17.9"/>' +
-        '<g class="fpia-boca-pensa"><circle cx="29.4" cy="19.2" r=".7"/><circle cx="32" cy="19.2" r=".7"/><circle cx="34.6" cy="19.2" r=".7"/></g>' +
-      '</g>' +
-      // pescoço e corpo em andares, em degraus art déco
-      '<path class="fpia-ouro-deco" d="M28.4 25.2H35.6L36.6 27.4H27.4Z"/>' +
-      '<path class="fpia-fio" d="M24 29.6C24 33 21 33.4 21 36.6M29 29.8V36.4M35 29.8V36.4M40 29.6C40 33 43 33.4 43 36.6M26.4 38.6C26.4 41 28.6 41.4 28.6 43.6M37.6 38.6C37.6 41 35.4 41.4 35.4 43.6"/>' +
-      '<ellipse class="fpia-andar" cx="32" cy="28.4" rx="12.6" ry="2"/>' +
-      '<path class="fpia-perola-andar" d="M15.6 37.6Q16 35.4 32 35.4Q48 35.4 48.4 37.6Q48 39.8 32 39.8Q16 39.8 15.6 37.6Z"/>' +
-      '<ellipse class="fpia-andar" cx="32" cy="36.6" rx="16.6" ry="2.1"/>' +
-      '<ellipse class="fpia-andar" cx="32" cy="44" rx="9.2" ry="1.6"/>' +
-      '<path class="fpia-ouro-deco" d="M27.6 44.8V47.2M32 44.8V48.2M36.4 44.8V47.2"/>' +
-      '<path class="fpia-cristal fpia-pingente" d="M27.6 47.2L28.6 49.2L27.6 51.6L26.6 49.2Z"/>' +
-      '<path class="fpia-cristal fpia-pingente" d="M32 48.2L33.1 50.4L32 53L30.9 50.4Z"/>' +
-      '<path class="fpia-cristal fpia-pingente" d="M36.4 47.2L37.4 49.2L36.4 51.6L35.4 49.2Z"/>' +
-      O1[1] + O2[1] + O3[1] +
     '</g></g></svg>';
 
   // ---------------------------------------------------------------- painel de conversa
@@ -827,7 +801,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia11';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia13';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }

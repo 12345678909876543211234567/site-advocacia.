@@ -280,3 +280,86 @@
 
 /* olhos e boca em linhas retas no repouso (22/12/2026): só mudam nas expressões; a piscada achata a linha */
 .fpia-h-uau .fpia-led{ry:1.4}
+
+/* 22/12/2026: sem rosto. No lugar dos olhos e da boca, o vetor de estado do qubit: em repouso ele precessa devagar;
+   feliz aponta para cima e brilha; ri salta; pisca dá um lampejo; uau solta uma onda; curioso inclina de lado; pensa gira rápido */
+.fpia-rosto{display:none}
+.fpia-nucleo-qb{fill:#c9a24a}
+.fpia-haste-qb{stroke:#c9a24a;stroke-width:.8;stroke-linecap:round}
+.fpia-ponta-qb{fill:#3fe07f;filter:drop-shadow(0 0 1.4px rgba(60,220,120,.95))}
+.fpia-onda-qb{fill:none;stroke:#3fe07f;stroke-width:.4;opacity:0;transform-origin:32px 13.6px}
+.fpia-vetor-qb{transform-origin:32px 13.6px;animation:fpia-precessa 6s ease-in-out infinite}
+@keyframes fpia-precessa{0%,100%{transform:rotate(-32deg) scaleY(.92)}25%{transform:rotate(0) scaleY(.7)}50%{transform:rotate(32deg) scaleY(.92)}75%{transform:rotate(0) scaleY(1)}}
+.fpia-h-feliz .fpia-vetor-qb{animation:fpia-vetor-sobe .6s ease-out both}
+@keyframes fpia-vetor-sobe{0%{transform:rotate(20deg)}100%{transform:rotate(0) scaleY(1.05)}}
+.fpia-h-feliz .fpia-ponta-qb,.fpia-h-ri .fpia-ponta-qb{filter:drop-shadow(0 0 2.6px rgba(60,230,120,1))}
+.fpia-h-ri .fpia-vetor-qb{animation:fpia-vetor-salta .3s ease-in-out infinite}
+@keyframes fpia-vetor-salta{0%,100%{transform:rotate(-6deg) scaleY(1)}50%{transform:rotate(6deg) scaleY(.8)}}
+.fpia-h-pisca .fpia-ponta-qb{animation:fpia-lampejo 1.7s ease-in-out}
+@keyframes fpia-lampejo{0%,100%{opacity:1}30%{opacity:.15}45%{opacity:1}}
+.fpia-h-uau .fpia-onda-qb{animation:fpia-onda-qb 1.3s ease-out}
+@keyframes fpia-onda-qb{0%{opacity:.9;transform:scale(.4)}100%{opacity:0;transform:scale(4.2)}}
+.fpia-h-uau .fpia-vetor-qb{animation:none;transform:scaleY(1.1)}
+.fpia-h-curioso .fpia-vetor-qb{animation:fpia-vetor-espia 2.6s ease-in-out both}
+@keyframes fpia-vetor-espia{0%,100%{transform:rotate(0)}20%,80%{transform:rotate(-55deg) scaleY(.85)}}
+.fpia-h-pensa .fpia-vetor-qb{animation:fpia-vetor-gira 1.4s linear infinite}
+@keyframes fpia-vetor-gira{0%{transform:rotate(0) scaleY(1)}25%{transform:rotate(90deg) scaleY(.6)}50%{transform:rotate(180deg) scaleY(1)}75%{transform:rotate(270deg) scaleY(.6)}100%{transform:rotate(360deg) scaleY(1)}}
+@media (prefers-reduced-motion:reduce){.fpia-vetor-qb,.fpia-ponta-qb,.fpia-onda-qb{animation:none}}
+
+/* 23/12/2026: robô-máscara em aço escovado e latão (a partir da imagem do GPT). Rosto só com dois traços luminosos dourados no lugar dos olhos.
+   Repouso: os traços respiram e piscam; feliz: viram arcos; pensa: correm de lado; curioso: um traço se inclina; uau: se alargam.
+   A coroa gira devagar e uma luz percorre os fios dourados. */
+.fpia-mascara-face{fill:url(#fpia-aco-v);stroke:#b08a35;stroke-width:.45}
+.fpia-brilho-aco{fill:none;stroke:#ffffff;stroke-width:.9;stroke-linecap:round;opacity:.8}
+.fpia-friso{fill:none;stroke:#c9a24a;stroke-width:.4;stroke-linecap:round}
+.fpia-disco{fill:url(#fpia-aco);stroke:#9aa1ab;stroke-width:.35}
+.fpia-haste-coroa{stroke:#d4ab4c;stroke-width:.75;stroke-linecap:round}
+.fpia-pino{fill:url(#fpia-deco-ouro);stroke:#9c7425;stroke-width:.3}
+.fpia-pescoco{fill:url(#fpia-aco);stroke:#9aa1ab;stroke-width:.35}
+.fpia-base{fill:url(#fpia-aco);stroke:#c9a24a;stroke-width:.45}
+.fpia-fio-ouro{fill:none;stroke:#c9a24a;stroke-width:.38;stroke-linecap:round;animation:fpia-corrente 3.2s ease-in-out infinite}
+@keyframes fpia-corrente{0%,100%{opacity:.65}50%{opacity:1}}
+.fpia-coroa-discos .fpia-haste-coroa{animation:fpia-hastes 5s ease-in-out infinite}
+.fpia-coroa-discos .fpia-haste-coroa:nth-of-type(2n){animation-delay:-2.5s}
+@keyframes fpia-hastes{0%,100%{opacity:1}50%{opacity:.45}}
+.fpia-mascara .fpia-rosto{display:inline}
+.fpia-mascara .fpia-led{fill:#c8901f;filter:drop-shadow(0 0 1.1px rgba(240,180,60,.9))}
+.fpia-mascara .fpia-olho-arco{stroke:#c8901f;stroke-width:.8;filter:drop-shadow(0 0 1px rgba(245,200,90,.9))}
+.fpia-mascara .fpia-olhos{animation:fpia-pisca 6s infinite,fpia-respira 4s ease-in-out infinite}
+@keyframes fpia-respira{0%,100%{opacity:1}50%{opacity:.7}}
+.fpia-h-pensa .fpia-pupila{animation:fpia-olhar 1.6s ease-in-out infinite}
+@keyframes fpia-olhar{0%,100%{transform:translateX(-1.2px)}50%{transform:translateX(1.2px)}}
+.fpia-h-curioso .fpia-olho-e{transform:rotate(-14deg)}
+.fpia-h-uau .fpia-led{transform-box:fill-box;transform-origin:center;transform:scaleX(1.25) scaleY(1.8)}
+@media (prefers-reduced-motion:reduce){.fpia-fio-ouro,.fpia-coroa-discos .fpia-haste-coroa,.fpia-mascara .fpia-olhos,.fpia-h-pensa .fpia-pupila{animation:none}}
+
+/* 23/12/2026: robô = imagem do GPT do Fernando, um pouco menor; olhos e boca se expressam por cima da imagem */
+.robo-botao svg.fpia-foto{width:92px;height:92px;filter:drop-shadow(0 8px 12px rgba(40,35,25,.28))}
+.robo-avatar svg.fpia-foto{width:40px;height:40px;margin-top:0}
+@media (max-width:560px){.robo-botao svg.fpia-foto{width:84px;height:84px}}
+.fpia-g-brilho{fill:url(#fpia-g-luz);mix-blend-mode:screen;transform-box:fill-box;transform-origin:center;animation:fpia-g-pulsa 3.4s ease-in-out infinite}
+@keyframes fpia-g-pulsa{0%,100%{opacity:.55;transform:scale(.9)}50%{opacity:1;transform:scale(1.1)}}
+.fpia-g-pupila{transition:transform .35s ease}
+.fpia-g-palpebra{fill:url(#fpia-g-pele);stroke:#c9a24a;stroke-width:3;transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:fpia-g-pisca 6s infinite}
+.fpia-g-olho-d .fpia-g-palpebra{animation-delay:.02s}
+@keyframes fpia-g-pisca{0%,38%,43%,86%,91%,93%,98%,100%{transform:scaleY(0)}40%,88%,95%{transform:scaleY(1)}}
+.fpia-g-sorriso-olho{fill:url(#fpia-g-pele);stroke:#c9a24a;stroke-width:3;transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform .3s ease}
+.fpia-g-boca{fill:none;stroke:#2e2822;stroke-width:7;stroke-linecap:round;opacity:0;transition:opacity .25s}
+.fpia-g-boca-aberta{fill:#2b251f;stroke:#c9a24a;stroke-width:2;opacity:0;transition:opacity .25s}
+/* expressões */
+.fpia-h-feliz .fpia-g-sorriso-olho,.fpia-h-ri .fpia-g-sorriso-olho{transform:scaleY(1)}
+.fpia-h-pisca .fpia-g-olho-d .fpia-g-palpebra{animation:none;transform:scaleY(1)}
+.fpia-h-feliz .fpia-g-boca-feliz,.fpia-h-pisca .fpia-g-boca-feliz,.fpia-h-ri .fpia-g-boca-ri,.fpia-h-uau .fpia-g-boca-o,.fpia-h-curioso .fpia-g-boca-curioso,.fpia-h-pensa .fpia-g-boca-pensa{opacity:1}
+.fpia-h-feliz .fpia-g-brilho,.fpia-h-ri .fpia-g-brilho{animation-duration:1.2s}
+.fpia-h-uau .fpia-g-brilho{animation:none;opacity:1;transform:scale(1.35)}
+.fpia-h-curioso .fpia-g-pupila{transform:translateX(-16px)}
+.fpia-h-pensa .fpia-g-pupila{transform:translate(12px,-8px)}
+.fpia-h-ri .fpia-g-boca-ri{transform-box:fill-box;transform-origin:50% 0;animation:fpia-haha .3s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.fpia-g-brilho,.fpia-g-palpebra{animation:none}}
+.fpia-foto .fpia-cabeca{transform-origin:627px 1150px}
+.fpia-h-feliz .fpia-foto .fpia-cabeca{animation:fpia-g-salto .8s ease-in-out 2}
+.fpia-h-ri .fpia-foto .fpia-cabeca{animation:fpia-g-gargalha .3s ease-in-out infinite}
+.fpia-h-uau .fpia-foto .fpia-cabeca{animation:fpia-g-recua 1.3s ease-out both}
+@keyframes fpia-g-salto{0%,100%{transform:translateY(0)}45%{transform:translateY(-50px)}}
+@keyframes fpia-g-gargalha{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-22px) rotate(2deg)}}
+@keyframes fpia-g-recua{0%,100%{transform:scale(1)}18%{transform:scale(1.06) translateY(-30px)}80%{transform:scale(1.04) translateY(-18px)}}
