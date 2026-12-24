@@ -367,7 +367,8 @@
 /* 24/12/2026: a Qia (assets/qia-1.webp). Olhos e boca se expressam por cima da imagem */
 .robo-botao svg.fpia-qia{width:96px;height:96px;filter:drop-shadow(0 8px 12px rgba(60,45,10,.25))}
 .robo-avatar svg.fpia-qia{width:40px;height:40px;margin-top:0}
-@media (max-width:560px){.robo-botao svg.fpia-qia{width:88px;height:88px}}
+/* celular (24/12/2026, pedido do Fernando): a Qia um pouco menor */
+@media (max-width:560px){.robo-botao{width:72px;height:74px;top:calc(50vh - 37px);top:calc(50svh - 37px)}.robo-botao svg.fpia-qia{width:72px;height:72px}.robo-gancho{bottom:calc(50vh + 44px);bottom:calc(50svh + 44px)}}
 .fpia-qia .fpia-cabeca{transform-origin:627px 1180px}
 .fpia-q-palpebra{fill:url(#fpia-q-pele);transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:fpia-q-pisca 6s infinite}
 .fpia-q-linha{fill:none;stroke:#c99a2e;stroke-width:5;stroke-linecap:round;opacity:0;animation:fpia-q-linha 6s infinite}

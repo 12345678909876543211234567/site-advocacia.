@@ -276,7 +276,7 @@
       '<g class="fpia-pupila"><ellipse class="fpia-led" cx="' + x + '" cy="14" rx="2.7" ry=".6"/><circle class="fpia-brilho-olho" cx="' + x + '" cy="14.2" r=".5"/></g></g>' +
       '<path class="fpia-olho-arco" d="M' + (x - 2.6) + ' 15.3Q' + x + ' 11.3 ' + (x + 2.6) + ' 15.3"/></g>';
   }
-  // 24/12/2026: a assistente passa a ser a Qia, a imagem que Fernando mandou (assets/qia-1.webp): rosto branco, olhos verdes,
+  // 24/12/2026: a assistente passa a ser a Qia, a imagem que Fernando mandou (assets/qia-2.webp, com o pescoço um pouco mais largo, a pedido dele): rosto branco, olhos verdes,
   // sorriso e estrutura dourada. Por cima da imagem, só o que se mexe: pálpebras que piscam, olhos que sorriem, piscadela,
   // e a boca, que se abre num sorriso, ri, faz "o" de espanto, entorta de curiosidade e se fecha pensando (classes fpia-h-*).
   function olhoQia(lado, cx) {
@@ -291,7 +291,7 @@
     '<defs><radialGradient id="fpia-q-pele" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#e6e2e3"/><stop offset=".7" stop-color="#dbd5d6"/><stop offset="1" stop-color="#cfc8c9"/></radialGradient>' +
     '</defs>' +
     '<g class="fpia-corpo"><g class="fpia-cabeca">' +
-      '<image class="fpia-q-imagem" href="' + raiz + 'assets/qia-1.webp" x="0" y="0" width="1254" height="1254"/>' +
+      '<image class="fpia-q-imagem" href="' + raiz + 'assets/qia-2.webp" x="0" y="0" width="1254" height="1254"/>' +
       '<g class="fpia-q-rosto">' + olhoQia('e', 487) + olhoQia('d', 757) +
         // bocas desenhadas por cima: um retalho de pele (qia-1-boca.webp) cobre o sorriso da imagem só quando outra boca aparece
         '<image class="fpia-q-cobre" href="' + raiz + 'assets/qia-1-boca.webp" x="470" y="660" width="310" height="135"/>' +
@@ -804,7 +804,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia14';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia15';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }
