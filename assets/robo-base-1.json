@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-24",
+ "versao": "2026-12-24b",
  "conferido": "21/12/2026",
  "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
  "linkConformidade": [
@@ -519,6 +519,7 @@
   },
   {
    "id": "verbas-da-folha",
+   "conferido": "24/12/2026",
    "chaves": [
     "\\bfolha",
     "\\bverbas?\\b",
@@ -536,7 +537,7 @@
    "titulo": "Verbas da folha: o que tem ou não contribuição patronal",
    "resumo": [
     "A contribuição patronal incide sobre a remuneração (Lei nº 8.212/1991, art. 22) e sobre os ganhos habituais do empregado (STF, Tema 20). O art. 28, § 9º, da mesma lei lista as parcelas que não integram a base, e os tribunais decidiram outras, verba a verba.",
-    "Abaixo, a situação de cada verba, conferida em 21/12/2026 nas páginas oficiais da Receita Federal, da PGFN e do STJ."
+    "Abaixo, a situação de cada verba, conferida entre 21 e 24/12/2026 nas páginas oficiais da Receita Federal, da PGFN, do STJ e do Planalto."
    ],
    "verbas": "todas",
    "fontes": [
@@ -555,6 +556,18 @@
     [
      "STJ: Tema 1.390, teto de 20 salários mínimos (23/02/2026)",
      "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/23022026-Repetitivo-afasta-teto-de-20-salarios-minimos-para-base-de-calculo-das-contribuicoes-parafiscais.aspx"
+    ],
+    [
+     "Lei nº 15.371/2026 (salário-paternidade)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15371.htm"
+    ],
+    [
+     "Decreto nº 13.213/2026",
+     "https://portaldalegislacao.presidencia.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13213.htm"
+    ],
+    [
+     "PGFN: pareceres de 2026 (Parecer SEI nº 4140/2026)",
+     "https://www.gov.br/pgfn/pt-br/cidadania-tributaria/por-tipo-de-ato/pareceres-pgfn-cat-1/pareceres-pgfn-2026"
     ]
    ],
    "folha": true
@@ -1364,11 +1377,14 @@
   },
   {
    "nome": "Salário-paternidade",
-   "situacao": "inc",
+   "situacao": "ni",
    "chaves": [
-    "paternidade"
+    "paternidade",
+    "licenca do pai",
+    "15 371",
+    "13 213"
    ],
-   "texto": "Incide (STJ, Tema 740)."
+   "texto": "A partir de 1º/01/2027, o salário-paternidade passa a ser benefício da Previdência, pago pela empresa ao empregado e reembolsado (Lei nº 8.213/1991, art. 73-D, incluído pela Lei nº 15.371/2026), e fica fora do salário de contribuição, salvo para a contribuição do próprio segurado (Lei nº 8.212/1991, art. 28, § 9º, \"a\"; Decreto nº 3.048/1999, art. 214, § 2º, na redação do Decreto nº 13.213/2026). Para a PGFN, não incidem a contribuição patronal nem as contribuições a terceiros (Parecer SEI nº 4140/2026). Até 31/12/2026, o valor pago na licença de cinco dias incide (STJ, Tema 740). A licença passa a dez dias em 2027, quinze em 2028 e vinte em 2029, este último condicionado à meta fiscal (Lei nº 15.371/2026, art. 11)."
   },
   {
    "nome": "Férias gozadas",
