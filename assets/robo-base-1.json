@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-23b",
+ "versao": "2026-12-24",
  "conferido": "21/12/2026",
  "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
  "linkConformidade": [
@@ -998,7 +998,7 @@
   },
   {
    "id": "juros-correcao-contratos",
-   "conferido": "23/12/2026",
+   "conferido": "24/12/2026",
    "chaves": [
     "\\bjuros\\b",
     "correcao monetaria",
@@ -1010,13 +1010,16 @@
     "\\b389\\b",
     "\\b406\\b",
     "inadimpl",
-    "mora\\b"
+    "mora\\b",
+    "\\bindice\\b"
    ],
    "peso": [
     "taxa legal",
     "14 905",
     "\\bjuros\\b.*(contrat|legal|mora|divida|civil)",
-    "correcao monetaria"
+    "correcao monetaria",
+    "indice.*(contrat|correc)",
+    "(contrat|correc).*indice"
    ],
    "titulo": "Juros e correção monetária em contratos e dívidas civis",
    "resumo": [
@@ -1036,6 +1039,7 @@
      "t": "Na prática",
      "itens": [
       "Se o contrato prevê índice e taxa, em regra valem os combinados, nos limites da lei. Contratos bancários, tributos e relações de consumo podem ter regras próprias.",
+      "Por isso, vale prever no contrato o índice de correção e a taxa de juros de mora: sem essa cláusula, aplicam-se o IPCA e a taxa legal, que pode chegar a zero em alguns períodos (art. 406, § 3º).",
       "Rever o cálculo de uma dívida ou de uma condenação é análise do caso, sem promessa de resultado."
      ]
     }
@@ -1049,7 +1053,7 @@
   },
   {
    "id": "consulta-publica-agencias",
-   "conferido": "23/12/2026",
+   "conferido": "24/12/2026",
    "chaves": [
     "consulta publica",
     "audiencia publica",
@@ -1082,13 +1086,15 @@
      "t": "Análise de Impacto Regulatório",
      "itens": [
       "As alterações de atos normativos de interesse geral devem ser precedidas de AIR, nos termos do regulamento (art. 6º).",
-      "A manifestação da diretoria sobre a AIR integra, com o relatório, a documentação disponibilizada para a consulta ou audiência pública (art. 6º, § 4º)."
+      "A manifestação da diretoria sobre a AIR integra, com o relatório, a documentação disponibilizada para a consulta ou audiência pública (art. 6º, § 4º).",
+      "Quando não houver AIR, a agência deve disponibilizar, no mínimo, nota técnica ou documento equivalente que fundamente a proposta (art. 6º, § 5º)."
      ]
     },
     {
      "t": "Como a empresa participa",
      "itens": [
-      "Ler a AIR e os estudos permite contribuir com dados e apontar impactos não considerados. As contribuições recebidas são divulgadas pela agência após o fim da consulta, e o regimento de cada agência disciplina o procedimento (art. 9º).",
+      "Qualquer empresa pode contribuir. Ler a AIR e os estudos permite trazer dados e apontar impactos não considerados.",
+      "As críticas e sugestões recebidas devem ser disponibilizadas na sede e no sítio da agência em até 10 dias úteis após o fim da consulta (art. 9º, § 4º). O regimento de cada agência disciplina o procedimento.",
       "Preparar a contribuição técnica e jurídica é trabalho do time, sem promessa de resultado."
      ]
     }
@@ -1097,6 +1103,75 @@
     [
      "Lei nº 13.848/2019 (agências reguladoras)",
      "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm"
+    ]
+   ]
+  },
+  {
+   "id": "lindb-defesa-administrativa",
+   "conferido": "24/12/2026",
+   "chaves": [
+    "\\blindb\\b",
+    "4 657",
+    "13 655",
+    "seguranca juridica",
+    "consequencias praticas",
+    "regime de transicao",
+    "orientac\\w* (geral|gerais|nova)",
+    "mud\\w* (de )?(entendimento|interpretacao|orientacao)",
+    "\\b(anular|anulac\\w*|invalid\\w*) (o que|ato|contrato)",
+    "compromisso com a (administracao|autoridade)",
+    "termo de ajust",
+    "defesa administrativa",
+    "dosimetria",
+    "situac\\w* (consolidad|constituid)"
+   ],
+   "peso": [
+    "\\blindb\\b",
+    "consequencias praticas",
+    "regime de transicao",
+    "mud\\w* (de )?(entendimento|interpretacao|orientacao)",
+    "situac\\w* (consolidad|constituid)"
+   ],
+   "titulo": "LINDB: argumentos de segurança jurídica na defesa administrativa",
+   "resumo": [
+    "A Lei de Introdução às Normas do Direito Brasileiro (LINDB), com as regras incluídas pela Lei nº 13.655/2018, traz argumentos que a empresa pode usar em defesa perante órgãos administrativos, controladores e o Judiciário.",
+    "O ponto de partida: nessas esferas, não se decide com base em valores jurídicos abstratos sem considerar as consequências práticas da decisão, e a motivação deve demonstrar a necessidade e a adequação da medida, inclusive diante das alternativas possíveis (art. 20)."
+   ],
+   "secoes": [
+    {
+     "t": "Dosimetria da sanção (art. 22)",
+     "itens": [
+      "Na aplicação de sanções, devem ser consideradas a natureza e a gravidade da infração, os danos dela decorrentes para a administração, as circunstâncias agravantes ou atenuantes e os antecedentes (art. 22, § 2º).",
+      "As sanções já aplicadas pelo mesmo fato e de mesma natureza devem ser levadas em conta na dosimetria das demais (art. 22, § 3º).",
+      "Na decisão sobre regularidade de conduta ou validade de ato ou contrato, consideram-se as circunstâncias práticas que impuseram, limitaram ou condicionaram a ação do agente (art. 22, § 1º)."
+     ]
+    },
+    {
+     "t": "Mudança de interpretação (arts. 23 e 24)",
+     "itens": [
+      "A decisão que fixa interpretação ou orientação nova sobre norma de conteúdo indeterminado, impondo novo dever, deve prever regime de transição quando indispensável para o cumprimento proporcional, equânime e eficiente (art. 23).",
+      "A revisão de ato, contrato ou processo já concluído leva em conta as orientações gerais da época, e é vedado declarar inválidas situações plenamente constituídas com base em mudança posterior de orientação geral (art. 24).",
+      "Orientações gerais são as interpretações de atos públicos de caráter geral, a jurisprudência judicial ou administrativa majoritária e a prática administrativa reiterada e de amplo conhecimento público (art. 24, parágrafo único)."
+     ]
+    },
+    {
+     "t": "Acordo com a autoridade (art. 26)",
+     "itens": [
+      "Para eliminar irregularidade, incerteza jurídica ou situação contenciosa no direito público, a autoridade pode celebrar compromisso com os interessados, após ouvir o órgão jurídico e, quando for o caso, após consulta pública, presentes razões de relevante interesse geral. O compromisso só produz efeitos após a publicação oficial.",
+      "O compromisso busca solução proporcional, equânime e eficiente, não pode conceder desoneração permanente de dever reconhecido por orientação geral e deve prever com clareza obrigações, prazo e sanções em caso de descumprimento (art. 26, § 1º)."
+     ]
+    },
+    {
+     "t": "Na prática",
+     "itens": [
+      "Esses argumentos reforçam a defesa, mas não substituem a discussão da própria infração nem os prazos de cada procedimento. O uso em cada caso depende da análise dos autos, sem promessa de resultado."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "LINDB (Decreto-Lei nº 4.657/1942), compilada",
+     "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
     ]
    ]
   }
