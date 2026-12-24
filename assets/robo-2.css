@@ -346,7 +346,7 @@
 .fpia-g-sorriso-olho{fill:url(#fpia-g-pele);stroke:#c9a24a;stroke-width:3;transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform .3s ease}
 .fpia-g-boca{fill:none;stroke:#2e2822;stroke-width:7;stroke-linecap:round;opacity:0;transition:opacity .25s}
 .fpia-g-boca-aberta{fill:#2b251f;stroke:#c9a24a;stroke-width:2;opacity:0;transition:opacity .25s}
-/* expressões */
+/* expressões: no "feliz" fica o próprio sorriso da imagem, com os olhos sorrindo; nas outras, o retalho cobre o sorriso e entra a boca desenhada */
 .fpia-h-feliz .fpia-g-sorriso-olho,.fpia-h-ri .fpia-g-sorriso-olho{transform:scaleY(1)}
 .fpia-h-pisca .fpia-g-olho-d .fpia-g-palpebra{animation:none;transform:scaleY(1)}
 .fpia-h-feliz .fpia-g-boca-feliz,.fpia-h-pisca .fpia-g-boca-feliz,.fpia-h-ri .fpia-g-boca-ri,.fpia-h-uau .fpia-g-boca-o,.fpia-h-curioso .fpia-g-boca-curioso,.fpia-h-pensa .fpia-g-boca-pensa{opacity:1}
@@ -363,3 +363,35 @@
 @keyframes fpia-g-salto{0%,100%{transform:translateY(0)}45%{transform:translateY(-50px)}}
 @keyframes fpia-g-gargalha{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-22px) rotate(2deg)}}
 @keyframes fpia-g-recua{0%,100%{transform:scale(1)}18%{transform:scale(1.06) translateY(-30px)}80%{transform:scale(1.04) translateY(-18px)}}
+
+/* 24/12/2026: a Qia (assets/qia-1.webp). Olhos e boca se expressam por cima da imagem */
+.robo-botao svg.fpia-qia{width:96px;height:96px;filter:drop-shadow(0 8px 12px rgba(60,45,10,.25))}
+.robo-avatar svg.fpia-qia{width:40px;height:40px;margin-top:0}
+@media (max-width:560px){.robo-botao svg.fpia-qia{width:88px;height:88px}}
+.fpia-qia .fpia-cabeca{transform-origin:627px 1180px}
+.fpia-q-palpebra{fill:url(#fpia-q-pele);transform-box:fill-box;transform-origin:50% 0;transform:scaleY(0);animation:fpia-q-pisca 6s infinite}
+.fpia-q-linha{fill:none;stroke:#c99a2e;stroke-width:5;stroke-linecap:round;opacity:0;animation:fpia-q-linha 6s infinite}
+@keyframes fpia-q-pisca{0%,38%,43%,86%,91%,93%,98%,100%{transform:scaleY(0)}40%,88%,95%{transform:scaleY(1)}}
+@keyframes fpia-q-linha{0%,38%,43%,86%,91%,93%,98%,100%{opacity:0}40%,88%,95%{opacity:1}}
+.fpia-q-sorri{fill:url(#fpia-q-pele);transform-box:fill-box;transform-origin:50% 100%;transform:scaleY(0);transition:transform .3s ease}
+.fpia-q-cobre{opacity:0;transition:opacity .2s}
+.fpia-q-boca{opacity:0;transition:opacity .25s}
+.fpia-q-labio{fill:#d9a58f;stroke:#b98269;stroke-width:2}
+.fpia-q-dentro{fill:#5a2f2a}
+.fpia-q-dentes{fill:#fbfaf7}
+.fpia-q-traco{fill:none;stroke:#8f5a48;stroke-width:4;stroke-linecap:round}
+/* expressões: no "feliz" fica o próprio sorriso da imagem, com os olhos sorrindo; nas outras, o retalho cobre o sorriso e entra a boca desenhada */
+.fpia-h-ri .fpia-q-cobre,.fpia-h-uau .fpia-q-cobre,.fpia-h-curioso .fpia-q-cobre,.fpia-h-pensa .fpia-q-cobre{opacity:1}
+.fpia-h-ri .fpia-q-boca-ri,.fpia-h-uau .fpia-q-boca-o,.fpia-h-curioso .fpia-q-boca-curioso,.fpia-h-pensa .fpia-q-boca-pensa{opacity:1}
+.fpia-h-feliz .fpia-q-sorri,.fpia-h-ri .fpia-q-sorri{transform:scaleY(1)}
+.fpia-h-pisca .fpia-q-olho-d .fpia-q-palpebra{animation:none;transform:scaleY(1)}
+.fpia-h-pisca .fpia-q-olho-d .fpia-q-linha{animation:none;opacity:1}
+.fpia-h-feliz .fpia-qia .fpia-cabeca,.fpia-h-feliz.robo-botao .fpia-cabeca{animation:fpia-q-salto .8s ease-in-out 2}
+.fpia-h-ri .fpia-cabeca{animation:fpia-q-gargalha .3s ease-in-out infinite}
+.fpia-h-uau .fpia-qia .fpia-cabeca{animation:fpia-q-recua 1.3s ease-out both}
+.fpia-h-curioso .fpia-qia .fpia-cabeca{animation:fpia-q-inclina 2.6s ease-in-out both}
+@keyframes fpia-q-salto{0%,100%{transform:translateY(0)}45%{transform:translateY(-50px)}}
+@keyframes fpia-q-gargalha{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-22px) rotate(2deg)}}
+@keyframes fpia-q-recua{0%,100%{transform:scale(1)}18%{transform:scale(1.05) translateY(-30px)}80%{transform:scale(1.03) translateY(-18px)}}
+@keyframes fpia-q-inclina{0%,100%{transform:rotate(0)}20%,80%{transform:rotate(5deg)}}
+@media (prefers-reduced-motion:reduce){.fpia-q-palpebra,.fpia-q-linha{animation:none}}
