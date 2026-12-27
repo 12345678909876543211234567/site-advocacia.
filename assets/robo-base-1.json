@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-24b",
+ "versao": "2026-12-27a",
  "conferido": "21/12/2026",
  "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
  "linkConformidade": [
@@ -1185,6 +1185,157 @@
     [
      "LINDB (Decreto-Lei nº 4.657/1942), compilada",
      "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+    ]
+   ]
+  },
+  {
+   "id": "lei-anticorrupcao-par",
+   "conferido": "27/12/2026",
+   "chaves": [
+    "anticorrupc",
+    "12 846",
+    "11 129",
+    "\\bpar\\b",
+    "processo administrativo de responsabilizac",
+    "leniencia",
+    "ato lesivo",
+    "programa de integridade",
+    "\\bcompliance\\b",
+    "empresa limpa",
+    "corrupc"
+   ],
+   "peso": [
+    "anticorrupc",
+    "12 846",
+    "11 129",
+    "\\bpar\\b",
+    "responsabilizac",
+    "processo administrativo de responsabilizac",
+    "leniencia",
+    "ato lesivo",
+    "programa de integridade"
+   ],
+   "titulo": "Lei Anticorrupção: o PAR, a multa e o acordo de leniência",
+   "resumo": [
+    "A Lei nº 12.846/2013 responsabiliza a empresa por atos lesivos à administração pública, nacional ou estrangeira. A apuração administrativa é feita no Processo Administrativo de Responsabilização (PAR) ou por acordo de leniência, regulamentados pelo Decreto nº 11.129/2022.",
+    "A empresa tem 30 dias para a defesa escrita depois de indiciada, e da decisão que a pune cabe pedido de reconsideração em 10 dias, com efeito suspensivo."
+   ],
+   "secoes": [
+    {
+     "t": "Defesa no PAR (Decreto nº 11.129/2022)",
+     "itens": [
+      "A comissão indicia a empresa e a intima para apresentar defesa escrita e especificar provas no prazo de 30 dias (art. 6º).",
+      "Na intimação, a empresa pode informar os elementos que reduzem a multa e enviar os documentos do programa de integridade (art. 6º, § 1º).",
+      "Se a intimação pessoal falhar, ela é feita por edital, e o prazo da defesa começa na última publicação (art. 6º, § 3º). Sem defesa no prazo, os demais prazos correm sem nova intimação (art. 6º, § 4º).",
+      "A comissão tem até 180 dias para concluir os trabalhos, prorrogáveis por pedido justificado e decisão fundamentada (art. 5º, § 4º)."
+     ]
+    },
+    {
+     "t": "Recurso: pedido de reconsideração (art. 15)",
+     "itens": [
+      "Da decisão que aplica a sanção cabe pedido de reconsideração em 10 dias, contados da publicação, com efeito suspensivo (art. 15).",
+      "A autoridade tem 30 dias para decidir o pedido. Mantida a sanção, a empresa tem novos 30 dias para cumpri-la; sem pedido, os 30 dias contam do fim do prazo para pedir (art. 15, §§ 1º a 3º)."
+     ]
+    },
+    {
+     "t": "Multa e o peso da integridade",
+     "itens": [
+      "A multa vai de 0,1% a 20% do faturamento bruto e nunca fica abaixo da vantagem obtida, quando for possível estimá-la (Lei nº 12.846/2013, art. 6º, I). A decisão também pode determinar a publicação extraordinária da condenação (art. 6º, II).",
+      "Quando não é possível usar o faturamento bruto, a multa fica entre R$ 6.000,00 e R$ 60.000.000,00 (art. 6º, § 4º). A multa não afasta o dever de reparar integralmente o dano (art. 6º, § 3º).",
+      "No cálculo, o decreto subtrai percentuais da base: até 0,5% se a infração não se consumou, até 1% com devolução da vantagem e ressarcimento, até 1,5% pela colaboração, até 2% pela admissão voluntária de responsabilidade e até 5% se a empresa comprovar que tem e aplica programa de integridade (Decreto nº 11.129/2022, art. 23, I a V).",
+      "O redutor máximo da integridade exige que o programa seja anterior ao ato lesivo (art. 23, V). Montar o programa antes de qualquer problema conta mais do que montá-lo durante o processo."
+     ]
+    },
+    {
+     "t": "Acordo de leniência (art. 16)",
+     "itens": [
+      "Só a primeira empresa a manifestar interesse pode fazer o acordo, e precisa cessar a infração, admitir a participação, cooperar até o fim do processo e implantar ou melhorar o programa de integridade (art. 16, § 1º).",
+      "O acordo reduz a multa em até 2/3 e afasta a publicação extraordinária da condenação e a proibição de receber incentivos, subsídios, subvenções, doações ou empréstimos de órgãos ou entidades públicas, sanção que só a Justiça aplica (art. 16, § 2º, e art. 19, IV). Ele não afasta o dever de reparar integralmente o dano (art. 16, § 3º)."
+     ]
+    },
+    {
+     "t": "Prescrição (art. 25)",
+     "itens": [
+      "As infrações prescrevem em 5 anos, contados da ciência da infração ou, se ela for permanente ou continuada, do dia em que cessar (art. 25).",
+      "A instauração de processo para apurar a infração, administrativo ou judicial, interrompe a prescrição (art. 25, parágrafo único)."
+     ]
+    },
+    {
+     "t": "Na prática",
+     "itens": [
+      "Cada caso depende da análise dos autos e dos documentos da empresa, sem promessa de resultado. Os prazos correm da intimação ou da publicação, por isso convém procurar o advogado logo que a empresa for intimada."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Lei nº 12.846/2013 (Lei Anticorrupção)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm"
+    ],
+    [
+     "Decreto nº 11.129/2022 (regulamento da Lei Anticorrupção)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11129.htm"
+    ]
+   ]
+  },
+  {
+   "id": "improbidade-empresas",
+   "conferido": "27/12/2026",
+   "chaves": [
+    "improbidade",
+    "8 429",
+    "14 230",
+    "\\banpc\\b",
+    "nao persecucao civil",
+    "socios? (responde|respondem|pode|podem)",
+    "diretor\\w* (responde|respondem)",
+    "acao civil publica"
+   ],
+   "peso": [
+    "improbidade",
+    "8 429",
+    "\\banpc\\b",
+    "nao persecucao civil",
+    "(anticorrupc|12 846).*improbidade",
+    "improbidade.*(anticorrupc|12 846)"
+   ],
+   "titulo": "Improbidade administrativa: a empresa, os sócios e o acordo",
+   "resumo": [
+    "A Lei de Improbidade (Lei nº 8.429/1992, na redação da Lei nº 14.230/2021) também alcança quem não é agente público, mas induz ou concorre dolosamente para o ato de improbidade (art. 3º).",
+    "Sócios, cotistas, diretores e colaboradores não respondem pelo ato imputado à empresa, salvo se ficar comprovado que tiveram participação e benefícios diretos, e então respondem nos limites da sua participação (art. 3º, § 1º)."
+   ],
+   "secoes": [
+    {
+     "t": "Empresa já punida pela Lei Anticorrupção",
+     "itens": [
+      "As sanções da Lei de Improbidade não se aplicam à empresa quando o mesmo ato também é sancionado como ato lesivo pela Lei Anticorrupção, a Lei nº 12.846/2013 (art. 3º, § 2º).",
+      "O argumento serve para evitar punição em dobro pelo mesmo fato. A aplicação depende de comparar os fatos dos dois processos."
+     ]
+    },
+    {
+     "t": "Acordo de não persecução civil (art. 17-B)",
+     "itens": [
+      "O Ministério Público pode fazer o acordo, que deve resultar, no mínimo, no ressarcimento integral do dano e na devolução à pessoa jurídica lesada da vantagem indevida (art. 17-B, I e II).",
+      "O acordo depende de ouvir o ente lesado, da aprovação do órgão competente do Ministério Público em até 60 dias quando feito antes da ação, e de homologação judicial, antes ou depois do ajuizamento (art. 17-B, § 1º).",
+      "Para calcular o dano, é ouvido o Tribunal de Contas, que tem 90 dias para se manifestar (art. 17-B, § 3º). O acordo pode ser feito na investigação, durante a ação ou na execução da sentença (art. 17-B, § 4º).",
+      "O acordo pode prever programa de integridade (art. 17-B, § 6º). Se for descumprido, o investigado ou réu fica 5 anos sem poder fazer novo acordo (art. 17-B, § 7º)."
+     ]
+    },
+    {
+     "t": "Na prática",
+     "itens": [
+      "A defesa depende da análise dos autos e das provas de dolo e de participação, sem promessa de resultado."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "Lei nº 8.429/1992 (improbidade), na redação da Lei nº 14.230/2021",
+     "https://www.planalto.gov.br/ccivil_03/leis/l8429.htm"
+    ],
+    [
+     "Lei nº 12.846/2013 (Lei Anticorrupção)",
+     "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm"
     ]
    ]
   }
