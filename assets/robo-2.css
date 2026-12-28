@@ -396,3 +396,7 @@
 @keyframes fpia-q-recua{0%,100%{transform:scale(1)}18%{transform:scale(1.05) translateY(-30px)}80%{transform:scale(1.03) translateY(-18px)}}
 @keyframes fpia-q-inclina{0%,100%{transform:rotate(0)}20%,80%{transform:rotate(5deg)}}
 @media (prefers-reduced-motion:reduce){.fpia-q-palpebra,.fpia-q-linha{animation:none}}
+/* raio-x de integridade */
+.robo-rx-placar{font-size:15px;margin:2px 0 6px}
+.robo-rx-placar b{font-size:20px;margin-right:2px}
+.robo-sugestoes button.robo-rx-parar{border-style:dashed;opacity:.8}

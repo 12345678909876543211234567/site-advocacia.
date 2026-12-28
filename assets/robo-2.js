@@ -57,7 +57,8 @@
     ['Crédito de ação judicial: como compensar?', 'Como funciona a compensação de crédito de ação judicial transitada em julgado?'],
     ['Terço de férias: o que o STF decidiu?', 'O que o STF decidiu sobre a contribuição no terço de férias (Tema 985)?'],
     ['Dívida ativa da União: Edital PGFN 6/2026.', 'Como funciona a transação do Edital 6/2026 da PGFN?', '2027-01-29T22:00:00Z'],
-    ['Licitação: prazos de impugnação e recurso.', 'Quais os prazos para impugnar o edital e recorrer na licitação pela Lei 14.133?']
+    ['Licitação: prazos de impugnação e recurso.', 'Quais os prazos para impugnar o edital e recorrer na licitação pela Lei 14.133?'],
+    ['Sua empresa tem programa de integridade? Faça o raio-x.', 'Fazer o raio-x de integridade']
   ].filter(function (g) { return !g[2] || Date.parse(g[2]) > Date.now(); });
 
   // ---------------------------------------------------------------- utilidades
@@ -565,14 +566,101 @@
           convite(m, assunto, area);
         });
         registrar(pergunta, (textoIA ? '[IA] ' : '[site] ') + resp.innerText.replace(/\s+\n/g, '\n').trim());
-        chips(['Como usar o site', 'Falar com o time']);
+        chips(fic && /anticorrupc|improbidade/.test(fic.id) ? [RAIOX_INICIO, 'Falar com o time'] : ['Como usar o site', 'Falar com o time']);
       });
     });
+  }
+
+  // ---------------------------------------------------------------- raio-x de integridade: 6 perguntas (Decreto nº 11.129/2022, art. 57).
+  // As respostas ficam só na conversa: não contam como pergunta jurídica, não vão à IA e não são registradas.
+  var RAIOX_INICIO = 'Fazer o raio-x de integridade';
+  var RAIOX_RE = /raio.?x|diagnostic\w* (de |do )?(integridade|compliance)|(avaliar|testar|medir|checar|conferir) (o |a |meu |minha |nosso |nossa )?(programa de integridade|compliance|integridade)/;
+  var RAIOX_OPCOES = ['Sim', 'Em parte', 'Não'], RAIOX_PARAR = 'Parar o raio-x';
+  var rx = null;
+  function raioxChips() {
+    sugestoes.innerHTML = '';
+    RAIOX_OPCOES.concat([RAIOX_PARAR]).forEach(function (c) {
+      var b = el('button', c === RAIOX_PARAR ? 'robo-rx-parar' : null, c);
+      b.type = 'button';
+      b.addEventListener('click', function () { perguntar(c); });
+      sugestoes.appendChild(b);
+    });
+  }
+  function raioxPergunta() {
+    var q = fichas.raiox.perguntas[rx.i];
+    digitando(function () {
+      fala('robo', function (m) {
+        p(m, 'Pergunta ' + (rx.i + 1) + ' de ' + fichas.raiox.perguntas.length + ': ' + q.p);
+        p(m, 'Base: ' + q.base + '.').className = 'robo-dica-texto';
+      });
+      raioxChips();
+    });
+  }
+  function raioxIniciar() {
+    carregarFichas().then(function () {
+      if (!fichas.raiox) { rx = null; return responder('programa de integridade lei anticorrupção'); }
+      rx = { i: 0, r: [] };
+      fala('robo', function (m) { fichas.raiox.intro.forEach(function (t) { p(m, t); }); });
+      raioxPergunta();
+    });
+  }
+  function raioxResultado() {
+    var R = fichas.raiox, ok = rx.r.filter(function (x) { return x === 'Sim'; }).length, n = R.perguntas.length;
+    var resp = rx.r; rx = null;
+    digitando(function () {
+      fala('robo', function (m) {
+        m.classList.add('robo-raiox');
+        var placar = el('p', 'robo-rx-placar');
+        placar.appendChild(el('b', null, ok + ' de ' + n));
+        placar.appendChild(d.createTextNode(' grupos de parâmetros atendidos, pelas suas respostas.'));
+        m.appendChild(placar);
+        if (ok === n) p(m, 'A empresa cobre os 6 grupos de parâmetros do art. 57 do Decreto nº 11.129/2022. Na avaliação, o que pesa é a aplicação efetiva e a prova documental de cada item.');
+        else {
+          p(m, 'O que falta ou precisa de reforço:');
+          var ul = el('ul', 'robo-verbas');
+          R.perguntas.forEach(function (q, i) {
+            if (resp[i] === 'Sim') return;
+            var li = el('li');
+            li.appendChild(el('span', 'robo-situacao ' + (resp[i] === 'Não' ? 's-inc' : 's-mod'), resp[i] === 'Não' ? 'Falta' : 'Reforçar'));
+            li.appendChild(d.createTextNode(' ' + q.falta));
+            ul.appendChild(li);
+          });
+          m.appendChild(ul);
+        }
+        var det = el('details', 'robo-secao');
+        det.appendChild(el('summary', null, 'Por que isso importa'));
+        var ul3 = el('ul');
+        R.porque.forEach(function (t) { ul3.appendChild(el('li', null, t)); });
+        det.appendChild(ul3);
+        m.appendChild(det);
+        var det2 = el('details', 'robo-secao robo-fontes');
+        det2.appendChild(el('summary', null, 'Fontes oficiais'));
+        var ul2 = el('ul');
+        R.fontes.forEach(function (x) { var li = el('li'); var a = link(li, x[0], x[1]); a.target = '_blank'; a.rel = 'noopener'; ul2.appendChild(li); });
+        det2.appendChild(ul2);
+        m.appendChild(det2);
+        p(m, R.fecho);
+        p(m, 'Conferido em ' + R.conferido + ', em fontes oficiais. Informação geral, sem promessa de resultado.').className = 'robo-conferido';
+        convite(m, 'Assistente: raio-x de integridade', '');
+      });
+      chips(['Lei Anticorrupção: multa e PAR', 'Falar com o time']);
+    });
+  }
+  function raiox(texto) {
+    if (texto === RAIOX_INICIO || (!rx && RAIOX_RE.test(norm(texto)))) { fala('eu', texto); sugestoes.innerHTML = ''; raioxIniciar(); return true; }
+    if (!rx) return false;
+    if (texto === RAIOX_PARAR) { rx = null; fala('eu', texto); fala('robo', function (m) { p(m, 'Tudo bem, paramos o raio-x. Você pode recomeçar quando quiser.'); }); chips([RAIOX_INICIO, 'Falar com o time']); return true; }
+    if (RAIOX_OPCOES.indexOf(texto) < 0) { rx = null; return false; }   // texto livre encerra o raio-x e segue como pergunta comum
+    fala('eu', texto); sugestoes.innerHTML = '';
+    rx.r.push(texto); rx.i += 1;
+    if (rx.i < fichas.raiox.perguntas.length) raioxPergunta(); else raioxResultado();
+    return true;
   }
 
   function perguntar(texto) {
     texto = (texto || '').trim().slice(0, PARAMETROS.maxCaracteres);
     if (!texto) return;
+    if (raiox(texto)) return;
     if (texto === 'Falar com o time') { fala('eu', texto); abrirContato(noInforme ? 'Monitor: ' + (d.querySelector('h1') || {}).textContent : 'Contato pelo site', areaDaPagina()); return; }
     if (texto === 'Tirar uma dúvida') {
       fala('eu', texto); sugestoes.innerHTML = '';

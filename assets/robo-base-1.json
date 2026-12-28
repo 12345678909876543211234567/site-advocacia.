@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-27a",
+ "versao": "2026-12-28a",
  "conferido": "21/12/2026",
  "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
  "linkConformidade": [
@@ -1340,6 +1340,66 @@
    ]
   }
  ],
+ "raiox": {
+  "conferido": "28/12/2026",
+  "intro": [
+   "Vamos ao raio-x de integridade: 6 perguntas rápidas, com base nos parâmetros que o Decreto nº 11.129/2022 usa para avaliar o programa de integridade da empresa (art. 57). Responda Sim, Em parte ou Não.",
+   "Suas respostas ficam só nesta conversa: não são gravadas nem enviadas ao escritório."
+  ],
+  "perguntas": [
+   {
+    "p": "A alta direção apoia o programa de forma visível, com recursos, e há um responsável interno com independência e autoridade para cuidar dele?",
+    "base": "Decreto nº 11.129/2022, art. 57, I e IX",
+    "falta": "Apoio visível da alta direção, com recursos adequados, e uma instância interna independente e com autoridade para o programa (art. 57, I e IX)."
+   },
+   {
+    "p": "A empresa tem código de ética e conduta escrito, que vale para todos, da diretoria aos empregados, e que é exigido também de fornecedores e intermediários quando necessário?",
+    "base": "Decreto nº 11.129/2022, art. 57, II e III",
+    "falta": "Código de ética e conduta para todos, administradores e empregados, estendido a fornecedores, prestadores e intermediários quando necessário (art. 57, II e III)."
+   },
+   {
+    "p": "Há treinamentos e comunicações periódicas sobre o programa?",
+    "base": "Decreto nº 11.129/2022, art. 57, IV",
+    "falta": "Treinamentos e comunicações periódicas sobre o programa (art. 57, IV)."
+   },
+   {
+    "p": "A empresa avalia os seus riscos periodicamente, tem regras próprias para licitações, contratos e contatos com o setor público, e verifica terceiros, pessoas politicamente expostas, patrocínios e doações antes de contratar?",
+    "base": "Decreto nº 11.129/2022, art. 57, V, VIII e XIII",
+    "falta": "Gestão de riscos com reavaliação periódica, procedimentos para licitações, contratos e interações com o setor público, e diligências sobre terceiros, pessoas politicamente expostas, patrocínios e doações (art. 57, V, VIII e XIII)."
+   },
+   {
+    "p": "Existe canal de denúncia divulgado, com proteção a quem denuncia de boa-fé, e a empresa aplica medidas disciplinares e corrige depressa as irregularidades encontradas?",
+    "base": "Decreto nº 11.129/2022, art. 57, X, XI e XII",
+    "falta": "Canal de denúncia amplamente divulgado, proteção ao denunciante de boa-fé, medidas disciplinares e procedimentos para interromper irregularidades e remediar os danos (art. 57, X, XI e XII)."
+   },
+   {
+    "p": "Os registros contábeis são completos e precisos, os controles internos são confiáveis, e o programa é monitorado e revisto continuamente, inclusive em fusões, aquisições e reestruturações?",
+    "base": "Decreto nº 11.129/2022, art. 57, VI, VII, XIV e XV",
+    "falta": "Registros contábeis completos e precisos, controles internos confiáveis, verificação de riscos em fusões, aquisições e reestruturações, e monitoramento contínuo do programa (art. 57, VI, VII, XIV e XV)."
+   }
+  ],
+  "porque": [
+   "Na multa da Lei Anticorrupção, o programa de integridade comprovado reduz até 5% da base de cálculo, e o redutor máximo exige programa anterior ao ato lesivo (Decreto nº 11.129/2022, art. 23, V). A lei manda considerar a integridade na aplicação das sanções (Lei nº 12.846/2013, art. 7º, VIII).",
+   "Nas licitações, o programa de integridade é critério de desempate (Lei nº 14.133/2021, art. 60, IV). Em obras, serviços e fornecimentos de grande vulto, o edital deve exigir que o vencedor implante o programa em até 6 meses da assinatura do contrato (art. 25, § 4º).",
+   "O programa deve acompanhar as características e os riscos atuais da empresa (Decreto nº 11.129/2022, art. 56, parágrafo único). Na avaliação contam o porte e as especificidades, como número de empregados, faturamento, inclusive se é microempresa ou empresa de pequeno porte, setor e grau de interação com o setor público (art. 57, § 1º).",
+   "Conta também a efetividade do programa diante do ato em apuração (art. 57, § 2º): ter o documento não basta, é preciso aplicá-lo e conseguir provar a aplicação."
+  ],
+  "fecho": "O raio-x é uma orientação geral, não uma avaliação formal do programa, e não garante redução de multa nem resultado em licitação. Montar ou revisar o programa é trabalho do time, que depende de outorga.",
+  "fontes": [
+   [
+    "Decreto nº 11.129/2022 (regulamento da Lei Anticorrupção)",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/d11129.htm"
+   ],
+   [
+    "Lei nº 12.846/2013 (Lei Anticorrupção)",
+    "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm"
+   ],
+   [
+    "Lei nº 14.133/2021 (licitações e contratos)",
+    "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+   ]
+  ]
+ },
  "verbas": [
   {
    "nome": "Aviso prévio indenizado",
