@@ -683,6 +683,8 @@
     fala('robo', function (m) {
       p(m, dados ? 'Olá de novo, ' + dados.nome.split(' ')[0] + '! Eu sou a Qia, assistente virtual da Fernando Pinto Advogados, e estou aqui para ajudar.' : 'Olá, eu sou a Qia, assistente virtual da Fernando Pinto Advogados, e estou aqui para ajudar.');
       p(m, 'Sou uma inteligência artificial em constante evolução: a cada dia aprendo mais e sou atualizada pela equipe do escritório.');
+      // 24/12/2026, pedido do Fernando (aprovado em 29/12/2026): já na abertura, o aviso de que não é consulta formal e pode errar, com as normas conferidas na fonte oficial
+      p(m, 'Importante: minhas respostas são informações gerais e não devem ser recebidas como consulta jurídica formal. Mesmo com o treinamento e os parâmetros definidos pela equipe, posso cometer erros. A consultoria jurídica é atividade privativa de advogado (Lei nº 8.906/1994, art. 1º, II), e as normas da OAB vedam o uso de aplicativos para responder automaticamente consultas jurídicas e de chatbot que substitua o advogado (Provimento nº 205/2021 do CFOAB, Anexo Único), assim como responder com habitualidade a consultas jurídicas nos meios de comunicação (Código de Ética e Disciplina da OAB, art. 42, I).').className = 'robo-aviso-abertura';
       p(m, 'Respondo, em linhas gerais e com base na lei, dúvidas de direito empresarial, tributário e internacional, e ajudo você a usar o site. Para analisar o seu caso, o nosso time atende você.');
     });
     chips(noInforme ? ['Explique este informe', 'Como usar o site', 'Falar com o time'] :
@@ -892,7 +894,7 @@
 
   function estilo() {
     if (d.querySelector('link[href*="robo-2.css"]')) return;
-    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia16';
+    var l = el('link'); l.rel = 'stylesheet'; l.href = raiz + 'assets/robo-2.css?v=ia17';
     d.head.appendChild(l);
   }
   function comecar() { estilo(); montar(); quadros(); }
