@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-28a",
+ "versao": "2026-12-29a",
  "conferido": "21/12/2026",
  "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
  "linkConformidade": [
@@ -1336,6 +1336,102 @@
     [
      "Lei nº 12.846/2013 (Lei Anticorrupção)",
      "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2013/lei/l12846.htm"
+    ]
+   ]
+  },
+  {
+   "id": "irpj-csll-credito-recuperado",
+   "conferido": "29/12/2026",
+   "compensacao": true,
+   "chaves": [
+    "(irpj|csll|imposto de renda|contribuicao social sobre o lucro).*(credito (judic|reconhec|recuperad|da acao|de acao|habilitad|do icms|da exclusao|tributario)|habilit|compensa|recuperad|indebito|dcomp|restitui|exclusao do icms|tese do seculo)",
+    "(credito (judic|reconhec|recuperad|da acao|de acao|habilitad|do icms|da exclusao|tributario)|habilit|compensa|recuperad|indebito|dcomp|restitui|exclusao do icms|tese do seculo).*(irpj|csll|imposto de renda|contribuicao social sobre o lucro)",
+    "\\b1 ?362\\b",
+    "cosit 183",
+    "183 2021",
+    "tributac\\w* do (credito|indebito|valor recuperado)",
+    "credito recuperad",
+    "valor recuperad",
+    "receita (do|de) credito",
+    "dcomp retificad",
+    "retific\\w* (a |da )?dcomp",
+    "1 428"
+   ],
+   "peso": [
+    "\\b(irpj|csll)\\b",
+    "incid\\w*.*\\b(irpj|csll)\\b|\\b(irpj|csll)\\b.*incid",
+    "\\b1 ?362\\b",
+    "(irpj|csll|imposto de renda).*(credito|habilit|compensa|recuperad|indebito|dcomp|restitui)",
+    "(credito|habilit|compensa|recuperad|indebito|dcomp|restitui).*(irpj|csll|imposto de renda)",
+    "cosit 183",
+    "dcomp retificad",
+    "retific\\w* (a |da )?dcomp"
+   ],
+   "titulo": "IRPJ e CSLL sobre o crédito recuperado: quando e quanto",
+   "resumo": [
+    "Para o STJ, no crédito reconhecido em juízo sem valor definido e levado à compensação, o IRPJ e a CSLL incidem a partir do deferimento da habilitação pela Receita Federal, sem depender da DCOMP nem da homologação (Tema 1.362, REsp 2.172.434/SP, Primeira Seção, julgado em 09/12/2026; Informativo nº 914). O informativo não registra modulação.",
+    "A Receita adotava marco mais tardio: a primeira declaração de compensação (Solução de Consulta Cosit nº 183/2021). Há defesa de que a tributação vá pela DCOMP, mas, depois do repetitivo, ela enfrenta precedente vinculante."
+   ],
+   "secoes": [
+    {
+     "t": "Quando o crédito vira renda",
+     "itens": [
+      "STJ, Tema 1.362: a disponibilidade jurídica da renda do crédito ilíquido reconhecido em juízo se aperfeiçoa com o deferimento da habilitação, independentemente da apresentação da DCOMP ou da sua homologação.",
+      "Receita, Solução de Consulta Cosit nº 183/2021: sem valor definido no processo, a tributação ocorre na entrega da primeira DCOMP, na qual o contribuinte declara, sob condição resolutória, o valor integral a ser compensado; com valor definido na sentença, no trânsito em julgado. Por essa orientação, o crédito inteiro entra no resultado na primeira DCOMP, e não aos poucos.",
+      "Com várias habilitações, cada uma tem o seu marco."
+     ]
+    },
+    {
+     "t": "O que entra na base",
+     "itens": [
+      "O principal recuperado só é tributado se, antes, foi deduzido como despesa (Ato Declaratório Interpretativo SRF nº 25/2003, art. 1º).",
+      "A Selic recebida na repetição do indébito fica fora do IRPJ e da CSLL (STF, Tema 962), embora o ato da Receita trate os juros como receita nova (ADI SRF nº 25/2003, art. 3º)."
+     ]
+    },
+    {
+     "t": "Habilitação reconhece o direito, não o valor (interpretação do escritório)",
+     "itens": [
+      "O deferimento da habilitação não reconhece o crédito nem homologa as compensações (IN RFB nº 2.055/2021, arts. 102 a 106; Solução de Consulta Cosit nº 98/2024). O valor é informado pelo contribuinte na DCOMP, atualizado pela Selic e conferido em cada compensação (manual do PER/DCOMP Web para crédito judicial).",
+      "Daí a defesa de que a renda só fica disponível na DCOMP. Uma leitura mais ousada tributaria apenas o valor de cada DCOMP, somando as declarações à medida que são entregues. São teses contrárias ao Tema 1.362, com risco a medir caso a caso."
+     ]
+    },
+    {
+     "t": "DCOMP retificada",
+     "itens": [
+      "A retificadora mantém a data da DCOMP original e a sua posição na ordem cronológica, e não pode ser feita depois que a Receita analisou o documento ou intimou o contribuinte sobre ele (manual do PER/DCOMP Web para crédito judicial).",
+      "Interpretação do escritório, sem ato específico da Receita encontrado: a diferença a maior apurada na retificação é receita do período em que a retificação ocorre; a diferença a menor reduz a receita já reconhecida, de preferência com a retificação da ECF do período original."
+     ]
+    },
+    {
+     "t": "Quem seguiu a orientação da Receita",
+     "itens": [
+      "Para quem tributou na primeira DCOMP, como dizia a Receita, sustenta-se que a observância das normas complementares afasta multa, juros de mora e correção monetária sobre a diferença de período (CTN, art. 100, parágrafo único). É argumento de defesa, não regra expressa para este caso.",
+      "Ainda pende o Tema 1.428 do STJ, afetado em 17/04/2026: vai definir o alcance do prazo de cinco anos para a compensação e o efeito do pedido de habilitação nessa contagem."
+     ]
+    },
+    {
+     "t": "Na prática",
+     "itens": [
+      "O momento e o valor do registro mudam o IRPJ e a CSLL do exercício. A escolha entre seguir o Tema 1.362 ou defender outro marco depende da análise dos números e dos riscos da empresa, sem promessa de resultado."
+     ]
+    }
+   ],
+   "fontes": [
+    [
+     "STJ, Informativo de Jurisprudência nº 914 (Tema 1.362)",
+     "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisar"
+    ],
+    [
+     "Receita Federal, manual do PER/DCOMP Web: crédito oriundo de ação judicial",
+     "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/per_dcomp-web_-credito-oriundo-de-acao-judicial.pdf"
+    ],
+    [
+     "Código Tributário Nacional (Lei nº 5.172/1966), compilado",
+     "https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+    ],
+    [
+     "STJ, Boletim de Precedentes nº 139 (Tema 1.428 afetado)",
+     "https://www.stj.jus.br/docs_internet/processo/precedentes/2026/139_boletim_precedentes_stj_20260504.pdf"
     ]
    ]
   }
