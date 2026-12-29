@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-29a",
+ "versao": "2026-12-29b",
  "conferido": "21/12/2026",
  "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
  "linkConformidade": [
@@ -1370,7 +1370,8 @@
    "titulo": "IRPJ e CSLL sobre o crédito recuperado: quando e quanto",
    "resumo": [
     "Para o STJ, no crédito reconhecido em juízo sem valor definido e levado à compensação, o IRPJ e a CSLL incidem a partir do deferimento da habilitação pela Receita Federal, sem depender da DCOMP nem da homologação (Tema 1.362, REsp 2.172.434/SP, Primeira Seção, julgado em 09/12/2026; Informativo nº 914). O informativo não registra modulação.",
-    "A Receita adotava marco mais tardio: a primeira declaração de compensação (Solução de Consulta Cosit nº 183/2021). Há defesa de que a tributação vá pela DCOMP, mas, depois do repetitivo, ela enfrenta precedente vinculante."
+    "A Receita adotava marco mais tardio: a primeira declaração de compensação (Solução de Consulta Cosit nº 183/2021). Há defesa de que a tributação vá pela DCOMP, mas, depois do repetitivo, ela enfrenta precedente vinculante.",
+    "Esta é a leitura jurídica do escritório, a partir do que observamos e dos precedentes, e não substitui nem afasta o entendimento da auditoria e da contabilidade."
    ],
    "secoes": [
     {
@@ -1384,7 +1385,8 @@
     {
      "t": "O que entra na base",
      "itens": [
-      "O principal recuperado só é tributado se, antes, foi deduzido como despesa (Ato Declaratório Interpretativo SRF nº 25/2003, art. 1º).",
+      "O crédito existe de qualquer forma; a pergunta é se o PIS e a Cofins pagos a mais reduziram, na época, o IRPJ e a CSLL. O principal recuperado só é tributado se, antes, foi deduzido como despesa (Ato Declaratório Interpretativo SRF nº 25/2003, art. 1º).",
+      "No Lucro Real, tributos e contribuições são dedutíveis pelo regime de competência (Lei nº 8.981/1995, art. 41). O PIS e a Cofins pagos foram despesa, e o principal volta inteiro como receita tributável: a renda está no lucro real. Só os períodos apurados em outro regime, como o Lucro Presumido, em que essa dedução não ocorreu, poderiam ter a parcela excluída, com prova.",
       "A Selic recebida na repetição do indébito fica fora do IRPJ e da CSLL (STF, Tema 962), embora o ato da Receita trate os juros como receita nova (ADI SRF nº 25/2003, art. 3º)."
      ]
     },
@@ -1412,6 +1414,7 @@
     {
      "t": "Na prática",
      "itens": [
+      "Esta é a nossa leitura jurídica, a partir do que observamos e dos precedentes. Ela não substitui nem afasta o entendimento da auditoria e da contabilidade sobre a escrituração de cada empresa.",
       "O momento e o valor do registro mudam o IRPJ e a CSLL do exercício. A escolha entre seguir o Tema 1.362 ou defender outro marco depende da análise dos números e dos riscos da empresa, sem promessa de resultado."
      ]
     }
@@ -1424,6 +1427,10 @@
     [
      "Receita Federal, manual do PER/DCOMP Web: crédito oriundo de ação judicial",
      "https://www.gov.br/receitafederal/pt-br/assuntos/orientacao-tributaria/restituicao-ressarcimento-reembolso-e-compensacao/per_dcomp-web_-credito-oriundo-de-acao-judicial.pdf"
+    ],
+    [
+     "Lei nº 8.981/1995 (art. 41: dedução de tributos no lucro real)",
+     "https://www.planalto.gov.br/ccivil_03/leis/l8981.htm"
     ],
     [
      "Código Tributário Nacional (Lei nº 5.172/1966), compilado",
