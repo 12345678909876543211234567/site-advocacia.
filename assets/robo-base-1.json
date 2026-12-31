@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-29b",
+ "versao": "2026-12-31a",
  "conferido": "21/12/2026",
  "avisoConformidade": "Atenção à conformidade: desde a operação de conformidade em PER/DCOMP de março de 2026, a Receita Federal confere os créditos com a atividade da empresa e com a escrituração. Pedidos incompatíveis podem ter indeferimento sumário, com não homologação das compensações vinculadas e cobrança dos débitos com acréscimos. Antes de transmitir, vale a conferência do escritório.",
  "linkConformidade": [
@@ -465,7 +465,7 @@
      "t": "Riscos",
      "itens": [
       "Compensação não homologada: cobrança do débito com acréscimos.",
-      "A multa isolada de 50% pela mera não homologação (art. 74, § 17) foi declarada inconstitucional pelo STF (Tema 736).",
+      "O STF declarou inconstitucional a multa isolada de 50% pela mera não homologação da compensação (Lei nº 9.430/1996, art. 74, § 17), no Tema 736 (RE 796.939) e na ADI 4.905, julgados na sessão virtual encerrada em 17/03/2023, com ata publicada em 27/03/2023. A multa continua cabível quando houver má-fé, falsidade, dolo ou fraude (Parecer SEI nº 2674/2023/PGFN).",
       "Lançamento de ofício: multa de 75%, que passa a 100% nos casos de sonegação, fraude ou conluio e a 150% na reincidência (Lei nº 9.430/1996, art. 44, I e § 1º, VI e VII).",
       "Declaração falsa às autoridades fazendárias pode configurar crime contra a ordem tributária (Lei nº 8.137/1990, art. 1º, I)."
      ]
@@ -513,6 +513,10 @@
     [
      "Lei nº 11.457/2007 (art. 26-A)",
      "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11457.htm"
+    ],
+    [
+     "PGFN, Parecer SEI nº 2674/2023 (Tema 736 e ADI 4.905)",
+     "https://www.gov.br/pgfn/pt-br/assuntos/representacao-judicial/lista-dispensa-contestar-recorrer/parecer-sei-2674-2023-redlit.pdf"
     ]
    ],
    "compensacao": true
@@ -1066,7 +1070,7 @@
   },
   {
    "id": "consulta-publica-agencias",
-   "conferido": "24/12/2026",
+   "conferido": "31/12/2026",
    "chaves": [
     "consulta publica",
     "audiencia publica",
@@ -1085,11 +1089,12 @@
    ],
    "peso": [
     "consulta publica",
+    "audiencia publica",
     "impacto regulatorio",
     "13 848",
     "agencias? regulador"
    ],
-   "titulo": "Consulta pública nas agências reguladoras (Lei nº 13.848/2019)",
+   "titulo": "Consulta e audiência pública nas agências reguladoras (Lei nº 13.848/2019)",
    "resumo": [
     "As minutas e propostas de atos normativos de interesse geral das agências reguladoras passam por consulta pública antes da decisão da diretoria (Lei nº 13.848/2019, art. 9º). A consulta dura no mínimo 45 dias, ressalvados prazo diferente em lei específica, acordo ou tratado e caso excepcional de urgência e relevância, motivado (art. 9º, § 2º).",
     "No início da consulta, a agência deve disponibilizar o relatório de Análise de Impacto Regulatório (AIR), os estudos, os dados e o material técnico que fundamentam a proposta, salvo os sigilosos (art. 9º, § 3º)."
@@ -1104,10 +1109,25 @@
      ]
     },
     {
+     "t": "Motivação e AIR como pontos de impugnação",
+     "itens": [
+      "A agência deve indicar os pressupostos de fato e de direito das suas decisões, inclusive da decisão de editar ou não um ato normativo (art. 5º).",
+      "Leitura do escritório: ato normativo de interesse geral editado sem AIR, sem a nota técnica que a substitua ou sem motivação pode ser questionado por vício de procedimento e de motivação (arts. 5º e 6º). O resultado depende do caso e do regulamento aplicável."
+     ]
+    },
+    {
+     "t": "Audiência pública (art. 10)",
+     "itens": [
+      "A diretoria colegiada pode convocar audiência pública sobre matéria relevante, antes de tomar a decisão (art. 10).",
+      "A lei não prevê um pedido formal de convocação pelo interessado. Nada impede que a empresa peça a audiência à agência, mas a decisão é da diretoria. Convocada a audiência, qualquer interessado pode se manifestar oralmente (art. 10, § 1º)."
+     ]
+    },
+    {
      "t": "Como a empresa participa",
      "itens": [
       "Qualquer empresa pode contribuir. Ler a AIR e os estudos permite trazer dados e apontar impactos não considerados.",
       "As críticas e sugestões recebidas devem ser disponibilizadas na sede e no sítio da agência em até 10 dias úteis após o fim da consulta (art. 9º, § 4º). O regimento de cada agência disciplina o procedimento.",
+      "A posição da agência sobre as contribuições deve ser publicada em até 30 dias úteis após a reunião que decidir a matéria (art. 9º, § 5º).",
       "Preparar a contribuição técnica e jurídica é trabalho do time, sem promessa de resultado."
      ]
     }
